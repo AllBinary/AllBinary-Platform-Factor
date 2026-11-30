@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPFactor</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPFactor</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryFactorP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryFactorM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryFactorM</module>        
+
+        <module>../data/DataTableInterfacesFactorM</module>
+        
+        <module>../QueueJavaLibraryFactorM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryFactorM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryFactorM</module>
+
+        <module>../JavaUtilLibraryFactorM</module>
+        <module>../NullInitInfoJavaLibraryFactorM</module>        
+        <module>../InitInfoJavaLibraryFactorM</module>
+        <module>../PreLoaderHttpJavaLibraryFactorM</module>
+        
+        <module>../TagsBaseJavaLibraryFactorM</module>
+        <module>../CustomLoaderJavaLibraryFactorM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryFactorM</module>
+        <module>../logic/data/file/FileJavaLibraryFactorM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryFactorM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryFactorM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryFactorM</module>
+
+        <module>../VisualStyleJavaLibraryFactorM</module>
+
+        <module>../ConfigurationJavaLibraryFactorM</module>
+
+        <module>../VisualTransformBaseJavaLibraryFactorM</module>
+
+        <module>../CategoryBaseJavaLibraryFactorM</module>
+        <module>../CategoryJavaLibraryFactorM</module>
+
+        <module>../UserJavaLibraryFactorM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryFactorM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryFactorM</module>
+        <module>../PaymentGatewayJavaLibraryFactorM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryFactorM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryFactorM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryFactorM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryFactorM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryFactorM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryFactorM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryFactorM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryFactorM</module>
+        <module>../data/EntityVisualTransformJavaLibraryFactorM</module>
+        <module>../data/EntityUserJavaLibraryFactorM</module>
+        <module>../data/EntityWorkflowJavaLibraryFactorM</module>
+
+        <module>../SMTPConfigurationJavaLibraryFactorM</module>
+        <module>../SMTPBaseJavaLibraryFactorM</module>
+
+        <module>../VisualTransformJavaLibraryFactorM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryFactorM</module>
+        <module>../GatewayJavaLibraryFactorM</module>
+        
+        <module>../WorkflowBaseJavaLibraryFactorM</module>
+        <module>../WorkflowJavaLibraryFactorM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryFactorM</module>
+        <module>../BlisketPreVOJavaLibraryFactorM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryFactorM</module>
+
+        <module>../UserCommerceJavaLibraryFactorM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryFactorM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryFactorM</module>
+        <module>../BlisketBaseJavaLibraryFactorM</module>
+
+        <module>../logging/LoggingGAEAllFactorM</module>
+        <module>../BlisketJavaLibraryFactorM</module>
+        
+    </modules>
+
+</project>
+

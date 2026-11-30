@@ -1,0 +1,101 @@
+! 
+! *
+! * AllBinary Open License Version 1
+! * Copyright (c) 2011 AllBinary
+! * 
+! * By agreeing to this license you and any business entity you represent are
+! * legally bound to the AllBinary Open License Version 1 legal agreement.
+! * 
+! * You may obtain the AllBinary Open License Version 1 legal agreement from
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+! * 
+! * Created By: Travis Berthelot
+! *  
+! 
+! Generated Code Do Not Modify
+! jpackage views.generic.address.billing
+! jclass NewValidationView extends BillingAddressView implements ValidationComponentInterface
+SYMBOL: NewValidationView__sinit 0 NewValidationView__sinit set-global
+:: NewValidationView__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    NewValidationView__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 NewValidationView__sinit set-global
+        BillingAddressView__clinit drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__initFields ( l_this -- jres )
+    0 ;
+:: NewValidationView__init_1 ( l_this l_p_transformInfoInterface -- jres )
+    0 :> l_l_transformInfoInterface!
+    0 :> jret! 0 :> jx!
+    l_p_transformInfoInterface l_l_transformInfoInterface!
+    l_this l_l_transformInfoInterface BillingAddressView__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this NewValidationView__initFields drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__new_1 ( l_p_transformInfoInterface -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    NewValidationView__clinit drop
+    jcid_NewValidationView jsize_NewValidationView jnew l_this!
+    l_this l_p_transformInfoInterface NewValidationView__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__m_isValid_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this StreetAddress__new_0 NewValidationView__uset_streetAddress drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__m_validationInfo_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    "Please contact the administrator." jr_str jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__m_toValidationInfoDoc_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    0 jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__m_toValidationInfoNode_1__pO ( l_this l_p_document -- jres )
+    0 :> l_l_document!
+    0 :> jret! 0 :> jx!
+    l_p_document l_l_document!
+    0 jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NewValidationView__m_getTransformInfoInterface_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this BillingAddressView__m_getTransformInfoInterface_0 jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+

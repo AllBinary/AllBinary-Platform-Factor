@@ -1,0 +1,87 @@
+! 
+! *
+! * AllBinary Open License Version 1
+! * Copyright (c) 2011 AllBinary
+! * 
+! * By agreeing to this license you and any business entity you represent are
+! * legally bound to the AllBinary Open License Version 1 legal agreement.
+! * 
+! * You may obtain the AllBinary Open License Version 1 legal agreement from
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+! * 
+! * Created By: Travis Berthelot
+! *  
+! 
+! Generated Code Do Not Modify
+! jpackage org.allbinary.game.input
+! jclass OptimizedGameInputLayerProcessorForCollidableLayer extends LayerProcessor
+SYMBOL: OptimizedGameInputLayerProcessorForCollidableLayer__sinit 0 OptimizedGameInputLayerProcessorForCollidableLayer__sinit set-global
+:: OptimizedGameInputLayerProcessorForCollidableLayer__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    OptimizedGameInputLayerProcessorForCollidableLayer__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 OptimizedGameInputLayerProcessorForCollidableLayer__sinit set-global
+        LayerProcessor__clinit drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OptimizedGameInputLayerProcessorForCollidableLayer__initFields ( l_this -- jres )
+    0 ;
+:: OptimizedGameInputLayerProcessorForCollidableLayer__init_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this OptimizedGameInputLayerManager__new_0 LayerProcessor__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this OptimizedGameInputLayerProcessorForCollidableLayer__initFields drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OptimizedGameInputLayerProcessorForCollidableLayer__new_0 ( -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    OptimizedGameInputLayerProcessorForCollidableLayer__clinit drop
+    jcid_OptimizedGameInputLayerProcessorForCollidableLayer jsize_OptimizedGameInputLayerProcessorForCollidableLayer jnew l_this!
+    l_this OptimizedGameInputLayerProcessorForCollidableLayer__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
+    0 :> l_l_allBinaryLayerManager!
+    0 :> l_l_layerInterface!
+    0 :> l_l_index!
+    0 :> l_l_gameInputInterface!
+    0 :> jret! 0 :> jx!
+    l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
+    l_p_layerInterface l_l_layerInterface!
+    l_p_index l_l_index!
+    l_l_layerInterface l_l_gameInputInterface!
+    l_l_gameInputInterface l_l_allBinaryLayerManager jm_processInput_1__hO drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO ( l_this l_p_layerInterface -- jres )
+    0 :> l_l_layerInterface!
+    0 :> jret! 0 :> jx!
+    l_p_layerInterface l_l_layerInterface!
+    l_l_layerInterface jm_implmentsGameInputInterface_0 0 number= not [
+        1 jret! 1 jx!
+    ] [
+        0 jret! 1 jx!
+    ] if
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+

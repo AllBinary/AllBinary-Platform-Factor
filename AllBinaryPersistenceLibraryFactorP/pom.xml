@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPFactor</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPFactor</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryFactorM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryFactorM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryFactorM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryFactorM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryFactorM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryFactorM</module>-->
+        <module>../j2me/PCResourceLibraryFactorM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryFactorM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryFactorM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryFactorM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryFactorM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryFactorM</module>
+        -->
+    </modules>
+
+</project>
+

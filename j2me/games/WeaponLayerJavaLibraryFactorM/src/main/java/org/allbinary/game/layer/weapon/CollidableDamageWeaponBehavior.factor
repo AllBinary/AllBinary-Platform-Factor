@@ -1,0 +1,186 @@
+! 
+! *
+! * AllBinary Open License Version 1
+! * Copyright (c) 2011 AllBinary
+! * 
+! * By agreeing to this license you and any business entity you represent are
+! * legally bound to the AllBinary Open License Version 1 legal agreement.
+! * 
+! * You may obtain the AllBinary Open License Version 1 legal agreement from
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+! * 
+! * Created By: Travis Berthelot
+! *  
+! 
+! Generated Code Do Not Modify
+! jpackage org.allbinary.game.layer.weapon
+! jclass CollidableDamageWeaponBehavior extends CollidableDestroyableDamageableBehavior
+! jfield CollidableDamageWeaponBehavior collided collisionHelper
+SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__sinit set-global
+:: CollidableDamageWeaponBehavior__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    CollidableDamageWeaponBehavior__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 CollidableDamageWeaponBehavior__sinit set-global
+        CollidableDestroyableDamageableBehavior__clinit drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__initFields ( l_this -- jres )
+    0 ;
+:: CollidableDamageWeaponBehavior__init_1 ( l_this l_p_collidable -- jres )
+    0 :> l_l_collidable!
+    0 :> jret! 0 :> jx!
+    l_p_collidable l_l_collidable!
+    l_this l_l_collidable CollidableDestroyableDamageableBehavior__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this CollidableDamageWeaponBehavior__initFields drop
+        l_this 0 jm_setCollided_1__hZ drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this 1 jm_setCollidable_1__hZ drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this CollidableHelperFactory__s_getInstance_0 CollidableDamageWeaponBehavior__uset_collisionHelper drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__new_1 ( l_p_collidable -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    CollidableDamageWeaponBehavior__clinit drop
+    jcid_CollidableDamageWeaponBehavior jsize_CollidableDamageWeaponBehavior jnew l_this!
+    l_this l_p_collidable CollidableDamageWeaponBehavior__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_init_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+    0 :> l_l_sourceLayerInterface!
+    0 :> jret! 0 :> jx!
+    l_p_sourceLayerInterface l_l_sourceLayerInterface!
+    l_this 0 jm_setCollided_1__hZ drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_isCollision_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+    0 :> l_l_ownerLayer!
+    0 :> l_l_collisionLayer!
+    0 :> jret! 0 :> jx!
+    l_p_ownerLayer l_l_ownerLayer!
+    l_p_collisionLayer l_l_collisionLayer!
+    l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_collisionLayer jm_isCollidable_1__hO 0 number= not [
+        l_l_ownerLayer jm_getGroupInterface_0 0 jr_aget l_l_collisionLayer jm_getGroupInterface_0 0 jr_aget number= not [
+            l_this l_l_ownerLayer l_l_collisionLayer CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+    0 :> l_l_ownerLayer!
+    0 :> l_l_collisionLayer!
+    0 :> jret! 0 :> jx!
+    l_p_ownerLayer l_l_ownerLayer!
+    l_p_collisionLayer l_l_collisionLayer!
+    l_this l_l_ownerLayer l_l_collisionLayer CollidableDestroyableDamageableBehavior__m_collide_2__hOO drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this 1 CollidableDamageWeaponBehavior__uset_collided drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+    0 :> l_l_ownerLayer!
+    0 :> l_l_collidableInterfaceCompositeInterface!
+    0 :> l_l_layerInterface!
+    0 :> jret! 0 :> jx!
+    l_p_ownerLayer l_l_ownerLayer!
+    l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
+    l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO 0 number= not [
+        l_l_collidableInterfaceCompositeInterface l_l_layerInterface!
+        l_l_ownerLayer jm_getGroupInterface_0 0 jr_aget l_l_layerInterface jm_getGroupInterface_0 0 jr_aget number= not [
+            l_this CollidableDamageWeaponBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_layerInterface jm_isCollision_2__hOO 0 number= not [
+                1 jret! 1 jx!
+            ] when
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+    0 :> l_l_ownerLayer!
+    0 :> l_l_collidableInterfaceCompositeInterface!
+    0 :> jret! 0 :> jx!
+    l_p_ownerLayer l_l_ownerLayer!
+    l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
+    l_this CollidableDamageWeaponBehavior__uget_damageUtil l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_process_2__hOO drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this 1 CollidableDamageWeaponBehavior__uset_collided drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO ( l_this l_p_layerInterface -- jres )
+    0 :> l_l_layerInterface!
+    0 :> jret! 0 :> jx!
+    l_p_layerInterface l_l_layerInterface!
+    CollisionTypeFactory__s_getInstance_0 jgetf_COLLISION jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_isCollided_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this CollidableDamageWeaponBehavior__uget_collided jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CollidableDamageWeaponBehavior__m_setCollided_1__pZ ( l_this l_p_collided -- jres )
+    0 :> l_l_collided!
+    l_p_collided l_l_collided!
+    l_this l_l_collided CollidableDamageWeaponBehavior__uset_collided drop
+    0 ;
+

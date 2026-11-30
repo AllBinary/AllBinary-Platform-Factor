@@ -1,0 +1,112 @@
+! 
+! *
+! * AllBinary Open License Version 1
+! * Copyright (c) 2011 AllBinary
+! * 
+! * By agreeing to this license you and any business entity you represent are
+! * legally bound to the AllBinary Open License Version 1 legal agreement.
+! * 
+! * You may obtain the AllBinary Open License Version 1 legal agreement from
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+! * 
+! * Created By: Travis Berthelot
+! *  
+! 
+! Generated Code Do Not Modify
+! jpackage org.allbinary.business.user.modules.admin.store.order
+! jclass OrderStoreAdminUser extends User
+SYMBOL: OrderStoreAdminUser__sinit 0 OrderStoreAdminUser__sinit set-global
+:: OrderStoreAdminUser__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    OrderStoreAdminUser__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 OrderStoreAdminUser__sinit set-global
+        User__clinit drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OrderStoreAdminUser__initFields ( l_this -- jres )
+    0 ;
+:: OrderStoreAdminUser__init_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this User__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this OrderStoreAdminUser__initFields drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OrderStoreAdminUser__new_0 ( -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    OrderStoreAdminUser__clinit drop
+    jcid_OrderStoreAdminUser jsize_OrderStoreAdminUser jnew l_this!
+    l_this OrderStoreAdminUser__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: OrderStoreAdminUser__init_1 ( l_this l_p_userHashMap -- jres )
+    0 :> l_l_userHashMap!
+    0 :> jret! 0 :> jx!
+    l_p_userHashMap l_l_userHashMap!
+    l_this l_l_userHashMap User__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this OrderStoreAdminUser__initFields drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OrderStoreAdminUser__new_1 ( l_p_userHashMap -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    OrderStoreAdminUser__clinit drop
+    jcid_OrderStoreAdminUser jsize_OrderStoreAdminUser jnew l_this!
+    l_this l_p_userHashMap OrderStoreAdminUser__init_1 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: OrderStoreAdminUser__m_validateSession_1__pO ( l_this l_p_weblisketSession -- jres )
+    0 :> l_l_weblisketSession!
+    0 :> jret! 0 :> jx!
+    l_p_weblisketSession l_l_weblisketSession!
+    l_this l_l_weblisketSession User__m_validateSession_1__hO drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this l_l_weblisketSession jm_updateSession_1__hO drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OrderStoreAdminUser__m_updateSession_1__pO ( l_this l_p_weblisketSession -- jres )
+    0 :> l_l_weblisketSession!
+    0 :> jret! 0 :> jx!
+    l_p_weblisketSession l_l_weblisketSession!
+    l_l_weblisketSession l_this jm_getPermissions_0 jm_setStoreName_1__hU drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+

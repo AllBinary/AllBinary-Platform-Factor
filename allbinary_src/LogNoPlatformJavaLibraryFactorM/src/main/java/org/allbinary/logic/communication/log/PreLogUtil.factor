@@ -1,0 +1,111 @@
+! 
+! *
+! * AllBinary Open License Version 1
+! * Copyright (c) 2011 AllBinary
+! * 
+! * By agreeing to this license you and any business entity you represent are
+! * legally bound to the AllBinary Open License Version 1 legal agreement.
+! * 
+! * You may obtain the AllBinary Open License Version 1 legal agreement from
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+! * 
+! * Created By: Travis Berthelot
+! *  
+! 
+! Generated Code Do Not Modify
+! jpackage org.allbinary.logic.communication.log
+! jclass PreLogUtil extends Object
+SYMBOL: PreLogUtil__sinit 0 PreLogUtil__sinit set-global
+:: PreLogUtil__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    PreLogUtil__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 PreLogUtil__sinit set-global
+        Object__clinit drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: PreLogUtil__initFields ( l_this -- jres )
+    0 ;
+:: PreLogUtil__init_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this Object__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this PreLogUtil__initFields drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: PreLogUtil__new_0 ( -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    PreLogUtil__clinit drop
+    jcid_PreLogUtil jsize_PreLogUtil jnew l_this!
+    l_this PreLogUtil__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: PreLogUtil__s_put_3__pSOS ( l_p_specialMessage l_p_anyType l_p_functionName -- jres )
+    0 :> l_l_specialMessage!
+    0 :> l_l_anyType!
+    0 :> l_l_functionName!
+    0 :> jret! 0 :> jx!
+    PreLogUtil__clinit drop
+    l_p_specialMessage l_l_specialMessage!
+    l_p_anyType l_l_anyType!
+    l_p_functionName l_l_functionName!
+    l_l_specialMessage l_l_anyType l_l_functionName NullUtil__s_getInstance_0 jgetf_NULL_OBJECT PreLogUtil__s_putOE_4__hSOSU drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: PreLogUtil__s_putOE_4__pSOSO ( l_p_specialMessage l_p_anyType l_p_functionName l_p_exception -- jres )
+    0 :> l_l_specialMessage!
+    0 :> l_l_anyType!
+    0 :> l_l_functionName!
+    0 :> l_l_exception!
+    0 :> jret! 0 :> jx!
+    PreLogUtil__clinit drop
+    l_p_specialMessage l_l_specialMessage!
+    l_p_anyType l_l_anyType!
+    l_p_functionName l_l_functionName!
+    l_p_exception l_l_exception!
+    RuntimeException__new_0 jthrow drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: PreLogUtil__s_putSE_4__pSSSO ( l_p_specialMessage l_p_className l_p_functionName l_p_exception -- jres )
+    0 :> l_l_specialMessage!
+    0 :> l_l_className!
+    0 :> l_l_functionName!
+    0 :> l_l_exception!
+    0 :> jret! 0 :> jx!
+    PreLogUtil__clinit drop
+    l_p_specialMessage l_l_specialMessage!
+    l_p_className l_l_className!
+    l_p_functionName l_l_functionName!
+    l_p_exception l_l_exception!
+    RuntimeException__new_0 jthrow drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+

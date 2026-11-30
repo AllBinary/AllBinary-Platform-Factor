@@ -1,0 +1,64 @@
+! 
+! * 
+! * AllBinary Open License Version 1 
+! * Copyright (c) 2022 AllBinary 
+! *  
+! * By agreeing to this license you and any business entity you represent are 
+! * legally bound to the AllBinary Open License Version 1 legal agreement. 
+! *  
+! * You may obtain the AllBinary Open License Version 1 legal agreement from 
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+! *  
+! * Created By: Travis Berthelot 
+! *   
+! 
+! Generated Code Do Not Modify
+! jpackage org.allbinary.game.physics.velocity
+! jclass NoDragVelocityBehavior extends VelocityBehaviorBase
+SYMBOL: NoDragVelocityBehavior__sinit 0 NoDragVelocityBehavior__sinit set-global
+SYMBOL: NoDragVelocityBehavior__sv_instance 0 NoDragVelocityBehavior__sv_instance set-global
+:: NoDragVelocityBehavior__sget_instance ( -- jres )
+    NoDragVelocityBehavior__clinit drop
+    NoDragVelocityBehavior__sv_instance get-global ;
+:: NoDragVelocityBehavior__sset_instance ( l_v -- jres )
+    NoDragVelocityBehavior__clinit drop
+    l_v NoDragVelocityBehavior__sv_instance set-global
+    l_v ;
+:: NoDragVelocityBehavior__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    NoDragVelocityBehavior__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 NoDragVelocityBehavior__sinit set-global
+        VelocityBehaviorBase__clinit drop
+        NoDragVelocityBehavior__new_0 NoDragVelocityBehavior__sv_instance set-global
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: NoDragVelocityBehavior__initFields ( l_this -- jres )
+    0 ;
+:: NoDragVelocityBehavior__init_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    l_this VelocityBehaviorBase__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this NoDragVelocityBehavior__initFields jret! 1 jx!
+    ] when
+    jret ;
+:: NoDragVelocityBehavior__new_0 ( -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    NoDragVelocityBehavior__clinit drop
+    jcid_NoDragVelocityBehavior jsize_NoDragVelocityBehavior jnew l_this!
+    l_this NoDragVelocityBehavior__init_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+

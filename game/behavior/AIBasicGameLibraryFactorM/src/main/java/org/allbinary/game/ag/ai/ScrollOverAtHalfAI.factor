@@ -1,0 +1,140 @@
+! 
+! *
+! * AllBinary Open License Version 1
+! * Copyright (c) 2011 AllBinary
+! * 
+! * By agreeing to this license you and any business entity you represent are
+! * legally bound to the AllBinary Open License Version 1 legal agreement.
+! * 
+! * You may obtain the AllBinary Open License Version 1 legal agreement from
+! * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+! * 
+! * Created By: Travis Berthelot
+! *  
+! 
+! Generated Code Do Not Modify
+! jpackage org.allbinary.game.ag.ai
+! jclass ScrollOverAtHalfAI extends BasicAI
+SYMBOL: ScrollOverAtHalfAI__sinit 0 ScrollOverAtHalfAI__sinit set-global
+:: ScrollOverAtHalfAI__clinit ( -- jres )
+    0 :> jret! 0 :> jx!
+    ScrollOverAtHalfAI__sinit get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        1 ScrollOverAtHalfAI__sinit set-global
+        BasicAI__clinit drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: ScrollOverAtHalfAI__initFields ( l_this -- jres )
+    0 ;
+:: ScrollOverAtHalfAI__init_2 ( l_this l_p_ownerLayerInterface l_p_gameInput -- jres )
+    0 :> l_l_ownerLayerInterface!
+    0 :> l_l_gameInput!
+    0 :> jret! 0 :> jx!
+    l_p_ownerLayerInterface l_l_ownerLayerInterface!
+    l_p_gameInput l_l_gameInput!
+    l_this l_l_ownerLayerInterface l_l_gameInput BasicAI__init_2 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this ScrollOverAtHalfAI__initFields drop
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: ScrollOverAtHalfAI__new_2 ( l_p_ownerLayerInterface l_p_gameInput -- jres )
+    0 :> l_this!
+    0 :> jret! 0 :> jx!
+    ScrollOverAtHalfAI__clinit drop
+    jcid_ScrollOverAtHalfAI jsize_ScrollOverAtHalfAI jnew l_this!
+    l_this l_p_ownerLayerInterface l_p_gameInput ScrollOverAtHalfAI__init_2 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jret! 1 jx!
+    ] when
+    jret ;
+:: ScrollOverAtHalfAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+    0 :> l_l_allBinaryLayerManager!
+    0 :> l_l_ownerLayerInterface!
+    0 :> l_l_x!
+    0 :> l_l_y!
+    0 :> l_l_halfWidth!
+    0 :> l_l_halfHeight!
+    0 :> l_l_displayInfo!
+    0 :> jret! 0 :> jx!
+    l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
+    l_this jm_getOwnerLayerInterface_0 l_l_ownerLayerInterface!
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_l_ownerLayerInterface jm_getXP_0 l_l_x!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_ownerLayerInterface jm_getYP_0 l_l_y!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_ownerLayerInterface jm_getHalfWidth_0 l_l_halfWidth!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_ownerLayerInterface jm_getHalfHeight_0 l_l_halfHeight!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        DisplayInfoSingleton__s_getInstance_0 l_l_displayInfo!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_x l_l_displayInfo jm_getLastWidth_0 l_l_halfWidth - ji > [
+            l_l_ownerLayerInterface l_l_halfWidth 1 + ji l_l_y l_l_ownerLayerInterface jm_getZP_0 jm_setPosition_3__hIII drop
+            jexc get-global 0 number= not [
+                0 jret! 1 jx!
+            ] when
+        ] when
+    ] when
+    jx 0 = [
+        l_l_y l_l_displayInfo jm_getLastHeight_0 l_l_halfHeight - ji > [
+            l_l_ownerLayerInterface l_l_x l_l_halfHeight 1 + ji l_l_ownerLayerInterface jm_getZP_0 jm_setPosition_3__hIII drop
+            jexc get-global 0 number= not [
+                0 jret! 1 jx!
+            ] when
+        ] when
+    ] when
+    jx 0 = [
+        l_l_x 0 l_l_halfWidth - ji < [
+            l_l_ownerLayerInterface l_l_displayInfo jm_getLastWidth_0 l_l_halfWidth - ji l_l_y l_l_ownerLayerInterface jm_getZP_0 jm_setPosition_3__hIII drop
+            jexc get-global 0 number= not [
+                0 jret! 1 jx!
+            ] when
+        ] when
+    ] when
+    jx 0 = [
+        l_l_y 0 l_l_halfHeight - ji < [
+            l_l_ownerLayerInterface l_l_x l_l_displayInfo jm_getLastHeight_0 l_l_halfHeight - ji l_l_ownerLayerInterface jm_getZP_0 jm_setPosition_3__hIII drop
+            jexc get-global 0 number= not [
+                0 jret! 1 jx!
+            ] when
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+
