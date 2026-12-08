@@ -47,7 +47,7 @@ SYMBOL: LicenseClientAndServerTest__sinit 0 LicenseClientAndServerTest__sinit se
 :: LicenseClientAndServerTest__init_1 ( l_this l_p_options -- jres )
     0 :> l_l_options!
     0 :> l_l_index!
-    f :> l_jfirst_N69582!
+    f :> l_jfirst_N69568!
     0 :> l_l_file!
     0 :> l_l_reader!
     0 :> l_l_lineNumberReader!
@@ -66,12 +66,12 @@ SYMBOL: LicenseClientAndServerTest__sinit 0 LicenseClientAndServerTest__sinit se
     ] when
     jx 0 = [
         1 l_l_index!
-        t l_jfirst_N69582!
+        t l_jfirst_N69568!
         [
-            l_jfirst_N69582 not [
+            l_jfirst_N69568 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69582!
+            f l_jfirst_N69568!
             l_l_index l_l_options jr_alen < not [
                 2 jx!
             ] when
@@ -144,7 +144,7 @@ SYMBOL: LicenseClientAndServerTest__sinit 0 LicenseClientAndServerTest__sinit se
     0 :> l_l_RESULT!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70331!
+    f :> l_jfirst_N70317!
     0 :> l_l_serverName!
     0 :> l_l_licenseInitInfo!
     0 :> l_l_abeClientInformation!
@@ -174,12 +174,12 @@ SYMBOL: LicenseClientAndServerTest__sinit 0 LicenseClientAndServerTest__sinit se
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N70331!
+                t l_jfirst_N70317!
                 [
-                    l_jfirst_N70331 not [
+                    l_jfirst_N70317 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N70331!
+                    f l_jfirst_N70317!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

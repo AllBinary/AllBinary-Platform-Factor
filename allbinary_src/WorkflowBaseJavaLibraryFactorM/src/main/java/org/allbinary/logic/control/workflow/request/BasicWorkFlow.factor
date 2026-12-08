@@ -65,7 +65,7 @@ SYMBOL: BasicWorkFlow__sinit 0 BasicWorkFlow__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this BasicWorkFlow__uget_workFlowDoc WorkFlowData__s_getInstance_0 jgetf_WORKFLOW jm_createElement_1__hU l_l_workFlowNode!
+        l_this BasicWorkFlow__uget_workFlowDoc WorkFlowData__s_getInstance_0 jgetf_WORKFLOW jm_createElement_1__hS l_l_workFlowNode!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -354,7 +354,7 @@ SYMBOL: BasicWorkFlow__sinit 0 BasicWorkFlow__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_document WorkFlowData__s_getInstance_0 jgetf_WORKFLOW jm_createElement_1__hU l_l_node!
+            l_l_document WorkFlowData__s_getInstance_0 jgetf_WORKFLOW jm_createElement_1__hS l_l_node!
             jexc get-global 0 number= not [
                 2 jx!
             ] when

@@ -87,7 +87,7 @@ SYMBOL: HtmlLengthInput__sinit 0 HtmlLengthInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_this HtmlLengthInput__uget_MAXLENGTH l_this jr_alen HtmlLengthInput__u_addAttribute_2__hSI drop
+        l_this l_this HtmlLengthInput__uget_MAXLENGTH l_this HtmlLengthInput__uget_length HtmlLengthInput__u_addAttribute_2__hSI drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

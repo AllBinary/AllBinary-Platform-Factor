@@ -99,7 +99,7 @@ SYMBOL: PrintLicenseInitInfo__sv_PATH 0 PrintLicenseInitInfo__sv_PATH set-global
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68511!
+    f :> l_jfirst_N68497!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -127,12 +127,12 @@ SYMBOL: PrintLicenseInitInfo__sv_PATH 0 PrintLicenseInitInfo__sv_PATH set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N68511!
+            t l_jfirst_N68497!
             [
-                l_jfirst_N68511 not [
+                l_jfirst_N68497 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N68511!
+                f l_jfirst_N68497!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

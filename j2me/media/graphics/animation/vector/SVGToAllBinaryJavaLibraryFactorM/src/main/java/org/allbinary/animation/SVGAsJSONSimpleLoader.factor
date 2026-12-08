@@ -195,7 +195,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_objectArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70533!
+    f :> l_jfirst_N70519!
     0 :> l_l_key!
     0 :> l_l_value!
     0 :> l_l_e!
@@ -237,12 +237,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
             jx 0 = [
                 l_l_objectArray jr_alen l_l_size!
                 0 l_l_index!
-                t l_jfirst_N70533!
+                t l_jfirst_N70519!
                 [
-                    l_jfirst_N70533 not [
+                    l_jfirst_N70519 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N70533!
+                    f l_jfirst_N70519!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -321,7 +321,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_array!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71428!
+    f :> l_jfirst_N71414!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
     l_p_value l_l_value!
@@ -334,12 +334,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N71428!
+            t l_jfirst_N71414!
             [
-                l_jfirst_N71428 not [
+                l_jfirst_N71414 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N71428!
+                f l_jfirst_N71414!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -435,7 +435,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_cy!
     0 :> l_l_radius!
     0 :> l_l_index!
-    f :> l_jfirst_N72520!
+    f :> l_jfirst_N72506!
     0 :> l_l_angle!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -460,12 +460,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N72520!
+        t l_jfirst_N72506!
         [
-            l_jfirst_N72520 not [
+            l_jfirst_N72506 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72520!
+            f l_jfirst_N72506!
             l_l_index l_this SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS <= not [
                 2 jx!
             ] when
@@ -724,7 +724,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_pointVector!
     0 :> l_l_points!
     0 :> l_l_index!
-    f :> l_jfirst_N75150!
+    f :> l_jfirst_N75136!
     0 :> l_l_point!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
@@ -739,12 +739,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N75150!
+        t l_jfirst_N75136!
         [
-            l_jfirst_N75150 not [
+            l_jfirst_N75136 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75150!
+            f l_jfirst_N75136!
             l_l_index l_l_pointVector jm_size_0 < not [
                 2 jx!
             ] when
@@ -780,10 +780,10 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_stringBuilder!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N75709!
+    f :> l_jfirst_N75695!
     0 :> l_l_size2!
     0 :> l_l_index2!
-    f :> l_jfirst_N75775!
+    f :> l_jfirst_N75761!
     0 :> jret! 0 :> jx!
     SVGAsJSONSimpleLoader__clinit drop
     l_p_args l_l_args!
@@ -801,12 +801,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     jx 0 = [
         l_l_points jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N75709!
+        t l_jfirst_N75695!
         [
-            l_jfirst_N75709 not [
+            l_jfirst_N75695 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75709!
+            f l_jfirst_N75695!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -818,12 +818,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N75775!
+                t l_jfirst_N75761!
                 [
-                    l_jfirst_N75775 not [
+                    l_jfirst_N75761 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N75775!
+                    f l_jfirst_N75761!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when

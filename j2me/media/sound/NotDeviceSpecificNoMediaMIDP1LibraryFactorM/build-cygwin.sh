@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 
+# Own converter and runtime (2026-12): the Factor files now come from the Factor converter's own XSL (converter/factor),
+# not from the Goose output translated as said below, and the runtime class files in workfactor J2SEForFactorLibraryFactorM are
+# Factor source (the Goose route that first made them is retired: planned_language_build/factor/retired_goose_route).
 # Checks the Factor files the Factor converter generated with Factor 0.102 (factor.com, the console launcher; factor.exe
-# is the GUI listener and is never run). The Factor files are the Goose converter's output translated to Factor words, so
+# is the GUI listener and is never run). The Factor files were once the Goose converter's output translated to Factor words, so
 # a project is one program like Goose: the hand written runtime, the Factor sources of the dependencies
 # (META-INF/factor/src of their jars) and this project are copied to one tree and FactorProgramGenerator writes
 # jprogram.factor: the USING: list, the class ids and field counts (CONSTANT:), the globals of every file (SYMBOL:), a
@@ -10,7 +13,10 @@
 # factor.com jcheck.factor jprogram.factor loads the program with auto-use off and checks it (jcheck.factor): a parse
 # error or a word no file defines fails the load, and the stack effect of every word is inferred and must have the
 # declared number of inputs and outputs (a call with the wrong number of arguments, a statement that leaves a value or
-# unbalanced branches fail it). Only the top level SYMBOL: initial values run (no game is started).
+# unbalanced branches fail it). Tier 3 (2026-12-08): the program is generated with -clinits and jcheck.factor then runs
+# jclinitrun: jinitall and every static initializer (an exception one leaves is reported and reset), then the count line
+# "Factor static initializers run: N (K left an exception)", which is required; a Factor error in the run fails the module.
+# The whole output is kept in <object_dir>/run.out (no game is started).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -106,7 +112,7 @@ short_tree="$(mktemp -d /tmp/factorXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.factor)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.factor -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^! j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.factor' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -116,9 +122,13 @@ cp jprogram.factor "$object_dir/"
 # defined and every word's stack effect is as declared
 output="$(timeout 1800 "$compiler" "${compiler_flags[@]}" "$(cygpath -w "$checker")" "$(cygpath -w "$short_tree/jprogram.factor")" 2>&1 < /dev/null)"
 status=$?
-echo "$output" | head -200
+echo "$output" > "$object_dir/run.out"
+# Every reset line, then the other lines (at most 200; the count line is one of them)
+echo "$output" | grep -E "^Factor static initializer .* left exception "
+echo "$output" | grep -v -E "^Factor static initializer .* left exception " | head -200
 errors=0
 echo "$output" | grep -q "^Factor checked: " || errors=1
+echo "$output" | grep -q "^Factor static initializers run: " || errors=$((errors + 1))
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have (stubbed) or a word or global defined twice fails the module
 stubbed="$(echo "$generated" | grep -c -E '^Factor (missing class|unresolved|duplicate)')"

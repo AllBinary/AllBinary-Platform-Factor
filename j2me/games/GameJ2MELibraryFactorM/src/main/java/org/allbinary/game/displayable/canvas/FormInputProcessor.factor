@@ -111,7 +111,7 @@ SYMBOL: FormInputProcessor__sinit 0 FormInputProcessor__sinit set-global
     l_p_keyCode l_l_keyCode!
     l_p_deviceId l_l_deviceId!
     [
-        StringMaker__new_0 l_this FormInputProcessor__uget_inputFactory jgetf_KEY_CODE_LABEL jm_append_1__hS l_l_keyCode jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hU l_this FormInputProcessor__uget_inputFactory jgetf_DEVICE_ID_LABEL jm_append_1__hS l_l_deviceId jm_appendint_1__hI jm_toString_0 l_this l_this FormInputProcessor__uget_gameInputStrings jgetf_KEY_PRESSED PreLogUtil__s_put_3__hSOU drop
+        StringMaker__new_0 l_this FormInputProcessor__uget_inputFactory jgetf_KEY_CODE_LABEL jm_append_1__hS l_l_keyCode jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_this FormInputProcessor__uget_inputFactory jgetf_DEVICE_ID_LABEL jm_append_1__hS l_l_deviceId jm_appendint_1__hI jm_toString_0 l_this l_this FormInputProcessor__uget_gameInputStrings jgetf_KEY_PRESSED PreLogUtil__s_put_3__hSOU drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -175,7 +175,7 @@ SYMBOL: FormInputProcessor__sinit 0 FormInputProcessor__sinit set-global
         ] when
         jx 0 = [
             l_this FormInputProcessor__uget_platformKeyFactory l_l_input jm_isEnter_1__hO 0 number= not [
-                StringMaker__new_0 l_this FormInputProcessor__uget_inputFactory jgetf_KEY_CODE_LABEL jm_append_1__hS l_l_keyCode jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hU l_this FormInputProcessor__uget_inputFactory jgetf_DEVICE_ID_LABEL jm_append_1__hS l_l_deviceId jm_appendint_1__hI jm_toString_0 l_this l_this FormInputProcessor__uget_gameInputStrings jgetf_KEY_RELEASED PreLogUtil__s_put_3__hSOU drop
+                StringMaker__new_0 l_this FormInputProcessor__uget_inputFactory jgetf_KEY_CODE_LABEL jm_append_1__hS l_l_keyCode jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_this FormInputProcessor__uget_inputFactory jgetf_DEVICE_ID_LABEL jm_append_1__hS l_l_deviceId jm_appendint_1__hI jm_toString_0 l_this l_this FormInputProcessor__uget_gameInputStrings jgetf_KEY_RELEASED PreLogUtil__s_put_3__hSOU drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

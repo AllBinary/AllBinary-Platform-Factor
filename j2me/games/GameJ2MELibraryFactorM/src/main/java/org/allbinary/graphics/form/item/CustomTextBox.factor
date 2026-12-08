@@ -175,7 +175,7 @@ SYMBOL: CustomTextBox__sinit 0 CustomTextBox__sinit set-global
     l_p_keyCode l_l_keyCode!
     l_p_deviceId l_l_deviceId!
     [
-        l_this CustomTextBox__uget_logUtil StringMaker__new_0 CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hU l_l_keyCode jm_appendint_1__hI jm_toString_0 l_this l_this CustomTextBox__uget_gameInputStrings jgetf_KEY_PRESSED jm_putF_3__hSOU drop
+        l_this CustomTextBox__uget_logUtil StringMaker__new_0 CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_l_keyCode jm_appendint_1__hI jm_toString_0 l_this l_this CustomTextBox__uget_gameInputStrings jgetf_KEY_PRESSED jm_putF_3__hSOU drop
         jexc get-global 0 number= not [
             2 jx!
         ] when

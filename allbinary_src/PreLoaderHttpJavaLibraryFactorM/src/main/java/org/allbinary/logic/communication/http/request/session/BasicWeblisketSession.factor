@@ -163,7 +163,7 @@ SYMBOL: BasicWeblisketSession__sinit 0 BasicWeblisketSession__sinit set-global
     0 :> l_l_value!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
-    l_this BasicWeblisketSession__uget_session StoreFrontData__s_getInstance_0 jgetf_NAME l_l_value jm_setAttribute_2__hUS drop
+    l_this BasicWeblisketSession__uget_session StoreFrontData__s_getInstance_0 jgetf_NAME l_l_value jm_setAttribute_2__hSS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -222,7 +222,7 @@ SYMBOL: BasicWeblisketSession__sinit 0 BasicWeblisketSession__sinit set-global
     jret ;
 :: BasicWeblisketSession__m_getStoreName_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this BasicWeblisketSession__uget_session StoreFrontData__s_getInstance_0 jgetf_NAME jm_getAttribute_1__hU jret! 1 jx!
+    l_this BasicWeblisketSession__uget_session StoreFrontData__s_getInstance_0 jgetf_NAME jm_getAttribute_1__hS jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

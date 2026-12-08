@@ -101,7 +101,7 @@ SYMBOL: StoreFileGenerator__sinit 0 StoreFileGenerator__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_httpTransformInfoInterface jm_getPropertiesHashMap_0 InputOutputTypeData__s_getInstance_0 jgetf_FILE jm_get_1__hU l_l_fileName!
+        l_l_httpTransformInfoInterface jm_getPropertiesHashMap_0 InputOutputTypeData__s_getInstance_0 jgetf_FILE jm_get_1__hS l_l_fileName!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

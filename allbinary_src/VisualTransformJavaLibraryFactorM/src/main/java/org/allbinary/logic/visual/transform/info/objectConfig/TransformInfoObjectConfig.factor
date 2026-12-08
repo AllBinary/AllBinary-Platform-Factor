@@ -932,7 +932,7 @@ SYMBOL: TransformInfoObjectConfig__sinit 0 TransformInfoObjectConfig__sinit set-
 :: TransformInfoObjectConfig__m_getInputOutputTypeFile_0 ( l_this -- jres )
     0 :> l_l_node!
     0 :> jret! 0 :> jx!
-    InputOutputTypeData__s_getInstance_0 jgetf_FILE l_this jm_getRootNode_0 jm_getChildNodes_0 DomSearchHelper__s_getNode_2__hUU l_l_node!
+    InputOutputTypeData__s_getInstance_0 jgetf_FILE l_this jm_getRootNode_0 jm_getChildNodes_0 DomSearchHelper__s_getNode_2__hSU l_l_node!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

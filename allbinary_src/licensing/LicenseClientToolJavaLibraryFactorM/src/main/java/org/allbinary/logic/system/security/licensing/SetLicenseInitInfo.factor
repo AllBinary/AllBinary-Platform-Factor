@@ -50,7 +50,7 @@ SYMBOL: SetLicenseInitInfo__sv_stdinput 0 SetLicenseInitInfo__sv_stdinput set-gl
 :: SetLicenseInitInfo__init_1 ( l_this l_p_options -- jres )
     0 :> l_l_options!
     0 :> l_l_index!
-    f :> l_jfirst_N68804!
+    f :> l_jfirst_N68790!
     0 :> jret! 0 :> jx!
     l_p_options l_l_options!
     l_this Object__init_0 drop
@@ -66,12 +66,12 @@ SYMBOL: SetLicenseInitInfo__sv_stdinput 0 SetLicenseInitInfo__sv_stdinput set-gl
     ] when
     jx 0 = [
         1 l_l_index!
-        t l_jfirst_N68804!
+        t l_jfirst_N68790!
         [
-            l_jfirst_N68804 not [
+            l_jfirst_N68790 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68804!
+            f l_jfirst_N68790!
             l_l_index l_l_options jr_alen < not [
                 2 jx!
             ] when

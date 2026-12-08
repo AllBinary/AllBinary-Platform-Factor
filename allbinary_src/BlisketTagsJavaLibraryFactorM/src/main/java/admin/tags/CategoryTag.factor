@@ -237,7 +237,7 @@ SYMBOL: CategoryTag__sinit 0 CategoryTag__sinit set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this jm_getCommand_0 CategoryData__s_getInstance_0 jgetf_VIEW jm_compareTo_1__hU 0 number= [
+                    l_this jm_getCommand_0 CategoryData__s_getInstance_0 jgetf_VIEW jm_compareTo_1__hS 0 number= [
                         l_this jm_viewCategory_0 l_l_output!
                         jexc get-global 0 number= not [
                             2 jx!
@@ -251,7 +251,7 @@ SYMBOL: CategoryTag__sinit 0 CategoryTag__sinit set-global
                             ] when
                         ] when
                     ] [
-                        l_this jm_getCommand_0 CategoryData__s_getInstance_0 jgetf_VIEW jm_compareTo_1__hU 0 number= [
+                        l_this jm_getCommand_0 CategoryData__s_getInstance_0 jgetf_VIEW jm_compareTo_1__hS 0 number= [
                             l_this jm_viewCategories_0 l_l_output!
                             jexc get-global 0 number= not [
                                 2 jx!

@@ -366,7 +366,7 @@ SYMBOL: CssPropertyValues__sinit 0 CssPropertyValues__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_document CssPropertyData__s_getInstance_0 jgetf_VALUES CssPropertyValueData__s_getInstance_0 jgetf_NAME l_this CssPropertyValues__uget_propertyValueVector ModDomHelper__s_createNameValueIndexNodes_4__hOUSO jret! 1 jx!
+        l_l_document CssPropertyData__s_getInstance_0 jgetf_VALUES CssPropertyValueData__s_getInstance_0 jgetf_NAME l_this CssPropertyValues__uget_propertyValueVector ModDomHelper__s_createNameValueIndexNodes_4__hOSSO jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

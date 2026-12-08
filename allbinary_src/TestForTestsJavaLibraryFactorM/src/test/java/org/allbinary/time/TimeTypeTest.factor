@@ -80,15 +80,15 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
     ] when
     jret ;
 :: TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0 ( l_this -- jres )
-    0 :> l_jiterable_N67060!
-    0 :> l_jiterator_N67060!
+    0 :> l_jiterable_N67050!
+    0 :> l_jiterator_N67050!
     0 :> l_l_h!
     0 :> l_l_util!
     0 :> jret! 0 :> jx!
-    6 jr_avec 0 suffix! 1 suffix! 2 suffix! 3 suffix! 4 suffix! 5 suffix! jr_arrayOf l_jiterable_N67060!
-    l_jiterable_N67060 jm_iterator_0 l_jiterator_N67060!
-    [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67060 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-        l_jiterator_N67060 jm_next_0 l_l_h!
+    6 jr_avec 0 suffix! 1 suffix! 2 suffix! 3 suffix! 4 suffix! 5 suffix! jr_arrayOf l_jiterable_N67050!
+    l_jiterable_N67050 jm_iterator_0 l_jiterator_N67050!
+    [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67050 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+        l_jiterator_N67050 jm_next_0 l_l_h!
         l_l_h TestableTimeTypeUtil__new_1 l_l_util!
         jexc get-global 0 number= not [
             2 jx!
@@ -108,15 +108,15 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
     ] when
     jret ;
 :: TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0 ( l_this -- jres )
-    0 :> l_jiterable_N67282!
-    0 :> l_jiterator_N67282!
+    0 :> l_jiterable_N67272!
+    0 :> l_jiterator_N67272!
     0 :> l_l_h!
     0 :> l_l_util!
     0 :> jret! 0 :> jx!
-    5 jr_avec 19 suffix! 20 suffix! 21 suffix! 22 suffix! 23 suffix! jr_arrayOf l_jiterable_N67282!
-    l_jiterable_N67282 jm_iterator_0 l_jiterator_N67282!
-    [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67282 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-        l_jiterator_N67282 jm_next_0 l_l_h!
+    5 jr_avec 19 suffix! 20 suffix! 21 suffix! 22 suffix! 23 suffix! jr_arrayOf l_jiterable_N67272!
+    l_jiterable_N67272 jm_iterator_0 l_jiterator_N67272!
+    [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67272 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+        l_jiterator_N67272 jm_next_0 l_l_h!
         l_l_h TestableTimeTypeUtil__new_1 l_l_util!
         jexc get-global 0 number= not [
             2 jx!
@@ -136,15 +136,15 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
     ] when
     jret ;
 :: TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 ( l_this -- jres )
-    0 :> l_jiterable_N67500!
-    0 :> l_jiterator_N67500!
+    0 :> l_jiterable_N67490!
+    0 :> l_jiterator_N67490!
     0 :> l_l_h!
     0 :> l_l_util!
     0 :> jret! 0 :> jx!
-    2 jr_avec 6 suffix! 18 suffix! jr_arrayOf l_jiterable_N67500!
-    l_jiterable_N67500 jm_iterator_0 l_jiterator_N67500!
-    [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67500 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-        l_jiterator_N67500 jm_next_0 l_l_h!
+    2 jr_avec 6 suffix! 18 suffix! jr_arrayOf l_jiterable_N67490!
+    l_jiterable_N67490 jm_iterator_0 l_jiterator_N67490!
+    [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67490 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+        l_jiterator_N67490 jm_next_0 l_l_h!
         l_l_h TestableTimeTypeUtil__new_1 l_l_util!
         jexc get-global 0 number= not [
             2 jx!
@@ -195,8 +195,8 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
     jret ;
 :: TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0 ( l_this -- jres )
     0 :> l_l_util!
-    0 :> l_jiterable_N67988!
-    0 :> l_jiterator_N67988!
+    0 :> l_jiterable_N67978!
+    0 :> l_jiterator_N67978!
     0 :> l_l_h!
     0 :> l_l_millis!
     0 :> jret! 0 :> jx!
@@ -205,10 +205,10 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        5 jr_avec 0 suffix! 6 suffix! 12 suffix! 18 suffix! 23 suffix! jr_arrayOf l_jiterable_N67988!
-        l_jiterable_N67988 jm_iterator_0 l_jiterator_N67988!
-        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67988 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-            l_jiterator_N67988 jm_next_0 l_l_h!
+        5 jr_avec 0 suffix! 6 suffix! 12 suffix! 18 suffix! 23 suffix! jr_arrayOf l_jiterable_N67978!
+        l_jiterable_N67978 jm_iterator_0 l_jiterator_N67978!
+        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N67978 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+            l_jiterator_N67978 jm_next_0 l_l_h!
             l_l_h TimeTypeTest__s_millisForHourLocal_1__hI l_l_millis!
             jexc get-global 0 number= not [
                 2 jx!
@@ -230,22 +230,22 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
     jret ;
 :: TimeTypeTest__m_isNight_long_expected_ranges_0 ( l_this -- jres )
     0 :> l_l_util!
-    0 :> l_jiterable_N68264!
-    0 :> l_jiterator_N68264!
+    0 :> l_jiterable_N68254!
+    0 :> l_jiterator_N68254!
     0 :> l_l_h!
     0 :> l_l_millis!
-    0 :> l_jiterable_N68480!
-    0 :> l_jiterator_N68480!
+    0 :> l_jiterable_N68470!
+    0 :> l_jiterator_N68470!
     0 :> jret! 0 :> jx!
     TimeTypeUtil__new_0 l_l_util!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        11 jr_avec 0 suffix! 1 suffix! 2 suffix! 3 suffix! 4 suffix! 5 suffix! 19 suffix! 20 suffix! 21 suffix! 22 suffix! 23 suffix! jr_arrayOf l_jiterable_N68264!
-        l_jiterable_N68264 jm_iterator_0 l_jiterator_N68264!
-        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N68264 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-            l_jiterator_N68264 jm_next_0 l_l_h!
+        11 jr_avec 0 suffix! 1 suffix! 2 suffix! 3 suffix! 4 suffix! 5 suffix! 19 suffix! 20 suffix! 21 suffix! 22 suffix! 23 suffix! jr_arrayOf l_jiterable_N68254!
+        l_jiterable_N68254 jm_iterator_0 l_jiterator_N68254!
+        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N68254 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+            l_jiterator_N68254 jm_next_0 l_l_h!
             l_l_h TimeTypeTest__s_millisForHourLocal_1__hI l_l_millis!
             jexc get-global 0 number= not [
                 2 jx!
@@ -262,10 +262,10 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
         ] when
     ] when
     jx 0 = [
-        4 jr_avec 6 suffix! 7 suffix! 12 suffix! 18 suffix! jr_arrayOf l_jiterable_N68480!
-        l_jiterable_N68480 jm_iterator_0 l_jiterator_N68480!
-        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N68480 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-            l_jiterator_N68480 jm_next_0 l_l_h!
+        4 jr_avec 6 suffix! 7 suffix! 12 suffix! 18 suffix! jr_arrayOf l_jiterable_N68470!
+        l_jiterable_N68470 jm_iterator_0 l_jiterator_N68470!
+        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N68470 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+            l_jiterator_N68470 jm_next_0 l_l_h!
             l_l_h TimeTypeTest__s_millisForHourLocal_1__hI l_l_millis!
             jexc get-global 0 number= not [
                 2 jx!
@@ -324,8 +324,8 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
     jret ;
 :: TimeTypeTest__m_boundaries_day_for_long_based_api_0 ( l_this -- jres )
     0 :> l_l_util!
-    0 :> l_jiterable_N69052!
-    0 :> l_jiterator_N69052!
+    0 :> l_jiterable_N69042!
+    0 :> l_jiterator_N69042!
     0 :> l_l_h!
     0 :> l_l_millis!
     0 :> jret! 0 :> jx!
@@ -334,10 +334,10 @@ SYMBOL: TimeTypeTest__sinit 0 TimeTypeTest__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        2 jr_avec 6 suffix! 18 suffix! jr_arrayOf l_jiterable_N69052!
-        l_jiterable_N69052 jm_iterator_0 l_jiterator_N69052!
-        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N69052 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
-            l_jiterator_N69052 jm_next_0 l_l_h!
+        2 jr_avec 6 suffix! 18 suffix! jr_arrayOf l_jiterable_N69042!
+        l_jiterable_N69042 jm_iterator_0 l_jiterator_N69042!
+        [ jx 0 = [ jexc get-global 0 number= [ l_jiterator_N69042 jm_hasNext_0 0 number= not ] [ f ] if ] [ f ] if ] [
+            l_jiterator_N69042 jm_next_0 l_l_h!
             l_l_h TimeTypeTest__s_millisForHourLocal_1__hI l_l_millis!
             jexc get-global 0 number= not [
                 2 jx!

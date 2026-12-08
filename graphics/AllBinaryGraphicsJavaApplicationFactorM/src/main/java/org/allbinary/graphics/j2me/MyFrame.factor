@@ -1500,7 +1500,7 @@ SYMBOL: MyFrame__sv_statusJLabel 0 MyFrame__sv_statusJLabel set-global
 :: MyFrame__m_onFiles_1__pA ( l_this l_p_files -- jres )
     0 :> l_l_files!
     0 :> l_l_index!
-    f :> l_jfirst_N92153!
+    f :> l_jfirst_N92139!
     0 :> l_l_document!
     0 :> l_l_workAreaJPanel!
     0 :> l_l_e!
@@ -1513,12 +1513,12 @@ SYMBOL: MyFrame__sv_statusJLabel 0 MyFrame__sv_statusJLabel set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N92153!
+            t l_jfirst_N92139!
             [
-                l_jfirst_N92153 not [
+                l_jfirst_N92139 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N92153!
+                f l_jfirst_N92139!
                 l_l_index l_l_files jr_alen < not [
                     2 jx!
                 ] when
@@ -1794,7 +1794,7 @@ SYMBOL: MyFrame__sv_statusJLabel 0 MyFrame__sv_statusJLabel set-global
 :: MyFrame__m_updateSelectedWorkArea_0 ( l_this -- jres )
     0 :> l_l_numberOfTabs!
     0 :> l_l_index!
-    f :> l_jfirst_N94496!
+    f :> l_jfirst_N94482!
     0 :> l_l_workAreaJPanel!
     0 :> jret! 0 :> jx!
     l_this MyFrame__uget_jTabbedPane jm_getTabCount_0 l_l_numberOfTabs!
@@ -1803,12 +1803,12 @@ SYMBOL: MyFrame__sv_statusJLabel 0 MyFrame__sv_statusJLabel set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N94496!
+        t l_jfirst_N94482!
         [
-            l_jfirst_N94496 not [
+            l_jfirst_N94482 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N94496!
+            f l_jfirst_N94482!
             l_l_index l_l_numberOfTabs < not [
                 2 jx!
             ] when

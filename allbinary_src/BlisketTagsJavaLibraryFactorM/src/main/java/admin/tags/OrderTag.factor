@@ -228,7 +228,7 @@ SYMBOL: OrderTag__sinit 0 OrderTag__sinit set-global
                 2 jx!
             ] when
             jx 0 = [
-                l_this OrderTag__uget_propertiesHashMap StoreFrontData__s_getInstance_0 jgetf_NAME l_this OrderTag__uget_storeName jm_put_2__hUS drop
+                l_this OrderTag__uget_propertiesHashMap StoreFrontData__s_getInstance_0 jgetf_NAME l_this OrderTag__uget_storeName jm_put_2__hSS drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

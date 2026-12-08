@@ -257,7 +257,7 @@ SYMBOL: MetasValidation__sinit 0 MetasValidation__sinit set-global
     0 :> l_l_metaValidation!
     0 :> jret! 0 :> jx!
     l_p_document l_l_document!
-    l_l_document HtmlMetasData__s_getInstance_0 jgetf_NAME jm_createElement_1__hU l_l_node!
+    l_l_document HtmlMetasData__s_getInstance_0 jgetf_NAME jm_createElement_1__hS l_l_node!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

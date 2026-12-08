@@ -739,7 +739,7 @@ SYMBOL: PaymentGatewayEntity__sinit 0 PaymentGatewayEntity__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer StoreFrontData__s_getInstance_0 jgetf_NAME jm_append_1__hU drop
+        l_l_stringBuffer StoreFrontData__s_getInstance_0 jgetf_NAME jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

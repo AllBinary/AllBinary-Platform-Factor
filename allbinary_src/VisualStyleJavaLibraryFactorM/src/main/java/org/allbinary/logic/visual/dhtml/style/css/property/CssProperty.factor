@@ -103,7 +103,7 @@ SYMBOL: CssProperty__sinit 0 CssProperty__sinit set-global
         ] when
     ] when
     jx 0 = [
-        CssPropertyData__s_getInstance_0 jgetf_VALUES l_l_node jm_getChildNodes_0 DomSearchHelper__s_getNode_2__hUU l_l_propertyValuesNode!
+        CssPropertyData__s_getInstance_0 jgetf_VALUES l_l_node jm_getChildNodes_0 DomSearchHelper__s_getNode_2__hSU l_l_propertyValuesNode!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

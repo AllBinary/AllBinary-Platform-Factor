@@ -88,7 +88,7 @@ SYMBOL: GenericViewTag__sinit 0 GenericViewTag__sinit set-global
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
     l_this l_l_value GenericViewTag__uset_file drop
-    l_this jm_getPropertiesHashMap_0 InputOutputTypeData__s_getInstance_0 jgetf_FILE l_this GenericViewTag__uget_file jm_put_2__hUS drop
+    l_this jm_getPropertiesHashMap_0 InputOutputTypeData__s_getInstance_0 jgetf_FILE l_this GenericViewTag__uget_file jm_put_2__hSS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -188,7 +188,7 @@ SYMBOL: Replace__sinit 0 Replace__sinit set-global
     0 :> l_l_keyArray!
     0 :> l_l_size!
     0 :> l_l_index2!
-    f :> l_jfirst_N70836!
+    f :> l_jfirst_N70822!
     0 :> l_l_foundTotal!
     0 :> l_l_index!
     0 :> l_l_nextKey!
@@ -216,12 +216,12 @@ SYMBOL: Replace__sinit 0 Replace__sinit set-global
     jx 0 = [
         l_l_keyArray jr_alen l_l_size!
         0 l_l_index2!
-        t l_jfirst_N70836!
+        t l_jfirst_N70822!
         [
-            l_jfirst_N70836 not [
+            l_jfirst_N70822 not [
                 l_l_index2 1 + ji l_l_index2!
             ] when
-            f l_jfirst_N70836!
+            f l_jfirst_N70822!
             l_l_index2 l_l_size < not [
                 2 jx!
             ] when
@@ -411,7 +411,7 @@ SYMBOL: Replace__sinit 0 Replace__sinit set-global
     0 :> l_l_keyArray!
     0 :> l_l_size!
     0 :> l_l_index2!
-    f :> l_jfirst_N72844!
+    f :> l_jfirst_N72830!
     0 :> l_l_index!
     0 :> l_l_begin!
     0 :> l_l_end!
@@ -433,12 +433,12 @@ SYMBOL: Replace__sinit 0 Replace__sinit set-global
     jx 0 = [
         l_l_keyArray jr_alen l_l_size!
         0 l_l_index2!
-        t l_jfirst_N72844!
+        t l_jfirst_N72830!
         [
-            l_jfirst_N72844 not [
+            l_jfirst_N72830 not [
                 l_l_index2 1 + ji l_l_index2!
             ] when
-            f l_jfirst_N72844!
+            f l_jfirst_N72830!
             l_l_index2 l_l_size < not [
                 2 jx!
             ] when

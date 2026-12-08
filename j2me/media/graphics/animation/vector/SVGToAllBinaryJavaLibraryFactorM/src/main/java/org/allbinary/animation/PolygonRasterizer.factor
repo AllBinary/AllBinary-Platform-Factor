@@ -64,7 +64,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
     0 :> l_l_height!
     0 :> l_l_pointCount!
     0 :> l_l_i!
-    f :> l_jfirst_N66171!
+    f :> l_jfirst_N66157!
     0 :> jret! 0 :> jx!
     l_p_svgPath l_l_svgPath!
     l_p_pathX l_l_pathX!
@@ -78,12 +78,12 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
     ] when
     jx 0 = [
         0 l_l_i!
-        t l_jfirst_N66171!
+        t l_jfirst_N66157!
         [
-            l_jfirst_N66171 not [
+            l_jfirst_N66157 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N66171!
+            f l_jfirst_N66157!
             l_l_i l_l_pixelBuffer jr_alen < not [
                 2 jx!
             ] when
@@ -126,28 +126,28 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
     0 :> l_l_minY!
     0 :> l_l_maxY!
     0 :> l_l_i!
-    f :> l_jfirst_N66781!
+    f :> l_jfirst_N66767!
     0 :> l_l_scanlineX!
     0 :> l_l_scanY!
-    f :> l_jfirst_N67299!
+    f :> l_jfirst_N67285!
     0 :> l_l_intersectCount!
-    f :> l_jfirst_N67334!
+    f :> l_jfirst_N67320!
     0 :> l_l_next!
     0 :> l_l_x1!
     0 :> l_l_y1!
     0 :> l_l_x2!
     0 :> l_l_y2!
     0 :> l_l_interX!
-    f :> l_jfirst_N67936!
+    f :> l_jfirst_N67922!
     0 :> l_l_j!
-    f :> l_jfirst_N67944!
+    f :> l_jfirst_N67930!
     0 :> l_l_temp!
-    f :> l_jfirst_N68295!
+    f :> l_jfirst_N68281!
     0 :> l_l_startX!
     0 :> l_l_endX!
     0 :> l_l_rowOffset!
     0 :> l_l_pixelX!
-    f :> l_jfirst_N68580!
+    f :> l_jfirst_N68566!
     0 :> jret! 0 :> jx!
     l_p_polyX l_l_polyX!
     l_p_polyY l_l_polyY!
@@ -181,12 +181,12 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
         l_l_height l_l_minY!
         0 l_l_maxY!
         0 l_l_i!
-        t l_jfirst_N66781!
+        t l_jfirst_N66767!
         [
-            l_jfirst_N66781 not [
+            l_jfirst_N66767 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N66781!
+            f l_jfirst_N66767!
             l_l_i l_l_numPoints < not [
                 2 jx!
             ] when
@@ -238,24 +238,24 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
     ] when
     jx 0 = [
         l_l_minY l_l_scanY!
-        t l_jfirst_N67299!
+        t l_jfirst_N67285!
         [
-            l_jfirst_N67299 not [
+            l_jfirst_N67285 not [
                 l_l_scanY 1 + ji l_l_scanY!
             ] when
-            f l_jfirst_N67299!
+            f l_jfirst_N67285!
             l_l_scanY l_l_maxY <= not [
                 2 jx!
             ] when
             jx 0 = [
                 0 l_l_intersectCount!
                 0 l_l_i!
-                t l_jfirst_N67334!
+                t l_jfirst_N67320!
                 [
-                    l_jfirst_N67334 not [
+                    l_jfirst_N67320 not [
                         l_l_i 1 + ji l_l_i!
                     ] when
-                    f l_jfirst_N67334!
+                    f l_jfirst_N67320!
                     l_l_i l_l_numPoints < not [
                         2 jx!
                     ] when
@@ -293,23 +293,23 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
             ] when
             jx 0 = [
                 0 l_l_i!
-                t l_jfirst_N67936!
+                t l_jfirst_N67922!
                 [
-                    l_jfirst_N67936 not [
+                    l_jfirst_N67922 not [
                         l_l_i 1 + ji l_l_i!
                     ] when
-                    f l_jfirst_N67936!
+                    f l_jfirst_N67922!
                     l_l_i l_l_intersectCount 1 - ji < not [
                         2 jx!
                     ] when
                     jx 0 = [
                         l_l_i 1 + ji l_l_j!
-                        t l_jfirst_N67944!
+                        t l_jfirst_N67930!
                         [
-                            l_jfirst_N67944 not [
+                            l_jfirst_N67930 not [
                                 l_l_j 1 + ji l_l_j!
                             ] when
-                            f l_jfirst_N67944!
+                            f l_jfirst_N67930!
                             l_l_j l_l_intersectCount < not [
                                 2 jx!
                             ] when
@@ -347,12 +347,12 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
             ] when
             jx 0 = [
                 0 l_l_i!
-                t l_jfirst_N68295!
+                t l_jfirst_N68281!
                 [
-                    l_jfirst_N68295 not [
+                    l_jfirst_N68281 not [
                         l_l_i 2 + ji l_l_i!
                     ] when
-                    f l_jfirst_N68295!
+                    f l_jfirst_N68281!
                     l_l_i l_l_intersectCount < not [
                         2 jx!
                     ] when
@@ -382,12 +382,12 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
                         ] when
                         l_l_scanY l_l_width * ji l_l_rowOffset!
                         l_l_startX l_l_pixelX!
-                        t l_jfirst_N68580!
+                        t l_jfirst_N68566!
                         [
-                            l_jfirst_N68580 not [
+                            l_jfirst_N68566 not [
                                 l_l_pixelX 1 + ji l_l_pixelX!
                             ] when
-                            f l_jfirst_N68580!
+                            f l_jfirst_N68566!
                             l_l_pixelX l_l_endX <= not [
                                 2 jx!
                             ] when

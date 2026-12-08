@@ -107,7 +107,7 @@ SYMBOL: TransformInfoObjectConfigGeneratorFactory__sv_instance 0 TransformInfoOb
         l_l_type 0 number= [ t ] [ l_l_type InputOutputTypeData__s_getInstance_0 jgetf_RESPONSE jm_compareTo_1__hS 0 number= ] if [ t ] [ l_l_transformInfoInterface jm_isChild_0 0 number= not ] if [
             BasicGenerator__new_0 jret! 1 jx!
         ] [
-            l_l_type InputOutputTypeData__s_getInstance_0 jgetf_FILE jm_compareTo_1__hU 0 number= [
+            l_l_type InputOutputTypeData__s_getInstance_0 jgetf_FILE jm_compareTo_1__hS 0 number= [
                 l_l_transformInfoInterface StoreFileGenerator__new_1 jret! 1 jx!
             ] [
                 "No Such TransformInfoObjectConfigGenerator Type" jr_str Exception__new_1 jthrow drop

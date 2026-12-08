@@ -1803,7 +1803,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 ] when
             ] when
         ] [
-            l_this UnitLayer__uget_captionAnimationHelper CommonPhoneStrings__s_getInstance_0 jgetf_FIRE l_this UnitLayer__uget_basicColorFactory jgetf_RED jm_update_2__hUU drop
+            l_this UnitLayer__uget_captionAnimationHelper CommonPhoneStrings__s_getInstance_0 jgetf_FIRE l_this UnitLayer__uget_basicColorFactory jgetf_RED jm_update_2__hSU drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

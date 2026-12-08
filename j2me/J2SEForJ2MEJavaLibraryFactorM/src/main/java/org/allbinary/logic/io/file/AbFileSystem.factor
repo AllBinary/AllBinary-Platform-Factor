@@ -152,7 +152,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
     0 :> l_l_idFile!
     0 :> l_l_size!
     0 :> l_l_e!
-    0 :> l_jsave_N70595!
+    0 :> l_jsave_N70581!
     0 :> jret! 0 :> jx!
     l_p_fileName l_l_fileName!
     l_p_bytes l_l_bytes!
@@ -195,7 +195,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N70595!
+        jexc get-global l_jsave_N70581!
         0 jexc set-global
         l_this l_l_closeable jm_close_1__hO drop
         jexc get-global 0 number= not [
@@ -203,7 +203,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N70595 jexc set-global
+                l_jsave_N70581 jexc set-global
             ] when
         ] when
     ] when

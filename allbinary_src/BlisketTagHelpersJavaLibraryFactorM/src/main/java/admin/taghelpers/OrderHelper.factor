@@ -59,7 +59,7 @@ SYMBOL: OrderHelper__sinit 0 OrderHelper__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_propertiesHashMap StoreFrontData__s_getInstance_0 jgetf_NAME jm_get_1__hU l_l_storeName!
+        l_l_propertiesHashMap StoreFrontData__s_getInstance_0 jgetf_NAME jm_get_1__hS l_l_storeName!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

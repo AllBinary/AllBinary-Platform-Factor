@@ -122,7 +122,7 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
     0 :> l_l_size!
     0 :> l_l_secondSwapIndex!
     0 :> l_l_index!
-    f :> l_jfirst_N68128!
+    f :> l_jfirst_N68114!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_l_list jm_size_0 2 - ji l_l_lastMinusOneIndex!
@@ -134,12 +134,12 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
         l_l_lastMinusOneIndex 2 jidiv l_l_size!
         0 l_l_secondSwapIndex!
         0 l_l_index!
-        t l_jfirst_N68128!
+        t l_jfirst_N68114!
         [
-            l_jfirst_N68128 not [
+            l_jfirst_N68114 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68128!
+            f l_jfirst_N68114!
             l_l_index l_l_size <= not [
                 2 jx!
             ] when
@@ -178,7 +178,7 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
     0 :> l_l_size!
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N68654!
+    f :> l_jfirst_N68640!
     0 :> l_l_usedList!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -207,12 +207,12 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N68654!
+        t l_jfirst_N68640!
         [
-            l_jfirst_N68654 not [
+            l_jfirst_N68640 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N68654!
+            f l_jfirst_N68640!
             l_l_index 0 >= not [
                 2 jx!
             ] when
