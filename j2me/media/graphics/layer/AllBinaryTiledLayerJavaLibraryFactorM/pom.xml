@@ -83,6 +83,246 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- C3: AndroidUtil of J2MEForJ2MEJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to J2MEForJ2MEJavaLibraryFactor) of GameConfigurationJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to J2MEForJ2MEJavaLibraryFactor) of NoHardwareJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to J2MEForJ2MEJavaLibraryFactor) of NoSystemJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to J2MEForJ2MEJavaLibraryFactor) of TouchJ2MENoneJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to J2MEForJ2MEJavaLibraryFactor) of GameConfigurationJ2MEJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameConfigurationJavaLibraryFactor) of TempBaseJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameConfigurationJavaLibraryFactor) of TempJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameConfigurationJavaLibraryFactor) of ThreadJ2MELibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoSystemJavaLibraryFactor) of LogJ2MEJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: ConnectorImpl of microemu-javase-nullFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-javase-nullFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: Control of microemu-jsr-135-no-javaxFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-no-javaxFactor</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: EmulatorViewInterface of OpenGLESBaseJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to OpenGLESBaseJavaLibraryFactor) of ApplicationStatisticsJ2MELibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to OpenGLESBaseJavaLibraryFactor) of J2MEOnlyJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibraryFactor) of BaseMathLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: ItemColorFactory of J2MEWindowingJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEWindowingJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: NullAnimationFactory of AnimationLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AnimationLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to AnimationLibraryFactor) of NullCustomUIPreJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to AnimationLibraryFactor) of ImageCacheJ2MEJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to AnimationLibraryFactor) of GameResourceNoneJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to AnimationLibraryFactor) of PCResourceLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryFactor) of OpenGLNoneJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to PCResourceLibraryFactor) of J2MEUtilJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEUtilJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: OpenGLESGraphicsCompositeFactory of J2SEForJ2MEJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2SEForJ2MEJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryFactor is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryFactor</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Factor integration s1 (from the Mach integration pom) (from the Lobster integration pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s6): getPlayerGameInput of FormPlayerGameInputProcessor (a dependency) needs an implementing class:
+             NullPlayerGameInputComposite of GameInputLibraryFactor (the adder reports missing classes only, not methods) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryFactor</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

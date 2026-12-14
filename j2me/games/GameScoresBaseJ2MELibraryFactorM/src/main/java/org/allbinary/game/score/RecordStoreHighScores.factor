@@ -139,7 +139,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
     l_p_heading l_l_heading!
     l_p_columnTwoHeading l_l_columnTwoHeading!
     l_p_recordComparatorInterface l_l_recordComparatorInterface!
-    RecordStoreHighScores__sget_hashTable l_l_highScoreName jm_get_1__hO l_l_highScoresCanBeNull!
+    RecordStoreHighScores__sget_hashTable l_l_highScoreName jm_get_1__hO__xAny l_l_highScoresCanBeNull!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -150,7 +150,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                RecordStoreHighScores__sget_hashTable l_l_highScores jm_getName_0 l_l_highScores jm_put_2__hSO drop
+                RecordStoreHighScores__sget_hashTable l_l_highScores jm_getName_0 l_l_highScores jm_put_2__hSO__xString_HighScores drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -167,22 +167,22 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         0 jret! 1 jx!
     ] when
     jret ;
-:: RecordStoreHighScores__m_getRecordId_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this RecordStoreHighScores__uget_platformRecordIdUtil l_l_abeClientInformation StringMaker__new_0 CommonSeps__s_getInstance_0 jgetf_UNDERSCORE jm_append_1__hS l_this jm_getName_0 jm_append_1__hS l_this RecordStoreHighScores__uget_RECORD_ID jm_append_1__hS jm_toString_0 jm_getRecordId_2__hOS jret! 1 jx!
+    l_this RecordStoreHighScores__uget_platformRecordIdUtil l_l_abeClientInformation StringMaker__new_0 CommonSeps__s_getInstance_0 jgetf_UNDERSCORE jm_append_1__hS l_this jm_getName_0 jm_append_1__hS l_this RecordStoreHighScores__uget_RECORD_ID jm_append_1__hS jm_toString_0 jm_getRecordId_2__hOS__xAbeClientInformationInterface_String jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: RecordStoreHighScores__m_addHighScore_1__pO ( l_this l_p_newHighScore -- jres )
+:: RecordStoreHighScores__m_addHighScore_1__pO__xHighScore ( l_this l_p_newHighScore -- jres )
     0 :> l_l_newHighScore!
     0 :> l_l_recordStore!
     0 :> l_l_highScoreBytes!
     0 :> l_l_recordId!
     0 :> l_l_e!
-    0 :> l_jsave_N74206!
+    0 :> l_jsave_N74249!
     0 :> jret! 0 :> jx!
     l_p_newHighScore l_l_newHighScore!
     NullRecordStore__sget_NULL_RECORD_STORE l_l_recordStore!
@@ -218,7 +218,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
             ] when
         ] when
         jx 0 = [
-            l_l_recordStore l_l_highScoreBytes 0 l_l_highScoreBytes jr_alen jm_addRecord_3__hAII l_l_recordId!
+            l_l_recordStore l_l_highScoreBytes 0 l_l_highScoreBytes jr_alen jm_addRecord_3__hAII__xbyteA_int_int l_l_recordId!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -261,7 +261,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         ] if
     ] if
     jx 0 = [
-        jexc get-global l_jsave_N74206!
+        jexc get-global l_jsave_N74249!
         0 jexc set-global
         [
             l_l_recordStore 0 number= not [
@@ -296,7 +296,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N74206 jexc set-global
+                l_jsave_N74249 jexc set-global
             ] when
         ] when
     ] when
@@ -322,7 +322,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
     0 :> l_l_nextScore!
     0 :> l_l_nextCurrentHighScore!
     0 :> l_l_e!
-    0 :> l_jsave_N75288!
+    0 :> l_jsave_N75331!
     0 :> jret! 0 :> jx!
     NullRecordStore__sget_NULL_RECORD_STORE l_l_recordStore!
     [
@@ -353,7 +353,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this RecordStoreHighScores__uget_tsUtil l_l_recordStore l_l_id jm_getRecord_2__hOI l_l_recordAsBytes!
+                    l_this RecordStoreHighScores__uget_tsUtil l_l_recordStore l_l_id jm_getRecord_2__hOI__xRecordStore_int l_l_recordAsBytes!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -389,7 +389,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                             ] when
                         ] when
                         jx 0 = [
-                            l_this RecordStoreHighScores__uget_recordComparatorInterface l_l_nextCurrentHighScore jm_getAsBytes_0 l_l_bestHighScore jm_getAsBytes_0 jm_compare_2__hUU RecordComparator__sget_FOLLOWS number= [
+                            l_this RecordStoreHighScores__uget_recordComparatorInterface l_l_nextCurrentHighScore jm_getAsBytes_0 l_l_bestHighScore jm_getAsBytes_0 jm_compare_2__hUU__xbyteA_byteA RecordComparator__sget_FOLLOWS number= [
                                 l_l_nextCurrentHighScore l_l_bestHighScore!
                             ] when
                         ] when
@@ -437,7 +437,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         ] when
     ] if
     jx 0 = [
-        jexc get-global l_jsave_N75288!
+        jexc get-global l_jsave_N75331!
         0 jexc set-global
         [
             l_l_recordStore 0 number= not [
@@ -472,7 +472,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N75288 jexc set-global
+                l_jsave_N75331 jexc set-global
             ] when
         ] when
     ] when
@@ -499,10 +499,10 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
     0 :> l_l_size!
     0 :> l_l_lastIndex!
     0 :> l_l_index!
-    f :> l_jfirst_N77882!
+    f :> l_jfirst_N77925!
     0 :> l_l_highScore!
     0 :> l_l_e!
-    0 :> l_jsave_N76851!
+    0 :> l_jsave_N76894!
     0 :> jret! 0 :> jx!
     NullRecordStore__sget_NULL_RECORD_STORE l_l_recordStore!
     [
@@ -511,7 +511,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
             2 jx!
         ] when
         jx 0 = [
-            l_this BasicArrayListD__new_0 jm_setList_1__hO drop
+            l_this BasicArrayListD__new_0 jm_setList_1__hO__xBasicArrayListD drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -532,7 +532,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this RecordStoreHighScores__uget_tsUtil l_l_recordStore l_l_id jm_getRecord_2__hOI l_l_recordAsBytes!
+                    l_this RecordStoreHighScores__uget_tsUtil l_l_recordStore l_l_id jm_getRecord_2__hOI__xRecordStore_int l_l_recordAsBytes!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -582,12 +582,12 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                                 jx 0 = [
                                     l_l_size l_l_lastIndex!
                                     0 l_l_index!
-                                    t l_jfirst_N77882!
+                                    t l_jfirst_N77925!
                                     [
-                                        l_jfirst_N77882 not [
+                                        l_jfirst_N77925 not [
                                             l_l_index 1 + ji l_l_index!
                                         ] when
-                                        f l_jfirst_N77882!
+                                        f l_jfirst_N77925!
                                         l_l_index l_l_size < not [
                                             2 jx!
                                         ] when
@@ -598,7 +598,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                                             ] when
                                         ] when
                                         jx 0 = [
-                                            l_this RecordStoreHighScores__uget_recordComparatorInterface l_l_newHighScore jm_getAsBytes_0 l_l_highScore jm_getAsBytes_0 jm_compare_2__hUU RecordComparator__sget_PRECEDES number= [
+                                            l_this RecordStoreHighScores__uget_recordComparatorInterface l_l_newHighScore jm_getAsBytes_0 l_l_highScore jm_getAsBytes_0 jm_compare_2__hUU__xbyteA_byteA RecordComparator__sget_PRECEDES number= [
                                                 l_l_index l_l_lastIndex!
                                                 2 jx!
                                             ] when
@@ -610,7 +610,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                                     ] when
                                 ] when
                                 jx 0 = [
-                                    l_l_list l_l_lastIndex l_l_newHighScore jm_addAt_2__hIO drop
+                                    l_l_list l_l_lastIndex l_l_newHighScore jm_addAt_2__hIO__xint_HighScore drop
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when
@@ -688,7 +688,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         ] if
     ] if
     jx 0 = [
-        jexc get-global l_jsave_N76851!
+        jexc get-global l_jsave_N76894!
         0 jexc set-global
         [
             l_l_recordStore 0 number= not [
@@ -723,7 +723,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N76851 jexc set-global
+                l_jsave_N76894 jexc set-global
             ] when
         ] when
     ] when
@@ -753,12 +753,12 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
         0 jret! 1 jx!
     ] when
     jret ;
-:: RecordStoreHighScores__m_isBestScore_1__pO ( l_this l_p_newHighScore -- jres )
+:: RecordStoreHighScores__m_isBestScore_1__pO__xHighScore ( l_this l_p_newHighScore -- jres )
     0 :> l_l_newHighScore!
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79105!
+    f :> l_jfirst_N79148!
     0 :> l_l_highScore!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -785,12 +785,12 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N79105!
+                t l_jfirst_N79148!
                 [
-                    l_jfirst_N79105 not [
+                    l_jfirst_N79148 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N79105!
+                    f l_jfirst_N79148!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -801,7 +801,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
                         ] when
                     ] when
                     jx 0 = [
-                        l_this RecordStoreHighScores__uget_recordComparatorInterface l_l_newHighScore jm_getAsBytes_0 l_l_highScore jm_getAsBytes_0 jm_compare_2__hUU RecordComparator__sget_FOLLOWS number= [
+                        l_this RecordStoreHighScores__uget_recordComparatorInterface l_l_newHighScore jm_getAsBytes_0 l_l_highScore jm_getAsBytes_0 jm_compare_2__hUU__xbyteA_byteA RecordComparator__sget_FOLLOWS number= [
                             l_this RecordStoreHighScores__uget_logUtil "Obtained a High Score" jr_str l_this "isBestScore" jr_str jm_putF_3__hSOS drop
                             jexc get-global 0 number= not [
                                 2 jx!
@@ -864,7 +864,7 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79856!
+    f :> l_jfirst_N79899!
     0 :> l_l_highScore!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_l_stringBuffer!
@@ -891,12 +891,12 @@ SYMBOL: RecordStoreHighScores__sv_hashTable 0 RecordStoreHighScores__sv_hashTabl
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N79856!
+        t l_jfirst_N79899!
         [
-            l_jfirst_N79856 not [
+            l_jfirst_N79899 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N79856!
+            f l_jfirst_N79899!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

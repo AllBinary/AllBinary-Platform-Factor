@@ -64,7 +64,7 @@ SYMBOL: ColorChangeEvent__sinit 0 ColorChangeEvent__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ColorChangeEvent__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor ColorChangeEvent__uset_basicColor drop

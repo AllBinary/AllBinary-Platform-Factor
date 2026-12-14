@@ -79,7 +79,7 @@ SYMBOL: PropertyInitUtil__sv_instance 0 PropertyInitUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_logUtil StringMaker__new_0 "PropertyInitUtil: " jr_str jm_append_1__hS l_l_value jm_appendint_1__hI jm_toString_0 l_l_logUtil l_l_commonStrings jgetf_CONSTRUCTOR jm_putF_3__hSOS drop
+        l_l_logUtil StringMaker__new_0 "PropertyInitUtil: " jr_str jm_append_1__hS l_l_value jm_appendint_1__hI jm_toString_0 l_l_logUtil l_l_commonStrings jgetf_CONSTRUCTOR jm_putF_3__hSOS__xString_LogUtil_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

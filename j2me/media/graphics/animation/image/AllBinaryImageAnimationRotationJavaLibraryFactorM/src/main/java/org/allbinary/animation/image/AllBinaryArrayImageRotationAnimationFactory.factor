@@ -137,7 +137,7 @@ SYMBOL: AllBinaryArrayImageRotationAnimationFactory__sinit 0 AllBinaryArrayImage
     jret ;
 :: AllBinaryArrayImageRotationAnimationFactory__m_init_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this ImageToRotationImageArrayUtil__s_getInstance_0 l_this jm_getImage_0 l_this jm_getAngleIncrement_0 AngleFactory__s_getInstance_0 jgetf_TOTAL_ANGLE jm_generate_3__hUII jm_setImageArray_1__hU drop
+    l_this ImageToRotationImageArrayUtil__s_getInstance_0 l_this jm_getImage_0 l_this jm_getAngleIncrement_0 AngleFactory__s_getInstance_0 jgetf_TOTAL_ANGLE jm_generate_3__hUII jm_setImageArray_1__hU__xImageA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -161,7 +161,7 @@ SYMBOL: AllBinaryArrayImageRotationAnimationFactory__sinit 0 AllBinaryArrayImage
     0 :> l_l_size!
     0 :> l_l_image!
     0 :> l_l_index!
-    f :> l_jfirst_N74391!
+    f :> l_jfirst_N74418!
     0 :> jret! 0 :> jx!
     l_p_instanceId l_l_instanceId!
     l_this AllBinaryArrayImageRotationAnimationFactory__uget_imageArray jr_alen jr_newArray l_l_scaledImageArray!
@@ -177,17 +177,17 @@ SYMBOL: AllBinaryArrayImageRotationAnimationFactory__sinit 0 AllBinaryArrayImage
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N74391!
+        t l_jfirst_N74418!
         [
-            l_jfirst_N74391 not [
+            l_jfirst_N74418 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74391!
+            f l_jfirst_N74418!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_scaledImageArray l_l_index l_this AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil l_l_image l_l_image jm_getWidth_0 l_l_image jm_getHeight_0 l_this AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties jgetf_scaleWidth l_this AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties jgetf_scaleHeight jm_createImage_5__hOIIII jr_aset drop
+                l_l_scaledImageArray l_l_index l_this AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil l_l_image l_l_image jm_getWidth_0 l_l_image jm_getHeight_0 l_this AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties jgetf_scaleWidth l_this AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties jgetf_scaleHeight jm_createImage_5__hOIIII__xImage_int_int_int_int jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -215,7 +215,7 @@ SYMBOL: AllBinaryArrayImageRotationAnimationFactory__sinit 0 AllBinaryArrayImage
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA ( l_this l_p_imageArray -- jres )
+:: AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA ( l_this l_p_imageArray -- jres )
     0 :> l_l_imageArray!
     l_p_imageArray l_l_imageArray!
     l_this l_l_imageArray AllBinaryArrayImageRotationAnimationFactory__uset_imageArray drop

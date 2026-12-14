@@ -147,7 +147,7 @@ SYMBOL: DirectionUtil__sv_instance 0 DirectionUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DirectionUtil__m_getAngle_1__pO ( l_this l_p_direction -- jres )
+:: DirectionUtil__m_getAngle_1__pO__xDirection ( l_this l_p_direction -- jres )
     0 :> l_l_direction!
     0 :> jret! 0 :> jx!
     l_p_direction l_l_direction!
@@ -156,7 +156,7 @@ SYMBOL: DirectionUtil__sv_instance 0 DirectionUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DirectionUtil__m_getFrameAngle_1__pO ( l_this l_p_direction -- jres )
+:: DirectionUtil__m_getFrameAngle_1__pO__xDirection ( l_this l_p_direction -- jres )
     0 :> l_l_direction!
     0 :> jret! 0 :> jx!
     l_p_direction l_l_direction!

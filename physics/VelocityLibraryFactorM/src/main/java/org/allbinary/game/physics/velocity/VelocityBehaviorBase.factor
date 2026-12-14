@@ -52,7 +52,7 @@ SYMBOL: VelocityBehaviorBase__sinit 0 VelocityBehaviorBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VelocityBehaviorBase__m_reduce_3__pOII ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
+:: VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> l_l_denominator!
@@ -60,7 +60,7 @@ SYMBOL: VelocityBehaviorBase__sinit 0 VelocityBehaviorBase__sinit set-global
     l_p_nominator l_l_nominator!
     l_p_denominator l_l_denominator!
     0 ;
-:: VelocityBehaviorBase__m_reduceX_3__pOII ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
+:: VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> l_l_denominator!
@@ -68,7 +68,7 @@ SYMBOL: VelocityBehaviorBase__sinit 0 VelocityBehaviorBase__sinit set-global
     l_p_nominator l_l_nominator!
     l_p_denominator l_l_denominator!
     0 ;
-:: VelocityBehaviorBase__m_reduceY_3__pOII ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
+:: VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> l_l_denominator!

@@ -97,7 +97,7 @@ SYMBOL: NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY 0 NullInd
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!
@@ -106,7 +106,7 @@ SYMBOL: NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY 0 NullInd
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullIndexedAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

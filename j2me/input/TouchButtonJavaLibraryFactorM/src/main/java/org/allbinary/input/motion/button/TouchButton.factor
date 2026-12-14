@@ -127,11 +127,11 @@ SYMBOL: TouchButton__sinit 0 TouchButton__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButton__m_paintHint_1__pO ( l_this l_p_graphics -- jres )
+:: TouchButton__m_paintHint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this TouchButton__uget_hintAnimationInterface l_l_graphics l_this TouchButton__uget_animationX l_this TouchButton__uget_hintAnimationY jm_paintXY_3__hOII drop
+    l_this TouchButton__uget_hintAnimationInterface l_l_graphics l_this TouchButton__uget_animationX l_this TouchButton__uget_hintAnimationY jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -139,11 +139,11 @@ SYMBOL: TouchButton__sinit 0 TouchButton__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchButton__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: TouchButton__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this TouchButton__uget_animationInterface l_l_graphics l_this TouchButton__uget_animationX l_this TouchButton__uget_animationY jm_paintXY_3__hOII drop
+    l_this TouchButton__uget_animationInterface l_l_graphics l_this TouchButton__uget_animationX l_this TouchButton__uget_animationY jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

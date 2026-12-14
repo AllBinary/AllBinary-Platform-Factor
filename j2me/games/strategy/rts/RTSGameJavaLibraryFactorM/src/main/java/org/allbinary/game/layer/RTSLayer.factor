@@ -329,7 +329,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
@@ -337,7 +337,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
     0 :> l_l_viewPosition2!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -361,13 +361,13 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         ] when
     ] when
     jx 0 = [
-        l_l_viewPosition2 l_l_tiledLayer jm_setTiledLayer_1__hO drop
+        l_l_viewPosition2 l_l_tiledLayer jm_setTiledLayer_1__hO__xAllBinaryTiledLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterface jm_updateWaypointBehavior_1__hO drop
+        l_this l_l_geographicMapInterface jm_updateWaypointBehavior_1__hO__xBasicGeographicMap drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -376,11 +376,11 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_updateWaypointBehavior_1__pO ( l_this l_p_geographicMapInterface -- jres )
+:: RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap ( l_this l_p_geographicMapInterface -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterface l_l_geographicMapInterface!
-    l_this RTSLayer__uget_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO drop
+    l_this RTSLayer__uget_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO__xBasicGeographicMap drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -388,11 +388,11 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_construct_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
-    ViewPositionEventHandler__s_getInstance_0 l_this jm_addListener_1__hO drop
+    ViewPositionEventHandler__s_getInstance_0 l_this jm_addListener_1__hO__xAllBinaryLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -469,19 +469,19 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_processBuiltTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this l_this RTSLayer__uget_indexedButShouldBeRotationAnimationInterface RTSLayer__uset_animationInterface drop
     0 ;
-:: RTSLayer__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     [
         l_this jm_isCompleted_0 0 number= not [
-            l_this l_l_allBinaryLayerManager jm_processBuiltTick_1__hO drop
+            l_this l_l_allBinaryLayerManager jm_processBuiltTick_1__hO__xAllBinaryLayerManager drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -513,28 +513,28 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     0 ;
 :: RTSLayer__m_reload_0 ( l_this -- jres )
     0 ;
-:: RTSLayer__m_onMovement_1__pO ( l_this l_p_trackingEvent -- jres )
+:: RTSLayer__m_onMovement_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     l_p_trackingEvent l_l_trackingEvent!
     0 ;
-:: RTSLayer__m_onMovementFound_1__pO ( l_this l_p_trackingEvent -- jres )
+:: RTSLayer__m_onMovementFound_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     l_p_trackingEvent l_l_trackingEvent!
     0 ;
-:: RTSLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: RTSLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_viewX!
     0 :> l_l_viewY!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics MultiPlayerGameLayer__m_paintFirst_1__hO drop
+    l_this l_l_graphics MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -557,7 +557,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         ] when
     ] when
     jx 0 = [
-        l_this jm_getAnimationInterface_0 l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+        l_this jm_getAnimationInterface_0 l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -709,18 +709,18 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_setAnimationInterface_1__pO ( l_this l_p_animationInterface -- jres )
+:: RTSLayer__m_setAnimationInterface_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     l_p_animationInterface l_l_animationInterface!
     l_this l_l_animationInterface RTSLayer__uset_animationInterface drop
     0 ;
-:: RTSLayer__m_setTarget_1__pO ( l_this l_p_targetGameLayer -- jres )
+:: RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface ( l_this l_p_targetGameLayer -- jres )
     0 :> l_l_targetGameLayer!
     0 :> l_l_anotherTargetDistance!
     0 :> l_l_waypointBehaviorBase!
     0 :> jret! 0 :> jx!
     l_p_targetGameLayer l_l_targetGameLayer!
-    l_this RTSLayer__uget_layerDistanceUtil l_this l_l_targetGameLayer jm_getDistance_2__hOO l_l_anotherTargetDistance!
+    l_this RTSLayer__uget_layerDistanceUtil l_this l_l_targetGameLayer jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer l_l_anotherTargetDistance!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -731,7 +731,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         ] when
     ] when
     jx 0 = [
-        l_l_waypointBehaviorBase l_l_targetGameLayer l_l_anotherTargetDistance jm_setTargetWithDistance_2__hOI drop
+        l_l_waypointBehaviorBase l_l_targetGameLayer l_l_anotherTargetDistance jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -779,7 +779,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_setHealthInterface_1__pO ( l_this l_p_healthInterface -- jres )
+:: RTSLayer__m_setHealthInterface_1__pO__xHealth ( l_this l_p_healthInterface -- jres )
     0 :> l_l_healthInterface!
     l_p_healthInterface l_l_healthInterface!
     l_this l_l_healthInterface RTSLayer__uset_healthInterface drop
@@ -840,7 +840,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_handleCost_1__pO ( l_this l_p_ownerLayer -- jres )
+:: RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface ( l_this l_p_ownerLayer -- jres )
     0 :> l_l_ownerLayer!
     l_p_ownerLayer l_l_ownerLayer!
     0 ;
@@ -916,7 +916,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_init_2__pOO ( l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList -- jres )
+:: RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList ( l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList -- jres )
     0 :> l_l_geographicMapCellHistory!
     0 :> l_l_geographicMapCellPositionBasicArrayList!
     l_p_geographicMapCellHistory l_l_geographicMapCellHistory!
@@ -942,7 +942,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -954,11 +954,11 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_setClosestGeographicMapCellHistory_1__pO ( l_this l_p_pathsList -- jres )
+:: RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList ( l_this l_p_pathsList -- jres )
     0 :> l_l_pathsList!
     l_p_pathsList l_l_pathsList!
     0 ;
-:: RTSLayer__m_teleportTo_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     0 ;
@@ -1003,7 +1003,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_buildingChase_2__pOO ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
+:: RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
     0 :> l_l_allbinaryLayer!
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
@@ -1087,7 +1087,7 @@ SYMBOL: RTSLayer__sv_SECONDARY_INDEX 0 RTSLayer__sv_SECONDARY_INDEX set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer__m_setRotationAnimationInterface_1__pO ( l_this l_p_rotationAnimationInterface -- jres )
+:: RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation ( l_this l_p_rotationAnimationInterface -- jres )
     0 :> l_l_rotationAnimationInterface!
     l_p_rotationAnimationInterface l_l_rotationAnimationInterface!
     l_this l_l_rotationAnimationInterface RTSLayer__uset_indexedButShouldBeRotationAnimationInterface drop

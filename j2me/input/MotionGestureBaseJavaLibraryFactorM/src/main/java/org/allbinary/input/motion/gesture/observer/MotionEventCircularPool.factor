@@ -64,7 +64,7 @@ SYMBOL: MotionEventCircularPool__sinit 0 MotionEventCircularPool__sinit set-glob
     ] when
     jx 0 = [
         l_this MotionEventCircularPool__initFields drop
-        l_this MotionEventCircularPool__uget_eventPool l_this MotionEventCircularPool__uget_eventPool l_l_id MotionEventFactory__new_2 jm_initAllBinaryEventCircularPool_1__hO drop
+        l_this MotionEventCircularPool__uget_eventPool l_this MotionEventCircularPool__uget_eventPool l_l_id MotionEventFactory__new_2 jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -86,7 +86,7 @@ SYMBOL: MotionEventCircularPool__sinit 0 MotionEventCircularPool__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MotionEventCircularPool__m_getInstance_1__pO ( l_this l_p_motionGestureInput -- jres )
+:: MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput ( l_this l_p_motionGestureInput -- jres )
     0 :> l_l_motionGestureInput!
     0 :> jret! 0 :> jx!
     l_p_motionGestureInput l_l_motionGestureInput!

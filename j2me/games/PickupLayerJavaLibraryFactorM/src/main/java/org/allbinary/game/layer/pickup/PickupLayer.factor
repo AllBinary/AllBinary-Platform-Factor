@@ -66,7 +66,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
     ] when
     jx 0 = [
         l_this PickupLayer__initFields drop
-        l_this CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0 jm_createBehavior_0 jm_setCollidableInferface_1__hU drop
+        l_this CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0 jm_createBehavior_0 jm_setCollidableInferface_1__hU__xCollidableBaseBehavior drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -84,7 +84,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pickedUpLayerInterfaceFactoryInterface l_l_animationInterface jm_init_2__hOO drop
+        l_this l_l_pickedUpLayerInterfaceFactoryInterface l_l_animationInterface jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -106,7 +106,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PickupLayer__m_init_2__pOO ( l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_animationInterface -- jres )
+:: PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation ( l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_animationInterface -- jres )
     0 :> l_l_pickedUpLayerInterfaceFactoryInterface!
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
@@ -138,7 +138,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PickupLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_viewX!
@@ -162,7 +162,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this PickupLayer__uget_animationInterface l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+        l_this PickupLayer__uget_animationInterface l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -171,7 +171,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupLayer__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: PickupLayer__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_viewX!
@@ -195,7 +195,7 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this PickupLayer__uget_animationInterface l_l_graphics l_l_viewX l_l_viewY 3 jm_paintThreedXYZ_4__hOIII drop
+        l_this PickupLayer__uget_animationInterface l_l_graphics l_l_viewX l_l_viewY 3 jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -258,13 +258,13 @@ SYMBOL: PickupLayer__sinit 0 PickupLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupLayer__m_set_1__pO ( l_this l_p_gl -- jres )
+:: PickupLayer__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_openGLSurfaceChangedInterface!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_this PickupLayer__uget_animationInterface l_l_openGLSurfaceChangedInterface!
-    l_l_openGLSurfaceChangedInterface l_l_gl jm_set_1__hO drop
+    l_l_openGLSurfaceChangedInterface l_l_gl jm_set_1__hO__xGL drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

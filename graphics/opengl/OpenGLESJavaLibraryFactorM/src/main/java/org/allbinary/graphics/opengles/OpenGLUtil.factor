@@ -130,7 +130,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_onSurfaceCreated_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -165,7 +165,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_onSurfaceCreated_2__pOO ( l_this l_p_gl l_p_loadTextures -- jres )
+:: OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures ( l_this l_p_gl l_p_loadTextures -- jres )
     0 :> l_l_gl!
     0 :> l_l_loadTextures!
     0 :> l_l_e!
@@ -173,12 +173,12 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
     l_p_gl l_l_gl!
     l_p_loadTextures l_l_loadTextures!
     [
-        l_l_loadTextures l_l_gl jm_load_1__hO drop
+        l_l_loadTextures l_l_gl jm_load_1__hO__xGL10 drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
         jx 0 = [
-            OpenGLLogUtil__s_getInstance_0 l_l_gl jm_logError_1__hO drop
+            OpenGLLogUtil__s_getInstance_0 l_l_gl jm_logError_1__hO__xGL10 drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -205,7 +205,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_onSurfaceChanged_2__pOO ( l_this l_p_gl l_p_graphics -- jres )
+:: OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics ( l_this l_p_gl l_p_graphics -- jres )
     0 :> l_l_gl!
     0 :> l_l_graphics!
     0 :> l_l_progressCanvas!
@@ -234,13 +234,13 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_progressCanvas l_l_graphics jm_update_1__hO drop
+        l_l_progressCanvas l_l_graphics jm_update_1__hO__xOpenGLESGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        OpenGLImageCacheFactory__s_getInstance_0 l_l_gl jm_update_1__hO drop
+        OpenGLImageCacheFactory__s_getInstance_0 l_l_gl jm_update_1__hO__xGL10 drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -252,7 +252,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_gl jm_set_1__hO drop
+        l_this l_l_gl jm_set_1__hO__xGL10 drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -261,18 +261,18 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_addImage_1__pO ( l_this l_p_image -- jres )
+:: OpenGLUtil__m_addImage_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> l_l_encapsulateImage!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!
-    l_this OpenGLUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO l_l_encapsulateImage!
+    l_this OpenGLUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO__xImage l_l_encapsulateImage!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_l_encapsulateImage l_l_image number= not [
-            l_this OpenGLUtil__uget_list l_l_encapsulateImage jm_add_1__hO drop
+            l_this OpenGLUtil__uget_list l_l_encapsulateImage jm_add_1__hO__xImage drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -298,12 +298,12 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_addRunnable_1__pO ( l_this l_p_runnable -- jres )
+:: OpenGLUtil__m_addRunnable_1__pO__xRunnable ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     0 :> jret! 0 :> jx!
     l_p_runnable l_l_runnable!
-    l_this OpenGLUtil__uget_runnableList l_l_runnable jm_contains_1__hO 0 number= not not [
-        l_this OpenGLUtil__uget_runnableList l_l_runnable jm_add_1__hO drop
+    l_this OpenGLUtil__uget_runnableList l_l_runnable jm_contains_1__hO__xRunnable 0 number= not not [
+        l_this OpenGLUtil__uget_runnableList l_l_runnable jm_add_1__hO__xRunnable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -322,7 +322,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
     0 :> l_l_runnable!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N88818!
+    f :> l_jfirst_N88931!
     0 :> jret! 0 :> jx!
     0 l_l_runnable!
     l_this OpenGLUtil__uget_runnableList jm_size_0 l_l_size!
@@ -331,12 +331,12 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N88818!
+        t l_jfirst_N88931!
         [
-            l_jfirst_N88818 not [
+            l_jfirst_N88931 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N88818!
+            f l_jfirst_N88931!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -368,12 +368,12 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLUtil__m_set_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_size!
     0 :> l_l_image!
     0 :> l_l_index2!
-    f :> l_jfirst_N89117!
+    f :> l_jfirst_N89230!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_this OpenGLUtil__uget_list jm_size_0 l_l_size!
@@ -383,12 +383,12 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
     jx 0 = [
         0 l_l_image!
         0 l_l_index2!
-        t l_jfirst_N89117!
+        t l_jfirst_N89230!
         [
-            l_jfirst_N89117 not [
+            l_jfirst_N89230 not [
                 l_l_index2 1 + ji l_l_index2!
             ] when
-            f l_jfirst_N89117!
+            f l_jfirst_N89230!
             l_l_index2 l_l_size < not [
                 2 jx!
             ] when
@@ -399,7 +399,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_image l_l_gl jm_set_1__hO drop
+                l_l_image l_l_gl jm_set_1__hO__xGL10 drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

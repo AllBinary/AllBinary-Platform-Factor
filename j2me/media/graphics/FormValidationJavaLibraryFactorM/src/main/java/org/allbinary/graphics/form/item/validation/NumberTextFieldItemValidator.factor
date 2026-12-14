@@ -66,7 +66,7 @@ SYMBOL: NumberTextFieldItemValidator__sinit 0 NumberTextFieldItemValidator__sini
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NumberTextFieldItemValidator__m_isNumberValid_1__pO ( l_this l_p_value -- jres )
+:: NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger ( l_this l_p_value -- jres )
     0 :> l_l_value!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
@@ -75,7 +75,7 @@ SYMBOL: NumberTextFieldItemValidator__sinit 0 NumberTextFieldItemValidator__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: NumberTextFieldItemValidator__m_toNumberVector_1__pO ( l_this l_p_value -- jres )
+:: NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger ( l_this l_p_value -- jres )
     0 :> l_l_value!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!

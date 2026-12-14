@@ -55,7 +55,7 @@ SYMBOL: SpecialStrafeRightGameInputInterfaceProcessor__sinit 0 SpecialStrafeRigh
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!

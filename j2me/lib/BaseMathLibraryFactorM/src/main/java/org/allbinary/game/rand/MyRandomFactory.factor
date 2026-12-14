@@ -130,11 +130,11 @@ SYMBOL: MyRandomFactory__sv_instance 0 MyRandomFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyRandomFactory__m_shuffle_1__pA ( l_this l_p_intArray -- jres )
+:: MyRandomFactory__m_shuffle_1__pA__xintA ( l_this l_p_intArray -- jres )
     0 :> l_l_intArray!
     0 :> jret! 0 :> jx!
     l_p_intArray l_l_intArray!
-    l_this l_l_intArray l_l_intArray jr_alen 7 * ji jm_shuffleTotal_2__hAI drop
+    l_this l_l_intArray l_l_intArray jr_alen 7 * ji jm_shuffleTotal_2__hAI__xintA_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -142,7 +142,7 @@ SYMBOL: MyRandomFactory__sv_instance 0 MyRandomFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyRandomFactory__m_shuffleTotal_2__pAI ( l_this l_p_intArray l_p_shuffleTotal -- jres )
+:: MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int ( l_this l_p_intArray l_p_shuffleTotal -- jres )
     0 :> l_l_intArray!
     0 :> l_l_shuffleTotal!
     0 :> l_l_size!
@@ -207,13 +207,13 @@ SYMBOL: MyRandomFactory__sv_instance 0 MyRandomFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyRandomFactory__m_shuffle2_2__pAA ( l_this l_p_intArray l_p_intArray2 -- jres )
+:: MyRandomFactory__m_shuffle2_2__pAA__xintA_intA ( l_this l_p_intArray l_p_intArray2 -- jres )
     0 :> l_l_intArray!
     0 :> l_l_intArray2!
     0 :> jret! 0 :> jx!
     l_p_intArray l_l_intArray!
     l_p_intArray2 l_l_intArray2!
-    l_this l_l_intArray l_l_intArray2 l_l_intArray jr_alen 7 * ji jm_shuffle2Total_3__hAAI drop
+    l_this l_l_intArray l_l_intArray2 l_l_intArray jr_alen 7 * ji jm_shuffle2Total_3__hAAI__xintA_intA_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -221,7 +221,7 @@ SYMBOL: MyRandomFactory__sv_instance 0 MyRandomFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyRandomFactory__m_shuffle2Total_3__pAAI ( l_this l_p_intArray l_p_intArray2 l_p_shuffleTotal -- jres )
+:: MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int ( l_this l_p_intArray l_p_intArray2 l_p_shuffleTotal -- jres )
     0 :> l_l_intArray!
     0 :> l_l_intArray2!
     0 :> l_l_shuffleTotal!
@@ -424,7 +424,7 @@ SYMBOL: MyRandomFactory__sv_instance 0 MyRandomFactory__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_randomFactory l_l_intArray l_l_intArray2 jm_shuffle2_2__hAA drop
+        l_l_randomFactory l_l_intArray l_l_intArray2 jm_shuffle2_2__hAA__xintA_intA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

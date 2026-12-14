@@ -89,7 +89,7 @@ SYMBOL: AbCrypt__sinit 0 AbCrypt__sinit set-global
     jx 0 = [
         [
             [
-                BouncyCastleProvider__new_0 Security__s_addProvider_1__hO drop
+                BouncyCastleProvider__new_0 Security__s_addProvider_1__hO__xBouncyCastleProvider drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -118,7 +118,7 @@ SYMBOL: AbCrypt__sinit 0 AbCrypt__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                KeySpecFactory__s_getInstance_0 l_this AbCrypt__uget_algorithm l_l_key jm_getInstance_2__hSA l_l_keySpec!
+                KeySpecFactory__s_getInstance_0 l_this AbCrypt__uget_algorithm l_l_key jm_getInstance_2__hSA__xString_byteA l_l_keySpec!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -130,7 +130,7 @@ SYMBOL: AbCrypt__sinit 0 AbCrypt__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_keyFactory l_l_keySpec jm_generateSecret_1__hO l_l_secretKey!
+                l_l_keyFactory l_l_keySpec jm_generateSecret_1__hO__xKeySpec l_l_secretKey!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -170,13 +170,13 @@ SYMBOL: AbCrypt__sinit 0 AbCrypt__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbCrypt__m_encrypt_1__pA ( l_this l_p_array -- jres )
+:: AbCrypt__m_encrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     [
-        l_this AbCrypt__uget_secretComposite l_l_array jm_encrypt_1__hA jret! 1 jx!
+        l_this AbCrypt__uget_secretComposite l_l_array jm_encrypt_1__hA__xbyteA jret! 1 jx!
         jx 0 = [
             2 jx!
         ] when
@@ -204,13 +204,13 @@ SYMBOL: AbCrypt__sinit 0 AbCrypt__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbCrypt__m_decrypt_1__pA ( l_this l_p_array -- jres )
+:: AbCrypt__m_decrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     [
-        l_this AbCrypt__uget_secretComposite l_l_array jm_decrypt_1__hA jret! 1 jx!
+        l_this AbCrypt__uget_secretComposite l_l_array jm_decrypt_1__hA__xbyteA jret! 1 jx!
         jx 0 = [
             2 jx!
         ] when

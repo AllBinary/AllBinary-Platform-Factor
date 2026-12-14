@@ -52,7 +52,7 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESStrings__m_set_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
@@ -64,23 +64,7 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_initFont_3__pOII ( l_this l_p_gl l_p_width l_p_height -- jres )
-    0 :> l_l_gl!
-    0 :> l_l_width!
-    0 :> l_l_height!
-    0 :> jret! 0 :> jx!
-    l_p_gl l_l_gl!
-    l_p_width l_l_width!
-    l_p_height l_l_height!
-    RuntimeException__new_0 jthrow drop
-    jexc get-global 0 number= not [
-        0 jret! 1 jx!
-    ] when
-    jx 0 = [
-        0 jret! 1 jx!
-    ] when
-    jret ;
-:: OpenGLESStrings__m_update_3__pOII ( l_this l_p_gl l_p_width l_p_height -- jres )
+:: OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int ( l_this l_p_gl l_p_width l_p_height -- jres )
     0 :> l_l_gl!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -96,7 +80,23 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_drawChar_6__pOOCIII ( l_this l_p_gl l_p_graphics l_p_character l_p_x l_p_y l_p_anchor -- jres )
+:: OpenGLESStrings__m_update_3__pOII__xGL10_int_int ( l_this l_p_gl l_p_width l_p_height -- jres )
+    0 :> l_l_gl!
+    0 :> l_l_width!
+    0 :> l_l_height!
+    0 :> jret! 0 :> jx!
+    l_p_gl l_l_gl!
+    l_p_width l_l_width!
+    l_p_height l_l_height!
+    RuntimeException__new_0 jthrow drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int ( l_this l_p_gl l_p_graphics l_p_character l_p_x l_p_y l_p_anchor -- jres )
     0 :> l_l_gl!
     0 :> l_l_graphics!
     0 :> l_l_character!
@@ -118,7 +118,7 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_drawChars_8__pOOAIIIII ( l_this l_p_gl l_p_graphics l_p_data l_p_offset l_p_length l_p_x l_p_y l_p_anchor -- jres )
+:: OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int ( l_this l_p_gl l_p_graphics l_p_data l_p_offset l_p_length l_p_x l_p_y l_p_anchor -- jres )
     0 :> l_l_gl!
     0 :> l_l_graphics!
     0 :> l_l_data!
@@ -144,7 +144,7 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_drawString_6__pOOSIII ( l_this l_p_gl l_p_graphics l_p_string l_p_x l_p_y l_p_anchor -- jres )
+:: OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int ( l_this l_p_gl l_p_graphics l_p_string l_p_x l_p_y l_p_anchor -- jres )
     0 :> l_l_gl!
     0 :> l_l_graphics!
     0 :> l_l_string!
@@ -166,7 +166,7 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_drawSubstring_8__pOOSIIIII ( l_this l_p_gl l_p_graphics l_p_string l_p_offset l_p_len l_p_x l_p_y l_p_anchor -- jres )
+:: OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int ( l_this l_p_gl l_p_graphics l_p_string l_p_offset l_p_len l_p_x l_p_y l_p_anchor -- jres )
     0 :> l_l_gl!
     0 :> l_l_graphics!
     0 :> l_l_string!
@@ -204,7 +204,7 @@ SYMBOL: OpenGLESStrings__sinit 0 OpenGLESStrings__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESStrings__m_charsWidth_3__pAII ( l_this l_p_ch l_p_offset l_p_length -- jres )
+:: OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int ( l_this l_p_ch l_p_offset l_p_length -- jres )
     0 :> l_l_ch!
     0 :> l_l_offset!
     0 :> l_l_length!

@@ -53,7 +53,7 @@ SYMBOL: NoBasicConstantVelocityMovement__sinit 0 NoBasicConstantVelocityMovement
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoBasicConstantVelocityMovement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     l_p_layer l_l_layer!
     0 ;

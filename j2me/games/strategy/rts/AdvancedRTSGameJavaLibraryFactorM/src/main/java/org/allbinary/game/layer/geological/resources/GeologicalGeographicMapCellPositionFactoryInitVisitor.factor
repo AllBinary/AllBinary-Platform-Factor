@@ -52,7 +52,7 @@ SYMBOL: GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit 0 Geologica
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO ( l_this l_p_tiledLayer l_p_cellPosition -- jres )
+:: GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition ( l_this l_p_tiledLayer l_p_cellPosition -- jres )
     0 :> l_l_tiledLayer!
     0 :> l_l_cellPosition!
     0 :> l_l_geologicalGeographicMapCellPosition!

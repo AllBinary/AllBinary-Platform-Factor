@@ -57,7 +57,7 @@ SYMBOL: BouncyCastleProvider__sv_PROVIDER_NAME 0 BouncyCastleProvider__sv_PROVID
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BouncyCastleProvider__m_setParameter_2__pSO ( l_this l_p_parameterName l_p_parameter -- jres )
+:: BouncyCastleProvider__m_setParameter_2__pSO__xString_Any ( l_this l_p_parameterName l_p_parameter -- jres )
     0 :> l_l_parameterName!
     0 :> l_l_parameter!
     l_p_parameterName l_l_parameterName!

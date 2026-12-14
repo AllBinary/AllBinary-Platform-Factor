@@ -67,7 +67,7 @@ SYMBOL: InputProcessor__sinit 0 InputProcessor__sinit set-global
     l_p_keyCode l_l_keyCode!
     l_p_deviceId l_l_deviceId!
     0 ;
-:: InputProcessor__m_keyReleasedByDevice_3__pOII ( l_this l_p_canvas l_p_keyCode l_p_deviceId -- jres )
+:: InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int ( l_this l_p_canvas l_p_keyCode l_p_deviceId -- jres )
     0 :> l_l_canvas!
     0 :> l_l_keyCode!
     0 :> l_l_deviceId!

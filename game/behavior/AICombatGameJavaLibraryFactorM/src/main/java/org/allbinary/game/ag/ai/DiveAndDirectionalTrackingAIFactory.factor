@@ -52,7 +52,7 @@ SYMBOL: DiveAndDirectionalTrackingAIFactory__sinit 0 DiveAndDirectionalTrackingA
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
+:: DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_gameInput!
@@ -63,7 +63,7 @@ SYMBOL: DiveAndDirectionalTrackingAIFactory__sinit 0 DiveAndDirectionalTrackingA
     l_p_hashtable l_l_hashtable!
     l_p_ownerLayerInterface l_l_ownerLayerInterface!
     l_p_gameInput l_l_gameInput!
-    l_l_hashtable BasicAI__sget_AI_VISITOR jm_get_1__hO l_l_visitorCanBeNull!
+    l_l_hashtable BasicAI__sget_AI_VISITOR jm_get_1__hO__xAny l_l_visitorCanBeNull!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -88,7 +88,7 @@ SYMBOL: DiveAndDirectionalTrackingAIFactory__sinit 0 DiveAndDirectionalTrackingA
         ] when
     ] when
     jx 0 = [
-        BasicRandomAIFactory__new_0 l_l_hashtable2 l_l_ownerLayerInterface l_l_gameInput jm_getInstance_3__hOOO l_l_artificialIntelligenceInterface!
+        BasicRandomAIFactory__new_0 l_l_hashtable2 l_l_ownerLayerInterface l_l_gameInput jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput l_l_artificialIntelligenceInterface!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

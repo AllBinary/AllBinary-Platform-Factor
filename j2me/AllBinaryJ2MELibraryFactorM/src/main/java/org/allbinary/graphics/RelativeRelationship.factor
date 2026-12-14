@@ -114,7 +114,7 @@ SYMBOL: RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP 0 RelativeRelationsh
         0 jret! 1 jx!
     ] when
     jret ;
-:: RelativeRelationship__m_setTypesAllowedList_1__pO ( l_this l_p_typesAllowedList -- jres )
+:: RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList ( l_this l_p_typesAllowedList -- jres )
     0 :> l_l_typesAllowedList!
     l_p_typesAllowedList l_l_typesAllowedList!
     l_this l_l_typesAllowedList RelativeRelationship__uset_typesAllowedList drop

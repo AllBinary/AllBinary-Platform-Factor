@@ -53,11 +53,11 @@ SYMBOL: HealLayer__sinit 0 HealLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HealLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HealLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: HealLayer__m_visit_1__pO ( l_this l_p_healthInterface -- jres )
+:: HealLayer__m_visit_1__pO__xHealthInterface ( l_this l_p_healthInterface -- jres )
     0 :> l_l_healthInterface!
     0 :> jret! 0 :> jx!
     l_p_healthInterface l_l_healthInterface!

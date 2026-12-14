@@ -51,7 +51,7 @@ SYMBOL: ObjectPermutationVisitor__sinit 0 ObjectPermutationVisitor__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ObjectPermutationVisitor__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: ObjectPermutationVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -72,7 +72,7 @@ SYMBOL: ObjectPermutationVisitor__sinit 0 ObjectPermutationVisitor__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ObjectPermutationVisitor__m_print_1__pA ( l_this l_p_data -- jres )
+:: ObjectPermutationVisitor__m_print_1__pA__xAnyA ( l_this l_p_data -- jres )
     0 :> l_l_data!
     0 :> l_l_stringBuilder!
     0 :> jret! 0 :> jx!
@@ -82,7 +82,7 @@ SYMBOL: ObjectPermutationVisitor__sinit 0 ObjectPermutationVisitor__sinit set-gl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_data l_l_stringBuilder jm_print_2__hAO drop
+        l_this l_l_data l_l_stringBuilder jm_print_2__hAO__xAnyA_StringMaker drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -91,7 +91,7 @@ SYMBOL: ObjectPermutationVisitor__sinit 0 ObjectPermutationVisitor__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ObjectPermutationVisitor__m_print_2__pAO ( l_this l_p_data l_p_stringBuilder -- jres )
+:: ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker ( l_this l_p_data l_p_stringBuilder -- jres )
     0 :> l_l_data!
     0 :> l_l_stringBuilder!
     0 :> l_l_tsUtil!

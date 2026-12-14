@@ -79,7 +79,7 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BaseChangedGameFeatureListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -91,7 +91,7 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO ( l_this l_p_gameFeatureEvent -- jres )
+:: BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent ( l_this l_p_gameFeatureEvent -- jres )
     0 :> l_l_gameFeatureEvent!
     0 :> jret! 0 :> jx!
     l_p_gameFeatureEvent l_l_gameFeatureEvent!
@@ -100,7 +100,7 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeatureEvent jm_getGameOption_0 jm_add_1__hU drop
+        l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeatureEvent jm_getGameOption_0 jm_add_1__hU__xAny drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -115,11 +115,11 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseChangedGameFeatureListener__m_add_1__pO ( l_this l_p_gameFeature -- jres )
+:: BaseChangedGameFeatureListener__m_add_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeature jm_add_1__hO drop
+    l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeature jm_add_1__hO__xFeature drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -127,11 +127,11 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseChangedGameFeatureListener__m_remove_1__pO ( l_this l_p_gameFeature -- jres )
+:: BaseChangedGameFeatureListener__m_remove_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeature jm_remove_1__hO drop
+    l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeature jm_remove_1__hO__xFeature drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -154,13 +154,13 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseChangedGameFeatureListener__m_isChangedFeature_1__pO ( l_this l_p_gameFeature -- jres )
+:: BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> l_l_isChanged!
     0 :> l_l_stringBuffer!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeature jm_contains_1__hO l_l_isChanged!
+    l_this BaseChangedGameFeatureListener__uget_list l_l_gameFeature jm_contains_1__hO__xFeature l_l_isChanged!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -177,7 +177,7 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_gameFeature jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_gameFeature jm_toString_1__hO__xFeature jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -189,7 +189,7 @@ SYMBOL: BaseChangedGameFeatureListener__sinit 0 BaseChangedGameFeatureListener__
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer Features__s_getInstance_0 l_l_gameFeature jm_isFeature_1__hO jm_appendboolean_1__hZ drop
+        l_l_stringBuffer Features__s_getInstance_0 l_l_gameFeature jm_isFeature_1__hO__xFeature jm_appendboolean_1__hZ drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

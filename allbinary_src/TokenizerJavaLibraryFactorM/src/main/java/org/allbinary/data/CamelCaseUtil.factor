@@ -78,7 +78,7 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CamelCaseUtil__m_getAsCamelCase_2__pSO ( l_this l_p_string l_p_stringBuilder -- jres )
+:: CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker ( l_this l_p_string l_p_stringBuilder -- jres )
     0 :> l_l_string!
     0 :> l_l_stringBuilder!
     0 :> l_l_stringValidationUtil!
@@ -87,7 +87,7 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
     0 :> l_l_size!
     0 :> l_l_word!
     0 :> l_l_i!
-    f :> l_jfirst_N68086!
+    f :> l_jfirst_N69269!
     0 :> jret! 0 :> jx!
     l_p_string l_l_string!
     l_p_stringBuilder l_l_stringBuilder!
@@ -114,7 +114,7 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_tokenizer l_l_string l_l_list jm_getTokensFromString_2__hSO drop
+        l_l_tokenizer l_l_string l_l_list jm_getTokensFromString_2__hSO__xString_BasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -128,12 +128,12 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
     jx 0 = [
         0 l_l_word!
         0 l_l_i!
-        t l_jfirst_N68086!
+        t l_jfirst_N69269!
         [
-            l_jfirst_N68086 not [
+            l_jfirst_N69269 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N68086!
+            f l_jfirst_N69269!
             l_l_i l_l_size < not [
                 2 jx!
             ] when

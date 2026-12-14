@@ -64,7 +64,7 @@ SYMBOL: InputMappingEvent__sinit 0 InputMappingEvent__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: InputMappingEvent__m_setInputToGameKeyMapping_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
     l_this l_l_inputToGameKeyMapping InputMappingEvent__uset_inputToGameKeyMapping drop

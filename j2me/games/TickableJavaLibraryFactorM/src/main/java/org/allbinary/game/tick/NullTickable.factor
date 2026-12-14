@@ -78,7 +78,7 @@ SYMBOL: NullTickable__sv_SINGLETON 0 NullTickable__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullTickable__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: NullTickable__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     0 ;

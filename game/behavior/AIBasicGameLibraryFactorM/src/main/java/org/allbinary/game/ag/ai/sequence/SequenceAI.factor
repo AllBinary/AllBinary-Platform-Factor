@@ -69,11 +69,11 @@ SYMBOL: SequenceAI__sv_SEQUENCE_AI 0 SequenceAI__sv_SEQUENCE_AI set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SequenceAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
-    l_this jm_getArtificialIntelligenceInterface_0 l_this SequenceAI__uget_index jr_aget l_l_allBinaryLayerManager jm_processAI_1__hO drop
+    l_this jm_getArtificialIntelligenceInterface_0 l_this SequenceAI__uget_index jr_aget l_l_allBinaryLayerManager jm_processAI_1__hO__xAllBinaryLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

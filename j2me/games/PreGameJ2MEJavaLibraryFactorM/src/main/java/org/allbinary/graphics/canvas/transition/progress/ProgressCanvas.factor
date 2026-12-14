@@ -171,7 +171,7 @@ SYMBOL: ProgressCanvas__sinit 0 ProgressCanvas__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ProgressCanvas__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: ProgressCanvas__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -196,16 +196,16 @@ SYMBOL: ProgressCanvas__sinit 0 ProgressCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ProgressCanvas__m_init_1__pO ( l_this l_p_gameMidlet -- jres )
+:: ProgressCanvas__m_init_1__pO__xAllBinaryMidlet ( l_this l_p_gameMidlet -- jres )
     0 :> l_l_gameMidlet!
     l_p_gameMidlet l_l_gameMidlet!
     l_this l_l_gameMidlet ProgressCanvas__uset_allbinaryMidlet drop
     0 ;
-:: ProgressCanvas__m_update_1__pO ( l_this l_p_graphics -- jres )
+:: ProgressCanvas__m_update_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: ProgressCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: ProgressCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     l_p_cmdListener l_l_cmdListener!
     0 ;
@@ -486,11 +486,11 @@ SYMBOL: ProgressCanvas__sinit 0 ProgressCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ProgressCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: ProgressCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this ProgressCanvas__uget_paintable l_l_graphics jm_paint_1__hO drop
+    l_this ProgressCanvas__uget_paintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -498,11 +498,11 @@ SYMBOL: ProgressCanvas__sinit 0 ProgressCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ProgressCanvas__m_paint2_1__pO ( l_this l_p_graphics -- jres )
+:: ProgressCanvas__m_paint2_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this ProgressCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this ProgressCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -519,7 +519,7 @@ SYMBOL: ProgressCanvas__sinit 0 ProgressCanvas__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this ProgressCanvas__uget_gauge l_l_graphics 0 0 jm_paintXY_3__hOII drop
+        l_this ProgressCanvas__uget_gauge l_l_graphics 0 0 jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -529,7 +529,7 @@ SYMBOL: ProgressCanvas__sinit 0 ProgressCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ProgressCanvas__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: ProgressCanvas__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

@@ -134,8 +134,8 @@ SYMBOL: GameFeatureItemStateListener__sv_toggleList 0 GameFeatureItemStateListen
     0 :> jret! 0 :> jx!
     GameFeatureItemStateListener__clinit drop
     l_p_gameFeature l_l_gameFeature!
-    GameFeatureItemStateListener__sget_toggleList l_l_gameFeature jm_contains_1__hO 0 number= not not [
-        GameFeatureItemStateListener__sget_toggleList l_l_gameFeature jm_add_1__hO drop
+    GameFeatureItemStateListener__sget_toggleList l_l_gameFeature jm_contains_1__hO__xGameFeature 0 number= not not [
+        GameFeatureItemStateListener__sget_toggleList l_l_gameFeature jm_add_1__hO__xGameFeature drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -144,7 +144,7 @@ SYMBOL: GameFeatureItemStateListener__sv_toggleList 0 GameFeatureItemStateListen
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureItemStateListener__m_itemStateChanged_1__pO ( l_this l_p_item -- jres )
+:: GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> l_l_itemLabel!
     0 :> l_l_gameFeatureUtil!
@@ -177,12 +177,12 @@ SYMBOL: GameFeatureItemStateListener__sv_toggleList 0 GameFeatureItemStateListen
                     ] when
                     jx 0 = [
                         l_l_gameFeatureUtil l_l_itemLabel jm_isExclusive_1__hS 0 number= not [
-                            l_l_gameFeatureUtil l_l_item jm_updateExclusiveForChoiceGroup_1__hO drop
+                            l_l_gameFeatureUtil l_l_item jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                         ] [
-                            l_l_gameFeatureUtil l_l_item jm_updateMultiple_1__hO drop
+                            l_l_gameFeatureUtil l_l_item jm_updateMultiple_1__hO__xChoiceGroup drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when

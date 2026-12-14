@@ -78,13 +78,13 @@ SYMBOL: FileFactory__sv_instance 0 FileFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FileFactory__m_getInstance_2__pOS ( l_this l_p_file l_p_childFilePath -- jres )
+:: FileFactory__m_getInstance_2__pOS__xAbFile_String ( l_this l_p_file l_p_childFilePath -- jres )
     0 :> l_l_file!
     0 :> l_l_childFilePath!
     0 :> jret! 0 :> jx!
     l_p_file l_l_file!
     l_p_childFilePath l_l_childFilePath!
-    l_l_file l_l_childFilePath AbFile__s_createAbFileWithChild_2__hOS jret! 1 jx!
+    l_l_file l_l_childFilePath AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

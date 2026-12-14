@@ -78,7 +78,7 @@ SYMBOL: LayerCoveringCellPositionsUtil__sv_instance 0 LayerCoveringCellPositions
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO ( l_this l_p_geographicMapInterface l_p_layerInterface l_p_x l_p_y l_p_reusableList -- jres )
+:: LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList ( l_this l_p_geographicMapInterface l_p_layerInterface l_p_x l_p_y l_p_reusableList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_layerInterface!
     0 :> l_l_x!
@@ -96,13 +96,13 @@ SYMBOL: LayerCoveringCellPositionsUtil__sv_instance 0 LayerCoveringCellPositions
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_layerInterface l_l_reusableList jm_getAll_4__hOOOO jret! 1 jx!
+        l_this l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_layerInterface l_l_reusableList jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO ( l_this l_p_geographicMapInterface l_p_topLeftGeographicMapCellPosition l_p_layerInterface l_p_reusableList -- jres )
+:: LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList ( l_this l_p_geographicMapInterface l_p_topLeftGeographicMapCellPosition l_p_layerInterface l_p_reusableList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_topLeftGeographicMapCellPosition!
     0 :> l_l_layerInterface!
@@ -137,7 +137,7 @@ SYMBOL: LayerCoveringCellPositionsUtil__sv_instance 0 LayerCoveringCellPositions
         l_l_rows 0 number= [
             1 l_l_rows!
         ] when
-        l_this LayerCoveringCellPositionsUtil__uget_cellPositionsUtil l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList jm_getAll_5__hOOIIO jret! 1 jx!
+        l_this LayerCoveringCellPositionsUtil__uget_cellPositionsUtil l_l_geographicMapInterface l_l_topLeftGeographicMapCellPosition l_l_columns l_l_rows l_l_reusableList jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

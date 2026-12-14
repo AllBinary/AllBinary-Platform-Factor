@@ -80,13 +80,13 @@ SYMBOL: SimpleGeographicMap__sinit 0 SimpleGeographicMap__sinit set-global
         l_this l_l_name SimpleGeographicMap__uset_name drop
         l_this l_l_cellTypeIdToGeographicMapCellType SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType drop
         l_this l_l_tiledLayer SimpleGeographicMap__uset_tiledLayer drop
-        l_this l_l_backgroundBasicColor jm_setBackgroundBasicColor_1__hO drop
+        l_this l_l_backgroundBasicColor jm_setBackgroundBasicColor_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_foregroundBasicColor jm_setForegroundBasicColor_1__hO drop
+        l_this l_l_foregroundBasicColor jm_setForegroundBasicColor_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -131,7 +131,7 @@ SYMBOL: SimpleGeographicMap__sinit 0 SimpleGeographicMap__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleGeographicMap__m_getCellTypeAt_1__pO ( l_this l_p_cellPosition -- jres )
+:: SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> l_l_i_column!
     0 :> l_l_i_row!
@@ -185,7 +185,7 @@ SYMBOL: SimpleGeographicMap__sinit 0 SimpleGeographicMap__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleGeographicMap__m_setForegroundBasicColor_1__pO ( l_this l_p_foregroundBasicColor -- jres )
+:: SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor ( l_this l_p_foregroundBasicColor -- jres )
     0 :> l_l_foregroundBasicColor!
     l_p_foregroundBasicColor l_l_foregroundBasicColor!
     l_this l_l_foregroundBasicColor SimpleGeographicMap__uset_foregroundBasicColor drop
@@ -197,7 +197,7 @@ SYMBOL: SimpleGeographicMap__sinit 0 SimpleGeographicMap__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleGeographicMap__m_setBackgroundBasicColor_1__pO ( l_this l_p_backgroundBasicColor -- jres )
+:: SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor ( l_this l_p_backgroundBasicColor -- jres )
     0 :> l_l_backgroundBasicColor!
     l_p_backgroundBasicColor l_l_backgroundBasicColor!
     l_this l_l_backgroundBasicColor SimpleGeographicMap__uset_backgroundBasicColor drop

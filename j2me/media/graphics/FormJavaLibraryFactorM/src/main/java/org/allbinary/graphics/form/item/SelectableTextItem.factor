@@ -70,7 +70,7 @@ SYMBOL: SelectableTextItem__sinit 0 SelectableTextItem__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectableTextItem__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -79,7 +79,7 @@ SYMBOL: SelectableTextItem__sinit 0 SelectableTextItem__sinit set-global
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this SelectableTextItem__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this SelectableTextItem__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

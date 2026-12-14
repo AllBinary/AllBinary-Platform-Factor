@@ -57,7 +57,7 @@ SYMBOL: PaintableLayerComposite__sinit 0 PaintableLayerComposite__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PaintableLayerComposite__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PaintableLayerComposite__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     f :> l_jfirst_N67620!
@@ -71,7 +71,7 @@ SYMBOL: PaintableLayerComposite__sinit 0 PaintableLayerComposite__sinit set-glob
             2 jx!
         ] when
         jx 0 = [
-            l_this PaintableLayerComposite__uget_paintableArray l_l_index jr_aget l_l_graphics jm_paint_1__hO drop
+            l_this PaintableLayerComposite__uget_paintableArray l_l_index jr_aget l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -85,7 +85,7 @@ SYMBOL: PaintableLayerComposite__sinit 0 PaintableLayerComposite__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PaintableLayerComposite__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: PaintableLayerComposite__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_paintableInterface!
     0 :> l_l_index!
@@ -107,7 +107,7 @@ SYMBOL: PaintableLayerComposite__sinit 0 PaintableLayerComposite__sinit set-glob
             ] when
         ] when
         jx 0 = [
-            l_l_paintableInterface l_l_graphics jm_paintThreed_1__hO drop
+            l_l_paintableInterface l_l_graphics jm_paintThreed_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

@@ -62,7 +62,7 @@ SYMBOL: HighScoresBase__sinit 0 HighScoresBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresBase__m_fetchHighScores_2__pOO ( l_this l_p_gameInfo l_p_highScoresResultsListener -- jres )
+:: HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ( l_this l_p_gameInfo l_p_highScoresResultsListener -- jres )
     0 :> l_l_gameInfo!
     0 :> l_l_highScoresResultsListener!
     0 :> jret! 0 :> jx!
@@ -76,7 +76,7 @@ SYMBOL: HighScoresBase__sinit 0 HighScoresBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresBase__m_fetchHighScoresPreload_3__pOOZ ( l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload -- jres )
+:: HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean ( l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload -- jres )
     0 :> l_l_gameInfo!
     0 :> l_l_highScoresResultsListener!
     0 :> l_l_preload!

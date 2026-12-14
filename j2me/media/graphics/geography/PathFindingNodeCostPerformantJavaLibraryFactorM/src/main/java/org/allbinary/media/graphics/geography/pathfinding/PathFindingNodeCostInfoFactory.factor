@@ -55,7 +55,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactory__m_create_5__pOOOLL ( l_this l_p_geographicMapInterface l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
+:: PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long ( l_this l_p_geographicMapInterface l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_goingToGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
@@ -67,7 +67,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
     l_p_costFromStart l_l_costFromStart!
     l_p_costToEnd l_l_costToEnd!
     0 ;
-:: PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
+:: PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_comingFromGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
@@ -79,12 +79,12 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
     l_p_geographicMapInterface l_l_geographicMapInterface!
     l_p_comingFromGeographicMapCellPosition l_l_comingFromGeographicMapCellPosition!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition jm_getCellTypeAt_1__hO l_l_geographicMapCellType!
+    l_l_geographicMapInterface l_l_comingFromGeographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapCellType!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_geographicMapInterface l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO l_l_geographicMapCellType2!
+        l_l_geographicMapInterface l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapCellType2!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -59,7 +59,7 @@ SYMBOL: ImmutableBasicArrayList__sinit 0 ImmutableBasicArrayList__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImmutableBasicArrayList__m_add_1__pO ( l_this l_p_e -- jres )
+:: ImmutableBasicArrayList__m_add_1__pO__xAny ( l_this l_p_e -- jres )
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_e l_l_e!
@@ -74,7 +74,7 @@ SYMBOL: ImmutableBasicArrayList__sinit 0 ImmutableBasicArrayList__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImmutableBasicArrayList__m_addAt_2__pIO ( l_this l_p_index l_p_element -- jres )
+:: ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any ( l_this l_p_index l_p_element -- jres )
     0 :> l_l_index!
     0 :> l_l_element!
     0 :> jret! 0 :> jx!

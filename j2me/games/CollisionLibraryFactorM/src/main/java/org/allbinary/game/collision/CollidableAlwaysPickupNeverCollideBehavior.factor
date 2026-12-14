@@ -53,7 +53,7 @@ SYMBOL: CollidableAlwaysPickupNeverCollideBehavior__sinit 0 CollidableAlwaysPick
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO ( l_this l_p_layerInterface -- jres )
+:: CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

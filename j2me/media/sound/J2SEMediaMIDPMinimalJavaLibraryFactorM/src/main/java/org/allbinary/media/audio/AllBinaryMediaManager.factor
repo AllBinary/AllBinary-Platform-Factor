@@ -166,8 +166,8 @@ SYMBOL: AllBinaryMediaManager__sv_CREATE_PLAYER 0 AllBinaryMediaManager__sv_CREA
     0 :> jret! 0 :> jx!
     AllBinaryMediaManager__clinit drop
     l_p_resource l_l_resource!
-    l_l_resource Manager__sget_TONE_DEVICE_LOCATOR jm_startsWith_1__hS 0 number= not [
-        NullUtil__s_getInstance_0 jgetf_NULL_BYTE_ARRAY ByteArrayInputStream__new_1 AudioContentTypeDataFactory__s_getInstance_0 jgetf_MIME_AUDIO_TONE jm_getName_0 AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS jret! 1 jx!
+    l_l_resource 0 number= not [ Manager__sget_TONE_DEVICE_LOCATOR 0 number= not ] [ f ] if [ l_l_resource Manager__sget_TONE_DEVICE_LOCATOR jm_startsWith_1__hS 0 number= not ] [ f ] if [
+        NullUtil__s_getInstance_0 jgetf_NULL_BYTE_ARRAY ByteArrayInputStream__new_1 AudioContentTypeDataFactory__s_getInstance_0 jgetf_MIME_AUDIO_TONE jm_getName_0 AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String jret! 1 jx!
     ] [
         Features__s_getInstance_0 GameFeatureFactory__s_getInstance_0 jgetf_SOUND jm_isFeature_1__hU 0 number= not [
             [

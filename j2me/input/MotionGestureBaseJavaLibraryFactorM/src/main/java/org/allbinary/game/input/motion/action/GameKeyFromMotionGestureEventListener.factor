@@ -67,7 +67,7 @@ SYMBOL: GameKeyFromMotionGestureEventListener__sinit 0 GameKeyFromMotionGestureE
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameKeyFromMotionGestureEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -79,7 +79,7 @@ SYMBOL: GameKeyFromMotionGestureEventListener__sinit 0 GameKeyFromMotionGestureE
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO ( l_this l_p_completeMotionGestureInputEvent -- jres )
+:: GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ( l_this l_p_completeMotionGestureInputEvent -- jres )
     0 :> l_l_completeMotionGestureInputEvent!
     0 :> l_l_gameKeyCompleteMotionGestureInputEvent!
     0 :> l_l_gameKeyEvent!
@@ -104,7 +104,7 @@ SYMBOL: GameKeyFromMotionGestureEventListener__sinit 0 GameKeyFromMotionGestureE
                 jx 0 = [
                     l_this l_l_gameKeyEvent GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent drop
                     l_l_gameKeyEvent 0 number= not [ l_l_gameKeyEvent GameKeyEvent__sget_NONE number= not ] [ f ] if [
-                        DownGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                        DownGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

@@ -172,7 +172,7 @@ SYMBOL: CaptionIndexedAnimation__sinit 0 CaptionIndexedAnimation__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: CaptionIndexedAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: CaptionIndexedAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -183,7 +183,7 @@ SYMBOL: CaptionIndexedAnimation__sinit 0 CaptionIndexedAnimation__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: CaptionIndexedAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -191,12 +191,12 @@ SYMBOL: CaptionIndexedAnimation__sinit 0 CaptionIndexedAnimation__sinit set-glob
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this CaptionIndexedAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji jm_paintXY_3__hOII drop
+    l_this CaptionIndexedAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CaptionIndexedAnimation__uget_movieIndexedAnimationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_this CaptionIndexedAnimation__uget_dx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji l_this CaptionIndexedAnimation__uget_dy + ji jm_paintXY_3__hOII drop
+        l_this CaptionIndexedAnimation__uget_movieIndexedAnimationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_this CaptionIndexedAnimation__uget_dx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji l_this CaptionIndexedAnimation__uget_dy + ji jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -205,7 +205,7 @@ SYMBOL: CaptionIndexedAnimation__sinit 0 CaptionIndexedAnimation__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
+:: CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -215,12 +215,12 @@ SYMBOL: CaptionIndexedAnimation__sinit 0 CaptionIndexedAnimation__sinit set-glob
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
-    l_this CaptionIndexedAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji l_l_z jm_paintThreedXYZ_4__hOIII drop
+    l_this CaptionIndexedAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji l_l_z jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CaptionIndexedAnimation__uget_movieIndexedAnimationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_this CaptionIndexedAnimation__uget_dx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji l_this CaptionIndexedAnimation__uget_dy + ji l_l_z jm_paintThreedXYZ_4__hOIII drop
+        l_this CaptionIndexedAnimation__uget_movieIndexedAnimationInterface l_l_graphics l_l_x l_this CaptionIndexedAnimation__uget_captionDx + ji l_this CaptionIndexedAnimation__uget_dx + ji l_l_y l_this CaptionIndexedAnimation__uget_captionDy + ji l_this CaptionIndexedAnimation__uget_dy + ji l_l_z jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

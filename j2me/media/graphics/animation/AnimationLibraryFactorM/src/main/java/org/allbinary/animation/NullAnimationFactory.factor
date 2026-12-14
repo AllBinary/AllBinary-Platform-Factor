@@ -103,7 +103,7 @@ SYMBOL: NullAnimationFactory__sv_NULL_ANIMATION_FACTORY 0 NullAnimationFactory__
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!
@@ -112,7 +112,7 @@ SYMBOL: NullAnimationFactory__sv_NULL_ANIMATION_FACTORY 0 NullAnimationFactory__
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;
@@ -142,7 +142,7 @@ SYMBOL: NullAnimationFactory__sv_NULL_ANIMATION_FACTORY 0 NullAnimationFactory__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullAnimationFactory_1__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

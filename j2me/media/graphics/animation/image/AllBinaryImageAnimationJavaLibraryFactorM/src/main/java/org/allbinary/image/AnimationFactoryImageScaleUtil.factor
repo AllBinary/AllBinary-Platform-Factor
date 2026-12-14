@@ -78,7 +78,7 @@ SYMBOL: AnimationFactoryImageScaleUtil__sv_instance 0 AnimationFactoryImageScale
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII ( l_this l_p_image l_p_width l_p_height l_p_scaleWidth l_p_scaleHeight -- jres )
+:: AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int ( l_this l_p_image l_p_width l_p_height l_p_scaleWidth l_p_scaleHeight -- jres )
     0 :> l_l_image!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -104,7 +104,7 @@ SYMBOL: AnimationFactoryImageScaleUtil__sv_instance 0 AnimationFactoryImageScale
         ] [
             l_l_scaleX l_l_width >float jd2f * jd2f jr_d2i l_l_scaledWidth!
             l_l_scaleY l_l_height >float jd2f * jd2f jr_d2i l_l_scaledHeight!
-            l_this AnimationFactoryImageScaleUtil__uget_imageScaleUtil l_l_image l_l_scaledWidth l_l_scaledHeight jm_scale_3__hOII l_l_scaledImage!
+            l_this AnimationFactoryImageScaleUtil__uget_imageScaleUtil l_l_image l_l_scaledWidth l_l_scaledHeight jm_scale_3__hOII__xImage_int_int l_l_scaledImage!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -119,7 +119,7 @@ SYMBOL: AnimationFactoryImageScaleUtil__sv_instance 0 AnimationFactoryImageScale
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnimationFactoryImageScaleUtil__m_processAdjust_1__pO ( l_this l_p_baseImageAnimationFactory -- jres )
+:: AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory ( l_this l_p_baseImageAnimationFactory -- jres )
     0 :> l_l_baseImageAnimationFactory!
     0 :> l_l_scaleProperties!
     0 :> l_l_animationFactoryInitializationVisitor!

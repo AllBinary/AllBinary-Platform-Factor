@@ -69,11 +69,11 @@ SYMBOL: ChangedGameFeatureListener__sv_gameFeatureListener 0 ChangedGameFeatureL
         0 jret! 1 jx!
     ] when
     jret ;
-:: ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO ( l_this l_p_gameConfiguration -- jres )
+:: ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration ( l_this l_p_gameConfiguration -- jres )
     0 :> l_l_gameConfiguration!
     0 :> jret! 0 :> jx!
     l_p_gameConfiguration l_l_gameConfiguration!
-    l_this ChangedGameFeatureListener__uget_list l_l_gameConfiguration jm_contains_1__hO jret! 1 jx!
+    l_this ChangedGameFeatureListener__uget_list l_l_gameConfiguration jm_contains_1__hO__xGameConfiguration jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

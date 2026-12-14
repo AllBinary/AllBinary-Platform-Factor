@@ -64,47 +64,47 @@ SYMBOL: SpecialGameInput__sinit 0 SpecialGameInput__sinit set-global
     0 ;
 :: SpecialGameInput__m_strafeRight_0 ( l_this -- jres )
     0 ;
-:: SpecialGameInput__m_fire_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: SpecialGameInput__m_special1_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: SpecialGameInput__m_special2_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: SpecialGameInput__m_special3_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: SpecialGameInput__m_special4_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: SpecialGameInput__m_special5_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: SpecialGameInput__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: SpecialGameInput__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: SpecialGameInput__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: SpecialGameInput__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

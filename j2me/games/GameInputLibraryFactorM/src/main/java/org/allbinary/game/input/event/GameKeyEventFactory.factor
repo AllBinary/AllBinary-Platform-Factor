@@ -167,7 +167,7 @@ SYMBOL: GameKeyEventFactory__sv_instance 0 GameKeyEventFactory__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyEventFactory__m_getInstanceForKey_2__pOI ( l_this l_p_anyType l_p_key -- jres )
+:: GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int ( l_this l_p_anyType l_p_key -- jres )
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> l_l_gameKeyEvent!
@@ -185,7 +185,7 @@ SYMBOL: GameKeyEventFactory__sv_instance 0 GameKeyEventFactory__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyEventFactory__m_getInstanceForInput_2__pOO ( l_this l_p_anyType l_p_input -- jres )
+:: GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input ( l_this l_p_anyType l_p_input -- jres )
     0 :> l_l_anyType!
     0 :> l_l_input!
     0 :> l_l_gameKeyEvent!

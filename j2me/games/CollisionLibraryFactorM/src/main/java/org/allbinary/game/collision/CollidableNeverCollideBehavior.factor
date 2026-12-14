@@ -55,7 +55,7 @@ SYMBOL: CollidableNeverCollideBehavior__sinit 0 CollidableNeverCollideBehavior__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableNeverCollideBehavior__m_isCollision_2__pOO ( l_this l_p_ownerLayer l_p_allbinaryCollidableLayer -- jres )
+:: CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_allbinaryCollidableLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_allbinaryCollidableLayer!
     0 :> jret! 0 :> jx!
@@ -66,19 +66,19 @@ SYMBOL: CollidableNeverCollideBehavior__sinit 0 CollidableNeverCollideBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableNeverCollideBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_allbinaryCollidableLayer -- jres )
+:: CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_allbinaryCollidableLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_allbinaryCollidableLayer!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_allbinaryCollidableLayer l_l_allbinaryCollidableLayer!
     0 ;
-:: CollidableNeverCollideBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
     0 ;
-:: CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!

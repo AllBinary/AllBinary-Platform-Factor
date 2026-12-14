@@ -90,7 +90,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
+:: WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     0 :> l_l_stringBuffer!
@@ -143,7 +143,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
+:: WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     0 :> l_l_stringBuffer!
@@ -196,7 +196,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer l_p_list -- jres )
+:: WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer l_p_list -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     0 :> l_l_list!
@@ -222,7 +222,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this WaypointSelectedLogHelper__uget_stringUtil l_l_list jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this WaypointSelectedLogHelper__uget_stringUtil l_l_list jm_toString_1__hO__xBasicArrayList jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -237,7 +237,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName -- jres )
+:: WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_index!
     0 :> l_l_rtsLayer!
@@ -298,7 +298,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName l_p_list -- jres )
+:: WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName l_p_list -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_index!
     0 :> l_l_rtsLayer!
@@ -352,7 +352,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this WaypointSelectedLogHelper__uget_stringUtil l_l_list jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this WaypointSelectedLogHelper__uget_stringUtil l_l_list jm_toString_1__hO__xBasicArrayList jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -367,7 +367,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList -- jres )
+:: WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_pathsList!
     0 :> l_l_size!
@@ -416,7 +416,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this WaypointSelectedLogHelper__uget_stringUtil l_l_pathsList jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this WaypointSelectedLogHelper__uget_stringUtil l_l_pathsList jm_toString_1__hO__xBasicArrayList jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -431,7 +431,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -443,7 +443,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_needToMove_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior -- jres )
+:: WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior!
     0 :> jret! 0 :> jx!
@@ -457,7 +457,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -469,7 +469,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingCurrentPathGeographicMapCellPosition l_p_currentPathGeographicMapCellPosition -- jres )
+:: WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingCurrentPathGeographicMapCellPosition l_p_currentPathGeographicMapCellPosition -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_existingCurrentPathGeographicMapCellPosition!
     0 :> l_l_currentPathGeographicMapCellPosition!
@@ -478,7 +478,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
     l_p_existingCurrentPathGeographicMapCellPosition l_l_existingCurrentPathGeographicMapCellPosition!
     l_p_currentPathGeographicMapCellPosition l_l_currentPathGeographicMapCellPosition!
     l_l_existingCurrentPathGeographicMapCellPosition 0 number= [
-        l_this WaypointSelectedLogHelper__uget_logUtil StringMaker__new_0 l_l_associatedAdvancedRTSGameLayer jm_getName_0 jm_append_1__hS " currentPathGeographicMapCellPosition: " jr_str jm_append_1__hS l_this WaypointSelectedLogHelper__uget_stringUtil l_l_currentPathGeographicMapCellPosition jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setCurrentPathGeographicMapCellPosition" jr_str jm_putF_3__hSOS drop
+        l_this WaypointSelectedLogHelper__uget_logUtil StringMaker__new_0 l_l_associatedAdvancedRTSGameLayer jm_getName_0 jm_append_1__hS " currentPathGeographicMapCellPosition: " jr_str jm_append_1__hS l_this WaypointSelectedLogHelper__uget_stringUtil l_l_currentPathGeographicMapCellPosition jm_toString_1__hO__xGeographicMapCellPosition jm_append_1__hS jm_toString_0 l_this "setCurrentPathGeographicMapCellPosition" jr_str jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -487,7 +487,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingNextUnvisitedPathGeographicMapCellPosition l_p_nextUnvisitedPathGeographicMapCellPosition -- jres )
+:: WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingNextUnvisitedPathGeographicMapCellPosition l_p_nextUnvisitedPathGeographicMapCellPosition -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_existingNextUnvisitedPathGeographicMapCellPosition!
     0 :> l_l_nextUnvisitedPathGeographicMapCellPosition!
@@ -496,7 +496,7 @@ SYMBOL: WaypointSelectedLogHelper__sv_instanceC 0 WaypointSelectedLogHelper__sv_
     l_p_existingNextUnvisitedPathGeographicMapCellPosition l_l_existingNextUnvisitedPathGeographicMapCellPosition!
     l_p_nextUnvisitedPathGeographicMapCellPosition l_l_nextUnvisitedPathGeographicMapCellPosition!
     l_l_existingNextUnvisitedPathGeographicMapCellPosition l_l_nextUnvisitedPathGeographicMapCellPosition number= not [
-        l_this WaypointSelectedLogHelper__uget_logUtil StringMaker__new_0 l_l_associatedAdvancedRTSGameLayer jm_getName_0 jm_append_1__hS " nextUnvisitedPathGeographicMapCellPosition: " jr_str jm_append_1__hS l_this WaypointSelectedLogHelper__uget_stringUtil l_l_nextUnvisitedPathGeographicMapCellPosition jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setNextUnvisitedPathGeographicMapCellPosition" jr_str jm_putF_3__hSOS drop
+        l_this WaypointSelectedLogHelper__uget_logUtil StringMaker__new_0 l_l_associatedAdvancedRTSGameLayer jm_getName_0 jm_append_1__hS " nextUnvisitedPathGeographicMapCellPosition: " jr_str jm_append_1__hS l_this WaypointSelectedLogHelper__uget_stringUtil l_l_nextUnvisitedPathGeographicMapCellPosition jm_toString_1__hO__xGeographicMapCellPosition jm_append_1__hS jm_toString_0 l_this "setNextUnvisitedPathGeographicMapCellPosition" jr_str jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

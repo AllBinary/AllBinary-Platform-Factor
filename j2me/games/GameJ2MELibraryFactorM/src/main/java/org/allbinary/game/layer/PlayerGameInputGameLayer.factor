@@ -84,11 +84,11 @@ SYMBOL: PlayerGameInputGameLayer__sinit 0 PlayerGameInputGameLayer__sinit set-gl
     jret ;
 :: PlayerGameInputGameLayer__m_initInputProcessors_0 ( l_this -- jres )
     0 ;
-:: PlayerGameInputGameLayer__m_processInput_1__pO ( l_this l_p_myManager -- jres )
+:: PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_myManager -- jres )
     0 :> l_l_myManager!
     l_p_myManager l_l_myManager!
     0 ;
-:: PlayerGameInputGameLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PlayerGameInputGameLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

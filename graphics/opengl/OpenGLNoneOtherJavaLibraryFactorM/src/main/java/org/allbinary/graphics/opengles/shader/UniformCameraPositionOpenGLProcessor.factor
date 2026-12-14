@@ -57,7 +57,7 @@ SYMBOL: UniformCameraPositionOpenGLProcessor__sinit 0 UniformCameraPositionOpenG
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UniformCameraPositionOpenGLProcessor__m_process_2__pOO ( l_this l_p_gl l_p_anyType -- jres )
+:: UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any ( l_this l_p_gl l_p_anyType -- jres )
     0 :> l_l_gl!
     0 :> l_l_anyType!
     l_p_gl l_l_gl!

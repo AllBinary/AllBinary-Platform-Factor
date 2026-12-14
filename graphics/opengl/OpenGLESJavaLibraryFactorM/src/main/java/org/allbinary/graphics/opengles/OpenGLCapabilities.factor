@@ -226,7 +226,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
     jret ;
 :: OpenGLCapabilities__m_requireInitialization_0 ( l_this -- jres )
     0 ;
-:: OpenGLCapabilities__m_initCapabilities_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_METHOD_NAME!
     0 :> l_l_features!
@@ -426,7 +426,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
         jx 0 = [
             l_l_features l_l_openGLFeatureFactory jgetf_OPENGL_AUTO_SELECT jm_isDefault_1__hU 0 number= not [
                 l_this OpenGLCapabilities__uget_vertexBufferObjectSupport 0 number= not [
-                    l_l_openGLImageSpecificFactory OpenGLESGL11VBOImageFactory__new_0 jm_setImageFactory_1__hO drop
+                    l_l_openGLImageSpecificFactory OpenGLESGL11VBOImageFactory__new_0 jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -454,7 +454,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_openGLImageSpecificFactory OpenGLESGL10ImageFactory__new_0 jm_setImageFactory_1__hO drop
+                        l_l_openGLImageSpecificFactory OpenGLESGL10ImageFactory__new_0 jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -478,7 +478,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_openGLImageSpecificFactory OpenGLESGL10ImageFactory__new_0 jm_setImageFactory_1__hO drop
+                    l_l_openGLImageSpecificFactory OpenGLESGL10ImageFactory__new_0 jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -492,7 +492,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
             ] when
         ] when
         jx 0 = [
-            l_l_gl GL10__sget_GL_MAX_TEXTURE_SIZE l_l_maxTextureSizeArray 0 jm_glGetIntegerv_3__hIAI drop
+            l_l_gl GL10__sget_GL_MAX_TEXTURE_SIZE l_l_maxTextureSizeArray 0 jm_glGetIntegerv_3__hIAI__xint_intA_int drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -532,7 +532,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLCapabilities__m_isExtension_1__pO ( l_this l_p_gameFeature -- jres )
+:: OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
@@ -690,7 +690,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79144!
+    f :> l_jfirst_N80327!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -825,7 +825,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
                 2 jx!
             ] when
             jx 0 = [
-                l_l_tokenizer l_this OpenGLCapabilities__uget_glExtensions BasicArrayListD__new_0 jm_getTokensFromString_2__hSO l_l_list!
+                l_l_tokenizer l_this OpenGLCapabilities__uget_glExtensions BasicArrayListD__new_0 jm_getTokensFromString_2__hSO__xString_BasicArrayListD l_l_list!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -838,12 +838,12 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N79144!
+                t l_jfirst_N80327!
                 [
-                    l_jfirst_N79144 not [
+                    l_jfirst_N80327 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N79144!
+                    f l_jfirst_N80327!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

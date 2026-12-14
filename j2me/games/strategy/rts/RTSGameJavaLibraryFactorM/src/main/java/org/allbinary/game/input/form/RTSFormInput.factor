@@ -72,7 +72,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
     0 :> l_l_groupInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N83598!
+    f :> l_jfirst_N84405!
     0 :> jret! 0 :> jx!
     l_p_groupInterfaceArray l_l_groupInterfaceArray!
     l_this Object__init_0 drop
@@ -83,12 +83,12 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         l_this RTSFormInput__initFields drop
         l_this RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N83598!
+        t l_jfirst_N84405!
         [
-            l_jfirst_N83598 not [
+            l_jfirst_N84405 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N83598!
+            f l_jfirst_N84405!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -136,11 +136,11 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
     0 ;
-:: RTSFormInput__m_processAtPoint_4__pOOOO ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
+:: RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -153,7 +153,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_p_layerManager l_l_layerManager!
     l_p_point l_l_point!
-    l_this l_l_rtsPlayerLayerInterface l_l_point jm_getIndexAt_2__hOO l_l_index!
+    l_this l_l_rtsPlayerLayerInterface l_l_point jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -180,7 +180,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processGameSpecific_5__hOOOOI drop
+        l_this l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -189,11 +189,11 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_process_1__pO ( l_this l_p_layerManager -- jres )
+:: RTSFormInput__m_process_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
-    l_this l_l_layerManager jm_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_layerManager jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -201,7 +201,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_processGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
+:: RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -213,7 +213,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
     l_p_item l_l_item!
     l_p_index l_l_index!
     0 ;
-:: RTSFormInput__m_processSticky_4__pOOOO ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
+:: RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -226,7 +226,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_p_layerManager l_l_layerManager!
     l_p_point l_l_point!
-    l_this l_l_rtsPlayerLayerInterface l_l_point jm_getIndexAt_2__hOO l_l_index!
+    l_this l_l_rtsPlayerLayerInterface l_l_point jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -253,7 +253,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processStickyGameSpecific_5__hOOOOI drop
+        l_this l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -265,7 +265,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_processStickyGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
+:: RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -277,14 +277,14 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
     l_p_item l_l_item!
     l_p_index l_l_index!
     0 ;
-:: RTSFormInput__m_getItemAt_2__pOO ( l_this l_p_rtsPlayerLayerInterface l_p_point -- jres )
+:: RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint ( l_this l_p_rtsPlayerLayerInterface l_p_point -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_point!
     0 :> l_l_scrollSelectionForm!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_p_point l_l_point!
-    l_this RTSFormInput__uget_logUtil StringMaker__new_0 "Point: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_point jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "getItemAt" jr_str jm_putF_3__hSOS drop
+    l_this RTSFormInput__uget_logUtil StringMaker__new_0 "Point: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_point jm_toString_1__hO__xGPoint jm_append_1__hS jm_toString_0 l_this "getItemAt" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -295,20 +295,20 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_point jm_getSelectedItem_1__hO jret! 1 jx!
+        l_l_scrollSelectionForm l_l_point jm_getSelectedItem_1__hO__xGPoint jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_getIndexAt_2__pOO ( l_this l_p_rtsPlayerLayerInterface l_p_point -- jres )
+:: RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint ( l_this l_p_rtsPlayerLayerInterface l_p_point -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_point!
     0 :> l_l_scrollSelectionForm!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_p_point l_l_point!
-    l_this RTSFormInput__uget_logUtil StringMaker__new_0 "Point: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_point jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "getItemAt" jr_str jm_putF_3__hSOS drop
+    l_this RTSFormInput__uget_logUtil StringMaker__new_0 "Point: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_point jm_toString_1__hO__xGPoint jm_append_1__hS jm_toString_0 l_this "getItemAt" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -319,13 +319,13 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_point jm_getSelectedIndexForPoint_1__hO jret! 1 jx!
+        l_l_scrollSelectionForm l_l_point jm_getSelectedIndexForPoint_1__hO__xGPoint jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_getInstance_3__pOOO ( l_this l_p_layerManager l_p_aItem l_p_geographicMapCellPosition -- jres )
+:: RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition ( l_this l_p_layerManager l_p_aItem l_p_geographicMapCellPosition -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_aItem!
     0 :> l_l_geographicMapCellPosition!
@@ -372,7 +372,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_setSelectedGeographicCellPosition_1__pO ( l_this l_p_selectedGeographicCellPosition -- jres )
+:: RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_selectedGeographicCellPosition -- jres )
     0 :> l_l_selectedGeographicCellPosition!
     0 :> jret! 0 :> jx!
     l_p_selectedGeographicCellPosition l_l_selectedGeographicCellPosition!
@@ -404,7 +404,7 @@ SYMBOL: RTSFormInput__sinit 0 RTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSFormInput__m_setSelectedStickyItem_1__pO ( l_this l_p_selectedStickyItem -- jres )
+:: RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem ( l_this l_p_selectedStickyItem -- jres )
     0 :> l_l_selectedStickyItem!
     l_p_selectedStickyItem l_l_selectedStickyItem!
     l_this l_l_selectedStickyItem RTSFormInput__uset_selectedStickyItem drop

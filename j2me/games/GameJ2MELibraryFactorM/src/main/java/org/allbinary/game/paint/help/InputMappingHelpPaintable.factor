@@ -167,7 +167,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         l_this jret! 1 jx!
     ] when
     jret ;
-:: InputMappingHelpPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_updateMyFontProperties!
@@ -268,7 +268,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_list jm_get_1__hO l_l_keyMappings!
+                l_this l_l_list jm_get_1__hO__xBasicArrayList l_l_keyMappings!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -406,7 +406,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     ] when
     jx 0 = [
         l_this l_l_updateMyFontProperties InputMappingHelpPaintable__uset_updateMyFontProperties drop
-        l_this l_l_graphics HelpPaintable__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics HelpPaintable__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -415,7 +415,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMappingHelpPaintable__m_update_2__pOO ( l_this l_p_selectedGameKey l_p_selectedInput -- jres )
+:: InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input ( l_this l_p_selectedGameKey l_p_selectedInput -- jres )
     0 :> l_l_selectedGameKey!
     0 :> l_l_selectedInput!
     0 :> l_l_stringMaker!
@@ -442,7 +442,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this InputMappingHelpPaintable__uget_logUtil l_l_stringMaker CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS "selected GameKey: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedGameKey jm_toString_1__hO jm_append_1__hS " Input: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedInput jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this InputMappingHelpPaintable__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
+        l_this InputMappingHelpPaintable__uget_logUtil l_l_stringMaker CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS "selected GameKey: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedGameKey jm_toString_1__hO__xGameKey jm_append_1__hS " Input: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedInput jm_toString_1__hO__xInput jm_append_1__hS jm_toString_0 l_this l_this InputMappingHelpPaintable__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -505,7 +505,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
                 ] when
             ] when
             jx 0 = [
-                l_l_gameKeyMapping jm_getInputMapping_0 l_l_gameKey jm_getMappedInput_1__hO l_l_list!
+                l_l_gameKeyMapping jm_getInputMapping_0 l_l_gameKey jm_getMappedInput_1__hO__xGameKey l_l_list!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -552,7 +552,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this InputMappingHelpPaintable__uget_logUtil l_l_stringMaker "Found: selected GameKey: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedGameKey jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this InputMappingHelpPaintable__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
+                        l_this InputMappingHelpPaintable__uget_logUtil l_l_stringMaker "Found: selected GameKey: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedGameKey jm_toString_1__hO__xGameKey jm_append_1__hS jm_toString_0 l_this l_this InputMappingHelpPaintable__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -564,7 +564,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_list l_l_selectedInput jm_indexOf_1__hO l_l_indexOfSelectedInput!
+                        l_l_list l_l_selectedInput jm_indexOf_1__hO__xInput l_l_indexOfSelectedInput!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -576,7 +576,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_this InputMappingHelpPaintable__uget_logUtil l_l_stringMaker "Found: selected Input: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedInput jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this InputMappingHelpPaintable__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
+                                l_this InputMappingHelpPaintable__uget_logUtil l_l_stringMaker "Found: selected Input: " jr_str jm_append_1__hS l_this InputMappingHelpPaintable__uget_stringUtil l_l_selectedInput jm_toString_1__hO__xInput jm_append_1__hS jm_toString_0 l_this l_this InputMappingHelpPaintable__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
@@ -618,7 +618,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         l_this l_l_keyMappingArray InputMappingHelpPaintable__uset_keyMappingArray drop
         l_this l_l_actionBasicColor InputMappingHelpPaintable__uset_actionBasicColor drop
         l_this l_l_inputBasicColorArray InputMappingHelpPaintable__uset_inputBasicColorArray drop
-        l_this l_l_keyInfo HelpPaintable__m_setInputInfoP_1__hA drop
+        l_this l_l_keyInfo HelpPaintable__m_setInputInfoP_1__hA__xStringA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -628,7 +628,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMappingHelpPaintable__m_get_1__pO ( l_this l_p_keyList -- jres )
+:: InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList ( l_this l_p_keyList -- jres )
     0 :> l_l_keyList!
     0 :> l_l_stringBuffer!
     0 :> l_l_key!
@@ -706,7 +706,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMappingHelpPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: InputMappingHelpPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_halfWidth!
     0 :> l_l_inputInfo!
@@ -725,7 +725,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     f :> l_jfirst_N79208!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this InputMappingHelpPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this InputMappingHelpPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -70,7 +70,7 @@ SYMBOL: BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL 0 B
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPartCircularPool__m_init_1__pO ( l_this l_p_basicWeaponPartFactoryInterface -- jres )
+:: BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface ( l_this l_p_basicWeaponPartFactoryInterface -- jres )
     0 :> l_l_basicWeaponPartFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_basicWeaponPartFactoryInterface l_l_basicWeaponPartFactoryInterface!
@@ -82,7 +82,7 @@ SYMBOL: BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL 0 B
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPartCircularPool__m_getInstance_4__pOOOO ( l_this l_p_sourceLayerInterface l_p_weaponProperties l_p_scoreableInterface l_p_relativeRelationship -- jres )
+:: BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship ( l_this l_p_sourceLayerInterface l_p_weaponProperties l_p_scoreableInterface l_p_relativeRelationship -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> l_l_weaponProperties!
     0 :> l_l_scoreableInterface!
@@ -92,7 +92,7 @@ SYMBOL: BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL 0 B
     l_p_weaponProperties l_l_weaponProperties!
     l_p_scoreableInterface l_l_scoreableInterface!
     l_p_relativeRelationship l_l_relativeRelationship!
-    l_this BasicWeaponPartCircularPool__uget_basicWeaponPart l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship jm_init_4__hOOOO drop
+    l_this BasicWeaponPartCircularPool__uget_basicWeaponPart l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

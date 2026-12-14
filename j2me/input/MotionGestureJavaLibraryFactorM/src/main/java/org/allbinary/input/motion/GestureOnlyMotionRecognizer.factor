@@ -107,7 +107,7 @@ SYMBOL: GestureOnlyMotionRecognizer__sv_pointCircularPool 0 GestureOnlyMotionRec
         ] when
     ] when
     jx 0 = [
-        l_this GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_l_point l_l_deviceId l_l_modifiers jm_processPressedMotionEvent_3__hOII drop
+        l_this GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_l_point l_l_deviceId l_l_modifiers jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -144,7 +144,7 @@ SYMBOL: GestureOnlyMotionRecognizer__sv_pointCircularPool 0 GestureOnlyMotionRec
         ] when
     ] when
     jx 0 = [
-        l_this GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_l_point l_l_deviceId l_l_modifiers jm_processReleasedMotionEvent_3__hOII drop
+        l_this GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_l_point l_l_deviceId l_l_modifiers jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -181,7 +181,7 @@ SYMBOL: GestureOnlyMotionRecognizer__sv_pointCircularPool 0 GestureOnlyMotionRec
         ] when
     ] when
     jx 0 = [
-        l_this GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_l_point l_l_deviceId l_l_modifiers jm_processDraggedMotionEvent_3__hOII drop
+        l_this GestureOnlyMotionRecognizer__uget_motionGestureRecognizer l_l_point l_l_deviceId l_l_modifiers jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

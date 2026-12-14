@@ -62,11 +62,11 @@ SYMBOL: GLHolder__sinit 0 GLHolder__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GLHolder__m_runOnSurfaceCreated_1__pO ( l_this l_p_renderer -- jres )
+:: GLHolder__m_runOnSurfaceCreated_1__pO__xAny ( l_this l_p_renderer -- jres )
     0 :> l_l_renderer!
     l_p_renderer l_l_renderer!
     0 ;
-:: GLHolder__m_runOnSurfaceChanged_3__pOII ( l_this l_p_renderer l_p_width l_p_height -- jres )
+:: GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int ( l_this l_p_renderer l_p_width l_p_height -- jres )
     0 :> l_l_renderer!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -74,7 +74,7 @@ SYMBOL: GLHolder__sinit 0 GLHolder__sinit set-global
     l_p_width l_l_width!
     l_p_height l_l_height!
     0 ;
-:: GLHolder__m_run_1__pO ( l_this l_p_renderer -- jres )
+:: GLHolder__m_run_1__pO__xAny ( l_this l_p_renderer -- jres )
     0 :> l_l_renderer!
     l_p_renderer l_l_renderer!
     0 ;

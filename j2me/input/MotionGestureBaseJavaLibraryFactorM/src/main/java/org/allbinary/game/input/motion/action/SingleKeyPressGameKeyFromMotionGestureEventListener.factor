@@ -61,7 +61,7 @@ SYMBOL: SingleKeyPressGameKeyFromMotionGestureEventListener__sinit 0 SingleKeyPr
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -73,7 +73,7 @@ SYMBOL: SingleKeyPressGameKeyFromMotionGestureEventListener__sinit 0 SingleKeyPr
         0 jret! 1 jx!
     ] when
     jret ;
-:: SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO ( l_this l_p_completeMotionGestureInputEvent -- jres )
+:: SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ( l_this l_p_completeMotionGestureInputEvent -- jres )
     0 :> l_l_completeMotionGestureInputEvent!
     0 :> l_l_gameKeyCompleteMotionGestureInputEvent!
     0 :> l_l_gameKeyEvent!
@@ -88,7 +88,7 @@ SYMBOL: SingleKeyPressGameKeyFromMotionGestureEventListener__sinit 0 SingleKeyPr
             2 jx!
         ] when
         jx 0 = [
-            PressGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO drop
+            PressGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

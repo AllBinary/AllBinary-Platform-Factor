@@ -109,11 +109,11 @@ SYMBOL: RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY 0 RaceTrackAdja
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackAdjacentDropLayerFactory__m_add_1__pO ( l_this l_p_layerInterfaceFactoryInterface -- jres )
+:: RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface ( l_this l_p_layerInterfaceFactoryInterface -- jres )
     0 :> l_l_layerInterfaceFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterfaceFactoryInterface l_l_layerInterfaceFactoryInterface!
-    l_this RaceTrackAdjacentDropLayerFactory__uget_list l_l_layerInterfaceFactoryInterface jm_add_1__hO drop
+    l_this RaceTrackAdjacentDropLayerFactory__uget_list l_l_layerInterfaceFactoryInterface jm_add_1__hO__xLayerInterfaceFactoryInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

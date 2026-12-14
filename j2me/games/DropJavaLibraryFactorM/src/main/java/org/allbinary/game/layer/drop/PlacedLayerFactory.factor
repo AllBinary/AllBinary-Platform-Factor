@@ -95,11 +95,11 @@ SYMBOL: PlacedLayerFactory__sv_instance 0 PlacedLayerFactory__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlacedLayerFactory__m_add_1__pO ( l_this l_p_layerInterfaceFactoryInterface -- jres )
+:: PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface ( l_this l_p_layerInterfaceFactoryInterface -- jres )
     0 :> l_l_layerInterfaceFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterfaceFactoryInterface l_l_layerInterfaceFactoryInterface!
-    l_this PlacedLayerFactory__uget_list l_l_layerInterfaceFactoryInterface jm_add_1__hO drop
+    l_this PlacedLayerFactory__uget_list l_l_layerInterfaceFactoryInterface jm_add_1__hO__xAllBinaryLayerFactoryInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

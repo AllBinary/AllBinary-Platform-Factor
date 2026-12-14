@@ -84,7 +84,7 @@ SYMBOL: GameInitializedEvent__sinit 0 GameInitializedEvent__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInitializedEvent__m_setResourceLoadingLevel_1__pO ( l_this l_p_resourceLoadingLevel -- jres )
+:: GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel ( l_this l_p_resourceLoadingLevel -- jres )
     0 :> l_l_resourceLoadingLevel!
     0 :> jret! 0 :> jx!
     l_p_resourceLoadingLevel l_l_resourceLoadingLevel!

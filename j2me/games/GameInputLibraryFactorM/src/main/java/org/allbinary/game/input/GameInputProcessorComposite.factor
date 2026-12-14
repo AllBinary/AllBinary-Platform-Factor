@@ -78,7 +78,7 @@ SYMBOL: GameInputProcessorComposite__sinit 0 GameInputProcessorComposite__sinit 
             2 jx!
         ] when
         jx 0 = [
-            l_this GameInputProcessorComposite__uget_gameInputProcessorInterface l_l_list jm_onInput_1__hO drop
+            l_this GameInputProcessorComposite__uget_gameInputProcessorInterface l_l_list jm_onInput_1__hO__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

@@ -81,7 +81,7 @@ SYMBOL: DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR 0 DestroyedLayerPr
         0 jret! 1 jx!
     ] when
     jret ;
-:: DestroyedLayerProcessor__m_process_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_list!
     0 :> l_l_size!
@@ -90,7 +90,7 @@ SYMBOL: DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR 0 DestroyedLayerPr
     0 :> l_l_destroyedEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N74046!
+    f :> l_jfirst_N74061!
     0 :> l_l_layerInterfaceCanBeNull!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -121,12 +121,12 @@ SYMBOL: DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR 0 DestroyedLayerPr
         0 l_l_destroyedEvent!
         0 l_l_layerInterface!
         0 l_l_index!
-        t l_jfirst_N74046!
+        t l_jfirst_N74061!
         [
-            l_jfirst_N74046 not [
+            l_jfirst_N74061 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74046!
+            f l_jfirst_N74061!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -139,18 +139,18 @@ SYMBOL: DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR 0 DestroyedLayerPr
             jx 0 = [
                 l_l_layerInterfaceCanBeNull 0 number= not [
                     l_l_layerInterfaceCanBeNull l_l_layerInterface!
-                    l_l_allBinaryLayerManager l_l_layerInterface jm_remove_1__hO drop
+                    l_l_allBinaryLayerManager l_l_layerInterface jm_remove_1__hO__xAllBinaryLayer drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_destroyEventCircularStaticPool l_l_layerInterface jm_getInstanceForLayer_1__hO l_l_destroyedEvent!
+                        l_l_destroyEventCircularStaticPool l_l_layerInterface jm_getInstanceForLayer_1__hO__xAllBinaryLayer l_l_destroyedEvent!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_destroyedEventHandler l_l_destroyedEvent jm_fireEvent_1__hO drop
+                        l_l_destroyedEventHandler l_l_destroyedEvent jm_fireEvent_1__hO__xDestroyedEvent drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

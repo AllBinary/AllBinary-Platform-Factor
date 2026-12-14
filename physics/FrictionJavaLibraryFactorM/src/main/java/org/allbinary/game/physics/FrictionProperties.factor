@@ -53,13 +53,13 @@ SYMBOL: FrictionProperties__sinit 0 FrictionProperties__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: FrictionProperties__m_friction_2__pOI ( l_this l_p_velocityProperties l_p_nominator -- jres )
+:: FrictionProperties__m_friction_2__pOI__xVelocityProperties_int ( l_this l_p_velocityProperties l_p_nominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> jret! 0 :> jx!
     l_p_velocityProperties l_l_velocityProperties!
     l_p_nominator l_l_nominator!
-    DragVelocityBehavior__sget_instance l_l_velocityProperties l_l_nominator FrictionData__s_getFrictionDenominator_0 jm_reduce_3__hOII drop
+    DragVelocityBehavior__sget_instance l_l_velocityProperties l_l_nominator FrictionData__s_getFrictionDenominator_0 jm_reduce_3__hOII__xVelocityProperties_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

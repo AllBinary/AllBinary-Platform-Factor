@@ -84,7 +84,7 @@ SYMBOL: ColorFromEventUtil__sv_instance 0 ColorFromEventUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ColorFromEventUtil__m_getForegroundColor_1__pO ( l_this l_p_gameCanvasInterface -- jres )
+:: ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas ( l_this l_p_gameCanvasInterface -- jres )
     0 :> l_l_gameCanvasInterface!
     0 :> l_l_color!
     0 :> l_l_geographicMapCompositeInterface!

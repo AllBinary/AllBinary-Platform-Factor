@@ -65,7 +65,7 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CommandTextItemArrayFactory__m_getInstance_3__pOOO ( l_this l_p_vector l_p_backgroundBasicColor l_p_foregroundBasicColor -- jres )
+:: CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor ( l_this l_p_vector l_p_backgroundBasicColor l_p_foregroundBasicColor -- jres )
     0 :> l_l_vector!
     0 :> l_l_backgroundBasicColor!
     0 :> l_l_foregroundBasicColor!
@@ -77,11 +77,11 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
     0 :> l_l_isLargeEnoughDisplayForBigMenu!
     0 :> l_l_command!
     0 :> l_l_index!
-    f :> l_jfirst_N73682!
+    f :> l_jfirst_N73899!
     0 :> l_l_aBoolean!
     0 :> l_l_textItemArray!
     0 :> l_l_size2!
-    f :> l_jfirst_N74217!
+    f :> l_jfirst_N74434!
     0 :> jret! 0 :> jx!
     l_p_vector l_l_vector!
     l_p_backgroundBasicColor l_l_backgroundBasicColor!
@@ -91,7 +91,7 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_vectorUtil l_l_vector jm_getSize_1__hO l_l_size!
+        l_l_vectorUtil l_l_vector jm_getSize_1__hO__xAny l_l_size!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -122,24 +122,24 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
         ] when
         0 l_l_command!
         0 l_l_index!
-        t l_jfirst_N73682!
+        t l_jfirst_N73899!
         [
-            l_jfirst_N73682 not [
+            l_jfirst_N73899 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73682!
+            f l_jfirst_N73899!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_vectorUtil l_l_vector l_l_index jm_elementAt_2__hOI l_l_command!
+                l_l_vectorUtil l_l_vector l_l_index jm_elementAt_2__hOI__xAny_int l_l_command!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_command jm_getPriority_0 l_l_priorityLimit < [
-                    l_this CommandTextItemArrayFactory__uget_visitorInterface l_l_command jm_visit_1__hO l_l_aBoolean!
+                    l_this CommandTextItemArrayFactory__uget_visitorInterface l_l_command jm_visit_1__hO__xCommand l_l_aBoolean!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -150,7 +150,7 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_this CommandTextItemArrayFactory__uget_list l_l_textItem jm_add_1__hO drop
+                                l_this CommandTextItemArrayFactory__uget_list l_l_textItem jm_add_1__hO__xCommandTextItem drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
@@ -174,12 +174,12 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
     jx 0 = [
         l_l_textItemArray jr_alen l_l_size2!
         0 l_l_index!
-        t l_jfirst_N74217!
+        t l_jfirst_N74434!
         [
-            l_jfirst_N74217 not [
+            l_jfirst_N74434 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74217!
+            f l_jfirst_N74434!
             l_l_index l_l_size2 < not [
                 2 jx!
             ] when

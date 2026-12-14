@@ -266,7 +266,7 @@ SYMBOL: MultipassWaypointPathRunnable__sinit 0 MultipassWaypointPathRunnable__si
             ] when
         ] when
         jx 0 = [
-            l_this l_this MultipassWaypointPathRunnable__uget_targetPathFindingLayer jm_getWaypointBehavior_0 jm_getWaypoint_0 l_l_geographicMapCellPosition jm_getPathFindingInfo_1__hO MultipassWaypointPathRunnable__uset_pathFindingInfo drop
+            l_this l_this MultipassWaypointPathRunnable__uget_targetPathFindingLayer jm_getWaypointBehavior_0 jm_getWaypoint_0 l_l_geographicMapCellPosition jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition MultipassWaypointPathRunnable__uset_pathFindingInfo drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -456,7 +456,7 @@ SYMBOL: MultipassWaypointPathRunnable__sinit 0 MultipassWaypointPathRunnable__si
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass FirstRunnable extends WaypointPathRunnableBase
+! jclass FirstRunnable extends ARunnable
 ! jfield FirstRunnable jouter multipassWaypointPathRunnable
 ! jouter FirstRunnable MultipassWaypointPathRunnable
 SYMBOL: FirstRunnable__sinit 0 FirstRunnable__sinit set-global
@@ -467,32 +467,33 @@ SYMBOL: FirstRunnable__sinit 0 FirstRunnable__sinit set-global
     ] when
     jx 0 = [
         1 FirstRunnable__sinit set-global
-        WaypointPathRunnableBase__clinit drop
+        ARunnable__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
 :: FirstRunnable__initFields ( l_this -- jres )
     0 ;
-:: MultipassWaypointPathRunnable__init_1 ( l_this l_p_multipassWaypointPathRunnable -- jres )
+:: FirstRunnable__init_2 ( l_this l_p_jouter l_p_multipassWaypointPathRunnable -- jres )
     0 :> l_l_multipassWaypointPathRunnable!
     0 :> jret! 0 :> jx!
+    l_this l_p_jouter FirstRunnable__uset_jouter drop
     l_p_multipassWaypointPathRunnable l_l_multipassWaypointPathRunnable!
-    l_this WaypointPathRunnableBase__init_0 drop
+    l_this ARunnable__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MultipassWaypointPathRunnable__initFields drop
-        l_this l_l_multipassWaypointPathRunnable MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable drop
+        l_this FirstRunnable__initFields drop
+        l_this l_l_multipassWaypointPathRunnable FirstRunnable__uset_multipassWaypointPathRunnable drop
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassWaypointPathRunnable__new_1 ( l_p_multipassWaypointPathRunnable -- jres )
+:: FirstRunnable__new_2 ( l_p_jouter l_p_multipassWaypointPathRunnable -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    MultipassWaypointPathRunnable__clinit drop
-    jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable jnew l_this!
-    l_this l_p_multipassWaypointPathRunnable MultipassWaypointPathRunnable__init_1 drop
+    FirstRunnable__clinit drop
+    jcid_FirstRunnable jsize_FirstRunnable jnew l_this!
+    l_this l_p_jouter l_p_multipassWaypointPathRunnable FirstRunnable__init_2 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -500,9 +501,9 @@ SYMBOL: FirstRunnable__sinit 0 FirstRunnable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultipassWaypointPathRunnable__m_run_0 ( l_this -- jres )
+:: FirstRunnable__m_run_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable jm_processFirstRunnable_0 drop
+    l_this FirstRunnable__uget_multipassWaypointPathRunnable jm_processFirstRunnable_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -510,7 +511,7 @@ SYMBOL: FirstRunnable__sinit 0 FirstRunnable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass SecondRunnable extends WaypointPathRunnableBase
+! jclass SecondRunnable extends ARunnable
 ! jfield SecondRunnable jouter multipassWaypointPathRunnable
 ! jouter SecondRunnable MultipassWaypointPathRunnable
 SYMBOL: SecondRunnable__sinit 0 SecondRunnable__sinit set-global
@@ -521,32 +522,33 @@ SYMBOL: SecondRunnable__sinit 0 SecondRunnable__sinit set-global
     ] when
     jx 0 = [
         1 SecondRunnable__sinit set-global
-        WaypointPathRunnableBase__clinit drop
+        ARunnable__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
 :: SecondRunnable__initFields ( l_this -- jres )
     0 ;
-:: MultipassWaypointPathRunnable__init_1 ( l_this l_p_multipassWaypointPathRunnable -- jres )
+:: SecondRunnable__init_2 ( l_this l_p_jouter l_p_multipassWaypointPathRunnable -- jres )
     0 :> l_l_multipassWaypointPathRunnable!
     0 :> jret! 0 :> jx!
+    l_this l_p_jouter SecondRunnable__uset_jouter drop
     l_p_multipassWaypointPathRunnable l_l_multipassWaypointPathRunnable!
-    l_this WaypointPathRunnableBase__init_0 drop
+    l_this ARunnable__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MultipassWaypointPathRunnable__initFields drop
-        l_this l_l_multipassWaypointPathRunnable MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable drop
+        l_this SecondRunnable__initFields drop
+        l_this l_l_multipassWaypointPathRunnable SecondRunnable__uset_multipassWaypointPathRunnable drop
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassWaypointPathRunnable__new_1 ( l_p_multipassWaypointPathRunnable -- jres )
+:: SecondRunnable__new_2 ( l_p_jouter l_p_multipassWaypointPathRunnable -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    MultipassWaypointPathRunnable__clinit drop
-    jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable jnew l_this!
-    l_this l_p_multipassWaypointPathRunnable MultipassWaypointPathRunnable__init_1 drop
+    SecondRunnable__clinit drop
+    jcid_SecondRunnable jsize_SecondRunnable jnew l_this!
+    l_this l_p_jouter l_p_multipassWaypointPathRunnable SecondRunnable__init_2 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -554,9 +556,9 @@ SYMBOL: SecondRunnable__sinit 0 SecondRunnable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultipassWaypointPathRunnable__m_run_0 ( l_this -- jres )
+:: SecondRunnable__m_run_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable jm_processSecondRunnable_0 drop
+    l_this SecondRunnable__uget_multipassWaypointPathRunnable jm_processSecondRunnable_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -564,7 +566,7 @@ SYMBOL: SecondRunnable__sinit 0 SecondRunnable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass EndRunnable extends WaypointPathRunnableBase
+! jclass EndRunnable extends ARunnable
 ! jfield EndRunnable jouter multipassWaypointPathRunnable
 ! jouter EndRunnable MultipassWaypointPathRunnable
 SYMBOL: EndRunnable__sinit 0 EndRunnable__sinit set-global
@@ -575,32 +577,33 @@ SYMBOL: EndRunnable__sinit 0 EndRunnable__sinit set-global
     ] when
     jx 0 = [
         1 EndRunnable__sinit set-global
-        WaypointPathRunnableBase__clinit drop
+        ARunnable__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
 :: EndRunnable__initFields ( l_this -- jres )
     0 ;
-:: MultipassWaypointPathRunnable__init_1 ( l_this l_p_multipassWaypointPathRunnable -- jres )
+:: EndRunnable__init_2 ( l_this l_p_jouter l_p_multipassWaypointPathRunnable -- jres )
     0 :> l_l_multipassWaypointPathRunnable!
     0 :> jret! 0 :> jx!
+    l_this l_p_jouter EndRunnable__uset_jouter drop
     l_p_multipassWaypointPathRunnable l_l_multipassWaypointPathRunnable!
-    l_this WaypointPathRunnableBase__init_0 drop
+    l_this ARunnable__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MultipassWaypointPathRunnable__initFields drop
-        l_this l_l_multipassWaypointPathRunnable MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable drop
+        l_this EndRunnable__initFields drop
+        l_this l_l_multipassWaypointPathRunnable EndRunnable__uset_multipassWaypointPathRunnable drop
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassWaypointPathRunnable__new_1 ( l_p_multipassWaypointPathRunnable -- jres )
+:: EndRunnable__new_2 ( l_p_jouter l_p_multipassWaypointPathRunnable -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    MultipassWaypointPathRunnable__clinit drop
-    jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable jnew l_this!
-    l_this l_p_multipassWaypointPathRunnable MultipassWaypointPathRunnable__init_1 drop
+    EndRunnable__clinit drop
+    jcid_EndRunnable jsize_EndRunnable jnew l_this!
+    l_this l_p_jouter l_p_multipassWaypointPathRunnable EndRunnable__init_2 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -608,9 +611,9 @@ SYMBOL: EndRunnable__sinit 0 EndRunnable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultipassWaypointPathRunnable__m_run_0 ( l_this -- jres )
+:: EndRunnable__m_run_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable jm_processEndRunnable_0 drop
+    l_this EndRunnable__uget_multipassWaypointPathRunnable jm_processEndRunnable_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

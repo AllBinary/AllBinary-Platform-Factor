@@ -70,7 +70,7 @@ SYMBOL: GameInitializationUtil__sv_instance 0 GameInitializationUtil__sv_instanc
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameInitializationUtil__m_initDemo_3__pOOO ( l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface -- jres )
+:: GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory ( l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_canvas!
     0 :> l_l_gameInitializationInterfaceFactoryInterface!
@@ -100,7 +100,7 @@ SYMBOL: GameInitializationUtil__sv_instance 0 GameInitializationUtil__sv_instanc
             ] when
             jx 0 = [
                 l_l_features l_l_mainFeatureFactory jgetf_LOAD_ALL jm_isFeature_1__hU 0 number= not [
-                    l_this l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface jm_initGame_3__hOOO drop
+                    l_this l_l_abeClientInformation l_l_canvas l_l_gameInitializationInterfaceFactoryInterface jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -111,7 +111,7 @@ SYMBOL: GameInitializationUtil__sv_instance 0 GameInitializationUtil__sv_instanc
                             0 jret! 1 jx!
                         ] when
                         jx 0 = [
-                            l_l_gameInitializationInterface l_l_abeClientInformation l_l_canvas jm_getCustomCommandListener_0 l_l_resourceLoadingLevelFactory jgetf_LOAD_EARLY jm_getLevel_0 jm_init_3__hOUI drop
+                            l_l_gameInitializationInterface l_l_abeClientInformation l_l_canvas jm_getCustomCommandListener_0 l_l_resourceLoadingLevelFactory jgetf_LOAD_EARLY jm_getLevel_0 jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -142,7 +142,7 @@ SYMBOL: GameInitializationUtil__sv_instance 0 GameInitializationUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInitializationUtil__m_initGame_3__pOOO ( l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface -- jres )
+:: GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory ( l_this l_p_abeClientInformation l_p_canvas l_p_gameInitializationInterfaceFactoryInterface -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_canvas!
     0 :> l_l_gameInitializationInterfaceFactoryInterface!
@@ -164,7 +164,7 @@ SYMBOL: GameInitializationUtil__sv_instance 0 GameInitializationUtil__sv_instanc
             ] when
         ] when
         jx 0 = [
-            l_l_gameInitializationInterface l_l_abeClientInformation l_l_canvas jm_getCustomCommandListener_0 l_l_resourceLoadingLevelFactory jgetf_LOAD_ALL jm_getLevel_0 jm_init_3__hOUI drop
+            l_l_gameInitializationInterface l_l_abeClientInformation l_l_canvas jm_getCustomCommandListener_0 l_l_resourceLoadingLevelFactory jgetf_LOAD_ALL jm_getLevel_0 jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

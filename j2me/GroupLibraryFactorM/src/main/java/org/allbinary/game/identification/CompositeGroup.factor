@@ -81,7 +81,7 @@ SYMBOL: CompositeGroup__sinit 0 CompositeGroup__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeGroup__m_add_1__pO ( l_this l_p_groupInterface -- jres )
+:: CompositeGroup__m_add_1__pO__xGroup ( l_this l_p_groupInterface -- jres )
     0 :> l_l_groupInterface!
     0 :> l_l_commonStrings!
     0 :> l_l_groupCommonFactory!
@@ -135,7 +135,7 @@ SYMBOL: CompositeGroup__sinit 0 CompositeGroup__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this CompositeGroup__uget_list l_l_groupInterface jm_add_1__hO drop
+        l_this CompositeGroup__uget_list l_l_groupInterface jm_add_1__hO__xGroup drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -144,11 +144,11 @@ SYMBOL: CompositeGroup__sinit 0 CompositeGroup__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeGroup__m_isInGroup_1__pO ( l_this l_p_groupInterface -- jres )
+:: CompositeGroup__m_isInGroup_1__pO__xGroup ( l_this l_p_groupInterface -- jres )
     0 :> l_l_groupInterface!
     0 :> jret! 0 :> jx!
     l_p_groupInterface l_l_groupInterface!
-    l_this CompositeGroup__uget_list l_l_groupInterface jm_contains_1__hO 0 number= not [
+    l_this CompositeGroup__uget_list l_l_groupInterface jm_contains_1__hO__xGroup 0 number= not [
         1 jret! 1 jx!
     ] [
         0 jret! 1 jx!

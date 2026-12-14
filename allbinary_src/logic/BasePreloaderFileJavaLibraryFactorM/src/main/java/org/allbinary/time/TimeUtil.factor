@@ -78,7 +78,7 @@ SYMBOL: TimeUtil__sv_calendar 0 TimeUtil__sv_calendar set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TimeUtil__m_setCalendar_5__pOSSSS ( l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString -- jres )
+:: TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String ( l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString -- jres )
     0 :> l_l_calendar!
     0 :> l_l_yearString!
     0 :> l_l_monthString!
@@ -126,7 +126,7 @@ SYMBOL: TimeUtil__sv_calendar 0 TimeUtil__sv_calendar set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TimeUtil__m_setCalendarWithTime_7__pOSSSSSS ( l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString l_p_minuteString l_p_secondString -- jres )
+:: TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String ( l_this l_p_calendar l_p_yearString l_p_monthString l_p_dayString l_p_hourString l_p_minuteString l_p_secondString -- jres )
     0 :> l_l_calendar!
     0 :> l_l_yearString!
     0 :> l_l_monthString!
@@ -192,7 +192,7 @@ SYMBOL: TimeUtil__sv_calendar 0 TimeUtil__sv_calendar set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TimeUtil__m_setExpirationCalendar_7__pOSSSSSS ( l_this l_p_calendar l_p_yearsString l_p_monthsString l_p_daysString l_p_hoursString l_p_minutesString l_p_secondsString -- jres )
+:: TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String ( l_this l_p_calendar l_p_yearsString l_p_monthsString l_p_daysString l_p_hoursString l_p_minutesString l_p_secondsString -- jres )
     0 :> l_l_calendar!
     0 :> l_l_yearsString!
     0 :> l_l_monthsString!

@@ -127,7 +127,7 @@ SYMBOL: RaceTrackGeographicMapCellTypeFactory__sv_instanceC 0 RaceTrackGeographi
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO ( l_this l_p_cellType -- jres )
+:: RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ( l_this l_p_cellType -- jres )
     0 :> l_l_cellType!
     0 :> jret! 0 :> jx!
     l_p_cellType l_l_cellType!

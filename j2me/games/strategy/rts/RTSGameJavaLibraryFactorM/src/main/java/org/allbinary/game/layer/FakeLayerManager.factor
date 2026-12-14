@@ -76,7 +76,7 @@ SYMBOL: FakeLayerManager__sinit 0 FakeLayerManager__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FakeLayerManager__m_setGeographicMapInterface_1__pA ( l_this l_p_geographicMapInterfaceArray -- jres )
+:: FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA ( l_this l_p_geographicMapInterfaceArray -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterfaceArray l_l_geographicMapInterfaceArray!

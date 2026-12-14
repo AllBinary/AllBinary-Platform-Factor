@@ -75,7 +75,7 @@ SYMBOL: LogConfigTypeFactory__sv_instance 0 LogConfigTypeFactory__sv_instance se
     ] when
     jx 0 = [
         l_this LogConfigTypeFactory__initFields drop
-        LogConfigTypes__sget_LOGGING l_this LogConfigTypeFactory__uget_OS jm_add_1__hO drop
+        LogConfigTypes__sget_LOGGING l_this LogConfigTypeFactory__uget_OS jm_add_1__hO__xLogConfigType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

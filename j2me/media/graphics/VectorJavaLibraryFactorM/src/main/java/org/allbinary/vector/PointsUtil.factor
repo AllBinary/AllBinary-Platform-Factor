@@ -69,7 +69,7 @@ SYMBOL: PointsUtil__sv_instance 0 PointsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PointsUtil__m_adjustXY_3__pAII ( l_this l_p_points l_p_x l_p_y -- jres )
+:: PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int ( l_this l_p_points l_p_x l_p_y -- jres )
     0 :> l_l_points!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -167,18 +167,18 @@ SYMBOL: PointsUtil__sv_instance 0 PointsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PointsUtil__m_adjust_2__pAI ( l_this l_p_points l_p_both -- jres )
+:: PointsUtil__m_adjust_2__pAI__xintAA_int ( l_this l_p_points l_p_both -- jres )
     0 :> l_l_points!
     0 :> l_l_both!
     0 :> jret! 0 :> jx!
     l_p_points l_l_points!
     l_p_both l_l_both!
-    l_this l_l_points l_l_both l_l_both jm_adjust_3__hAII jret! 1 jx!
+    l_this l_l_points l_l_both l_l_both jm_adjust_3__hAII__xintAA_int_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PointsUtil__m_adjust_3__pAII ( l_this l_p_points l_p_x l_p_y -- jres )
+:: PointsUtil__m_adjust_3__pAII__xintAA_int_int ( l_this l_p_points l_p_x l_p_y -- jres )
     0 :> l_l_points!
     0 :> l_l_x!
     0 :> l_l_y!

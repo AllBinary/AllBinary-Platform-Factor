@@ -135,13 +135,13 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -153,55 +153,55 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_spotTakenGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_spotTakenGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_buildingGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_buildingGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -210,7 +210,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
+:: BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -222,12 +222,12 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
     l_p_layerManager l_l_layerManager!
     l_p_item l_l_item!
     l_p_itemIndex l_l_itemIndex!
-    l_this l_l_layerManager RTSFormInput__m_process_1__hO drop
+    l_this l_l_layerManager RTSFormInput__m_process_1__hO__xAllBinaryLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex jm_buildFromMotionInput_4__hOOOI drop
+        l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_itemIndex jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -243,7 +243,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_isDemoLocked_1__pO ( l_this l_p_item -- jres )
+:: BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> l_l_factoryItem!
     0 :> l_l_layerInterfaceFactoryInterface!
@@ -265,7 +265,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
+:: BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
     0 :> l_l_item!
@@ -310,13 +310,13 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_item jm_isDemoLocked_1__hO 0 number= not [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+        l_this l_l_item jm_isDemoLocked_1__hO__xABCustomItem 0 number= not [
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                LockedFeatureNotificationUtil__s_getInstance_0 l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_fireWithColor_1__hU drop
+                LockedFeatureNotificationUtil__s_getInstance_0 l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_fireWithColor_1__hU__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -335,7 +335,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
     jx 0 = [
         l_l_geographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [
             l_this jm_isPositionBlocked_0 0 number= not not [
-                l_l_geographicMapInterface l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO l_l_geographicMapCellType!
+                l_l_geographicMapInterface l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapCellType!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -346,9 +346,9 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO 0 number= not not [
+                    l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO__xGeographicMapCellType 0 number= not not [
                         l_this BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex jr_aget CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= [
-                            l_this BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition jm_getInstance_3__hOOO jr_aset drop
+                            l_this BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition jr_aset drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -370,7 +370,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                                 ] when
                             ] when
                             jx 0 = [
-                                l_l_positionedLayer jgetf_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO drop
+                                l_l_positionedLayer jgetf_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO__xBasicGeographicMap drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
@@ -383,13 +383,13 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex jm_attemptBuild_4__hOOOI drop
+                            l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
                         ] when
                     ] [
-                        l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+                        l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -404,7 +404,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                     ] if
                 ] when
             ] [
-                l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+                l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -418,7 +418,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                 ] when
             ] if
         ] [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -436,7 +436,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_attemptBuild_4__pOOOI ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex -- jres )
+:: BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
     0 :> l_l_layerInterface!
@@ -445,7 +445,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
     0 :> l_l_occupyList!
     0 :> l_l_geographicMapCellType!
     0 :> l_l_index!
-    f :> l_jfirst_N92558!
+    f :> l_jfirst_N93322!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_raceTrackGeographicMapCellTypeFactory!
@@ -457,7 +457,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
     l_p_layerManager l_l_layerManager!
     l_p_layerInterface l_l_layerInterface!
     l_p_itemIndex l_l_itemIndex!
-    l_this BuildingRTSFormInput__uget_logUtil StringMaker__new_0 "Layer: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_layerInterface jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "attemptBuild" jr_str jm_putF_3__hSOS drop
+    l_this BuildingRTSFormInput__uget_logUtil StringMaker__new_0 "Layer: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_layerInterface jm_toString_1__hO__xRTSLayer jm_append_1__hS jm_toString_0 l_this "attemptBuild" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -469,19 +469,19 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_rtsPlayerLayerInterface l_l_layerInterface jm_isBuildAttemptValid_2__hOO 0 number= not not [
+        l_this l_l_rtsPlayerLayerInterface l_l_layerInterface jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer 0 number= not not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         0 l_l_geographicMapCellType!
         l_l_occupyList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N92558!
+        t l_jfirst_N93322!
         [
-            l_jfirst_N92558 not [
+            l_jfirst_N93322 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N92558!
+            f l_jfirst_N93322!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -493,7 +493,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_geographicMapInterface l_l_occupyList l_l_index jm_get_1__hI jm_getCellTypeAt_1__hO l_l_geographicMapCellType!
+                l_l_geographicMapInterface l_l_occupyList l_l_index jm_get_1__hI jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapCellType!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -505,8 +505,8 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO 0 number= not [
-                    l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+                l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO__xGeographicMapCellType 0 number= not [
+                    l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -593,7 +593,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
     ] when
     jx 0 = [
         l_l_cost l_l_capital jm_getTotalMoney_0 <= [
-            l_l_layerInterface l_l_rtsPlayerLayerInterface jm_construct_1__hO drop
+            l_l_layerInterface l_l_rtsPlayerLayerInterface jm_construct_1__hO__xRTSPlayerLayerInterface drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -610,7 +610,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface jm_add_3__hOOO drop
+                l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_layerInterface jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -619,7 +619,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                 1 jret! 1 jx!
             ] when
         ] [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -640,7 +640,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO ( l_this l_p_rtsPlayerLayerInterface l_p_layerInterface -- jres )
+:: BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer ( l_this l_p_rtsPlayerLayerInterface l_p_layerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerInterface!
     0 :> l_l_geographicMapCellPositionArea!
@@ -654,8 +654,8 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_dropCellPositionHistory l_l_occupyList jm_anyCellPositionWithDrop_1__hO 0 number= not [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+        l_this BuildingRTSFormInput__uget_dropCellPositionHistory l_l_occupyList jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not [
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -673,8 +673,8 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_isUnitProducer 0 number= not [ l_this BuildingRTSFormInput__uget_dropCellPositionHistory l_l_geographicMapCellPositionArea jm_getSurroundingGeographicMapCellPositionList_0 jm_anyCellPositionWithDrop_1__hU 0 number= not ] [ f ] if [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+        l_this BuildingRTSFormInput__uget_isUnitProducer 0 number= not [ l_this BuildingRTSFormInput__uget_dropCellPositionHistory l_l_geographicMapCellPositionArea jm_getSurroundingGeographicMapCellPositionList_0 jm_anyCellPositionWithDrop_1__hU__xBasicArrayList 0 number= not ] [ f ] if [
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -690,8 +690,8 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
                 0 jret! 1 jx!
             ] when
         ] [
-            l_this l_l_layerInterface jm_isSurroundingCellsOffMap_1__hO 0 number= not [
-                l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+            l_this l_l_layerInterface jm_isSurroundingCellsOffMap_1__hO__xRTSLayer 0 number= not [
+                l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -716,7 +716,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_add_3__pOOO ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface -- jres )
+:: BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
     0 :> l_l_layerInterface!
@@ -733,7 +733,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BuildingRTSFormInput__uget_dropCellPositionHistory l_l_occupyList l_l_layerInterface jm_addAll_2__hOO drop
+        l_this BuildingRTSFormInput__uget_dropCellPositionHistory l_l_occupyList l_l_layerInterface jm_addAll_2__hOO__xBasicArrayList_RTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -757,7 +757,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_rtsPlayerLayerInterface BuildingSound__s_getInstance_0 jm_add_1__hU drop
+        l_l_rtsPlayerLayerInterface BuildingSound__s_getInstance_0 jm_add_1__hU__xSound drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -774,7 +774,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO ( l_this l_p_layerInterface -- jres )
+:: BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_geographicMapCellPositionArea!
     0 :> l_l_occupyList!
@@ -845,7 +845,7 @@ SYMBOL: BuildingRTSFormInput__sinit 0 BuildingRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_surroundList jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_surroundList jm_toString_1__hO__xBasicArrayList jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

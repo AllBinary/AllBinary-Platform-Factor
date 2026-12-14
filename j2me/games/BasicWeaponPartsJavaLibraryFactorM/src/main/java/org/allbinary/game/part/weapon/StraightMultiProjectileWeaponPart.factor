@@ -90,7 +90,7 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
         l_this jret! 1 jx!
     ] when
     jret ;
-:: StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
+:: StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -109,7 +109,7 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
     0 :> l_l_increment!
     0 :> l_l_next!
     0 :> l_l_index!
-    f :> l_jfirst_N74354!
+    f :> l_jfirst_N74369!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_angle l_l_angle!
@@ -148,12 +148,12 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
         l_l_reducedWidth l_this StraightMultiProjectileWeaponPart__uget_total 1 - ji jidiv l_l_increment!
         0 l_l_halfWidth - ji l_l_next!
         0 l_l_index!
-        t l_jfirst_N74354!
+        t l_jfirst_N74369!
         [
-            l_jfirst_N74354 not [
+            l_jfirst_N74369 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74354!
+            f l_jfirst_N74369!
             l_l_index l_this StraightMultiProjectileWeaponPart__uget_total < not [
                 2 jx!
             ] when
@@ -172,7 +172,7 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
             ] when
             jx 0 = [
                 0 l_l_cosine l_this StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable jgetf_SCALE jldiv ji - ji l_l_beamY!
-                l_this StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool l_l_sourceLayerInterface l_l_x l_l_beamX + ji l_l_y l_l_beamY + ji 0 l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hOIIIIIOO l_l_weaponLayer!
+                l_this StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool l_l_sourceLayerInterface l_l_x l_l_beamX + ji l_l_y l_l_beamY + ji 0 l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface l_l_weaponLayer!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

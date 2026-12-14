@@ -77,7 +77,7 @@ SYMBOL: HighScores__sinit 0 HighScores__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScores__m_setList_1__pO ( l_this l_p_orderedHighScoresList -- jres )
+:: HighScores__m_setList_1__pO__xBasicArrayList ( l_this l_p_orderedHighScoresList -- jres )
     0 :> l_l_orderedHighScoresList!
     l_p_orderedHighScoresList l_l_orderedHighScoresList!
     l_this l_l_orderedHighScoresList HighScores__uset_orderedHighScoresList drop
@@ -103,11 +103,11 @@ SYMBOL: HighScores__sinit 0 HighScores__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScores__m_addHighScore_1__pO ( l_this l_p_newHighScore -- jres )
+:: HighScores__m_addHighScore_1__pO__xHighScore ( l_this l_p_newHighScore -- jres )
     0 :> l_l_newHighScore!
     0 :> jret! 0 :> jx!
     l_p_newHighScore l_l_newHighScore!
-    l_this HighScores__uget_orderedHighScoresList l_l_newHighScore jm_add_1__hO drop
+    l_this HighScores__uget_orderedHighScoresList l_l_newHighScore jm_add_1__hO__xHighScore drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -136,7 +136,7 @@ SYMBOL: HighScores__sinit 0 HighScores__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScores__m_isBestScore_1__pO ( l_this l_p_newHighScore -- jres )
+:: HighScores__m_isBestScore_1__pO__xHighScore ( l_this l_p_newHighScore -- jres )
     0 :> l_l_newHighScore!
     0 :> jret! 0 :> jx!
     l_p_newHighScore l_l_newHighScore!

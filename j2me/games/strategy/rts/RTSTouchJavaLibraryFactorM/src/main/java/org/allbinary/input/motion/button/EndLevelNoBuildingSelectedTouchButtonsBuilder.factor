@@ -77,19 +77,19 @@ SYMBOL: EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit 0 EndLevelNoBuildin
             ] when
         ] when
         jx 0 = [
-            l_l_list BasicTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU drop
+            l_l_list BasicTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_l_list BuildingScrollTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU drop
+            l_l_list BuildingScrollTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this l_l_list jm_addList_1__hO drop
+            l_this l_l_list jm_addList_1__hO__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

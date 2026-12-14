@@ -54,7 +54,7 @@ SYMBOL: DestroyedEvent__sinit 0 DestroyedEvent__sinit set-global
     ] when
     jx 0 = [
         l_this DestroyedEvent__initFields drop
-        l_this l_l_combatGameCanvas jm_setAllBinaryGameCanvas_1__hO drop
+        l_this l_l_combatGameCanvas jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -90,12 +90,12 @@ SYMBOL: DestroyedEvent__sinit 0 DestroyedEvent__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DestroyedEvent__m_setAllBinaryGameCanvas_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     l_this l_l_allBinaryGameCanvas DestroyedEvent__uset_allBinaryGameCanvas drop
     0 ;
-:: DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO ( l_this l_p_allBinaryLayerInterface -- jres )
+:: DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer ( l_this l_p_allBinaryLayerInterface -- jres )
     0 :> l_l_allBinaryLayerInterface!
     l_p_allBinaryLayerInterface l_l_allBinaryLayerInterface!
     l_this l_l_allBinaryLayerInterface DestroyedEvent__uset_allBinaryLayerInterface drop

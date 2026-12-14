@@ -278,7 +278,7 @@ SYMBOL: Health__sv_MAX_HEALTH_LABEL 0 Health__sv_MAX_HEALTH_LABEL set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Health__m_addListener_1__pO ( l_this l_p_healthGraphic -- jres )
+:: Health__m_addListener_1__pO__xHealthListenerInterface ( l_this l_p_healthGraphic -- jres )
     0 :> l_l_healthGraphic!
     l_p_healthGraphic l_l_healthGraphic!
     l_this l_l_healthGraphic Health__uset_healthListenerInterface drop

@@ -133,7 +133,7 @@ SYMBOL: GroupFactory__sv_instance 0 GroupFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupFactory__m_init_2__pIA ( l_this l_p_groups l_p_nameArray -- jres )
+:: GroupFactory__m_init_2__pIA__xshort_StringA ( l_this l_p_groups l_p_nameArray -- jres )
     0 :> l_l_groups!
     0 :> l_l_nameArray!
     0 :> l_l_stringMaker!
@@ -190,7 +190,7 @@ SYMBOL: GroupFactory__sv_instance 0 GroupFactory__sv_instance set-global
                 ] when
             ] if
             jx 0 = [
-                l_this GroupFactory__uget_list l_l_name l_l_size 3 + ji jr_i16 Group__new_2 jm_add_1__hO drop
+                l_this GroupFactory__uget_list l_l_name l_l_size 3 + ji jr_i16 Group__new_2 jm_add_1__hO__xGroup drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

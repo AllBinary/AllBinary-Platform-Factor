@@ -87,7 +87,7 @@ SYMBOL: BaseCircularPool__sinit 0 BaseCircularPool__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseCircularPool__m_init_1__pO ( l_this l_p_allBinaryObjectFactoryInterface -- jres )
+:: BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface ( l_this l_p_allBinaryObjectFactoryInterface -- jres )
     0 :> l_l_allBinaryObjectFactoryInterface!
     0 :> l_l_size!
     0 :> l_l_index!

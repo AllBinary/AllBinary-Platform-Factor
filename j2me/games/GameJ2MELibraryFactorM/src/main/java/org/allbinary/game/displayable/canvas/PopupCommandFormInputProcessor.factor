@@ -72,11 +72,11 @@ SYMBOL: PopupCommandFormInputProcessor__sinit 0 PopupCommandFormInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-:: PopupCommandFormInputProcessor__m_processMotionInput_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> jret! 0 :> jx!
     l_p_motionGestureEvent l_l_motionGestureEvent!
-    l_this l_l_motionGestureEvent CommandFormInputProcessor__m_processMotionInput_1__hO drop
+    l_this l_l_motionGestureEvent CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -182,7 +182,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
@@ -194,7 +194,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this HumanRTSPlayerGameInput__uget_notYoursGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this HumanRTSPlayerGameInput__uget_notYoursGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -203,7 +203,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO ( l_this l_p_layerManager -- jres )
+:: HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_motionGestureEvent!
     0 :> l_l_motionGestureInput!
@@ -235,7 +235,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this jm_getRtsPlayerLayerInterface_0 jm_getCurrentScrollSelectionForm_0 l_l_point jm_isInForm_1__hO 0 number= not [
+                l_this jm_getRtsPlayerLayerInterface_0 jm_getCurrentScrollSelectionForm_0 l_l_point jm_isInForm_1__hO__xGPoint 0 number= not [
                     l_this l_l_rtsFormInput l_this jm_getSelectedRtsLayer_0 l_this jm_getRtsPlayerLayerInterface_0 l_l_layerManager l_l_point jm_processSticky_4__hOUOO HumanRTSPlayerGameInput__uset_isDragging drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
@@ -249,7 +249,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this jm_getRtsPlayerLayerInterface_0 jm_getCurrentScrollSelectionForm_0 l_l_point jm_isInForm_1__hO 0 number= not [
+                    l_this jm_getRtsPlayerLayerInterface_0 jm_getCurrentScrollSelectionForm_0 l_l_point jm_isInForm_1__hO__xGPoint 0 number= not [
                         l_l_rtsFormInput l_this jm_getSelectedRtsLayer_0 l_this jm_getRtsPlayerLayerInterface_0 l_l_layerManager l_l_point jm_processAtPoint_4__hOUOO drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
@@ -257,7 +257,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                     ] [
                         l_l_rtsFormInput jm_isStickyItemSelected_0 0 number= not [
                             l_l_rtsFormInput l_l_previousRtsFormInput!
-                            l_this l_l_motionGestureEvent jm_select_1__hO drop
+                            l_this l_l_motionGestureEvent jm_select_1__hO__xMotionGestureEvent drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -280,7 +280,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                                 ] when
                             ] when
                         ] [
-                            l_this l_l_motionGestureEvent jm_select_1__hO drop
+                            l_this l_l_motionGestureEvent jm_select_1__hO__xMotionGestureEvent drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -294,7 +294,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_rtsFormInput ABCustomItem__s_getNullInstance_0 jm_setSelectedStickyItem_1__hU drop
+                    l_l_rtsFormInput ABCustomItem__s_getNullInstance_0 jm_setSelectedStickyItem_1__hU__xABCustomItem drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -327,7 +327,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
     0 :> l_l_stringBuffer!
     0 :> l_l_rtsLayer!
     0 :> l_l_index!
-    f :> l_jfirst_N100889!
+    f :> l_jfirst_N101017!
     0 :> l_l_viewPosition!
     0 :> l_l_gameLayer!
     0 :> l_l_lastRTSLayer!
@@ -441,12 +441,12 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
     jx 0 = [
         0 l_l_rtsLayer!
         l_l_rtsLayerList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N100889!
+        t l_jfirst_N101017!
         [
-            l_jfirst_N100889 not [
+            l_jfirst_N101017 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N100889!
+            f l_jfirst_N101017!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -529,7 +529,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                         ] when
                     ] when
                     jx 0 = [
-                        l_this jm_getSelectedBuildingPlayerGameInput_0 l_l_rtsLayer jm_addSelectedRTSLayer_1__hO drop
+                        l_this jm_getSelectedBuildingPlayerGameInput_0 l_l_rtsLayer jm_addSelectedRTSLayer_1__hO__xRTSLayer drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -552,12 +552,12 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         l_l_gameLayer CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= not [
             l_l_gameLayer l_l_lastRTSLayer!
             l_l_lastRTSLayer jm_getScrollSelectionForm_0 ScrollSelectionForm__s_getNullScrollSelectionForm_0 number= not [
-                l_this l_l_lastRTSLayer jm_getScrollSelectionForm_0 l_l_lastRTSLayer jm_getRTSFormInput_0 jm_updateForm_2__hUU drop
+                l_this l_l_lastRTSLayer jm_getScrollSelectionForm_0 l_l_lastRTSLayer jm_getRTSFormInput_0 jm_updateForm_2__hUU__xScrollSelectionForm_RTSFormInput drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_lastRTSLayer jm_setSelectedRtsLayer_1__hO drop
+                    l_this l_l_lastRTSLayer jm_setSelectedRtsLayer_1__hO__xRTSLayer drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -575,22 +575,22 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO ( l_this l_p_layerManager -- jres )
+:: HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_index!
-    f :> l_jfirst_N102105!
+    f :> l_jfirst_N102233!
     0 :> l_l_motionGestureEvent!
     0 :> l_l_motionGestureInput!
     0 :> l_l_point!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
     l_this jm_getMotionGestureInputList_0 jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N102105!
+    t l_jfirst_N102233!
     [
-        l_jfirst_N102105 not [
+        l_jfirst_N102233 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N102105!
+        f l_jfirst_N102233!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -649,19 +649,19 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_processMotionInput_1__pO ( l_this l_p_layerManager -- jres )
+:: HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_endDrag!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
     l_this jm_getMotionGestureInputList_0 jm_size_0 0 > [
-        l_this l_l_layerManager jm_processDraggingMotionInput_1__hO l_l_endDrag!
+        l_this l_l_layerManager jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager l_l_endDrag!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
             l_this HumanRTSPlayerGameInput__uget_isDragging 0 number= not not [
-                l_this l_l_layerManager jm_processSelectionBoxMotionInput_1__hO drop
+                l_this l_l_layerManager jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -683,7 +683,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO ( l_this l_p_selectedRtsFormInput -- jres )
+:: HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput ( l_this l_p_selectedRtsFormInput -- jres )
     0 :> l_l_selectedRtsFormInput!
     0 :> l_l_logUtil!
     0 :> jret! 0 :> jx!
@@ -693,19 +693,19 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this HumanRTSPlayerGameInput__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START jm_append_1__hS StringUtil__s_getInstance_0 l_l_selectedRtsFormInput jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setSelectedRtsFormInput" jr_str jm_putF_3__hSOS drop
+        l_this HumanRTSPlayerGameInput__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START jm_append_1__hS StringUtil__s_getInstance_0 l_l_selectedRtsFormInput jm_toString_1__hO__xRTSFormInput jm_append_1__hS jm_toString_0 l_this "setSelectedRtsFormInput" jr_str jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_selectedRtsFormInput RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO drop
+        l_this l_l_selectedRtsFormInput RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRtsLayer_1__hU drop
+        l_this CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRtsLayer_1__hU__xCollidableDestroyableDamageableLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -714,7 +714,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO ( l_this l_p_rtsLayer -- jres )
+:: HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_scrollSelectionForm!
     0 :> jret! 0 :> jx!
@@ -725,18 +725,18 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
     ] when
     jx 0 = [
         l_l_scrollSelectionForm ScrollSelectionForm__s_getNullScrollSelectionForm_0 number= not [ l_this jm_getRtsPlayerLayerInterface_0 jm_getGroupInterface_0 0 jr_aget l_l_rtsLayer jm_getGroupInterface_0 0 jr_aget number= ] [ f ] if [
-            l_this l_l_scrollSelectionForm l_l_rtsLayer jm_getRTSFormInput_0 jm_updateForm_2__hOU drop
+            l_this l_l_scrollSelectionForm l_l_rtsLayer jm_getRTSFormInput_0 jm_updateForm_2__hOU__xScrollSelectionForm_RTSFormInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this jm_getSelectedBuildingPlayerGameInput_0 CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRTSLayer_1__hU drop
+                l_this jm_getSelectedBuildingPlayerGameInput_0 CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_rtsLayer jm_setSelectedRtsLayer_1__hO drop
+                l_this l_l_rtsLayer jm_setSelectedRtsLayer_1__hO__xRTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -753,7 +753,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                 ] when
             ] when
             jx 0 = [
-                l_this jm_getSelectedBuildingPlayerGameInput_0 CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRTSLayer_1__hU drop
+                l_this jm_getSelectedBuildingPlayerGameInput_0 CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -764,18 +764,18 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_updateForm_2__pOO ( l_this l_p_scrollSelectionForm l_p_rtfFormInput -- jres )
+:: HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput ( l_this l_p_scrollSelectionForm l_p_rtfFormInput -- jres )
     0 :> l_l_scrollSelectionForm!
     0 :> l_l_rtfFormInput!
     0 :> jret! 0 :> jx!
     l_p_scrollSelectionForm l_l_scrollSelectionForm!
     l_p_rtfFormInput l_l_rtfFormInput!
-    l_this jm_getRtsPlayerLayerInterface_0 l_l_scrollSelectionForm jm_setCurrentScrollSelectionForm_1__hO drop
+    l_this jm_getRtsPlayerLayerInterface_0 l_l_scrollSelectionForm jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_rtfFormInput jm_setSelectedRtsFormInput_1__hO drop
+        l_this l_l_rtfFormInput jm_setSelectedRtsFormInput_1__hO__xRTSFormInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -784,7 +784,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ( l_this l_p_rtSLayer l_p_geographicMapCellPosition -- jres )
+:: HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition ( l_this l_p_rtSLayer l_p_geographicMapCellPosition -- jres )
     0 :> l_l_rtSLayer!
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_gameCanvas!
@@ -795,7 +795,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
     l_p_rtSLayer l_l_rtSLayer!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_l_rtSLayer CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= not [ l_this jm_getRtsPlayerLayerInterface_0 jm_getGroupInterface_0 0 jr_aget l_l_rtSLayer jm_getGroupInterface_0 0 jr_aget number= not ] [ f ] if [
-        l_this jm_getRtsPlayerLayerInterface_0 ErrorSound__s_getInstance_0 jm_add_1__hU drop
+        l_this jm_getRtsPlayerLayerInterface_0 ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -817,7 +817,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
     ] when
     jx 0 = [
         l_l_rtSLayer CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= not [
-            l_this jm_getRtsPlayerLayerInterface_0 SelectBuildingSound__s_getInstance_0 jm_add_1__hU drop
+            l_this jm_getRtsPlayerLayerInterface_0 SelectBuildingSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -829,7 +829,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_rtsLayer jm_updateFormForLayer_1__hO drop
+                l_this l_l_rtsLayer jm_updateFormForLayer_1__hO__xRTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -837,12 +837,12 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
             jx 0 = [
                 l_l_gameCanvas jm_getGameState_0 l_this HumanRTSPlayerGameInput__uget_gameStateFactory jgetf_PLAYING_GAME_STATE number= [
                     l_l_rtsLayer jm_isSelfUpgradeable_0 0 number= not [
-                        l_l_gameCanvas RTSTouchButtonsBuilder__new_0 jm_updateCurrentTouchInputFactory_1__hO drop
+                        l_l_gameCanvas RTSTouchButtonsBuilder__new_0 jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] [
-                        l_l_gameCanvas NoBuildingSelectedTouchButtonsBuilder__new_0 jm_updateCurrentTouchInputFactory_1__hO drop
+                        l_l_gameCanvas NoBuildingSelectedTouchButtonsBuilder__new_0 jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -854,14 +854,14 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                     ] when
                     jx 0 = [
                         l_this HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory 0 number= not [
-                            l_l_endLevelTouchButtonsBuilder l_this HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory jm_getInstance_0 jm_add_1__hU drop
+                            l_l_endLevelTouchButtonsBuilder l_this HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory jm_getInstance_0 jm_add_1__hU__xBaseTouchInput drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_gameCanvas l_l_endLevelTouchButtonsBuilder jm_updateCurrentTouchInputFactory_1__hO drop
+                        l_l_gameCanvas l_l_endLevelTouchButtonsBuilder jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -886,14 +886,14 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                 ] when
             ] when
             jx 0 = [
-                l_this jm_getSelectedBuildingPlayerGameInput_0 CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRTSLayer_1__hU drop
+                l_this jm_getSelectedBuildingPlayerGameInput_0 CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_gameCanvas jm_getGameState_0 l_this HumanRTSPlayerGameInput__uget_gameStateFactory jgetf_PLAYING_GAME_STATE number= [
-                    l_l_gameCanvas NoBuildingSelectedTouchButtonsBuilder__new_0 jm_updateCurrentTouchInputFactory_1__hO drop
+                    l_l_gameCanvas NoBuildingSelectedTouchButtonsBuilder__new_0 jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -904,14 +904,14 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                     ] when
                     jx 0 = [
                         l_this HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory 0 number= not [
-                            l_l_endLevelNoBuildingSelectedTouchButtonsBuilder l_this HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory jm_getInstance_0 jm_add_1__hU drop
+                            l_l_endLevelNoBuildingSelectedTouchButtonsBuilder l_this HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory jm_getInstance_0 jm_add_1__hU__xBaseTouchInput drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_gameCanvas l_l_endLevelNoBuildingSelectedTouchButtonsBuilder jm_updateCurrentTouchInputFactory_1__hO drop
+                        l_l_gameCanvas l_l_endLevelNoBuildingSelectedTouchButtonsBuilder jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -921,13 +921,13 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         ] if
     ] when
     jx 0 = [
-        l_this jm_getSelectedRtsFormInput_0 l_l_geographicMapCellPosition jm_setSelectedGeographicCellPosition_1__hO drop
+        l_this jm_getSelectedRtsFormInput_0 l_l_geographicMapCellPosition jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this jm_getSelectedBuildingPlayerGameInput_0 l_l_rtSLayer jm_setSelectedRTSLayer_1__hO drop
+        l_this jm_getSelectedBuildingPlayerGameInput_0 l_l_rtSLayer jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -965,13 +965,13 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                 ] when
             ] when
             jx 0 = [
-                l_this HumanRTSPlayerGameInput__uget_multiSelectPaintable l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+                l_this HumanRTSPlayerGameInput__uget_multiSelectPaintable l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this HumanRTSPlayerGameInput__uget_multiSelectPaintable l_l_list jm_update_1__hO drop
+                l_this HumanRTSPlayerGameInput__uget_multiSelectPaintable l_l_list jm_update_1__hO__xBasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -989,13 +989,13 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this jm_getRTSLayerInfoPaintable_0 l_l_rtsLayer jm_createHudPaintable_0 jm_updateRTSLayerInfoSelection_1__hU drop
+                    l_this jm_getRTSLayerInfoPaintable_0 l_l_rtsLayer jm_createHudPaintable_0 jm_updateRTSLayerInfoSelection_1__hU__xSelectionHudPaintable drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] when
             ] [
-                l_this jm_getRTSLayerInfoPaintable_0 NullInitUpdatePaintable__s_getInstance_0 jm_updateRTSLayerInfoInit_1__hU drop
+                l_this jm_getRTSLayerInfoPaintable_0 NullInitUpdatePaintable__s_getInstance_0 jm_updateRTSLayerInfoInit_1__hU__xInitUpdatePaintable drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -1006,7 +1006,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_rectX1!
     0 :> l_l_rectY1!
@@ -1014,7 +1014,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
     0 :> l_l_rectY2!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics RTSPlayerGameInput__m_paint_1__hO drop
+    l_this l_l_graphics RTSPlayerGameInput__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1078,11 +1078,11 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> jret! 0 :> jx!
     l_p_motionGestureEvent l_l_motionGestureEvent!
-    l_this jm_getMotionGestureInputList_0 l_l_motionGestureEvent jm_add_1__hO drop
+    l_this jm_getMotionGestureInputList_0 l_l_motionGestureEvent jm_add_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1090,7 +1090,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     0 ;
@@ -1101,7 +1101,7 @@ SYMBOL: HumanRTSPlayerGameInput__sinit 0 HumanRTSPlayerGameInput__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO ( l_this l_p_selectedRtsLayer -- jres )
+:: HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer ( l_this l_p_selectedRtsLayer -- jres )
     0 :> l_l_selectedRtsLayer!
     l_p_selectedRtsLayer l_l_selectedRtsLayer!
     l_this l_l_selectedRtsLayer HumanRTSPlayerGameInput__uset_selectedRtsLayer drop

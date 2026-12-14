@@ -71,7 +71,7 @@ SYMBOL: NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS 0 NullAllBinaryGa
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullAllBinaryGameCanvas__m_addCommand_1__pO ( l_this l_p_cmd -- jres )
+:: NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand ( l_this l_p_cmd -- jres )
     0 :> l_l_cmd!
     0 :> jret! 0 :> jx!
     l_p_cmd l_l_cmd!
@@ -103,7 +103,7 @@ SYMBOL: NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS 0 NullAllBinaryGa
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullAllBinaryGameCanvas__m_removeCommand_1__pO ( l_this l_p_cmd -- jres )
+:: NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand ( l_this l_p_cmd -- jres )
     0 :> l_l_cmd!
     0 :> jret! 0 :> jx!
     l_p_cmd l_l_cmd!
@@ -115,7 +115,7 @@ SYMBOL: NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS 0 NullAllBinaryGa
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullAllBinaryGameCanvas__m_setCommandListener_1__pO ( l_this l_p_l -- jres )
+:: NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener ( l_this l_p_l -- jres )
     0 :> l_l_l!
     0 :> jret! 0 :> jx!
     l_p_l l_l_l!

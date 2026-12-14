@@ -65,7 +65,7 @@ SYMBOL: StupidTimer__sinit 0 StupidTimer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: StupidTimer__m_visitBool_1__pO ( l_this l_p_visitorInterface -- jres )
+:: StupidTimer__m_visitBool_1__pO__xVisitor ( l_this l_p_visitorInterface -- jres )
     0 :> l_l_visitorInterface!
     0 :> l_l_result!
     0 :> l_l_result2!
@@ -88,7 +88,7 @@ SYMBOL: StupidTimer__sinit 0 StupidTimer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: StupidTimer__m_visit_2__pOO ( l_this l_p_visitorInterface l_p_timeDelayHelper -- jres )
+:: StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper ( l_this l_p_visitorInterface l_p_timeDelayHelper -- jres )
     0 :> l_l_visitorInterface!
     0 :> l_l_timeDelayHelper!
     0 :> l_l_tookTooLong!
@@ -99,13 +99,13 @@ SYMBOL: StupidTimer__sinit 0 StupidTimer__sinit set-global
     l_p_timeDelayHelper l_l_timeDelayHelper!
     0 l_l_tookTooLong!
     "Waiting for: " jr_str l_l_WAITING_FOR!
-    StringMaker__new_0 l_l_WAITING_FOR jm_append_1__hS StringUtil__s_getInstance_0 l_l_visitorInterface jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this StupidTimer__uget_commonStrings jgetf_VISIT PreLogUtil__s_put_3__hSOS drop
+    StringMaker__new_0 l_l_WAITING_FOR jm_append_1__hS StringUtil__s_getInstance_0 l_l_visitorInterface jm_toString_1__hO__xVisitor jm_append_1__hS jm_toString_0 l_this l_this StupidTimer__uget_commonStrings jgetf_VISIT PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         0 l_l_index!
-        [ jx 0 = [ l_this l_l_visitorInterface jm_visitBool_1__hO 0 number= not ] [ f ] if ] [
+        [ jx 0 = [ l_this l_l_visitorInterface jm_visitBool_1__hO__xVisitor 0 number= not ] [ f ] if ] [
             l_l_index 10 jirem 0 number= [
                 StringMaker__new_0 l_l_WAITING_FOR jm_append_1__hS l_l_index jm_appendint_1__hI jm_toString_0 l_this l_this StupidTimer__uget_commonStrings jgetf_VISIT PreLogUtil__s_put_3__hSOS drop
                 jexc get-global 0 number= not [
@@ -132,7 +132,7 @@ SYMBOL: StupidTimer__sinit 0 StupidTimer__sinit set-global
     ] when
     jx 0 = [
         l_l_tookTooLong 0 number= not [
-            l_this StupidTimer__uget_logUtil l_this StupidTimer__uget_commonStrings jgetf_EXCEPTION l_this l_this StupidTimer__uget_commonStrings jgetf_VISIT StringMaker__new_0 "Took Too Long: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_visitorInterface jm_toString_1__hO jm_append_1__hS jm_toString_0 Exception__new_1 jm_put_4__hSOSO drop
+            l_this StupidTimer__uget_logUtil l_this StupidTimer__uget_commonStrings jgetf_EXCEPTION l_this l_this StupidTimer__uget_commonStrings jgetf_VISIT StringMaker__new_0 "Took Too Long: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_visitorInterface jm_toString_1__hO__xVisitor jm_append_1__hS jm_toString_0 Exception__new_1 jm_put_4__hSOSO drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

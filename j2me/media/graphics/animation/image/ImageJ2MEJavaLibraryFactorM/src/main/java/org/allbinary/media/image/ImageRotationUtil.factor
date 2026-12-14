@@ -79,7 +79,7 @@ SYMBOL: ImageRotationUtil__sv_instance 0 ImageRotationUtil__sv_instance set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageRotationUtil__m_createRotatedImage_2__pOI ( l_this l_p_originalImage l_p_rotationInDegrees -- jres )
+:: ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ( l_this l_p_originalImage l_p_rotationInDegrees -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_rotationInDegrees!
     0 :> jret! 0 :> jx!

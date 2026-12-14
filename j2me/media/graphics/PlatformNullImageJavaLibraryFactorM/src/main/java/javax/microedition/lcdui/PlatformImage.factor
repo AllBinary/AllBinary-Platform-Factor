@@ -52,7 +52,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_getImage_1__pO ( l_this l_p_graphicsSurface2 -- jres )
+:: PlatformImage__m_getImage_1__pO__xAny ( l_this l_p_graphicsSurface2 -- jres )
     0 :> l_l_graphicsSurface2!
     0 :> jret! 0 :> jx!
     l_p_graphicsSurface2 l_l_graphicsSurface2!
@@ -61,7 +61,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_getSurfaceWidth_2__pOI ( l_this l_p_graphicsSurface2 l_p_width -- jres )
+:: PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int ( l_this l_p_graphicsSurface2 l_p_width -- jres )
     0 :> l_l_graphicsSurface2!
     0 :> l_l_width!
     0 :> jret! 0 :> jx!
@@ -72,7 +72,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_getSurfaceHeight_2__pOI ( l_this l_p_graphicsSurface2 l_p_height -- jres )
+:: PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int ( l_this l_p_graphicsSurface2 l_p_height -- jres )
     0 :> l_l_graphicsSurface2!
     0 :> l_l_height!
     0 :> jret! 0 :> jx!
@@ -83,7 +83,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_getWidth_2__pOI ( l_this l_p_image l_p_width -- jres )
+:: PlatformImage__m_getWidth_2__pOI__xImage_int ( l_this l_p_image l_p_width -- jres )
     0 :> l_l_image!
     0 :> l_l_width!
     0 :> jret! 0 :> jx!
@@ -94,7 +94,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_getHeight_2__pOI ( l_this l_p_image l_p_height -- jres )
+:: PlatformImage__m_getHeight_2__pOI__xImage_int ( l_this l_p_image l_p_height -- jres )
     0 :> l_l_image!
     0 :> l_l_height!
     0 :> jret! 0 :> jx!
@@ -105,7 +105,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_getGraphics_4__pOIIO ( l_this l_p_graphicsSurface l_p_width l_p_height l_p_image -- jres )
+:: PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image ( l_this l_p_graphicsSurface l_p_width l_p_height l_p_image -- jres )
     0 :> l_l_graphicsSurface!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -123,7 +123,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformImage__m_drawImage_6__pOIIIOO ( l_this l_p_image l_p_x l_p_y l_p_anchor l_p_g2 l_p_g -- jres )
+:: PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any ( l_this l_p_image l_p_x l_p_y l_p_anchor l_p_g2 l_p_g -- jres )
     0 :> l_l_image!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -137,7 +137,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
     l_p_g2 l_l_g2!
     l_p_g l_l_g!
     0 ;
-:: PlatformImage__m_drawRegion_10__pOIIIIIIIIO ( l_this l_p_image l_p_x_src l_p_y_src l_p_width l_p_height l_p_transform l_p_x_dst l_p_y_dst l_p_anchor l_p_g -- jres )
+:: PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics ( l_this l_p_image l_p_x_src l_p_y_src l_p_width l_p_height l_p_transform l_p_x_dst l_p_y_dst l_p_anchor l_p_g -- jres )
     0 :> l_l_image!
     0 :> l_l_x_src!
     0 :> l_l_y_src!
@@ -159,7 +159,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
     l_p_anchor l_l_anchor!
     l_p_g l_l_g!
     0 ;
-:: PlatformImage__m_getRGB_8__pAIIIIIIO ( l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image -- jres )
+:: PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image ( l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image -- jres )
     0 :> l_l_argb!
     0 :> l_l_offset!
     0 :> l_l_scanlength!
@@ -177,7 +177,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
     l_p_height l_l_height!
     l_p_image l_l_image!
     0 ;
-:: PlatformImage__m_setRGB_8__pAIIIIIIO ( l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image -- jres )
+:: PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image ( l_this l_p_argb l_p_offset l_p_scanlength l_p_x l_p_y l_p_width l_p_height l_p_image -- jres )
     0 :> l_l_argb!
     0 :> l_l_offset!
     0 :> l_l_scanlength!
@@ -195,7 +195,7 @@ SYMBOL: PlatformImage__sinit 0 PlatformImage__sinit set-global
     l_p_height l_l_height!
     l_p_image l_l_image!
     0 ;
-:: PlatformImage__m_getData_1__pO ( l_this l_p_image -- jres )
+:: PlatformImage__m_getData_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!

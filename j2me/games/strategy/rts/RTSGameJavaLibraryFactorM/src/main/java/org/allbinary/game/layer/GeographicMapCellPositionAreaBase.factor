@@ -91,7 +91,7 @@ SYMBOL: GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPositionAreaBase__m_update_1__pO ( l_this l_p_geographicMapInterface -- jres )
+:: GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap ( l_this l_p_geographicMapInterface -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterface l_l_geographicMapInterface!

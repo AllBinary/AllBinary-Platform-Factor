@@ -66,7 +66,7 @@ SYMBOL: AdvancedRTSLayerFormFactory__sinit 0 AdvancedRTSLayerFormFactory__sinit 
                 2 jx!
             ] when
             jx 0 = [
-                l_l_label l_l_items RTSScrollSelectionFormFactory__s_getInstance_2__hSA l_l_scrollSelectionForm!
+                l_l_label l_l_items RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA l_l_scrollSelectionForm!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -114,7 +114,7 @@ SYMBOL: AdvancedRTSLayerFormFactory__sinit 0 AdvancedRTSLayerFormFactory__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSLayerFormFactory__m_getInstance_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!

@@ -85,7 +85,7 @@ SYMBOL: PathUtil__sv_instance 0 PathUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathUtil__m_getExtensionWithAbFilePath_1__pO ( l_this l_p_abFilePath -- jres )
+:: PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath ( l_this l_p_abFilePath -- jres )
     0 :> l_l_abFilePath!
     0 :> jret! 0 :> jx!
     l_p_abFilePath l_l_abFilePath!
@@ -94,7 +94,7 @@ SYMBOL: PathUtil__sv_instance 0 PathUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathUtil__m_getExtensionWithAbPath_1__pO ( l_this l_p_abPath -- jres )
+:: PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath ( l_this l_p_abPath -- jres )
     0 :> l_l_abPath!
     0 :> jret! 0 :> jx!
     l_p_abPath l_l_abPath!
@@ -103,7 +103,7 @@ SYMBOL: PathUtil__sv_instance 0 PathUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO ( l_this l_p_abFilePath -- jres )
+:: PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath ( l_this l_p_abFilePath -- jres )
     0 :> l_l_abFilePath!
     0 :> jret! 0 :> jx!
     l_p_abFilePath l_l_abFilePath!
@@ -112,7 +112,7 @@ SYMBOL: PathUtil__sv_instance 0 PathUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathUtil__m_getWithoutExtensionWithAbPath_1__pO ( l_this l_p_abPath -- jres )
+:: PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath ( l_this l_p_abPath -- jres )
     0 :> l_l_abPath!
     0 :> jret! 0 :> jx!
     l_p_abPath l_l_abPath!

@@ -78,25 +78,25 @@ SYMBOL: ThreadFactoryUtil__sv_instance 0 ThreadFactoryUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO ( l_this l_p_runnable -- jres )
+:: ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     0 :> jret! 0 :> jx!
     l_p_runnable l_l_runnable!
-    l_this l_l_runnable l_l_runnable jm_getType_0 jm_getInstanceType_2__hOI jret! 1 jx!
+    l_this l_l_runnable l_l_runnable jm_getType_0 jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadFactoryUtil__m_getInstanceForRunnable_1__pO ( l_this l_p_runnable -- jres )
+:: ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     0 :> jret! 0 :> jx!
     l_p_runnable l_l_runnable!
-    l_this l_l_runnable l_l_runnable jm_getType_0 jm_getInstanceType_2__hOI jret! 1 jx!
+    l_this l_l_runnable l_l_runnable jm_getType_0 jm_getInstanceType_2__hOI__xABRunnable_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadFactoryUtil__m_getInstanceType_2__pOI ( l_this l_p_runnable l_p_type -- jres )
+:: ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int ( l_this l_p_runnable l_p_type -- jres )
     0 :> l_l_runnable!
     0 :> l_l_type!
     0 :> l_l_commonStrings!
@@ -118,7 +118,7 @@ SYMBOL: ThreadFactoryUtil__sv_instance 0 ThreadFactoryUtil__sv_instance set-glob
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    StringMaker__new_0 "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_runnable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_l_commonStrings jgetf_CONSTRUCTOR PreLogUtil__s_put_3__hSOS drop
+                    StringMaker__new_0 "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_runnable jm_toString_1__hO__xRunnable jm_append_1__hS jm_toString_0 l_this l_l_commonStrings jgetf_CONSTRUCTOR PreLogUtil__s_put_3__hSOS drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -130,13 +130,13 @@ SYMBOL: ThreadFactoryUtil__sv_instance 0 ThreadFactoryUtil__sv_instance set-glob
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_primaryThreadPool l_l_demoGameSingleThreadStartRunnable jm_runTask_1__hO drop
+                    l_l_primaryThreadPool l_l_demoGameSingleThreadStartRunnable jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] when
             ] [
-                StringMaker__new_0 "Using Pseudo Thread for Runnable under PlayN/HTML5: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_runnable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_l_commonStrings jgetf_CONSTRUCTOR PreLogUtil__s_put_3__hSOS drop
+                StringMaker__new_0 "Using Pseudo Thread for Runnable under PlayN/HTML5: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_runnable jm_toString_1__hO__xRunnable jm_append_1__hS jm_toString_0 l_this l_l_commonStrings jgetf_CONSTRUCTOR PreLogUtil__s_put_3__hSOS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -147,7 +147,7 @@ SYMBOL: ThreadFactoryUtil__sv_instance 0 ThreadFactoryUtil__sv_instance set-glob
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_primaryThreadPool l_l_runnable jm_runTask_1__hO drop
+                    l_l_primaryThreadPool l_l_runnable jm_runTask_1__hO__xRunnable drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -174,7 +174,7 @@ SYMBOL: ThreadFactoryUtil__sv_instance 0 ThreadFactoryUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadFactoryUtil__m_start_1__pO ( l_this l_p_thread -- jres )
+:: ThreadFactoryUtil__m_start_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     0 :> jret! 0 :> jx!
     l_p_thread l_l_thread!

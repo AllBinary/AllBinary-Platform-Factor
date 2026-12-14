@@ -68,7 +68,7 @@ SYMBOL: AdjustedSpriteIndexedAnimation__sinit 0 AdjustedSpriteIndexedAnimation__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII ( l_this l_p_graphics l_p_frame l_p_x l_p_y -- jres )
+:: AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_frame l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_frame!
     0 :> l_l_x!
@@ -89,7 +89,7 @@ SYMBOL: AdjustedSpriteIndexedAnimation__sinit 0 AdjustedSpriteIndexedAnimation__
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics SpriteIndexedAnimation__m_paint_1__hO drop
+        l_this l_l_graphics SpriteIndexedAnimation__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -98,7 +98,7 @@ SYMBOL: AdjustedSpriteIndexedAnimation__sinit 0 AdjustedSpriteIndexedAnimation__
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII ( l_this l_p_g l_p_x l_p_y -- jres )
+:: AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_g l_p_x l_p_y -- jres )
     0 :> l_l_g!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -111,7 +111,7 @@ SYMBOL: AdjustedSpriteIndexedAnimation__sinit 0 AdjustedSpriteIndexedAnimation__
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_g SpriteIndexedAnimation__m_paint_1__hO drop
+        l_this l_l_g SpriteIndexedAnimation__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -120,7 +120,7 @@ SYMBOL: AdjustedSpriteIndexedAnimation__sinit 0 AdjustedSpriteIndexedAnimation__
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdjustedSpriteIndexedAnimation__m_paint_1__pO ( l_this l_p_g -- jres )
+:: AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics ( l_this l_p_g -- jres )
     0 :> l_l_g!
     0 :> jret! 0 :> jx!
     l_p_g l_l_g!
@@ -129,7 +129,7 @@ SYMBOL: AdjustedSpriteIndexedAnimation__sinit 0 AdjustedSpriteIndexedAnimation__
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_g SpriteIndexedAnimation__m_paint_1__hO drop
+        l_this l_l_g SpriteIndexedAnimation__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

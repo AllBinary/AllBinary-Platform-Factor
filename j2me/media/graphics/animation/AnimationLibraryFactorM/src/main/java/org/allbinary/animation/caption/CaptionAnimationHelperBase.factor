@@ -70,13 +70,13 @@ SYMBOL: CaptionAnimationHelperBase__sv_INSTANCE 0 CaptionAnimationHelperBase__sv
     jret ;
 :: CaptionAnimationHelperBase__m_tick_0 ( l_this -- jres )
     0 ;
-:: CaptionAnimationHelperBase__m_update_2__pSO ( l_this l_p_message l_p_basicColor -- jres )
+:: CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor ( l_this l_p_message l_p_basicColor -- jres )
     0 :> l_l_message!
     0 :> l_l_basicColor!
     l_p_message l_l_message!
     l_p_basicColor l_l_basicColor!
     0 ;
-:: CaptionAnimationHelperBase__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

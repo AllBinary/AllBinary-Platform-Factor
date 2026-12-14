@@ -61,11 +61,11 @@ SYMBOL: HighScoresCanvasInputProcessor__sinit 0 HighScoresCanvasInputProcessor__
     0 ;
 :: HighScoresCanvasInputProcessor__m_close_0 ( l_this -- jres )
     0 ;
-:: HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent PlayerGameInput__m_onPressGameKeyEvent_1__hO drop
+    l_this l_l_gameKeyEvent PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -79,11 +79,11 @@ SYMBOL: HighScoresCanvasInputProcessor__sinit 0 HighScoresCanvasInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent PlayerGameInput__m_onDownGameKeyEvent_1__hO drop
+    l_this l_l_gameKeyEvent PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -97,11 +97,11 @@ SYMBOL: HighScoresCanvasInputProcessor__sinit 0 HighScoresCanvasInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent PlayerGameInput__m_onUpGameKeyEvent_1__hO drop
+    l_this l_l_gameKeyEvent PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -115,7 +115,7 @@ SYMBOL: HighScoresCanvasInputProcessor__sinit 0 HighScoresCanvasInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvasInputProcessor__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

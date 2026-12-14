@@ -64,7 +64,7 @@ SYMBOL: OpenGLBitmapFactory__sv_instance 0 OpenGLBitmapFactory__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLBitmapFactory__m_createBitmap_3__pIIO ( l_this l_p_width l_p_height l_p_config -- jres )
+:: OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig ( l_this l_p_width l_p_height l_p_config -- jres )
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_config!
@@ -77,7 +77,7 @@ SYMBOL: OpenGLBitmapFactory__sv_instance 0 OpenGLBitmapFactory__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLBitmapFactory__m_decodeStream_1__pO ( l_this l_p_inputStream -- jres )
+:: OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream ( l_this l_p_inputStream -- jres )
     0 :> l_l_inputStream!
     0 :> jret! 0 :> jx!
     l_p_inputStream l_l_inputStream!
@@ -86,7 +86,7 @@ SYMBOL: OpenGLBitmapFactory__sv_instance 0 OpenGLBitmapFactory__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLBitmapFactory__m_createBitmap_1__pO ( l_this l_p_image -- jres )
+:: OpenGLBitmapFactory__m_createBitmap_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!

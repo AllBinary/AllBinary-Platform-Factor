@@ -85,7 +85,7 @@ SYMBOL: CheatGameInputProcessor__sv_inputProcessor 0 CheatGameInputProcessor__sv
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N83136!
+    f :> l_jfirst_N83214!
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> l_l_e!
@@ -109,12 +109,12 @@ SYMBOL: CheatGameInputProcessor__sv_inputProcessor 0 CheatGameInputProcessor__sv
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N83136!
+            t l_jfirst_N83214!
             [
-                l_jfirst_N83136 not [
+                l_jfirst_N83214 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N83136!
+                f l_jfirst_N83214!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -125,7 +125,7 @@ SYMBOL: CheatGameInputProcessor__sv_inputProcessor 0 CheatGameInputProcessor__sv
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_anyType GameKeyEventUtil__s_getKey_1__hO l_l_key!
+                    l_l_anyType GameKeyEventUtil__s_getKey_1__hO__xAny l_l_key!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

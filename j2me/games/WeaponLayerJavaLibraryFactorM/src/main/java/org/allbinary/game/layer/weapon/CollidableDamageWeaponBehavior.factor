@@ -74,7 +74,7 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableDamageWeaponBehavior__m_init_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+:: CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer ( l_this l_p_sourceLayerInterface -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_sourceLayerInterface l_l_sourceLayerInterface!
@@ -83,7 +83,7 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO drop
+        l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -92,15 +92,15 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDamageWeaponBehavior__m_isCollision_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+:: CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collisionLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collisionLayer l_l_collisionLayer!
-    l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_collisionLayer jm_isCollidable_1__hO 0 number= not [
+    l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_collisionLayer jm_isCollidable_1__hO__xCollidableCompositeLayer 0 number= not [
         l_l_ownerLayer jm_getGroupInterface_0 0 jr_aget l_l_collisionLayer jm_getGroupInterface_0 0 jr_aget number= not [
-            l_this l_l_ownerLayer l_l_collisionLayer CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO jret! 1 jx!
+            l_this l_l_ownerLayer l_l_collisionLayer CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer jret! 1 jx!
         ] when
     ] when
     jx 0 = [
@@ -110,13 +110,13 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDamageWeaponBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+:: CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collisionLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collisionLayer l_l_collisionLayer!
-    l_this l_l_ownerLayer l_l_collisionLayer CollidableDestroyableDamageableBehavior__m_collide_2__hOO drop
+    l_this l_l_ownerLayer l_l_collisionLayer CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -125,17 +125,17 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
-    l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO 0 number= not [
+    l_this CollidableDamageWeaponBehavior__uget_collisionHelper l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO__xCollidableCompositeLayer 0 number= not [
         l_l_collidableInterfaceCompositeInterface l_l_layerInterface!
         l_l_ownerLayer jm_getGroupInterface_0 0 jr_aget l_l_layerInterface jm_getGroupInterface_0 0 jr_aget number= not [
-            l_this CollidableDamageWeaponBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_layerInterface jm_isCollision_2__hOO 0 number= not [
+            l_this CollidableDamageWeaponBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_layerInterface jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer 0 number= not [
                 1 jret! 1 jx!
             ] when
         ] when
@@ -147,13 +147,13 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDamageWeaponBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
-    l_this CollidableDamageWeaponBehavior__uget_damageUtil l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_process_2__hOO drop
+    l_this CollidableDamageWeaponBehavior__uget_damageUtil l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_process_2__hOO__xDamageableInterface_DamageableInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -162,7 +162,7 @@ SYMBOL: CollidableDamageWeaponBehavior__sinit 0 CollidableDamageWeaponBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO ( l_this l_p_layerInterface -- jres )
+:: CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

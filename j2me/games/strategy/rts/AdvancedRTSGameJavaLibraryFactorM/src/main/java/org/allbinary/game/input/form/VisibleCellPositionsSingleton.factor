@@ -121,7 +121,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_init_1__pO ( l_this l_p_simpleTiledLayer -- jres )
+:: VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer ( l_this l_p_simpleTiledLayer -- jres )
     0 :> l_l_simpleTiledLayer!
     0 :> l_l_rows!
     0 :> l_l_columns!
@@ -158,7 +158,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         ] when
     ] when
     jx 0 = [
-        l_this l_l_simpleTiledLayer jm_setSimpleTiledLayer_1__hO drop
+        l_this l_l_simpleTiledLayer jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -167,7 +167,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -179,12 +179,12 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO ( l_this l_p_event -- jres )
+:: VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent ( l_this l_p_event -- jres )
     0 :> l_l_event!
     l_p_event l_l_event!
     l_this l_this VisibleCellPositionsSingleton__uget_simpleTiledLayer VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer drop
     0 ;
-:: VisibleCellPositionsSingleton__m_onMoveEvent_1__pO ( l_this l_p_scrollMapEvent -- jres )
+:: VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent ( l_this l_p_scrollMapEvent -- jres )
     0 :> l_l_scrollMapEvent!
     0 :> jret! 0 :> jx!
     l_p_scrollMapEvent l_l_scrollMapEvent!
@@ -196,7 +196,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO ( l_this l_p_list -- jres )
+:: VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_index!
     f :> l_jfirst_N71092!
@@ -234,7 +234,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO ( l_this l_p_list -- jres )
+:: VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_index!
     f :> l_jfirst_N71354!
@@ -341,7 +341,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_addCellPositions_1__pO ( l_this l_p_list -- jres )
+:: VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_index!
     f :> l_jfirst_N72216!
@@ -379,7 +379,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_isVisible_1__pO ( l_this l_p_cellPosition -- jres )
+:: VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
@@ -406,7 +406,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -418,7 +418,7 @@ SYMBOL: VisibleCellPositionsSingleton__sv_instance 0 VisibleCellPositionsSinglet
         0 jret! 1 jx!
     ] when
     jret ;
-:: VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO ( l_this l_p_simpleTiledLayer -- jres )
+:: VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer ( l_this l_p_simpleTiledLayer -- jres )
     0 :> l_l_simpleTiledLayer!
     l_p_simpleTiledLayer l_l_simpleTiledLayer!
     l_this l_l_simpleTiledLayer VisibleCellPositionsSingleton__uset_simpleTiledLayer drop

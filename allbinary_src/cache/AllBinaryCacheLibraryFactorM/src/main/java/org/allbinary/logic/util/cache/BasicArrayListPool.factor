@@ -65,7 +65,7 @@ SYMBOL: BasicArrayListPool__sinit 0 BasicArrayListPool__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListPool__m_remove_1__pO ( l_this l_p_key -- jres )
+:: BasicArrayListPool__m_remove_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> l_l_size!
     0 :> jret! 0 :> jx!
@@ -78,14 +78,14 @@ SYMBOL: BasicArrayListPool__sinit 0 BasicArrayListPool__sinit set-global
         l_l_size 0 > [
             l_this BasicArrayListPool__uget_buffers l_l_size 1 - ji jm_removeAt_1__hI jret! 1 jx!
         ] [
-            l_this BasicArrayListPool__uget_cacheableInterfaceFactoryInterface l_l_key jm_getInstance_1__hO jret! 1 jx!
+            l_this BasicArrayListPool__uget_cacheableInterfaceFactoryInterface l_l_key jm_getInstance_1__hO__xAny jret! 1 jx!
         ] if
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListPool__m_addAll_1__pO ( l_this l_p_usedList -- jres )
+:: BasicArrayListPool__m_addAll_1__pO__xBasicArrayList ( l_this l_p_usedList -- jres )
     0 :> l_l_usedList!
     0 :> l_l_index!
     f :> l_jfirst_N67181!
@@ -106,7 +106,7 @@ SYMBOL: BasicArrayListPool__sinit 0 BasicArrayListPool__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_this l_l_anyType jm_add_1__hO drop
+            l_this l_l_anyType jm_add_1__hO__xCacheableInterface drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -126,7 +126,7 @@ SYMBOL: BasicArrayListPool__sinit 0 BasicArrayListPool__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListPool__m_releaseUsedBackToPool_1__pO ( l_this l_p_usedList -- jres )
+:: BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList ( l_this l_p_usedList -- jres )
     0 :> l_l_usedList!
     0 :> l_l_index!
     f :> l_jfirst_N67421!
@@ -153,7 +153,7 @@ SYMBOL: BasicArrayListPool__sinit 0 BasicArrayListPool__sinit set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_list jm_add_1__hO drop
+                    l_this l_l_list jm_add_1__hO__xBasicArrayListCacheable drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

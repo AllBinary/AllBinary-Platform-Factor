@@ -67,7 +67,7 @@ SYMBOL: HighScoresHelperBase__sinit 0 HighScoresHelperBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresHelperBase__m_setHighScoresArray_1__pA ( l_this l_p_highScoresArrayP -- jres )
+:: HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA ( l_this l_p_highScoresArrayP -- jres )
     0 :> l_l_highScoresArrayP!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -117,7 +117,7 @@ SYMBOL: HighScoresHelperBase__sinit 0 HighScoresHelperBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresHelperBase__m_setSelectedHighScores_1__pO ( l_this l_p_selectedHighScores -- jres )
+:: HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores ( l_this l_p_selectedHighScores -- jres )
     0 :> l_l_selectedHighScores!
     l_p_selectedHighScores l_l_selectedHighScores!
     0 ;

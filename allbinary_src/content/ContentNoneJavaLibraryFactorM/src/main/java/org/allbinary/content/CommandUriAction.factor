@@ -78,13 +78,13 @@ SYMBOL: CommandUriAction__sv_instance 0 CommandUriAction__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandUriAction__m_add_2__pOS ( l_this l_p_command l_p_url -- jres )
+:: CommandUriAction__m_add_2__pOS__xCommand_String ( l_this l_p_command l_p_url -- jres )
     0 :> l_l_command!
     0 :> l_l_url!
     l_p_command l_l_command!
     l_p_url l_l_url!
     0 ;
-:: CommandUriAction__m_process_1__pO ( l_this l_p_command -- jres )
+:: CommandUriAction__m_process_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     l_p_command l_l_command!
     0 ;

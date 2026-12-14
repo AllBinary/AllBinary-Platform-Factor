@@ -70,7 +70,7 @@ SYMBOL: Rectangle__sinit 0 Rectangle__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Rectangle__m_setPoint_1__pO ( l_this l_p_point -- jres )
+:: Rectangle__m_setPoint_1__pO__xGPoint ( l_this l_p_point -- jres )
     0 :> l_l_point!
     l_p_point l_l_point!
     l_this l_l_point Rectangle__uset_point drop

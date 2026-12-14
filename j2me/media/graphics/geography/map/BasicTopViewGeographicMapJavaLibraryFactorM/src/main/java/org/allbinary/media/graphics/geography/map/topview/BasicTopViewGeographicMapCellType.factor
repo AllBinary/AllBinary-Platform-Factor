@@ -162,7 +162,7 @@ SYMBOL: BasicTopViewGeographicMapCellType__sinit 0 BasicTopViewGeographicMapCell
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicTopViewGeographicMapCellType__m_isType_1__pO ( l_this l_p_type -- jres )
+:: BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType ( l_this l_p_type -- jres )
     0 :> l_l_type!
     0 :> jret! 0 :> jx!
     l_p_type l_l_type!

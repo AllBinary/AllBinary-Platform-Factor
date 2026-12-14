@@ -69,7 +69,7 @@ SYMBOL: FullScreenUtil__sv_instance 0 FullScreenUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FullScreenUtil__m_initOnRun_2__pOO ( l_this l_p_fullScreenInterface l_p_commandListener -- jres )
+:: FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener ( l_this l_p_fullScreenInterface l_p_commandListener -- jres )
     0 :> l_l_fullScreenInterface!
     0 :> l_l_commandListener!
     0 :> jret! 0 :> jx!
@@ -81,7 +81,7 @@ SYMBOL: FullScreenUtil__sv_instance 0 FullScreenUtil__sv_instance set-global
     ] when
     jx 0 = [
         l_l_commandListener 0 number= not [
-            l_this l_l_fullScreenInterface jm_init_1__hO drop
+            l_this l_l_fullScreenInterface jm_init_1__hO__xCanvas drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -91,7 +91,7 @@ SYMBOL: FullScreenUtil__sv_instance 0 FullScreenUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FullScreenUtil__m_init_1__pO ( l_this l_p_fullScreenInterface -- jres )
+:: FullScreenUtil__m_init_1__pO__xCanvas ( l_this l_p_fullScreenInterface -- jres )
     0 :> l_l_fullScreenInterface!
     0 :> l_l_mainFeatureFactory!
     0 :> l_l_features!
@@ -152,7 +152,7 @@ SYMBOL: FullScreenUtil__sv_instance 0 FullScreenUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FullScreenUtil__m_isScreenChangeCanvas_1__pO ( l_this l_p_fullScreenInterface -- jres )
+:: FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas ( l_this l_p_fullScreenInterface -- jres )
     0 :> l_l_fullScreenInterface!
     0 :> jret! 0 :> jx!
     l_p_fullScreenInterface l_l_fullScreenInterface!

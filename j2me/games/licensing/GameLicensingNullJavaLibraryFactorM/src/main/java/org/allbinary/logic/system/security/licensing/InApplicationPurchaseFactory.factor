@@ -70,13 +70,13 @@ SYMBOL: InApplicationPurchaseFactory__sv_instance 0 InApplicationPurchaseFactory
         l_this jret! 1 jx!
     ] when
     jret ;
-:: InApplicationPurchaseFactory__m_init_2__pOO ( l_this l_p_anyType l_p_stateObject -- jres )
+:: InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any ( l_this l_p_anyType l_p_stateObject -- jres )
     0 :> l_l_anyType!
     0 :> l_l_stateObject!
     l_p_anyType l_l_anyType!
     l_p_stateObject l_l_stateObject!
     0 ;
-:: InApplicationPurchaseFactory__m_onCreate_2__pOO ( l_this l_p_anyType l_p_stateObject -- jres )
+:: InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any ( l_this l_p_anyType l_p_stateObject -- jres )
     0 :> l_l_anyType!
     0 :> l_l_stateObject!
     l_p_anyType l_l_anyType!
@@ -84,7 +84,7 @@ SYMBOL: InApplicationPurchaseFactory__sv_instance 0 InApplicationPurchaseFactory
     0 ;
 :: InApplicationPurchaseFactory__m_onStart_0 ( l_this -- jres )
     0 ;
-:: InApplicationPurchaseFactory__m_onResult_3__pIIO ( l_this l_p_requestCode l_p_resultCode l_p_data -- jres )
+:: InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any ( l_this l_p_requestCode l_p_resultCode l_p_data -- jres )
     0 :> l_l_requestCode!
     0 :> l_l_resultCode!
     0 :> l_l_data!
@@ -92,7 +92,7 @@ SYMBOL: InApplicationPurchaseFactory__sv_instance 0 InApplicationPurchaseFactory
     l_p_resultCode l_l_resultCode!
     l_p_data l_l_data!
     0 ;
-:: InApplicationPurchaseFactory__m_onSaveState_1__pO ( l_this l_p_anyType -- jres )
+:: InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     l_p_anyType l_l_anyType!
     0 ;
@@ -100,11 +100,11 @@ SYMBOL: InApplicationPurchaseFactory__sv_instance 0 InApplicationPurchaseFactory
     0 ;
 :: InApplicationPurchaseFactory__m_onDestroy_0 ( l_this -- jres )
     0 ;
-:: InApplicationPurchaseFactory__m_purchase_1__pO ( l_this l_p_lockableFeature -- jres )
+:: InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature ( l_this l_p_lockableFeature -- jres )
     0 :> l_l_lockableFeature!
     l_p_lockableFeature l_l_lockableFeature!
     0 ;
-:: InApplicationPurchaseFactory__m_isPurchased_1__pO ( l_this l_p_lockableFeature -- jres )
+:: InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature ( l_this l_p_lockableFeature -- jres )
     0 :> l_l_lockableFeature!
     0 :> jret! 0 :> jx!
     l_p_lockableFeature l_l_lockableFeature!
@@ -113,7 +113,7 @@ SYMBOL: InApplicationPurchaseFactory__sv_instance 0 InApplicationPurchaseFactory
         0 jret! 1 jx!
     ] when
     jret ;
-:: InApplicationPurchaseFactory__m_add_1__pO ( l_this l_p_lockableFeature -- jres )
+:: InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature ( l_this l_p_lockableFeature -- jres )
     0 :> l_l_lockableFeature!
     l_p_lockableFeature l_l_lockableFeature!
     0 ;

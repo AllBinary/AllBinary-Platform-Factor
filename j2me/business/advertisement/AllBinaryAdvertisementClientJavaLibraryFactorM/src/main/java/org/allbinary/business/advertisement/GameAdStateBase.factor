@@ -65,11 +65,11 @@ SYMBOL: GameAdStateBase__sinit 0 GameAdStateBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameAdStateBase__m_initViewArray_1__pA ( l_this l_p_viewArray -- jres )
+:: GameAdStateBase__m_initViewArray_1__pA__xAnyA ( l_this l_p_viewArray -- jres )
     0 :> l_l_viewArray!
     l_p_viewArray l_l_viewArray!
     0 ;
-:: GameAdStateBase__m_onStart_1__pO ( l_this l_p_anyType -- jres )
+:: GameAdStateBase__m_onStart_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -103,7 +103,7 @@ SYMBOL: GameAdStateBase__sinit 0 GameAdStateBase__sinit set-global
     0 ;
 :: GameAdStateBase__m_hide_0 ( l_this -- jres )
     0 ;
-:: GameAdStateBase__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -115,7 +115,7 @@ SYMBOL: GameAdStateBase__sinit 0 GameAdStateBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameAdStateBase__m_processAdState_2__pOO ( l_this l_p_gameState l_p_gameType -- jres )
+:: GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType ( l_this l_p_gameState l_p_gameType -- jres )
     0 :> l_l_gameState!
     0 :> l_l_gameType!
     l_p_gameState l_l_gameState!

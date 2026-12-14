@@ -89,7 +89,7 @@ SYMBOL: MotionGestureEvent__sv_HASHCODE 0 MotionGestureEvent__sv_HASHCODE set-gl
     jx 0 = [
         l_this MotionGestureEvent__initFields drop
         l_this l_l_id MotionGestureEvent__uset_id drop
-        l_this l_l_motionGesture jm_setMotionGesture_1__hO drop
+        l_this l_l_motionGesture jm_setMotionGesture_1__hO__xMotionGestureInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -118,7 +118,7 @@ SYMBOL: MotionGestureEvent__sv_HASHCODE 0 MotionGestureEvent__sv_HASHCODE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureEvent__m_setMotionGesture_1__pO ( l_this l_p_motionGesture -- jres )
+:: MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput ( l_this l_p_motionGesture -- jres )
     0 :> l_l_motionGesture!
     l_p_motionGesture l_l_motionGesture!
     l_this l_l_motionGesture MotionGestureEvent__uset_motionGesture drop
@@ -130,7 +130,7 @@ SYMBOL: MotionGestureEvent__sv_HASHCODE 0 MotionGestureEvent__sv_HASHCODE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureEvent__m_setPreviousPoint_1__pO ( l_this l_p_previousPoint -- jres )
+:: MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint ( l_this l_p_previousPoint -- jres )
     0 :> l_l_previousPoint!
     l_p_previousPoint l_l_previousPoint!
     l_this l_l_previousPoint MotionGestureEvent__uset_previousPoint drop
@@ -142,7 +142,7 @@ SYMBOL: MotionGestureEvent__sv_HASHCODE 0 MotionGestureEvent__sv_HASHCODE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureEvent__m_setCurrentPoint_1__pO ( l_this l_p_currentPoint -- jres )
+:: MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint ( l_this l_p_currentPoint -- jres )
     0 :> l_l_currentPoint!
     l_p_currentPoint l_l_currentPoint!
     l_this l_l_currentPoint MotionGestureEvent__uset_currentPoint drop

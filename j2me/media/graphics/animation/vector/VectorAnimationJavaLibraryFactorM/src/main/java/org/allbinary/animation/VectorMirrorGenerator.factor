@@ -85,7 +85,7 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorMirrorGenerator__m_getInstance_2__pAI ( l_this l_p_points l_p_width -- jres )
+:: VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int ( l_this l_p_points l_p_width -- jres )
     0 :> l_l_points!
     0 :> l_l_width!
     0 :> l_l_pointFactory!
@@ -156,7 +156,7 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
                             2 jx!
                         ] when
                         jx 0 = [
-                            l_l_pointBasicArrayList l_l_pointFactory l_l_nextPoints l_l_index jr_aget 0 jr_aget l_l_nextPoints l_l_index jr_aget 1 jr_aget jm_createXY_2__hUU jm_add_1__hU drop
+                            l_l_pointBasicArrayList l_l_pointFactory l_l_nextPoints l_l_index jr_aget 0 jr_aget l_l_nextPoints l_l_index jr_aget 1 jr_aget jm_createXY_2__hUU jm_add_1__hU__xGPoint drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -168,7 +168,7 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_pointsBasicArrayList l_l_pointBasicArrayList jm_add_1__hO drop
+                    l_l_pointsBasicArrayList l_l_pointBasicArrayList jm_add_1__hO__xBasicArrayList drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -191,7 +191,7 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_pointsBasicArrayList l_this l_l_pointsBasicArrayList jgetf_objectArray l_l_index jr_aget l_l_width jm_getInstance_2__hOI jm_add_1__hU drop
+                    l_l_pointsBasicArrayList l_this l_l_pointsBasicArrayList jgetf_objectArray l_l_index jr_aget l_l_width jm_getInstance_2__hOI__xBasicArrayList_int jm_add_1__hU drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -203,7 +203,7 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
             ] when
         ] when
         jx 0 = [
-            l_this VectorMirrorGenerator__uget_vectorAnimationUtil l_l_pointsBasicArrayList jm_toAnimationArrayFromListOfPointList_1__hO l_l_newPoints!
+            l_this VectorMirrorGenerator__uget_vectorAnimationUtil l_l_pointsBasicArrayList jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList l_l_newPoints!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -244,7 +244,7 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorMirrorGenerator__m_getInstance_2__pOI ( l_this l_p_pointBasicArrayList l_p_width -- jres )
+:: VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int ( l_this l_p_pointBasicArrayList l_p_width -- jres )
     0 :> l_l_pointBasicArrayList!
     0 :> l_l_width!
     0 :> l_l_graphicsPipe!

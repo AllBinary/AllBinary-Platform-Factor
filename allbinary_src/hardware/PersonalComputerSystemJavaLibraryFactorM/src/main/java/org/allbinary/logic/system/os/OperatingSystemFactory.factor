@@ -206,7 +206,7 @@ SYMBOL: OperatingSystemFactory__sv_instance 0 OperatingSystemFactory__sv_instanc
                     ] when
                 ] when
                 jx 0 = [
-                    l_this OperatingSystemFactory__uget_logUtil l_l_log jm_putL_1__hO drop
+                    l_this OperatingSystemFactory__uget_logUtil l_l_log jm_putL_1__hO__xLog drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

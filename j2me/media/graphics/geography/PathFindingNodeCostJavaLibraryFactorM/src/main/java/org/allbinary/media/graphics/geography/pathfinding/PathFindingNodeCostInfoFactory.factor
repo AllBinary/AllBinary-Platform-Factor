@@ -62,7 +62,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactory__m_create_5__pOOOLL ( l_this l_p_geographicMapInterface l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
+:: PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long ( l_this l_p_geographicMapInterface l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_goingToGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
@@ -74,7 +74,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_p_costFromStart l_l_costFromStart!
     l_p_costToEnd l_l_costToEnd!
-    l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd jm_getInstance_4__hOOLL drop
+    l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition l_l_costFromStart l_l_costToEnd jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -82,7 +82,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL ( l_this l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
+:: PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long ( l_this l_p_goingToGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
     0 :> l_l_goingToGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_costFromStart!
@@ -93,7 +93,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_p_costFromStart l_l_costFromStart!
     l_p_costToEnd l_l_costToEnd!
-    l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition jm_getInstance_2__hOO l_l_pathFindingNodeCostInfo!
+    l_this l_l_goingToGeographicMapCellPosition l_l_geographicMapCellPosition jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_pathFindingNodeCostInfo!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -141,7 +141,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactory__m_getInstance_2__pOO ( l_this l_p_goingToFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
+:: PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_goingToFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
     0 :> l_l_goingToFromGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
@@ -152,7 +152,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
+:: PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_comingFromGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
@@ -160,7 +160,7 @@ SYMBOL: PathFindingNodeCostInfoFactory__sinit 0 PathFindingNodeCostInfoFactory__
     l_p_geographicMapInterface l_l_geographicMapInterface!
     l_p_comingFromGeographicMapCellPosition l_l_comingFromGeographicMapCellPosition!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition jm_getInstance_2__hOO jgetf_totalCostP jret! 1 jx!
+    l_this l_l_comingFromGeographicMapCellPosition l_l_geographicMapCellPosition jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition jgetf_totalCostP jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

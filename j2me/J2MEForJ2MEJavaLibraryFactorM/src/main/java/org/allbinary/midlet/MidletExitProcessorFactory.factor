@@ -69,11 +69,11 @@ SYMBOL: MidletExitProcessorFactory__sv_instance 0 MidletExitProcessorFactory__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: MidletExitProcessorFactory__m_getExitInstance_1__pO ( l_this l_p_midlet -- jres )
+:: MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet ( l_this l_p_midlet -- jres )
     0 :> l_l_midlet!
     0 :> jret! 0 :> jx!
     l_p_midlet l_l_midlet!
-    l_l_midlet AppletUtil__s_isAppletLoader_1__hO 0 number= not [ t ] [ J2MEUtil__s_isJ2ME_0 0 number= not ] if [
+    l_l_midlet AppletUtil__s_isAppletLoader_1__hO__xMIDlet 0 number= not [ t ] [ J2MEUtil__s_isJ2ME_0 0 number= not ] if [
         Processor__s_getInstance_0 jret! 1 jx!
     ] [
         l_l_midlet MidletExitProcessor__new_1 jret! 1 jx!

@@ -103,7 +103,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TrueTypeFontUtil__m_getFontBitmap_4__pSIIO ( l_this l_p_filename l_p_fontSize l_p_cellSize l_p_basicColor -- jres )
+:: TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor ( l_this l_p_filename l_p_fontSize l_p_cellSize l_p_basicColor -- jres )
     0 :> l_l_filename!
     0 :> l_l_fontSize!
     0 :> l_l_cellSize!
@@ -123,7 +123,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     jret ;
 :: TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ( l_this -- jres )
     0 ;
-:: TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ( l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor -- jres )
+:: TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor ( l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor -- jres )
     0 :> l_l_gl!
     0 :> l_l_filename!
     0 :> l_l_cellSize!

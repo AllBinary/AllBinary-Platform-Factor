@@ -55,7 +55,7 @@ SYMBOL: SourceCollisionHelper__sinit 0 SourceCollisionHelper__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SourceCollisionHelper__m_isCollidable_1__pO ( l_this l_p_layerInterface -- jres )
+:: SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

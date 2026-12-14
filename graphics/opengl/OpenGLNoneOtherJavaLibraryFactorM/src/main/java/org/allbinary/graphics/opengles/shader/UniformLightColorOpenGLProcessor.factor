@@ -57,7 +57,7 @@ SYMBOL: UniformLightColorOpenGLProcessor__sinit 0 UniformLightColorOpenGLProcess
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UniformLightColorOpenGLProcessor__m_process_2__pOO ( l_this l_p_gl l_p_unused -- jres )
+:: UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any ( l_this l_p_gl l_p_unused -- jres )
     0 :> l_l_gl!
     0 :> l_l_unused!
     l_p_gl l_l_gl!

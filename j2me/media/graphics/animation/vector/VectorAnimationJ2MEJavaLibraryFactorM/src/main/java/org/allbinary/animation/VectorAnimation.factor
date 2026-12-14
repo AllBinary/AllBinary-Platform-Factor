@@ -112,13 +112,13 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
     ] when
     jx 0 = [
         l_this VectorAnimation__initFields drop
-        l_this l_l_currentPoints jm_setPoints_1__hA drop
+        l_this l_l_currentPoints jm_setPoints_1__hA__xintAAA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -140,7 +140,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: VectorAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_changed!
     0 :> jret! 0 :> jx!
@@ -149,7 +149,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
     l_this jm_getBasicColorP_0 0 number= [ t ] [ l_this jm_getBasicColorP_0 jm_intValue_0 l_l_basicColor jm_intValue_0 number= not ] if [
         1 l_l_changed!
     ] when
-    l_this l_l_basicColor IndexedAnimation__m_setBasicColorP_1__hO drop
+    l_this l_l_basicColor IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -165,7 +165,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimation__m_changeBasicColor_1__pO ( l_this l_p_basicColor -- jres )
+:: VectorAnimation__m_changeBasicColor_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_changed!
     0 :> jret! 0 :> jx!
@@ -174,7 +174,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
     l_this jm_getChangeBasicColor_0 0 number= [ t ] [ l_this jm_getChangeBasicColor_0 jm_intValue_0 l_l_basicColor jm_intValue_0 number= not ] if [
         1 l_l_changed!
     ] when
-    l_this l_l_basicColor IndexedAnimation__m_changeBasicColor_1__hO drop
+    l_this l_l_basicColor IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -243,7 +243,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: VectorAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -274,7 +274,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimation__m_paintVectors_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -362,7 +362,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -375,7 +375,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_l_x l_l_y jm_paintVectors_3__hOII drop
+        l_this l_l_graphics l_l_x l_l_y jm_paintVectors_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -412,7 +412,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimation__m_setPoints_1__pA ( l_this l_p_currentPoints -- jres )
+:: VectorAnimation__m_setPoints_1__pA__xintAAA ( l_this l_p_currentPoints -- jres )
     0 :> l_l_currentPoints!
     0 :> jret! 0 :> jx!
     l_p_currentPoints l_l_currentPoints!

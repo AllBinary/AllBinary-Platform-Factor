@@ -70,18 +70,18 @@ SYMBOL: AdvancedRTSGameLayerPositionFinder__sv_instance 0 AdvancedRTSGameLayerPo
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    DropCellPositionHistory__s_getInstance_0 l_l_geographicMapCellPosition jm_getLayerInterface_1__hO l_l_layerInterface!
+    DropCellPositionHistory__s_getInstance_0 l_l_geographicMapCellPosition jm_getLayerInterface_1__hO__xGeographicMapCellPosition l_l_layerInterface!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_l_layerInterface AllBinaryLayer__sget_NULL_ALLBINARY_LAYER number= [
-            WaypointCellPositionHistory__s_getInstance_0 l_l_geographicMapCellPosition jm_getLayerInterface_1__hO l_l_layerInterface!
+            WaypointCellPositionHistory__s_getInstance_0 l_l_geographicMapCellPosition jm_getLayerInterface_1__hO__xGeographicMapCellPosition l_l_layerInterface!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

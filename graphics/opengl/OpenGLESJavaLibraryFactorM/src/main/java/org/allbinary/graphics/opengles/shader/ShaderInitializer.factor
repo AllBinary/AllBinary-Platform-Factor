@@ -78,7 +78,7 @@ SYMBOL: ShaderInitializer__sv_instance 0 ShaderInitializer__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ShaderInitializer__m_init_3__pOAA ( l_this l_p_gl l_p_shader l_p_attributeArray -- jres )
+:: ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA ( l_this l_p_gl l_p_shader l_p_attributeArray -- jres )
     0 :> l_l_gl!
     0 :> l_l_shader!
     0 :> l_l_attributeArray!

@@ -97,7 +97,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionGenerator__m_createList_3__pOIO ( l_this l_p_list l_p_howMuch l_p_type -- jres )
+:: VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType ( l_this l_p_list l_p_howMuch l_p_type -- jres )
     0 :> l_l_list!
     0 :> l_l_howMuch!
     0 :> l_l_type!
@@ -157,13 +157,13 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
         ] when
     ] when
     jx 0 = [
-        l_this l_l_list l_l_points l_l_howMuch l_l_type jm_createListFromPoints_4__hOAIO jret! 1 jx!
+        l_this l_l_list l_l_points l_l_howMuch l_l_type jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionGenerator__m_getInstance_3__pAIO ( l_this l_p_points l_p_howMuch l_p_type -- jres )
+:: VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType ( l_this l_p_points l_p_howMuch l_p_type -- jres )
     0 :> l_l_points!
     0 :> l_l_howMuch!
     0 :> l_l_type!
@@ -174,7 +174,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     l_p_points l_l_points!
     l_p_howMuch l_l_howMuch!
     l_p_type l_l_type!
-    l_this l_l_points l_l_howMuch l_l_type 1 jm_getInstanceStartFrame_4__hAIOZ l_l_pointsBasicArrayList!
+    l_this l_l_points l_l_howMuch l_l_type 1 jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean l_l_pointsBasicArrayList!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -185,7 +185,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
         ] when
     ] when
     jx 0 = [
-        l_this VectorExplosionGenerator__uget_vectorAnimationUtil l_l_pointsBasicArrayList l_l_tempBasicArrayList jm_size_0 jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI l_l_newPoints!
+        l_this VectorExplosionGenerator__uget_vectorAnimationUtil l_l_pointsBasicArrayList l_l_tempBasicArrayList jm_size_0 jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int l_l_newPoints!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -197,7 +197,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ ( l_this l_p_points l_p_howMuch l_p_type l_p_startFrame -- jres )
+:: VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean ( l_this l_p_points l_p_howMuch l_p_type l_p_startFrame -- jres )
     0 :> l_l_points!
     0 :> l_l_howMuch!
     0 :> l_l_type!
@@ -218,7 +218,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
             2 jx!
         ] when
         jx 0 = [
-            l_l_pointsBasicArrayList l_this l_l_points jm_createPointsBasicArrayList_1__hA jm_add_1__hO drop
+            l_l_pointsBasicArrayList l_this l_l_points jm_createPointsBasicArrayList_1__hA__xintAA jm_add_1__hO drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -233,13 +233,13 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_tempBasicArrayList l_l_points l_l_howMuch l_l_type jm_createListFromPoints_4__hOAIO l_l_pointBasicArrayList!
+                    l_this l_l_tempBasicArrayList l_l_points l_l_howMuch l_l_type jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType l_l_pointBasicArrayList!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_pointsBasicArrayList l_l_pointBasicArrayList jm_add_1__hO drop
+                    l_l_pointsBasicArrayList l_l_pointBasicArrayList jm_add_1__hO__xBasicArrayList drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -287,7 +287,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionGenerator__m_createListFromPoints_4__pOAIO ( l_this l_p_tempBasicArrayList l_p_points l_p_howMuch l_p_type -- jres )
+:: VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType ( l_this l_p_tempBasicArrayList l_p_points l_p_howMuch l_p_type -- jres )
     0 :> l_l_tempBasicArrayList!
     0 :> l_l_points!
     0 :> l_l_howMuch!
@@ -333,14 +333,14 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
                 ] when
             ] when
             jx 0 = [
-                l_l_sectionBasicArrayList l_l_howMuch RandomTranslation__s_getInstance_2__hOI l_l_sectionBasicArrayList!
+                l_l_sectionBasicArrayList l_l_howMuch RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int l_l_sectionBasicArrayList!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_type l_this VectorExplosionGenerator__uget_ROTATION number= [
-                    l_this VectorExplosionGenerator__uget_randomRotationFactory l_l_sectionBasicArrayList l_l_howMuch jm_getInstanceList_2__hOI l_l_sectionBasicArrayList!
+                    l_this VectorExplosionGenerator__uget_randomRotationFactory l_l_sectionBasicArrayList l_l_howMuch jm_getInstanceList_2__hOI__xBasicArrayList_int l_l_sectionBasicArrayList!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -402,7 +402,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA ( l_this l_p_points -- jres )
+:: VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA ( l_this l_p_points -- jres )
     0 :> l_l_points!
     0 :> l_l_firstPointBasicArrayList!
     0 :> l_l_pointFactory!
@@ -440,7 +440,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
                 2 jx!
             ] when
             jx 0 = [
-                l_l_firstPointBasicArrayList l_l_pointFactory l_l_points l_l_index jr_aget 0 jr_aget l_l_points l_l_index jr_aget 1 jr_aget jm_createXY_2__hUU jm_add_1__hU drop
+                l_l_firstPointBasicArrayList l_l_pointFactory l_l_points l_l_index jr_aget 0 jr_aget l_l_points l_l_index jr_aget 1 jr_aget jm_createXY_2__hUU jm_add_1__hU__xGPoint drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

@@ -169,7 +169,7 @@ SYMBOL: StringUtil__sv_instance 0 StringUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: StringUtil__m_toString_1__pO ( l_this l_p_anyType -- jres )
+:: StringUtil__m_toString_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!

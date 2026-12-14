@@ -53,11 +53,11 @@ SYMBOL: LifeLayer__sinit 0 LifeLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LifeLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: LifeLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: LifeLayer__m_visit_1__pO ( l_this l_p_lifeInterface -- jres )
+:: LifeLayer__m_visit_1__pO__xLife ( l_this l_p_lifeInterface -- jres )
     0 :> l_l_lifeInterface!
     0 :> jret! 0 :> jx!
     l_p_lifeInterface l_l_lifeInterface!

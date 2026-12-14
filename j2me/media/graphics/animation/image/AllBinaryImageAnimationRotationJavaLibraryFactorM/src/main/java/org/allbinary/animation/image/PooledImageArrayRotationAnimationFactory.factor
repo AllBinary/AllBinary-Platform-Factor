@@ -125,7 +125,7 @@ SYMBOL: PooledImageArrayRotationAnimationFactory__sinit 0 PooledImageArrayRotati
         ] when
     ] when
     jx 0 = [
-        ImageToRotationImageArrayUtil__s_getInstance_0 l_l_image l_l_angleIncrement l_l_totalAngle jm_generate_3__hOII l_l_imageArray!
+        ImageToRotationImageArrayUtil__s_getInstance_0 l_l_image l_l_angleIncrement l_l_totalAngle jm_generate_3__hOII__xImage_int_int l_l_imageArray!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -162,7 +162,7 @@ SYMBOL: PooledImageArrayRotationAnimationFactory__sinit 0 PooledImageArrayRotati
         0 jret! 1 jx!
     ] when
     jret ;
-:: PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

@@ -78,7 +78,7 @@ SYMBOL: ArcedMultiBeamWeaponPart__sinit 0 ArcedMultiBeamWeaponPart__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
+:: ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -89,7 +89,7 @@ SYMBOL: ArcedMultiBeamWeaponPart__sinit 0 ArcedMultiBeamWeaponPart__sinit set-gl
     0 :> l_l_next!
     0 :> l_l_weaponLayer!
     0 :> l_l_index!
-    f :> l_jfirst_N73847!
+    f :> l_jfirst_N73862!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_angle l_l_angle!
@@ -101,12 +101,12 @@ SYMBOL: ArcedMultiBeamWeaponPart__sinit 0 ArcedMultiBeamWeaponPart__sinit set-gl
     0 l_l_next!
     0 l_l_weaponLayer!
     0 l_l_index!
-    t l_jfirst_N73847!
+    t l_jfirst_N73862!
     [
-        l_jfirst_N73847 not [
+        l_jfirst_N73862 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N73847!
+        f l_jfirst_N73862!
         l_l_index l_this ArcedMultiBeamWeaponPart__uget_total < not [
             2 jx!
         ] when

@@ -69,7 +69,7 @@ SYMBOL: AllBinaryRenderer__sv_instance 0 AllBinaryRenderer__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryRenderer__m_setRunnable_1__pO ( l_this l_p_runnable -- jres )
+:: AllBinaryRenderer__m_setRunnable_1__pO__xRunnable ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     l_p_runnable l_l_runnable!
     0 ;

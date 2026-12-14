@@ -96,13 +96,13 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -114,13 +114,13 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
         ] when
     ] when
     jx 0 = [
-        l_this UnitRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this UnitRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this UnitRTSFormInput__uget_newUnitGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this UnitRTSFormInput__uget_newUnitGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -129,7 +129,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitRTSFormInput__m_processGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
+:: UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -150,7 +150,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
     l_p_layerManager l_l_layerManager!
     l_p_item l_l_item!
     l_p_itemIndex l_l_itemIndex!
-    l_this l_l_layerManager RTSFormInput__m_process_1__hO drop
+    l_this l_l_layerManager RTSFormInput__m_process_1__hO__xAllBinaryLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -176,7 +176,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
     ] when
     jx 0 = [
         l_this UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex jr_aget CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= [
-            l_this UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition jm_getInstance_3__hOOO jr_aset drop
+            l_this UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex l_this l_l_layerManager l_l_item l_l_geographicMapCellPosition jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition jr_aset drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -205,7 +205,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_positionedLayer jgetf_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO drop
+                l_l_positionedLayer jgetf_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO__xBasicGeographicMap drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -231,7 +231,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_associatedRtsLayer2 l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex jm_attemptBuild_5__hOOOOI drop
+        l_this l_l_associatedRtsLayer2 l_l_rtsPlayerLayerInterface l_l_layerManager l_l_rtsLayer l_l_itemIndex jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -240,7 +240,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitRTSFormInput__m_attemptBuild_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex -- jres )
+:: UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -317,7 +317,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
     ] when
     jx 0 = [
         l_l_cost l_l_capital jm_getTotalMoney_0 <= [
-            l_l_layerInterface l_l_rtsPlayerLayerInterface jm_construct_1__hO drop
+            l_l_layerInterface l_l_rtsPlayerLayerInterface jm_construct_1__hO__xRTSPlayerLayerInterface drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -328,7 +328,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_rtsPlayerLayerInterface BuildingSound__s_getInstance_0 jm_add_1__hU drop
+                l_l_rtsPlayerLayerInterface BuildingSound__s_getInstance_0 jm_add_1__hU__xSound drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -340,13 +340,13 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
                 ] when
             ] when
             jx 0 = [
-                AssignWaypointsUtil__s_getInstance_0 l_l_layerInterface l_l_associatedRtsLayer jm_set_2__hOO drop
+                AssignWaypointsUtil__s_getInstance_0 l_l_layerInterface l_l_associatedRtsLayer jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_layerManager l_l_layerInterface PlayersSingletonFactory__sget_total jm_appendAt_2__hOI drop
+                l_l_layerManager l_l_layerInterface PlayersSingletonFactory__sget_total jm_appendAt_2__hOI__xRTSLayer_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -359,7 +359,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_advancedPlayerOwnedRTSLayers l_l_layerInterface jm_addUnit_1__hO drop
+                l_l_advancedPlayerOwnedRTSLayers l_l_layerInterface jm_addUnit_1__hO__xRTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -373,7 +373,7 @@ SYMBOL: UnitRTSFormInput__sv_DECAL_ID 0 UnitRTSFormInput__sv_DECAL_ID set-global
                 ] when
             ] when
         ] [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

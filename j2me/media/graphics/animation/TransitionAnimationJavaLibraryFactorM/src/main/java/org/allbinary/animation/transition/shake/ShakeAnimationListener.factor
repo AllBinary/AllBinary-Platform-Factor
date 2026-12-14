@@ -58,7 +58,7 @@ SYMBOL: ShakeAnimationListener__sinit 0 ShakeAnimationListener__sinit set-global
     0 ;
 :: ShakeAnimationListener__m_onLargeShakeEvent_0 ( l_this -- jres )
     0 ;
-:: ShakeAnimationListener__m_onShakeEvent_1__pO ( l_this l_p_shakeEvent -- jres )
+:: ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent ( l_this l_p_shakeEvent -- jres )
     0 :> l_l_shakeEvent!
     l_p_shakeEvent l_l_shakeEvent!
     0 ;

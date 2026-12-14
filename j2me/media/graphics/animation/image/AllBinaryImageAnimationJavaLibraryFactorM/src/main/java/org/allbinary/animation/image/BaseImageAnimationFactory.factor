@@ -136,7 +136,7 @@ SYMBOL: BaseImageAnimationFactory__sinit 0 BaseImageAnimationFactory__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseImageAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     l_this l_l_scaleProperties BaseImageAnimationFactory__uset_scaleProperties drop

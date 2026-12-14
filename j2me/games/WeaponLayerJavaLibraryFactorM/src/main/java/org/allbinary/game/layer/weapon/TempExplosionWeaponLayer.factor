@@ -67,7 +67,7 @@ SYMBOL: TempExplosionWeaponLayer__sinit 0 TempExplosionWeaponLayer__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TempExplosionWeaponLayer__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -84,7 +84,7 @@ SYMBOL: TempExplosionWeaponLayer__sinit 0 TempExplosionWeaponLayer__sinit set-gl
         ] when
     ] when
     jx 0 = [
-        l_this l_l_allBinaryLayerManager SimpleWeaponLayer__m_processTick_1__hO drop
+        l_this l_l_allBinaryLayerManager SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

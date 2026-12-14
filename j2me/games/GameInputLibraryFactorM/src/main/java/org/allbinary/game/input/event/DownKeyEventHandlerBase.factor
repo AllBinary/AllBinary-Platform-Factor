@@ -80,12 +80,12 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_addListener_1__pO ( l_this l_p_playerGameInput -- jres )
+:: DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput ( l_this l_p_playerGameInput -- jres )
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_p_playerGameInput l_l_playerGameInput!
-    l_this DownKeyEventHandlerBase__uget_list l_l_playerGameInput jm_contains_1__hO 0 number= not not [
-        l_this DownKeyEventHandlerBase__uget_list l_l_playerGameInput jm_add_1__hO drop
+    l_this DownKeyEventHandlerBase__uget_list l_l_playerGameInput jm_contains_1__hO__xPlayerGameInput 0 number= not not [
+        l_this DownKeyEventHandlerBase__uget_list l_l_playerGameInput jm_add_1__hO__xPlayerGameInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -110,16 +110,16 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this DownKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this DownKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListenerSingleThreaded_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -128,16 +128,16 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this DownKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this DownKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -146,7 +146,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_fireEventI_1__pO ( l_this l_p_eventObject -- jres )
+:: DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     f :> l_jfirst_N68394!
@@ -169,7 +169,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_playerGameInput l_l_eventObject jm_onDownKey_1__hO drop
+                    l_l_playerGameInput l_l_eventObject jm_onDownKey_1__hO__xInteger drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -208,7 +208,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_eventObject l_l_eventListenerInterface jm_processI_2__hOO drop
+                    l_this l_l_eventObject l_l_eventListenerInterface jm_processI_2__hOO__xInteger_EventListenerInterface drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -243,7 +243,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -272,7 +272,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_playerGameInput l_l_eventObject jm_onDownKeyEvent_1__hO drop
+                        l_l_playerGameInput l_l_eventObject jm_onDownKeyEvent_1__hO__xGameKeyEvent drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -312,7 +312,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_eventObject l_l_eventListenerInterface jm_processEvent_2__hOO drop
+                    l_this l_l_eventObject l_l_eventListenerInterface jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -347,7 +347,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_processI_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_downKeyEventListenerInterface!
@@ -355,7 +355,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_downKeyEventListenerInterface!
-    l_l_downKeyEventListenerInterface l_l_eventObject jm_onDownKey_1__hO drop
+    l_l_downKeyEventListenerInterface l_l_eventObject jm_onDownKey_1__hO__xInteger drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -363,7 +363,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: DownKeyEventHandlerBase__m_processEvent_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_downKeyEventListenerInterface!
@@ -371,7 +371,7 @@ SYMBOL: DownKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownKeyEventHandlerBase__sv
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_downKeyEventListenerInterface!
-    l_l_downKeyEventListenerInterface l_l_eventObject jm_onDownKeyEvent_1__hO drop
+    l_l_downKeyEventListenerInterface l_l_eventObject jm_onDownKeyEvent_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

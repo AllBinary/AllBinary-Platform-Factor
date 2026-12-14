@@ -142,12 +142,12 @@ SYMBOL: BaseRaceTrackGeographicMap__sinit 0 BaseRaceTrackGeographicMap__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO ( l_this l_p_aRaceTrackInfo -- jres )
+:: BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo ( l_this l_p_aRaceTrackInfo -- jres )
     0 :> l_l_aRaceTrackInfo!
     l_p_aRaceTrackInfo l_l_aRaceTrackInfo!
     l_this l_l_aRaceTrackInfo BaseRaceTrackGeographicMap__uset_raceTrackInfo drop
     0 ;
-:: BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO ( l_this l_p_miniBasicGeographicMap -- jres )
+:: BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap ( l_this l_p_miniBasicGeographicMap -- jres )
     0 :> l_l_miniBasicGeographicMap!
     l_p_miniBasicGeographicMap l_l_miniBasicGeographicMap!
     l_this l_l_miniBasicGeographicMap BaseRaceTrackGeographicMap__uset_miniGeographicMap drop
@@ -166,7 +166,7 @@ SYMBOL: BaseRaceTrackGeographicMap__sinit 0 BaseRaceTrackGeographicMap__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO ( l_this l_p_raceTrackData -- jres )
+:: BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData ( l_this l_p_raceTrackData -- jres )
     0 :> l_l_raceTrackData!
     l_p_raceTrackData l_l_raceTrackData!
     l_this l_l_raceTrackData BaseRaceTrackGeographicMap__uset_raceTrackData drop
@@ -211,11 +211,11 @@ SYMBOL: BaseRaceTrackGeographicMap__sinit 0 BaseRaceTrackGeographicMap__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO ( l_this l_p_cellPosition -- jres )
+:: BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
-    l_this l_l_cellPosition BasicGeographicMap__m_getCellTypeAt_1__hO jret! 1 jx!
+    l_this l_l_cellPosition BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

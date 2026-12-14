@@ -71,7 +71,7 @@ SYMBOL: MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL 0 Mine
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL l_l_viewPositionFactoryInterface MineLayerFactory__new_1 20 jm_initAllBinaryLayerCircularPool_2__hOI drop
+        MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL l_l_viewPositionFactoryInterface MineLayerFactory__new_1 20 jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

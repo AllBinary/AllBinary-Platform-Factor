@@ -99,13 +99,13 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
     ] when
     jx 0 = [
         l_this BasicWeaponPart__initFields drop
-        l_this l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship jm_init_4__hOOOO drop
+        l_this l_l_sourceLayerInterface l_l_weaponProperties l_l_scoreableInterface l_l_relativeRelationship jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_animationInterface jm_setAnimationInterface_1__hO drop
+        l_this l_l_animationInterface jm_setAnimationInterface_1__hO__xAnimation drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -127,7 +127,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_init_4__pOOOO ( l_this l_p_sourceLayerInterface l_p_weaponProperties l_p_scoreableInterface l_p_relativeRelationship -- jres )
+:: BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship ( l_this l_p_sourceLayerInterface l_p_weaponProperties l_p_scoreableInterface l_p_relativeRelationship -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> l_l_weaponProperties!
     0 :> l_l_scoreableInterface!
@@ -137,12 +137,12 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
     l_p_weaponProperties l_l_weaponProperties!
     l_p_scoreableInterface l_l_scoreableInterface!
     l_p_relativeRelationship l_l_relativeRelationship!
-    l_this l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO drop
+    l_this l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_weaponProperties jm_setWeaponProperties_1__hO drop
+        l_this l_l_weaponProperties jm_setWeaponProperties_1__hO__xWeaponProperties drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -153,7 +153,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_process_3__pOII ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle -- jres )
+:: BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -169,7 +169,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_processScore_5__pOIIOO ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
+:: BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -196,7 +196,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_setOwnerLayerInterface_1__pO ( l_this l_p_ownerLayerInterface -- jres )
+:: BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer ( l_this l_p_ownerLayerInterface -- jres )
     0 :> l_l_ownerLayerInterface!
     l_p_ownerLayerInterface l_l_ownerLayerInterface!
     l_this l_l_ownerLayerInterface BasicWeaponPart__uset_ownerLayerInterface drop
@@ -208,12 +208,12 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_setAnimationInterface_1__pO ( l_this l_p_animationInterface -- jres )
+:: BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     l_p_animationInterface l_l_animationInterface!
     l_this l_l_animationInterface BasicWeaponPart__uset_animationInterface drop
     0 ;
-:: BasicWeaponPart__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: BasicWeaponPart__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_viewX!
@@ -237,7 +237,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         ] when
     ] when
     jx 0 = [
-        l_this BasicWeaponPart__uget_animationInterface l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+        l_this BasicWeaponPart__uget_animationInterface l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -246,7 +246,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: BasicWeaponPart__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
@@ -257,7 +257,7 @@ SYMBOL: BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART 0 BasicWeaponPart__sv_NULL_BA
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicWeaponPart__m_setWeaponProperties_1__pO ( l_this l_p_weaponProperties -- jres )
+:: BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties ( l_this l_p_weaponProperties -- jres )
     0 :> l_l_weaponProperties!
     l_p_weaponProperties l_l_weaponProperties!
     l_this l_l_weaponProperties BasicWeaponPart__uset_weaponProperties drop

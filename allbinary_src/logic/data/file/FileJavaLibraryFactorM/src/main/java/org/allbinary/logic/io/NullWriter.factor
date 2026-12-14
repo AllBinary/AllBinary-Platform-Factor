@@ -65,7 +65,7 @@ SYMBOL: NullWriter__sv_NULL_WRITER 0 NullWriter__sv_NULL_WRITER set-global
     0 :> l_l_c!
     l_p_c l_l_c!
     0 ;
-:: NullWriter__m_write_3__pAII ( l_this l_p_cbuf l_p_off l_p_len -- jres )
+:: NullWriter__m_write_3__pAII__xcharA_int_int ( l_this l_p_cbuf l_p_off l_p_len -- jres )
     0 :> l_l_cbuf!
     0 :> l_l_off!
     0 :> l_l_len!

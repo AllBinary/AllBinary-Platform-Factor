@@ -98,13 +98,13 @@ SYMBOL: LayerCollisionUtil__sv_instance 0 LayerCollisionUtil__sv_instance set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerCollisionUtil__m_isCollision_2__pOO ( l_this l_p_myLayer l_p_myLayer2 -- jres )
+:: LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer ( l_this l_p_myLayer l_p_myLayer2 -- jres )
     0 :> l_l_myLayer!
     0 :> l_l_myLayer2!
     0 :> jret! 0 :> jx!
     l_p_myLayer l_l_myLayer!
     l_p_myLayer2 l_l_myLayer2!
-    l_this LayerCollisionUtil__uget_collisionProcessor l_l_myLayer l_l_myLayer2 jm_isCollision_2__hOO jret! 1 jx!
+    l_this LayerCollisionUtil__uget_collisionProcessor l_l_myLayer l_l_myLayer2 jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

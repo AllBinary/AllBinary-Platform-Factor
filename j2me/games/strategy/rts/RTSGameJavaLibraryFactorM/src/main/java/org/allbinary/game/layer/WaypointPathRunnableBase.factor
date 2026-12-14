@@ -91,11 +91,11 @@ SYMBOL: WaypointPathRunnableBase__sinit 0 WaypointPathRunnableBase__sinit set-gl
     l_p_isRunning l_l_isRunning!
     l_this l_l_isRunning WaypointPathRunnableBase__uset_runningP drop
     0 ;
-:: WaypointPathRunnableBase__m_setThread_1__pO ( l_this l_p_thread -- jres )
+:: WaypointPathRunnableBase__m_setThread_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     l_p_thread l_l_thread!
     0 ;
-:: WaypointPathRunnableBase__m_setTargetLayer_1__pO ( l_this l_p_waypointLayer -- jres )
+:: WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface ( l_this l_p_waypointLayer -- jres )
     0 :> l_l_waypointLayer!
     0 :> jret! 0 :> jx!
     l_p_waypointLayer l_l_waypointLayer!
@@ -117,7 +117,7 @@ SYMBOL: WaypointPathRunnableBase__sinit 0 WaypointPathRunnableBase__sinit set-gl
     l_this WaypointPathRunnableBase__uget_pathFindingLayer l_l_pathFindingLayer!
     l_this WaypointPathRunnableBase__uget_targetPathFindingLayer l_l_targetLayer!
     l_l_targetLayer 0 number= not [
-        l_this WaypointPathRunnableBase__uget_layerDistanceUtil l_l_targetLayer l_l_pathFindingLayer jm_getDistance_2__hOO l_l_distance!
+        l_this WaypointPathRunnableBase__uget_layerDistanceUtil l_l_targetLayer l_l_pathFindingLayer jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer l_l_distance!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -137,7 +137,7 @@ SYMBOL: WaypointPathRunnableBase__sinit 0 WaypointPathRunnableBase__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointPathRunnableBase__m_setUnitLayer_1__pO ( l_this l_p_unitLayer -- jres )
+:: WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface ( l_this l_p_unitLayer -- jres )
     0 :> l_l_unitLayer!
     l_p_unitLayer l_l_unitLayer!
     l_this l_l_unitLayer WaypointPathRunnableBase__uset_pathFindingLayer drop

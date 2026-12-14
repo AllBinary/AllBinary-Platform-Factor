@@ -69,19 +69,19 @@ SYMBOL: WaypointLogHelper__sv_instance 0 WaypointLogHelper__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointLogHelper__m_onWaypointEvent_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
+:: WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_advancedRTSGameLayer l_l_advancedRTSGameLayer!
     0 ;
-:: WaypointLogHelper__m_addWaypointFromBuilding_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
+:: WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_advancedRTSGameLayer l_l_advancedRTSGameLayer!
     0 ;
-:: WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer l_p_list -- jres )
+:: WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer l_p_list -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     0 :> l_l_list!
@@ -89,7 +89,7 @@ SYMBOL: WaypointLogHelper__sv_instance 0 WaypointLogHelper__sv_instance set-glob
     l_p_advancedRTSGameLayer l_l_advancedRTSGameLayer!
     l_p_list l_l_list!
     0 ;
-:: WaypointLogHelper__m_insertWaypoint_4__pOIOS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName -- jres )
+:: WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_index!
     0 :> l_l_rtsLayer!
@@ -99,7 +99,7 @@ SYMBOL: WaypointLogHelper__sv_instance 0 WaypointLogHelper__sv_instance set-glob
     l_p_rtsLayer l_l_rtsLayer!
     l_p_waypointName l_l_waypointName!
     0 ;
-:: WaypointLogHelper__m_insertWaypointList_5__pOIOSO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName l_p_list -- jres )
+:: WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_index l_p_rtsLayer l_p_waypointName l_p_list -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_index!
     0 :> l_l_rtsLayer!
@@ -111,27 +111,27 @@ SYMBOL: WaypointLogHelper__sv_instance 0 WaypointLogHelper__sv_instance set-glob
     l_p_waypointName l_l_waypointName!
     l_p_list l_l_list!
     0 ;
-:: WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList -- jres )
+:: WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_pathsList!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_pathsList l_l_pathsList!
     0 ;
-:: WaypointLogHelper__m_moveAwayFromBuilding_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: WaypointLogHelper__m_needToMove_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior -- jres )
+:: WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_unitWaypointBehavior l_l_unitWaypointBehavior!
     0 ;
-:: WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingCurrentPathGeographicMapCellPosition l_p_currentPathGeographicMapCellPosition -- jres )
+:: WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingCurrentPathGeographicMapCellPosition l_p_currentPathGeographicMapCellPosition -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_existingCurrentPathGeographicMapCellPosition!
     0 :> l_l_currentPathGeographicMapCellPosition!
@@ -139,7 +139,7 @@ SYMBOL: WaypointLogHelper__sv_instance 0 WaypointLogHelper__sv_instance set-glob
     l_p_existingCurrentPathGeographicMapCellPosition l_l_existingCurrentPathGeographicMapCellPosition!
     l_p_currentPathGeographicMapCellPosition l_l_currentPathGeographicMapCellPosition!
     0 ;
-:: WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingNextUnvisitedPathGeographicMapCellPosition l_p_nextUnvisitedPathGeographicMapCellPosition -- jres )
+:: WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_associatedAdvancedRTSGameLayer l_p_existingNextUnvisitedPathGeographicMapCellPosition l_p_nextUnvisitedPathGeographicMapCellPosition -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_existingNextUnvisitedPathGeographicMapCellPosition!
     0 :> l_l_nextUnvisitedPathGeographicMapCellPosition!

@@ -129,7 +129,7 @@ SYMBOL: GameConfigurationTextInput__sv_SIMULATOR_PORT 0 GameConfigurationTextInp
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        GameConfigurationTextInput__sget_hashtable l_l_anyType jm_get_1__hO l_l_gameConfigurationTextInput!
+        GameConfigurationTextInput__sget_hashtable l_l_anyType jm_get_1__hO__xAny l_l_gameConfigurationTextInput!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

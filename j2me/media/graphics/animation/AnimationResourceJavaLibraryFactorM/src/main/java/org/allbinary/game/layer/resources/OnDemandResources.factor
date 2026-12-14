@@ -75,7 +75,7 @@ SYMBOL: OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES 0 OnDemandResources__sv_N
     0 ;
 :: OnDemandResources__m_init_0 ( l_this -- jres )
     0 ;
-:: OnDemandResources__m_initAt_5__pOOISI ( l_this l_p_imageCache l_p_resourceAnimationInterfaceFactoryInterfaceFactory l_p_portion l_p_loadingString l_p_index -- jres )
+:: OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int ( l_this l_p_imageCache l_p_resourceAnimationInterfaceFactoryInterfaceFactory l_p_portion l_p_loadingString l_p_index -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_resourceAnimationInterfaceFactoryInterfaceFactory!
     0 :> l_l_portion!

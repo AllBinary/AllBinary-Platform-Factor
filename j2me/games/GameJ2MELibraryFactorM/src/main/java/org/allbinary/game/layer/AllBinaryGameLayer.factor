@@ -105,7 +105,7 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_set_1__pO ( l_this l_p_gl -- jres )
+:: AllBinaryGameLayer__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
@@ -126,7 +126,7 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_processInput_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -138,7 +138,7 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -150,7 +150,7 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -172,7 +172,7 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_onChangeEvent_1__pO ( l_this l_p_layerManagerEvent -- jres )
+:: AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent ( l_this l_p_layerManagerEvent -- jres )
     0 :> l_l_layerManagerEvent!
     0 :> jret! 0 :> jx!
     l_p_layerManagerEvent l_l_layerManagerEvent!
@@ -191,11 +191,11 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_paintFirst_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this AllBinaryGameLayer__uget_paintable l_l_graphics jm_paint_1__hO drop
+    l_this AllBinaryGameLayer__uget_paintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -203,7 +203,7 @@ SYMBOL: AllBinaryGameLayer__sinit 0 AllBinaryGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayer__m_paintDebug_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_viewX!

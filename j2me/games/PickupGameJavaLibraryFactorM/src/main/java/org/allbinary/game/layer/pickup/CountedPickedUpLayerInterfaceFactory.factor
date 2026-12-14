@@ -88,7 +88,7 @@ SYMBOL: CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTO
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
+:: CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_x!
     0 :> l_l_y!

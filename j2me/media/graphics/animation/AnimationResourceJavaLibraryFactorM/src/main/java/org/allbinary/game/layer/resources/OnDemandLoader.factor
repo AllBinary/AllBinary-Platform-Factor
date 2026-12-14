@@ -63,7 +63,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OnDemandLoader__m_init_3__pOIS ( l_this l_p_imageCache l_p_level l_p_loadingString -- jres )
+:: OnDemandLoader__m_init_3__pOIS__xImageCache_int_String ( l_this l_p_imageCache l_p_level l_p_loadingString -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_level!
     0 :> l_l_loadingString!
@@ -83,7 +83,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_imageCache l_l_loadingString jm_initAll_2__hOS drop
+                l_this l_l_imageCache l_l_loadingString jm_initAll_2__hOS__xImageCache_String drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -95,7 +95,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_layerPlacementInterfaceBasicArrayListFactoryInterface l_l_imageCache l_l_level l_l_loadingString jm_initLevel_4__hOOIS drop
+                    l_this l_l_layerPlacementInterfaceBasicArrayListFactoryInterface l_l_imageCache l_l_level l_l_loadingString jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -107,14 +107,14 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OnDemandLoader__m_initAll_2__pOS ( l_this l_p_imageCache l_p_loadingString -- jres )
+:: OnDemandLoader__m_initAll_2__pOS__xImageCache_String ( l_this l_p_imageCache l_p_loadingString -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_loadingString!
     0 :> l_l_index!
     0 :> l_l_portion!
     0 :> l_l_onDemandResources!
     0 :> l_l_onDemandIndex!
-    f :> l_jfirst_N70714!
+    f :> l_jfirst_N70819!
     0 :> jret! 0 :> jx!
     l_p_imageCache l_l_imageCache!
     l_p_loadingString l_l_loadingString!
@@ -122,9 +122,9 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     120 l_l_portion!
     0 l_l_onDemandResources!
     l_this OnDemandLoader__uget_onDemandResourcesFactory jm_size_0 l_l_onDemandIndex!
-    t l_jfirst_N70714!
+    t l_jfirst_N70819!
     [
-        f l_jfirst_N70714!
+        f l_jfirst_N70819!
         l_l_onDemandIndex 1 - ji dup l_l_onDemandIndex! 0 >= not [
             2 jx!
         ] when
@@ -151,7 +151,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OnDemandLoader__m_initLevel_4__pOOIS ( l_this l_p_layerPlacementInterfaceBasicArrayListFactoryInterface l_p_imageCache l_p_level l_p_loadingString -- jres )
+:: OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String ( l_this l_p_layerPlacementInterfaceBasicArrayListFactoryInterface l_p_imageCache l_p_level l_p_loadingString -- jres )
     0 :> l_l_layerPlacementInterfaceBasicArrayListFactoryInterface!
     0 :> l_l_imageCache!
     0 :> l_l_level!
@@ -162,7 +162,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     0 :> l_l_onDemandArray!
     0 :> l_l_onDemandResources!
     0 :> l_l_onDemandIndex!
-    f :> l_jfirst_N71338!
+    f :> l_jfirst_N71443!
     0 :> jret! 0 :> jx!
     l_p_layerPlacementInterfaceBasicArrayListFactoryInterface l_l_layerPlacementInterfaceBasicArrayListFactoryInterface!
     l_p_imageCache l_l_imageCache!
@@ -189,9 +189,9 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     jx 0 = [
         0 l_l_onDemandResources!
         l_l_onDemandArray jr_alen l_l_onDemandIndex!
-        t l_jfirst_N71338!
+        t l_jfirst_N71443!
         [
-            f l_jfirst_N71338!
+            f l_jfirst_N71443!
             l_l_onDemandIndex 1 - ji dup l_l_onDemandIndex! 0 >= not [
                 2 jx!
             ] when

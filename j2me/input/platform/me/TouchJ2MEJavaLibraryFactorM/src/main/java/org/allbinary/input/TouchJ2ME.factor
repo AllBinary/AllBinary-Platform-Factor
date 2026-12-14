@@ -65,7 +65,7 @@ SYMBOL: TouchJ2ME__sinit 0 TouchJ2ME__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_motionGesturesHandler MotionGestureReceiveInterfaceFactory__s_getInstance_0 GameMotionGestureListener__new_1 jm_addListenerInterface_1__hO drop
+        l_l_motionGesturesHandler MotionGestureReceiveInterfaceFactory__s_getInstance_0 GameMotionGestureListener__new_1 jm_addListenerInterface_1__hO__xGameMotionGestureListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

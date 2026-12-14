@@ -70,11 +70,11 @@ SYMBOL: RTSGameLayerPositionFinder__sv_instance 0 RTSGameLayerPositionFinder__sv
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSGameLayerPositionFinder__m_getLayerInterface_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    DropCellPositionHistory__s_getInstance_0 l_l_geographicMapCellPosition jm_getLayerInterface_1__hO jret! 1 jx!
+    DropCellPositionHistory__s_getInstance_0 l_l_geographicMapCellPosition jm_getLayerInterface_1__hO__xGeographicMapCellPosition jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

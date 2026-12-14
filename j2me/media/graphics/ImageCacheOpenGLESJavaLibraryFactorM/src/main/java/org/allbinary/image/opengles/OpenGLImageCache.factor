@@ -92,26 +92,26 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageCache__m_addListener_1__pO ( l_this l_p_renderer -- jres )
+:: OpenGLImageCache__m_addListener_1__pO__xAny ( l_this l_p_renderer -- jres )
     0 :> l_l_renderer!
     l_p_renderer l_l_renderer!
     l_this l_l_renderer OpenGLImageCache__uset_renderer drop
     0 ;
-:: OpenGLImageCache__m_update_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLImageCache__m_update_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_index!
-    f :> l_jfirst_N77471!
+    f :> l_jfirst_N77576!
     0 :> l_l_openGLESImage!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_this l_l_gl OpenGLImageCache__uset_gl drop
     l_this OpenGLImageCache__uget_list jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N77471!
+    t l_jfirst_N77576!
     [
-        l_jfirst_N77471 not [
+        l_jfirst_N77576 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N77471!
+        f l_jfirst_N77576!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -123,7 +123,7 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
         ] when
         jx 0 = [
             l_l_openGLESImage OpenGLESImage__sget_NULL_OPENGL_IMAGE number= not [
-                l_l_openGLESImage l_l_gl jm_set_1__hO drop
+                l_l_openGLESImage l_l_gl jm_set_1__hO__xGL10 drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -163,14 +163,14 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this OpenGLImageCache__uget_preResourceImageUtil l_l_image2 jm_encapsulate_1__hO l_l_image!
+        l_this OpenGLImageCache__uget_preResourceImageUtil l_l_image2 jm_encapsulate_1__hO__xImage l_l_image!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_l_image NullImage__sget_NULL_IMAGE number= not [
-            l_this OpenGLImageCache__uget_list l_l_image jm_add_1__hO drop
+            l_this OpenGLImageCache__uget_list l_l_image jm_add_1__hO__xImage drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -183,7 +183,7 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageCache__m_createImageFromInputStream_2__pOO ( l_this l_p_key l_p_inputStream -- jres )
+:: OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream ( l_this l_p_key l_p_inputStream -- jres )
     0 :> l_l_key!
     0 :> l_l_inputStream!
     0 :> l_l_cachedImage!
@@ -191,19 +191,19 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     l_p_inputStream l_l_inputStream!
-    l_this OpenGLImageCache__uget_imageCache l_l_key jm_getWithKey_1__hO l_l_cachedImage!
+    l_this OpenGLImageCache__uget_imageCache l_l_key jm_getWithKey_1__hO__xAny l_l_cachedImage!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this OpenGLImageCache__uget_preResourceImageUtil l_l_cachedImage jm_encapsulate_1__hO l_l_image!
+        l_this OpenGLImageCache__uget_preResourceImageUtil l_l_cachedImage jm_encapsulate_1__hO__xImage l_l_image!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_l_image NullImage__sget_NULL_IMAGE number= not [
-            l_this OpenGLImageCache__uget_list l_l_image jm_add_1__hO drop
+            l_this OpenGLImageCache__uget_list l_l_image jm_add_1__hO__xImage drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -223,26 +223,26 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageCache__m_init_1__pO ( l_this l_p_image -- jres )
+:: OpenGLImageCache__m_init_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!
     [
-        l_this OpenGLImageCache__uget_list l_l_image jm_contains_1__hO 0 number= not [
+        l_this OpenGLImageCache__uget_list l_l_image jm_contains_1__hO__xImage 0 number= not [
             RuntimeException__new_0 jthrow drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this OpenGLImageCache__uget_list l_l_image jm_add_1__hO drop
+            l_this OpenGLImageCache__uget_list l_l_image jm_add_1__hO__xImage drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this OpenGLImageCache__uget_renderer l_l_image jm_add_1__hO drop
+            l_this OpenGLImageCache__uget_renderer l_l_image jm_add_1__hO__xImage drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

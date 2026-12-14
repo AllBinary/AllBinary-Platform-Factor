@@ -64,7 +64,7 @@ SYMBOL: ThreadObjectUtil__sv_instance 0 ThreadObjectUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadObjectUtil__m_notifyObject_1__pO ( l_this l_p_anyType -- jres )
+:: ThreadObjectUtil__m_notifyObject_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -76,7 +76,7 @@ SYMBOL: ThreadObjectUtil__sv_instance 0 ThreadObjectUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadObjectUtil__m_waitObject_1__pO ( l_this l_p_anyType -- jres )
+:: ThreadObjectUtil__m_waitObject_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -88,13 +88,13 @@ SYMBOL: ThreadObjectUtil__sv_instance 0 ThreadObjectUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadObjectUtil__m_waitObjectFor_2__pOL ( l_this l_p_anyType l_p_delay -- jres )
+:: ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long ( l_this l_p_anyType l_p_delay -- jres )
     0 :> l_l_anyType!
     0 :> l_l_delay!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
     l_p_delay l_l_delay!
-    TsUtil__s_getInstance_0 l_l_anyType l_l_delay jm_waitFor_2__hOL drop
+    TsUtil__s_getInstance_0 l_l_anyType l_l_delay jm_waitFor_2__hOL__xAny_long drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -102,7 +102,7 @@ SYMBOL: ThreadObjectUtil__sv_instance 0 ThreadObjectUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadObjectUtil__m_processThread_1__pO ( l_this l_p_runnable -- jres )
+:: ThreadObjectUtil__m_processThread_1__pO__xRunnable ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     0 :> l_l_thread!
     0 :> jret! 0 :> jx!

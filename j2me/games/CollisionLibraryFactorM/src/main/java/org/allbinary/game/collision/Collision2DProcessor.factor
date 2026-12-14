@@ -38,7 +38,7 @@ SYMBOL: Collision2DProcessor__sinit 0 Collision2DProcessor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Collision2DProcessor__m_isCollision_2__pOO ( l_this l_p_myLayer l_p_myLayer2 -- jres )
+:: Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer ( l_this l_p_myLayer l_p_myLayer2 -- jres )
     0 :> l_l_myLayer!
     0 :> l_l_myLayer2!
     0 :> jret! 0 :> jx!

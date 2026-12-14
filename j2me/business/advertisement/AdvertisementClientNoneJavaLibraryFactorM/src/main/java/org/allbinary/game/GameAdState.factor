@@ -61,15 +61,15 @@ SYMBOL: GameAdState__sinit 0 GameAdState__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameAdState__m_onVirtualKeyboardEvent_1__pO ( l_this l_p_virtualKeyboardEvent -- jres )
+:: GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent ( l_this l_p_virtualKeyboardEvent -- jres )
     0 :> l_l_virtualKeyboardEvent!
     l_p_virtualKeyboardEvent l_l_virtualKeyboardEvent!
     0 ;
-:: GameAdState__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameAdState__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
-    l_this l_l_eventObject GameAdStateBase__m_onEvent_1__hO drop
+    l_this l_l_eventObject GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

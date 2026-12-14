@@ -80,16 +80,16 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80912!
+    f :> l_jfirst_N81676!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -103,17 +103,17 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
     jx 0 = [
         l_this CompositeRTSFormInput__uget_rtsFormInputArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N80912!
+        t l_jfirst_N81676!
         [
-            l_jfirst_N80912 not [
+            l_jfirst_N81676 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80912!
+            f l_jfirst_N81676!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this CompositeRTSFormInput__uget_rtsFormInputArray l_l_index jr_aget l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO drop
+                l_this CompositeRTSFormInput__uget_rtsFormInputArray l_l_index jr_aget l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -128,7 +128,7 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeRTSFormInput__m_processAtPoint_4__pOOOO ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
+:: CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -145,7 +145,7 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_point jm_getSelectedIndexForPoint_1__hO l_l_index!
+        l_l_scrollSelectionForm l_l_point jm_getSelectedIndexForPoint_1__hO__xGPoint l_l_index!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -153,14 +153,14 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
     jx 0 = [
         l_this jm_isStickyItemSelected_0 0 number= not [ l_l_associatedRtsLayer CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= ] [ f ] if [
             l_this jm_getSelectedStickyItemIndex_0 l_this CompositeRTSFormInput__uget_itemIndex 0 jr_aget <= [
-                l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point jm_processAtPoint_4__hOOOO drop
+                l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
         ] [
             l_l_index l_this CompositeRTSFormInput__uget_itemIndex 0 jr_aget > [
-                l_this CompositeRTSFormInput__uget_rtsFormInputArray 1 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point jm_processAtPoint_4__hOOOO drop
+                l_this CompositeRTSFormInput__uget_rtsFormInputArray 1 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -171,7 +171,7 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
+:: CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -197,14 +197,14 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
     jx 0 = [
         l_this jm_isStickyItemSelected_0 0 number= not [ l_l_associatedRtsLayer CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= ] [ f ] if [
             l_this jm_getSelectedStickyItemIndex_0 l_this CompositeRTSFormInput__uget_itemIndex 0 jr_aget <= [
-                l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processGameSpecific_5__hOOOOI drop
+                l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
         ] [
             l_l_index l_this CompositeRTSFormInput__uget_itemIndex 0 jr_aget > [
-                l_this CompositeRTSFormInput__uget_rtsFormInputArray 1 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processGameSpecific_5__hOOOOI drop
+                l_this CompositeRTSFormInput__uget_rtsFormInputArray 1 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -215,7 +215,7 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeRTSFormInput__m_processSticky_4__pOOOO ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
+:: CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -225,12 +225,12 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_p_layerManager l_l_layerManager!
     l_p_point l_l_point!
-    l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point jm_processSticky_4__hOOOO jret! 1 jx!
+    l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_point jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
+:: CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -242,7 +242,7 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
     l_p_layerManager l_l_layerManager!
     l_p_item l_l_item!
     l_p_index l_l_index!
-    l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processStickyGameSpecific_5__hOOOOI drop
+    l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_associatedRtsLayer l_l_rtsPlayerLayerInterface l_l_layerManager l_l_item l_l_index jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -283,11 +283,11 @@ SYMBOL: CompositeRTSFormInput__sinit 0 CompositeRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompositeRTSFormInput__m_setSelectedStickyItem_1__pO ( l_this l_p_selectedStickyItem -- jres )
+:: CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem ( l_this l_p_selectedStickyItem -- jres )
     0 :> l_l_selectedStickyItem!
     0 :> jret! 0 :> jx!
     l_p_selectedStickyItem l_l_selectedStickyItem!
-    l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_selectedStickyItem jm_setSelectedStickyItem_1__hO drop
+    l_this CompositeRTSFormInput__uget_rtsFormInputArray 0 jr_aget l_l_selectedStickyItem jm_setSelectedStickyItem_1__hO__xABCustomItem drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

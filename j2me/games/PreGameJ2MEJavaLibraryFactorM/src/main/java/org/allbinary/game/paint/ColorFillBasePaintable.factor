@@ -48,7 +48,7 @@ SYMBOL: ColorFillBasePaintable__sinit 0 ColorFillBasePaintable__sinit set-global
     ] when
     jx 0 = [
         l_this ColorFillBasePaintable__initFields drop
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -70,7 +70,7 @@ SYMBOL: ColorFillBasePaintable__sinit 0 ColorFillBasePaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ColorFillBasePaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
@@ -102,7 +102,7 @@ SYMBOL: ColorFillBasePaintable__sinit 0 ColorFillBasePaintable__sinit set-global
     l_p_color l_l_color!
     l_this l_l_color ColorFillBasePaintable__uset_colorP drop
     0 ;
-:: ColorFillBasePaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: ColorFillBasePaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

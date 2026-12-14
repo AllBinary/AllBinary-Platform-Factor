@@ -65,17 +65,17 @@ SYMBOL: VectorRotationAnimation__sinit 0 VectorRotationAnimation__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationAnimation__m_setFrameByDirection_1__pO ( l_this l_p_direction -- jres )
+:: VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection ( l_this l_p_direction -- jres )
     0 :> l_l_direction!
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
     l_p_direction l_l_direction!
-    l_this VectorRotationAnimation__uget_directionUtil l_l_direction jm_getFrameAngle_1__hO l_l_angle!
+    l_this VectorRotationAnimation__uget_directionUtil l_l_direction jm_getFrameAngle_1__hO__xDirection l_l_angle!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_angle jm_adjustFrameToAngle_1__hO drop
+        l_this l_l_angle jm_adjustFrameToAngle_1__hO__xAngle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -84,11 +84,11 @@ SYMBOL: VectorRotationAnimation__sinit 0 VectorRotationAnimation__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationAnimation__m_setFrameToAngle_1__pO ( l_this l_p_angle -- jres )
+:: VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle ( l_this l_p_angle -- jres )
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
     l_p_angle l_l_angle!
-    l_this l_l_angle jm_adjustFrameToAngle_1__hO drop
+    l_this l_l_angle jm_adjustFrameToAngle_1__hO__xAngle drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -126,7 +126,7 @@ SYMBOL: VectorRotationAnimation__sinit 0 VectorRotationAnimation__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationAnimation__m_adjustFrameToAngle_1__pO ( l_this l_p_newAngle -- jres )
+:: VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle ( l_this l_p_newAngle -- jres )
     0 :> l_l_newAngle!
     0 :> jret! 0 :> jx!
     l_p_newAngle l_l_newAngle!

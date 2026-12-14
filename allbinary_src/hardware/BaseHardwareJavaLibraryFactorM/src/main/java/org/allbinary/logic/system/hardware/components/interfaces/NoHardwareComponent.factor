@@ -69,7 +69,7 @@ SYMBOL: NoHardwareComponent__sv_instance 0 NoHardwareComponent__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoHardwareComponent__m_compareTo_1__pO ( l_this l_p_componentInterface -- jres )
+:: NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface ( l_this l_p_componentInterface -- jres )
     0 :> l_l_componentInterface!
     0 :> jret! 0 :> jx!
     l_p_componentInterface l_l_componentInterface!

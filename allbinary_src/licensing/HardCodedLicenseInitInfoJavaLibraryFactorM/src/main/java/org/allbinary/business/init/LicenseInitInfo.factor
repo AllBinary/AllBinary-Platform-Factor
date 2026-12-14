@@ -139,7 +139,7 @@ SYMBOL: LicenseInitInfo__sinit 0 LicenseInitInfo__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LicenseInitInfo__m_setServerList_1__pO ( l_this l_p_servers -- jres )
+:: LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList ( l_this l_p_servers -- jres )
     0 :> l_l_servers!
     l_p_servers l_l_servers!
     DebugFactory__s_getInstance_0 NoDebug__s_getInstance_0 number= [

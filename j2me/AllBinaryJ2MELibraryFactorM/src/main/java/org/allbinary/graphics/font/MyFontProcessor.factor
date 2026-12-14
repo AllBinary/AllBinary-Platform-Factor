@@ -78,7 +78,7 @@ SYMBOL: MyFontProcessor__sv_instance 0 MyFontProcessor__sv_instance set-global
     MyFontProcessor__clinit drop
     l_p_font l_l_font!
     l_p_size l_l_size!
-    l_l_font MyFontProcessor__s_defaultCharWidth_1__hO l_l_size * ji jret! 1 jx!
+    l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_size * ji jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -91,7 +91,7 @@ SYMBOL: MyFontProcessor__sv_instance 0 MyFontProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyFontProcessor__m_process_1__pO ( l_this l_p_graphics -- jres )
+:: MyFontProcessor__m_process_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

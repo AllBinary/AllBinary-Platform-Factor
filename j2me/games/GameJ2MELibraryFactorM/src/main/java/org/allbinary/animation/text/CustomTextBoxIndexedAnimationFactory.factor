@@ -106,7 +106,7 @@ SYMBOL: CustomTextBoxIndexedAnimationFactory__sinit 0 CustomTextBoxIndexedAnimat
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     0 :> l_l_fontSize!
     l_p_scaleProperties l_l_scaleProperties!

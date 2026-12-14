@@ -53,7 +53,7 @@ SYMBOL: SingleLayerLayerProcessor__sinit 0 SingleLayerLayerProcessor__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SingleLayerLayerProcessor__m_process_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerManager!
     0 :> jret! 0 :> jx!
@@ -63,7 +63,7 @@ SYMBOL: SingleLayerLayerProcessor__sinit 0 SingleLayerLayerProcessor__sinit set-
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_allBinaryLayerManager l_l_layerManager 0 jm_getLayerAt_1__hI 0 jm_processAt_3__hOOI drop
+        l_this l_l_allBinaryLayerManager l_l_layerManager 0 jm_getLayerAt_1__hI 0 jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

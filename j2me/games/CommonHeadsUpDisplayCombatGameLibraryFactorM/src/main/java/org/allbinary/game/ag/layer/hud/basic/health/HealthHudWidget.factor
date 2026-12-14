@@ -205,13 +205,13 @@ SYMBOL: HealthHudWidget__sinit 0 HealthHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HealthHudWidget__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HealthHudWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     f :> l_jfirst_N71174!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this HealthHudWidget__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this HealthHudWidget__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -228,7 +228,7 @@ SYMBOL: HealthHudWidget__sinit 0 HealthHudWidget__sinit set-global
             ] when
             jx 0 = [
                 l_this HealthHudWidget__uget_timeDelayHelper l_this HealthHudWidget__uget_gameTickTimeDelayHelper jgetf_startTime jm_isTime_1__hL 0 number= not [
-                    l_this HealthHudWidget__uget_animationInterface l_l_graphics l_this HealthHudWidget__uget_xArray l_l_index jr_aget l_this jm_getY_0 jm_paintXY_3__hOII drop
+                    l_this HealthHudWidget__uget_animationInterface l_l_graphics l_this HealthHudWidget__uget_xArray l_l_index jr_aget l_this jm_getY_0 jm_paintXY_3__hOII__xGraphics_int_int drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -244,7 +244,7 @@ SYMBOL: HealthHudWidget__sinit 0 HealthHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HealthHudWidget__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: HealthHudWidget__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

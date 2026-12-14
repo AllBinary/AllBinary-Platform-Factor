@@ -108,11 +108,11 @@ SYMBOL: HealthIncludingLifeBar__sinit 0 HealthIncludingLifeBar__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HealthIncludingLifeBar__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HealthIncludingLifeBar__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this HealthIncludingLifeBar__uget_animationInterface l_l_graphics 0 0 jm_paintXY_3__hOII drop
+    l_this HealthIncludingLifeBar__uget_animationInterface l_l_graphics 0 0 jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -120,11 +120,11 @@ SYMBOL: HealthIncludingLifeBar__sinit 0 HealthIncludingLifeBar__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HealthIncludingLifeBar__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this HealthIncludingLifeBar__uget_animationInterface l_l_graphics 0 0 0 jm_paintThreedXYZ_4__hOIII drop
+    l_this HealthIncludingLifeBar__uget_animationInterface l_l_graphics 0 0 0 jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

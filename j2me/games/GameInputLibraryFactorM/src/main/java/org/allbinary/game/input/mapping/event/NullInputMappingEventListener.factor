@@ -61,11 +61,11 @@ SYMBOL: NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER 0 Nu
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullInputMappingEventListener__m_onInputMappingEvent_1__pO ( l_this l_p_inputMappingEvent -- jres )
+:: NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent ( l_this l_p_inputMappingEvent -- jres )
     0 :> l_l_inputMappingEvent!
     l_p_inputMappingEvent l_l_inputMappingEvent!
     0 ;
-:: NullInputMappingEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     l_p_eventObject l_l_eventObject!
     0 ;

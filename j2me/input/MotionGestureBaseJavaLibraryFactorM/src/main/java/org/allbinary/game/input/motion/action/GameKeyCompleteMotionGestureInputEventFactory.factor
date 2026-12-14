@@ -84,11 +84,11 @@ SYMBOL: GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON 0 GameKeyCom
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO ( l_this l_p_gameKeyCompleteMotionGestureInputEvent -- jres )
+:: GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent ( l_this l_p_gameKeyCompleteMotionGestureInputEvent -- jres )
     0 :> l_l_gameKeyCompleteMotionGestureInputEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyCompleteMotionGestureInputEvent l_l_gameKeyCompleteMotionGestureInputEvent!
-    l_this GameKeyCompleteMotionGestureInputEventFactory__uget_eventList l_l_gameKeyCompleteMotionGestureInputEvent jm_add_1__hO drop
+    l_this GameKeyCompleteMotionGestureInputEventFactory__uget_eventList l_l_gameKeyCompleteMotionGestureInputEvent jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

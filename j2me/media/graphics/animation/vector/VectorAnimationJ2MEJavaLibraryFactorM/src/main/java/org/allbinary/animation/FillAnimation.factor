@@ -51,7 +51,7 @@ SYMBOL: FillAnimation__sinit 0 FillAnimation__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: FillAnimation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: FillAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_changed!
     0 :> jret! 0 :> jx!
@@ -60,7 +60,7 @@ SYMBOL: FillAnimation__sinit 0 FillAnimation__sinit set-global
     l_this jm_getBasicColorP_0 0 number= [ t ] [ l_this jm_getBasicColorP_0 jm_intValue_0 l_l_basicColor jm_intValue_0 number= not ] if [
         1 l_l_changed!
     ] when
-    l_this l_l_basicColor IndexedAnimation__m_setBasicColorP_1__hO drop
+    l_this l_l_basicColor IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -76,7 +76,7 @@ SYMBOL: FillAnimation__sinit 0 FillAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FillAnimation__m_changeBasicColor_1__pO ( l_this l_p_basicColor -- jres )
+:: FillAnimation__m_changeBasicColor_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_changed!
     0 :> jret! 0 :> jx!
@@ -85,7 +85,7 @@ SYMBOL: FillAnimation__sinit 0 FillAnimation__sinit set-global
     l_this jm_getChangeBasicColor_0 0 number= [ t ] [ l_this jm_getChangeBasicColor_0 jm_intValue_0 l_l_basicColor jm_intValue_0 number= not ] if [
         1 l_l_changed!
     ] when
-    l_this l_l_basicColor IndexedAnimation__m_changeBasicColor_1__hO drop
+    l_this l_l_basicColor IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -140,11 +140,11 @@ SYMBOL: FillAnimation__sinit 0 FillAnimation__sinit set-global
     0 ;
 :: FillAnimation__m_updateModifiers_0 ( l_this -- jres )
     0 ;
-:: FillAnimation__m_paint_1__pO ( l_this l_p_g -- jres )
+:: FillAnimation__m_paint_1__pO__xGraphics ( l_this l_p_g -- jres )
     0 :> l_l_g!
     0 :> jret! 0 :> jx!
     l_p_g l_l_g!
-    l_l_g l_this FillAnimation__uget_pixelBuffer 0 l_this FillAnimation__uget_width 0 0 l_this FillAnimation__uget_width l_this FillAnimation__uget_height 1 jm_drawRGB_8__hAIIIIIIZ drop
+    l_l_g l_this FillAnimation__uget_pixelBuffer 0 l_this FillAnimation__uget_width 0 0 l_this FillAnimation__uget_width l_this FillAnimation__uget_height 1 jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

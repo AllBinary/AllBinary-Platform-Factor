@@ -81,7 +81,7 @@ SYMBOL: AbstractArrayListPool__sinit 0 AbstractArrayListPool__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbstractArrayListPool__m_remove_1__pO ( l_this l_p_key -- jres )
+:: AbstractArrayListPool__m_remove_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
@@ -93,11 +93,11 @@ SYMBOL: AbstractArrayListPool__sinit 0 AbstractArrayListPool__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbstractArrayListPool__m_add_1__pO ( l_this l_p_cacheableInterface -- jres )
+:: AbstractArrayListPool__m_add_1__pO__xCacheableInterface ( l_this l_p_cacheableInterface -- jres )
     0 :> l_l_cacheableInterface!
     0 :> jret! 0 :> jx!
     l_p_cacheableInterface l_l_cacheableInterface!
-    l_this AbstractArrayListPool__uget_buffers l_l_cacheableInterface jm_add_1__hO drop
+    l_this AbstractArrayListPool__uget_buffers l_l_cacheableInterface jm_add_1__hO__xCacheableInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -105,7 +105,7 @@ SYMBOL: AbstractArrayListPool__sinit 0 AbstractArrayListPool__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbstractArrayListPool__m_addArray_1__pA ( l_this l_p_cacheableInterfaces -- jres )
+:: AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA ( l_this l_p_cacheableInterfaces -- jres )
     0 :> l_l_cacheableInterfaces!
     0 :> l_l_index!
     f :> l_jfirst_N67341!

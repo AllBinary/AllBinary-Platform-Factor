@@ -187,13 +187,13 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CurrentDisplayableFactory__m_setMyCanvas_1__pO ( l_this l_p_displayable -- jres )
+:: CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas ( l_this l_p_displayable -- jres )
     0 :> l_l_displayable!
     0 :> jret! 0 :> jx!
     l_p_displayable l_l_displayable!
     l_this CurrentDisplayableFactory__uget_displayable jclass jcid_MyCanvas jisa [
-        l_l_displayable l_this CurrentDisplayableFactory__uget_displayable jm_hasChild_1__hO 0 number= not [
-            StringMaker__new_0 "Child Displayable is already set for: " jr_str jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_displayable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_DISPLAYABLE PreLogUtil__s_put_3__hSOS drop
+        l_l_displayable l_this CurrentDisplayableFactory__uget_displayable jm_hasChild_1__hO__xMyCanvas 0 number= not [
+            StringMaker__new_0 "Child Displayable is already set for: " jr_str jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_displayable jm_toString_1__hO__xMyCanvas jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_DISPLAYABLE PreLogUtil__s_put_3__hSOS drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -203,7 +203,7 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
         ] when
     ] when
     jx 0 = [
-        l_this l_l_displayable jm_setDisplayable_1__hO drop
+        l_this l_l_displayable jm_setDisplayable_1__hO__xMyCanvas drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -212,12 +212,12 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentDisplayableFactory__m_setDisplayable_1__pO ( l_this l_p_displayable -- jres )
+:: CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable ( l_this l_p_displayable -- jres )
     0 :> l_l_displayable!
     0 :> jret! 0 :> jx!
     l_p_displayable l_l_displayable!
     l_this l_l_displayable CurrentDisplayableFactory__uset_displayable drop
-    l_this l_l_displayable jm_setOpenGlReadydisplayable_1__hO drop
+    l_this l_l_displayable jm_setOpenGlReadydisplayable_1__hO__xDisplayable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -225,7 +225,7 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO ( l_this l_p_openGlReadydisplayable -- jres )
+:: CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable ( l_this l_p_openGlReadydisplayable -- jres )
     0 :> l_l_openGlReadydisplayable!
     0 :> jret! 0 :> jx!
     l_p_openGlReadydisplayable l_l_openGlReadydisplayable!
@@ -245,11 +245,11 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentDisplayableFactory__m_setRunnable_1__pO ( l_this l_p_runnable -- jres )
+:: CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     0 :> jret! 0 :> jx!
     l_p_runnable l_l_runnable!
-    StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_runnable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_RUNNABLE PreLogUtil__s_put_3__hSOS drop
+    StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_runnable jm_toString_1__hO__xGameRunnable jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_RUNNABLE PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -261,7 +261,7 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
                 0 jret! 1 jx!
             ] when
         ] [
-            StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_runnable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_RUNNABLE PreLogUtil__s_put_3__hSOS drop
+            StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_runnable jm_toString_1__hO__xGameRunnable jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_RUNNABLE PreLogUtil__s_put_3__hSOS drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -273,12 +273,12 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
     jret ;
 :: CurrentDisplayableFactory__m_clearRunnable_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil NullRunnable__s_getInstance_0 jm_toString_1__hU jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_CLEAR_RUNNABLE PreLogUtil__s_put_3__hSOS drop
+    StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil NullRunnable__s_getInstance_0 jm_toString_1__hU__xNullRunnable jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_CLEAR_RUNNABLE PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this NullWaitGameRunnable__s_getInstance_0 jm_setUsedRunnable_1__hU drop
+        l_this NullWaitGameRunnable__s_getInstance_0 jm_setUsedRunnable_1__hU__xGameRunnable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -316,12 +316,12 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
     ] when
     jx 0 = [
         SWTUtil__sget_isSWT 0 number= not [ l_l_features OpenGLFeatureFactory__s_getInstance_0 jgetf_OPENGL jm_isDefault_1__hU 0 number= not not ] [ f ] if [
-            l_l_stringMaker l_l_commonSeps jgetf_SPACE jm_append_1__hU SWTUtil__sget_SWT jm_append_1__hS l_l_commonSeps jgetf_SPACE jm_append_1__hU l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil NullRunnable__s_getInstance_0 jm_toString_1__hU jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_commonStrings jgetf_UPDATE PreLogUtil__s_put_3__hSOS drop
+            l_l_stringMaker l_l_commonSeps jgetf_SPACE jm_append_1__hU SWTUtil__sget_SWT jm_append_1__hS l_l_commonSeps jgetf_SPACE jm_append_1__hU l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil NullRunnable__s_getInstance_0 jm_toString_1__hU__xNullRunnable jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_commonStrings jgetf_UPDATE PreLogUtil__s_put_3__hSOS drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this NullWaitGameRunnable__s_getInstance_0 jm_setUsedRunnable_1__hU drop
+                l_this NullWaitGameRunnable__s_getInstance_0 jm_setUsedRunnable_1__hU__xGameRunnable drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -351,12 +351,12 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
                         ] when
                     ] when
                 ] [
-                    l_l_stringMaker l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil NullRunnable__s_getInstance_0 jm_toString_1__hU jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_commonStrings jgetf_UPDATE PreLogUtil__s_put_3__hSOS drop
+                    l_l_stringMaker l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil NullRunnable__s_getInstance_0 jm_toString_1__hU__xNullRunnable jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_commonStrings jgetf_UPDATE PreLogUtil__s_put_3__hSOS drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this NullWaitGameRunnable__s_getInstance_0 jm_setUsedRunnable_1__hU drop
+                        l_this NullWaitGameRunnable__s_getInstance_0 jm_setUsedRunnable_1__hU__xGameRunnable drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -383,11 +383,11 @@ SYMBOL: CurrentDisplayableFactory__sv_instance 0 CurrentDisplayableFactory__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentDisplayableFactory__m_setUsedRunnable_1__pO ( l_this l_p_usedRunnable -- jres )
+:: CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable ( l_this l_p_usedRunnable -- jres )
     0 :> l_l_usedRunnable!
     0 :> jret! 0 :> jx!
     l_p_usedRunnable l_l_usedRunnable!
-    StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_this CurrentDisplayableFactory__uget_runnable jm_toString_1__hO jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON_SEP jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_usedRunnable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_USED_RUNNABLE PreLogUtil__s_put_3__hSOS drop
+    StringMaker__new_0 l_this CurrentDisplayableFactory__uget_RUNNABLE jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_this CurrentDisplayableFactory__uget_runnable jm_toString_1__hO jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON_SEP jm_append_1__hS l_this CurrentDisplayableFactory__uget_stringUtil l_l_usedRunnable jm_toString_1__hO__xGameRunnable jm_append_1__hS jm_toString_0 l_this l_this CurrentDisplayableFactory__uget_SET_USED_RUNNABLE PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

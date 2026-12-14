@@ -104,13 +104,13 @@ SYMBOL: MotionGestureConfiguration__sinit 0 MotionGestureConfiguration__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureConfiguration__m_addMotionGestureAction_2__pOO ( l_this l_p_list l_p_commandAction -- jres )
+:: MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent ( l_this l_p_list l_p_commandAction -- jres )
     0 :> l_l_list!
     0 :> l_l_commandAction!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_p_commandAction l_l_commandAction!
-    l_this MotionGestureConfiguration__uget_activeCommands l_l_list l_l_commandAction MotionGestureToMotionGestureActionAssociation__new_2 jm_add_1__hO drop
+    l_this MotionGestureConfiguration__uget_activeCommands l_l_list l_l_commandAction MotionGestureToMotionGestureActionAssociation__new_2 jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -202,7 +202,7 @@ SYMBOL: MotionGestureConfiguration__sinit 0 MotionGestureConfiguration__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureConfiguration__m_setColor_1__pO ( l_this l_p_color -- jres )
+:: MotionGestureConfiguration__m_setColor_1__pO__xBasicColor ( l_this l_p_color -- jres )
     0 :> l_l_color!
     l_p_color l_l_color!
     l_this l_l_color MotionGestureConfiguration__uset_color drop

@@ -219,7 +219,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     ] when
     jx 0 = [
         l_this UnitLayer__initFields drop
-        l_this 1 CollidableUnitBehavior__new_1 jm_setCollidableInferface_1__hO drop
+        l_this 1 CollidableUnitBehavior__new_1 jm_setCollidableInferface_1__hO__xCollidableUnitBehavior drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -280,20 +280,20 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_this UnitLayer__uget_initResourceAnimation l_l_direction jm_setFrameByDirection_1__hO drop
+        l_this UnitLayer__uget_initResourceAnimation l_l_direction jm_setFrameByDirection_1__hO__xDirection drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this UnitLayer__uget_decalAnimation l_l_direction jm_setFrameByDirection_1__hO drop
+        l_this UnitLayer__uget_decalAnimation l_l_direction jm_setFrameByDirection_1__hO__xDirection drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_this l_this UnitLayer__uget_indexedButShouldBeRotationAnimationInterface UnitLayer__uset_rotationAnimationInterfaceP drop
-        l_this UnitLayer__uget_rotationAnimationInterfaceP l_l_direction jm_setFrameByDirection_1__hO drop
+        l_this UnitLayer__uget_rotationAnimationInterfaceP l_l_direction jm_setFrameByDirection_1__hO__xDirection drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -334,16 +334,16 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this UnitLayer__uget_initPathAnimation l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO drop
+        l_this UnitLayer__uget_initPathAnimation l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -352,7 +352,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_updateWaypointBehavior_1__pO ( l_this l_p_geographicMapInterface -- jres )
+:: UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap ( l_this l_p_geographicMapInterface -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_hashtable!
     0 :> l_l_features!
@@ -382,7 +382,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_this l_this UnitLayer__uget_waypointLayerInterfaceFactoryInterface l_l_hashtable l_this UnitLayer__uget_x l_this UnitLayer__uget_y l_this UnitLayer__uget_z jm_getNextInstance_4__hOUUU UnitWaypointBehavior2__new_2 jm_setWaypointBehavior_1__hO drop
+        l_this l_this l_this UnitLayer__uget_waypointLayerInterfaceFactoryInterface l_l_hashtable l_this UnitLayer__uget_x l_this UnitLayer__uget_y l_this UnitLayer__uget_z jm_getNextInstance_4__hOUUU UnitWaypointBehavior2__new_2 jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2 drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -400,13 +400,13 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_this jm_getWaypointBehavior_0 l_l_waypoint jm_setWaypoint_1__hO drop
+        l_this jm_getWaypointBehavior_0 l_l_waypoint jm_setWaypoint_1__hO__xWaypointBase drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterface AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO drop
+        l_this l_l_geographicMapInterface AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -421,11 +421,11 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_construct_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
-    l_this l_l_rtsPlayerLayerInterface AdvancedRTSGameLayer__m_construct_1__hO drop
+    l_this l_l_rtsPlayerLayerInterface AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -460,7 +460,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_this jm_getUnitWaypointBehavior_0 l_this jm_getUnitWaypointBehavior_0 jm_getCurrentPathGeographicMapCellPosition_0 jm_setLastPathGeographicMapCellPosition_1__hU drop
+        l_this jm_getUnitWaypointBehavior_0 l_this jm_getUnitWaypointBehavior_0 jm_getCurrentPathGeographicMapCellPosition_0 jm_setLastPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -484,9 +484,9 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     0 :> l_l_firstColumn!
     0 :> l_l_firstRow!
     0 :> l_l_index!
-    f :> l_jfirst_N105285!
+    f :> l_jfirst_N106235!
     0 :> l_l_index2!
-    f :> l_jfirst_N105293!
+    f :> l_jfirst_N106243!
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     VisibleCellPositionsSingleton__s_getInstance_0 jm_shouldProcess_0 0 number= not [
@@ -501,7 +501,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_sensorGeographicMapCellPositionList l_l_currentGeographicMapCellPosition jm_add_1__hO drop
+            l_this UnitLayer__uget_sensorGeographicMapCellPositionList l_l_currentGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -572,23 +572,23 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 0 l_l_firstRow!
             ] when
             l_l_lastColumn 1 - ji l_l_index!
-            t l_jfirst_N105285!
+            t l_jfirst_N106235!
             [
-                l_jfirst_N105285 not [
+                l_jfirst_N106235 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N105285!
+                f l_jfirst_N106235!
                 l_l_index l_l_firstColumn >= not [
                     2 jx!
                 ] when
                 jx 0 = [
                     l_l_lastRow 1 - ji l_l_index2!
-                    t l_jfirst_N105293!
+                    t l_jfirst_N106243!
                     [
-                        l_jfirst_N105293 not [
+                        l_jfirst_N106243 not [
                             l_l_index2 1 - ji l_l_index2!
                         ] when
-                        f l_jfirst_N105293!
+                        f l_jfirst_N106243!
                         l_l_index2 l_l_firstRow >= not [
                             2 jx!
                         ] when
@@ -599,8 +599,8 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this UnitLayer__uget_sensorGeographicMapCellPositionList l_l_geographicMapCellPosition jm_contains_1__hO 0 number= not not [
-                                l_this UnitLayer__uget_sensorGeographicMapCellPositionList l_l_geographicMapCellPosition jm_add_1__hO drop
+                            l_this UnitLayer__uget_sensorGeographicMapCellPositionList l_l_geographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not [
+                                l_this UnitLayer__uget_sensorGeographicMapCellPositionList l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
@@ -698,13 +698,13 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_setClosestGeographicMapCellHistory_1__pO ( l_this l_p_pathsList -- jres )
+:: UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList ( l_this l_p_pathsList -- jres )
     0 :> l_l_pathsList!
     0 :> l_l_closestIndex!
     0 :> l_l_shortestDistance!
     0 :> l_l_currentDistance!
     0 :> l_l_index!
-    f :> l_jfirst_N106319!
+    f :> l_jfirst_N107269!
     0 :> l_l_geographicMapCellPositionBasicArrayList!
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
@@ -718,12 +718,12 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         Integer__sget_MAX_VALUE l_l_shortestDistance!
         Integer__sget_MAX_VALUE l_l_currentDistance!
         l_l_pathsList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N106319!
+        t l_jfirst_N107269!
         [
-            l_jfirst_N106319 not [
+            l_jfirst_N107269 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N106319!
+            f l_jfirst_N107269!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -770,7 +770,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_geographicMapCellPosition jm_teleportTo_1__hO drop
+                l_this l_l_geographicMapCellPosition jm_teleportTo_1__hO__xGeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -781,13 +781,13 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_init_2__pOO ( l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList -- jres )
+:: UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList ( l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList -- jres )
     0 :> l_l_geographicMapCellHistory!
     0 :> l_l_geographicMapCellPositionBasicArrayList!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellHistory l_l_geographicMapCellHistory!
     l_p_geographicMapCellPositionBasicArrayList l_l_geographicMapCellPositionBasicArrayList!
-    l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList jm_trackAll_1__hO drop
+    l_l_geographicMapCellHistory l_l_geographicMapCellPositionBasicArrayList jm_trackAll_1__hO__xBasicArrayList drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -795,7 +795,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_onMovement_1__pO ( l_this l_p_trackingEvent -- jres )
+:: UnitLayer__m_onMovement_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_e!
@@ -808,7 +808,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
         jx 0 = [
             l_l_layerInterface jm_getGroupInterface_0 0 jr_aget l_this jm_getGroupInterface_0 0 jr_aget number= not [
-                l_this jm_getUnitWaypointBehavior_0 jm_getPossibleTargetList_0 l_l_layerInterface jm_add_1__hO drop
+                l_this jm_getUnitWaypointBehavior_0 jm_getPossibleTargetList_0 l_l_layerInterface jm_add_1__hO__xAdvancedRTSGameLayer drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -842,7 +842,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_onMovementFound_1__pO ( l_this l_p_trackingEvent -- jres )
+:: UnitLayer__m_onMovementFound_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
@@ -853,7 +853,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     ] when
     jx 0 = [
         l_l_layerInterface jm_getGroupInterface_0 0 jr_aget l_this jm_getGroupInterface_0 0 jr_aget number= not [
-            l_this jm_getUnitWaypointBehavior_0 jm_getPossibleTargetList_0 l_l_layerInterface jm_add_1__hO drop
+            l_this jm_getUnitWaypointBehavior_0 jm_getPossibleTargetList_0 l_l_layerInterface jm_add_1__hO__xAdvancedRTSGameLayer drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -913,7 +913,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_processBuiltTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_currentFrame!
     0 :> l_l_size!
@@ -952,7 +952,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU drop
+                SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU__xSound drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -977,7 +977,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
             ] when
         ] if
     ] [
-        l_this l_l_allBinaryLayerManager AdvancedRTSGameLayer__m_processBuiltTick_1__hO drop
+        l_this l_l_allBinaryLayerManager AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -989,7 +989,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_this jm_getUnitWaypointBehavior_0 l_l_allBinaryLayerManager jm_processTick_1__hO drop
+        l_this jm_getUnitWaypointBehavior_0 l_l_allBinaryLayerManager jm_processTick_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -998,7 +998,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_teleportTo_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_point!
     0 :> jret! 0 :> jx!
@@ -1036,7 +1036,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     ] when
     jx 0 = [
         l_l_geographicMapInterface l_l_raceTrackGeographicMap!
-        l_l_raceTrackGeographicMap l_l_geographicMapCellPosition jm_isValid_1__hO 0 number= not not [
+        l_l_raceTrackGeographicMap l_l_geographicMapCellPosition jm_isValid_1__hO__xGeographicMapCellPosition 0 number= not not [
             "Position is not really on the map: " jr_str l_l_geographicMapCellPosition jr_strOf jr_concat Exception__new_1 jthrow drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
@@ -1050,14 +1050,14 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_fire_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_this UnitLayer__uget_fireTimeHelper jm_isTimeTNT_0 0 number= not [
-        l_this l_l_layerManager jm_fireAll_1__hO drop
+        l_this l_l_layerManager jm_fireAll_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1199,12 +1199,12 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N110784!
+    f :> l_jfirst_N111734!
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
@@ -1221,12 +1221,12 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N110784!
+        t l_jfirst_N111734!
         [
-            l_jfirst_N110784 not [
+            l_jfirst_N111734 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N110784!
+            f l_jfirst_N111734!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -1237,7 +1237,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_anyType GameKeyEventUtil__s_getKey_1__hO l_l_key!
+                l_l_anyType GameKeyEventUtil__s_getKey_1__hO__xAny l_l_key!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -1276,7 +1276,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_accelerate_1__pO ( l_this l_p_accelerate -- jres )
+:: UnitLayer__m_accelerate_1__pO__xBasicDecimal ( l_this l_p_accelerate -- jres )
     0 :> l_l_accelerate!
     0 :> jret! 0 :> jx!
     l_p_accelerate l_l_accelerate!
@@ -1288,7 +1288,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_fireAll_1__pO ( l_this l_p_layerManager -- jres )
+:: UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_angleInfo!
     0 :> l_l_angle!
@@ -1306,7 +1306,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_this UnitLayer__uget_hashtable SmallIntegerSingletonFactory__s_getInstance_0 1 jm_getAt_1__hI SmallIntegerSingletonFactory__s_getInstance_0 AngleFactory__s_getInstance_0 l_l_angle jm_getAt_1__hI jm_getValue_0 ji jm_getAt_1__hI jm_put_2__hUU drop
+        l_this UnitLayer__uget_hashtable SmallIntegerSingletonFactory__s_getInstance_0 1 jm_getAt_1__hI SmallIntegerSingletonFactory__s_getInstance_0 AngleFactory__s_getInstance_0 l_l_angle jm_getAt_1__hI jm_getValue_0 ji jm_getAt_1__hI jm_put_2__hUU__xInteger_Integer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1318,7 +1318,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         ] when
     ] when
     jx 0 = [
-        l_l_salvoInterface l_l_layerManager l_l_angle jr_i16 90 jr_i16 jm_process_3__hOII drop
+        l_l_salvoInterface l_l_layerManager l_l_angle jr_i16 90 jr_i16 jm_process_3__hOII__xAllBinaryLayerManager_short_short drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1363,7 +1363,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this jm_getVehicleProperties_0 jm_getVehicleFrictionProperties_0 l_this jm_getVehicleProperties_0 jm_getVelocityProperties_0 l_l_vehicleFrictionProperties jm_getTireFrictionNominator_0 jm_friction_2__hUI drop
+        l_this jm_getVehicleProperties_0 jm_getVehicleFrictionProperties_0 l_this jm_getVehicleProperties_0 jm_getVelocityProperties_0 l_l_vehicleFrictionProperties jm_getTireFrictionNominator_0 jm_friction_2__hUI__xVelocityProperties_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1605,7 +1605,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                                 0 jret! 1 jx!
                             ] when
                             jx 0 = [
-                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
@@ -1616,7 +1616,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                                 0 jret! 1 jx!
                             ] when
                             jx 0 = [
-                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
@@ -1708,7 +1708,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     0 :> l_l_targetAngle!
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N115749!
+    f :> l_jfirst_N116699!
     0 :> l_l_steeringVisitor!
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
@@ -1722,12 +1722,12 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     jx 0 = [
         l_l_list jm_size_0 0 > [
             l_l_list jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N115749!
+            t l_jfirst_N116699!
             [
-                l_jfirst_N115749 not [
+                l_jfirst_N116699 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N115749!
+                f l_jfirst_N116699!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -1797,7 +1797,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 ] when
             ] when
             jx 0 = [
-                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_UP jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_UP jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -1820,7 +1820,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                 ] when
             ] when
             jx 0 = [
-                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_KEY_NUM0 jm_getInstanceForKey_2__hOI jm_add_1__hU drop
+                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_KEY_NUM0 jm_getInstanceForKey_2__hOI jm_add_1__hU__xGameKeyEvent drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -1894,7 +1894,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                     ] when
                 ] when
                 jx 0 = [
-                    DropCellPositionHistory__s_getInstance_0 UnitLayer__s_getPartialpositionlist_0 jm_getCellPositionWithDrop_1__hU l_l_cellPosition!
+                    DropCellPositionHistory__s_getInstance_0 UnitLayer__s_getPartialpositionlist_0 jm_getCellPositionWithDrop_1__hU__xBasicArrayList l_l_cellPosition!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -1914,13 +1914,13 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                         jx 0 = [
                             l_this UnitLayer__uget_x l_l_velocityXScaled ji + ji l_l_x!
                             l_this UnitLayer__uget_y l_l_velocityYScaled ji + ji l_l_y!
-                            l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_this jm_getWidth_0 jm_keepOnMapX_3__hOII l_l_x!
+                            l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_this jm_getWidth_0 jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int l_l_x!
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                         ] when
                         jx 0 = [
-                            l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_this jm_getHeight_0 jm_keepOnMapY_3__hOII l_l_y!
+                            l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_this jm_getHeight_0 jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int l_l_y!
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -1932,7 +1932,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                             ] when
                         ] when
                     ] [
-                        DropCellPositionHistory__s_getInstance_0 l_l_cellPosition jm_getLayerInterface_1__hO l_l_allbinaryLayer!
+                        DropCellPositionHistory__s_getInstance_0 l_l_cellPosition jm_getLayerInterface_1__hO__xGeographicMapCellPosition l_l_allbinaryLayer!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -1943,7 +1943,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this jm_getUnitWaypointBehavior_0 l_l_allbinaryLayer l_l_cellPosition jm_addBuildingChase_2__hOO drop
+                            l_this jm_getUnitWaypointBehavior_0 l_l_allbinaryLayer l_l_cellPosition jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -2018,7 +2018,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: UnitLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_viewX!
@@ -2026,7 +2026,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this jm_isVisible_0 0 number= not [
-        l_this l_l_graphics AdvancedRTSGameLayer__m_paint_1__hO drop
+        l_this l_l_graphics AdvancedRTSGameLayer__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2049,49 +2049,49 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_decalAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+            l_this UnitLayer__uget_decalAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_rangeAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+            l_this UnitLayer__uget_rangeAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_sensorRangeAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+            l_this UnitLayer__uget_sensorRangeAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_damageFloatersPaintableInterface l_l_graphics jm_paint_1__hO drop
+            l_this UnitLayer__uget_damageFloatersPaintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_healthBar l_l_graphics jm_paint_1__hO drop
+            l_this UnitLayer__uget_healthBar l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_captionAnimationHelper l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+            l_this UnitLayer__uget_captionAnimationHelper l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_pathAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+            l_this UnitLayer__uget_pathAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this UnitLayer__uget_resourceAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII drop
+            l_this UnitLayer__uget_resourceAnimation l_l_graphics l_l_viewX l_l_viewY jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -2101,7 +2101,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitLayer__m_onBuildingEvent_1__pO ( l_this l_p_event -- jres )
+:: UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent ( l_this l_p_event -- jres )
     0 :> l_l_event!
     0 :> l_l_buildingLayer!
     0 :> jret! 0 :> jx!
@@ -2111,7 +2111,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this jm_getUnitWaypointBehavior_0 l_l_buildingLayer jm_moveAwayFromBuilding_1__hO drop
+        l_this jm_getUnitWaypointBehavior_0 l_l_buildingLayer jm_moveAwayFromBuilding_1__hO__xBuildingLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2205,7 +2205,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
                     ] when
                     jx 0 = [
                         l_l_damage 10 > [
-                            SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU drop
+                            SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU__xSound drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -2298,7 +2298,7 @@ SYMBOL: UnitLayer__sv_MOVE 0 UnitLayer__sv_MOVE set-global
     l_p_resource l_l_resource!
     l_this l_this UnitLayer__uget_resourceLoad l_l_resource + ji UnitLayer__uset_resourceLoad drop
     0 ;
-:: UnitLayer__m_handleCost_1__pO ( l_this l_p_ownerLayer -- jres )
+:: UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface ( l_this l_p_ownerLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!

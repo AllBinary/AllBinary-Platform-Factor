@@ -46,7 +46,7 @@ SYMBOL: RaceTrackGeographicMap__sinit 0 RaceTrackGeographicMap__sinit set-global
     l_p_geographicMapCellPositionBaseFactory l_l_geographicMapCellPositionBaseFactory!
     l_p_geographicMapCellTypeFactory l_l_geographicMapCellTypeFactory!
     l_p_customMapGeneratorBaseFactory l_l_customMapGeneratorBaseFactory!
-    l_this l_l_raceTrackInfo l_l_raceTrackData l_l_tiledLayerFactoryInterface l_l_raceTrackInfo l_l_raceTrackData jm_getInstance_2__hOO BasicGeographicMapFactory__new_0 l_l_raceTrackInfo l_l_raceTrackData l_l_tiledLayerFactoryInterface l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellTypeFactory jm_getInstance_5__hOOOOO l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellPositionBaseFactory l_l_geographicMapCellTypeFactory BaseRaceTrackGeographicMap__init_7 drop
+    l_this l_l_raceTrackInfo l_l_raceTrackData l_l_tiledLayerFactoryInterface l_l_raceTrackInfo l_l_raceTrackData jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData BasicGeographicMapFactory__new_0 l_l_raceTrackInfo l_l_raceTrackData l_l_tiledLayerFactoryInterface l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellTypeFactory jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory l_l_geographicMapCellPositionFactoryInterface l_l_geographicMapCellPositionBaseFactory l_l_geographicMapCellTypeFactory BaseRaceTrackGeographicMap__init_7 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -81,7 +81,7 @@ SYMBOL: RaceTrackGeographicMap__sinit 0 RaceTrackGeographicMap__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackGeographicMap__m_isValid_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_customMapArray!
     0 :> l_l_stringBuffer!

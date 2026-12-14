@@ -179,7 +179,7 @@ SYMBOL: BasicGeographicMapCellPositionFactory__sinit 0 BasicGeographicMapCellPos
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapCellPositionFactory__m_visit_1__pO ( l_this l_p_geographicMapCelPositionFactoryInitVisitorInterface -- jres )
+:: BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface ( l_this l_p_geographicMapCelPositionFactoryInitVisitorInterface -- jres )
     0 :> l_l_geographicMapCelPositionFactoryInitVisitorInterface!
     0 :> l_l_tiledLayer!
     0 :> l_l_columns!
@@ -235,7 +235,7 @@ SYMBOL: BasicGeographicMapCellPositionFactory__sinit 0 BasicGeographicMapCellPos
                             ] when
                         ] when
                         jx 0 = [
-                            l_l_geographicMapCelPositionFactoryInitVisitorInterface l_l_tiledLayer l_l_cellPosition jm_visit_2__hOO drop
+                            l_l_geographicMapCelPositionFactoryInitVisitorInterface l_l_tiledLayer l_l_cellPosition jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -297,7 +297,7 @@ SYMBOL: BasicGeographicMapCellPositionFactory__sinit 0 BasicGeographicMapCellPos
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapCellPositionFactory__m_getInstance_1__pO ( l_this l_p_anotherMapGeographicMapCellPosition -- jres )
+:: BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition ( l_this l_p_anotherMapGeographicMapCellPosition -- jres )
     0 :> l_l_anotherMapGeographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_anotherMapGeographicMapCellPosition l_l_anotherMapGeographicMapCellPosition!

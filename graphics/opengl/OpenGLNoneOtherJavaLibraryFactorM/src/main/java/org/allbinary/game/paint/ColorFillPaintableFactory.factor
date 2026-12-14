@@ -69,7 +69,7 @@ SYMBOL: ColorFillPaintableFactory__sv_instance 0 ColorFillPaintableFactory__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: ColorFillPaintableFactory__m_getInstance_2__pOZ ( l_this l_p_basicColor l_p_forThreedCanvas -- jres )
+:: ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean ( l_this l_p_basicColor l_p_forThreedCanvas -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_forThreedCanvas!
     0 :> l_l_operatingSystem!

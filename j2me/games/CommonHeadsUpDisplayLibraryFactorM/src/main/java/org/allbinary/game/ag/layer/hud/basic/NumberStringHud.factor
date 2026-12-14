@@ -95,7 +95,7 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NumberStringHud__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: NumberStringHud__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -105,13 +105,13 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_font l_this NumberStringHud__uget_prependString jm_stringWidth_1__hS l_l_font MyFontProcessor__s_defaultCharWidth_1__hO + ji NumberStringHud__uset_offset drop
+        l_this l_l_font l_this NumberStringHud__uget_prependString jm_stringWidth_1__hS l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont + ji NumberStringHud__uset_offset drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -173,7 +173,7 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NumberStringHud__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: NumberStringHud__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -185,7 +185,7 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NumberStringHud__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -197,7 +197,7 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this NumberStringHud__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this NumberStringHud__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -212,13 +212,13 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray 0 l_l_len l_l_x l_l_y 0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray 0 l_l_len l_l_x l_l_y 0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray2 0 l_l_len2 l_l_x l_this NumberStringHud__uget_offset - ji l_l_y 0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray2 0 l_l_len2 l_l_x l_this NumberStringHud__uget_offset - ji l_l_y 0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -227,7 +227,7 @@ SYMBOL: NumberStringHud__sinit 0 NumberStringHud__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NumberStringHud__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: NumberStringHud__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

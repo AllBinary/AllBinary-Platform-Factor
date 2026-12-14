@@ -45,7 +45,7 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
     ] when
     jx 0 = [
         l_this GameScrollMenuPaintable__initFields drop
-        l_this l_l_basicColor jm_setColor_1__hO drop
+        l_this l_l_basicColor jm_setColor_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -85,11 +85,11 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameScrollMenuPaintable__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     l_p_eventObject l_l_eventObject!
     0 ;
-:: GameScrollMenuPaintable__m_setColor_1__pO ( l_this l_p_basicColor -- jres )
+:: GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_mainGameDemoStatePaintable!
     0 :> l_l_formPaintable!
@@ -97,7 +97,7 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
     0 :> l_l_item!
     0 :> l_l_stringComponent!
     0 :> l_l_index!
-    f :> l_jfirst_N74560!
+    f :> l_jfirst_N74595!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
     l_this jm_getMainDemoStatePaintable_0 l_l_mainGameDemoStatePaintable!
@@ -117,13 +117,13 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_mainGameDemoStatePaintable jm_getOwnershipPaintableInterface_0 l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_l_mainGameDemoStatePaintable jm_getOwnershipPaintableInterface_0 l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_basicColor jm_setButtonBasicColor_1__hO drop
+        l_l_scrollSelectionForm l_l_basicColor jm_setButtonBasicColor_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -132,12 +132,12 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
         0 l_l_item!
         0 l_l_stringComponent!
         l_l_scrollSelectionForm jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N74560!
+        t l_jfirst_N74595!
         [
-            l_jfirst_N74560 not [
+            l_jfirst_N74595 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N74560!
+            f l_jfirst_N74595!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -155,7 +155,7 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
             ] when
             jx 0 = [
                 l_l_stringComponent 0 number= not [
-                    l_l_stringComponent l_l_basicColor jm_setForegroundBasicColor_1__hO drop
+                    l_l_stringComponent l_l_basicColor jm_setForegroundBasicColor_1__hO__xBasicColor drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

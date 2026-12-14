@@ -77,11 +77,11 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
-    l_this CustomTextBoxIndexedAnimation__uget_customTextBox jm_getTextFieldItem_0 l_l_basicColor jm_setForegroundBasicColorP_1__hO drop
+    l_this CustomTextBoxIndexedAnimation__uget_customTextBox jm_getTextFieldItem_0 l_l_basicColor jm_setForegroundBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -89,11 +89,11 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
-    l_this CustomTextBoxIndexedAnimation__uget_customTextBox jm_getTextFieldItem_0 l_l_basicColor jm_setBackgroundBasicColorP_1__hO drop
+    l_this CustomTextBoxIndexedAnimation__uget_customTextBox jm_getTextFieldItem_0 l_l_basicColor jm_setBackgroundBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -101,7 +101,7 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO ( l_this l_p_text l_p_textChangeListener -- jres )
+:: CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener ( l_this l_p_text l_p_textChangeListener -- jres )
     0 :> l_l_text!
     0 :> l_l_textChangeListener!
     0 :> jret! 0 :> jx!
@@ -116,7 +116,7 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -187,7 +187,7 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -195,7 +195,7 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this CustomTextBoxIndexedAnimation__uget_customTextBox l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+    l_this CustomTextBoxIndexedAnimation__uget_customTextBox l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -203,7 +203,7 @@ SYMBOL: CustomTextBoxIndexedAnimation__sinit 0 CustomTextBoxIndexedAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
+:: CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

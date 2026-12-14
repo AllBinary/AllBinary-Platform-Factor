@@ -98,7 +98,7 @@ SYMBOL: SimpleTextPaintable__sinit 0 SimpleTextPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SimpleTextPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -129,12 +129,12 @@ SYMBOL: SimpleTextPaintable__sinit 0 SimpleTextPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleTextPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: SimpleTextPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_width!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this SimpleTextPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this SimpleTextPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -160,7 +160,7 @@ SYMBOL: SimpleTextPaintable__sinit 0 SimpleTextPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleTextPaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor SimpleTextPaintable__uset_basicColor drop

@@ -70,7 +70,7 @@ SYMBOL: BoundsChangeEventHandler__sv_SINGLETON 0 BoundsChangeEventHandler__sv_SI
         0 jret! 1 jx!
     ] when
     jret ;
-:: BoundsChangeEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_boundsChangeEventListener!
@@ -78,7 +78,7 @@ SYMBOL: BoundsChangeEventHandler__sv_SINGLETON 0 BoundsChangeEventHandler__sv_SI
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_boundsChangeEventListener!
-    l_l_boundsChangeEventListener l_l_eventObject jm_onBoundsChangeEvent_1__hO drop
+    l_l_boundsChangeEventListener l_l_eventObject jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -97,7 +97,7 @@ SYMBOL: ShaderManager__sv_instance 0 ShaderManager__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ShaderManager__m_load_4__pOSAI ( l_this l_p_gl l_p_resource l_p_shaderAsStringArray l_p_shaderType -- jres )
+:: ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int ( l_this l_p_gl l_p_resource l_p_shaderAsStringArray l_p_shaderType -- jres )
     0 :> l_l_gl!
     0 :> l_l_resource!
     0 :> l_l_shaderAsStringArray!
@@ -112,7 +112,7 @@ SYMBOL: ShaderManager__sv_instance 0 ShaderManager__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ShaderManager__m_loadShader_4__pOSOI ( l_this l_p_gl l_p_resource l_p_stringList l_p_shaderType -- jres )
+:: ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int ( l_this l_p_gl l_p_resource l_p_stringList l_p_shaderType -- jres )
     0 :> l_l_gl!
     0 :> l_l_resource!
     0 :> l_l_stringList!

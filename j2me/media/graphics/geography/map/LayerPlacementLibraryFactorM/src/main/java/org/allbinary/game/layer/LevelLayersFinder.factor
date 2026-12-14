@@ -78,7 +78,7 @@ SYMBOL: LevelLayersFinder__sv_instance 0 LevelLayersFinder__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: LevelLayersFinder__m_get_1__pO ( l_this l_p_hashtable -- jres )
+:: LevelLayersFinder__m_get_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_smallIntegerSingletonFactory!
     0 :> l_l_list!
@@ -108,13 +108,13 @@ SYMBOL: LevelLayersFinder__sv_instance 0 LevelLayersFinder__sv_instance set-glob
         0 l_l_layerHashtableCanBeNull!
         0 l_l_integerCanBeNull!
         0 l_l_cachedIntegerCanBeNull!
-        [ jx 0 = [ l_this LevelLayersFinder__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_l_hashtable l_this LevelLayersFinder__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO jm_get_1__hO l_l_layerHashtableCanBeNull!
+        [ jx 0 = [ l_this LevelLayersFinder__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_l_hashtable l_this LevelLayersFinder__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration jm_get_1__hO__xAny l_l_layerHashtableCanBeNull!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_layerHashtableCanBeNull Layer__sget_ID jm_get_1__hO l_l_integerCanBeNull!
+                l_l_layerHashtableCanBeNull Layer__sget_ID jm_get_1__hO__xAny l_l_integerCanBeNull!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -126,8 +126,8 @@ SYMBOL: LevelLayersFinder__sv_instance 0 LevelLayersFinder__sv_instance set-glob
                 ] when
             ] when
             jx 0 = [
-                l_l_list l_l_cachedIntegerCanBeNull jm_contains_1__hO 0 number= not not [
-                    l_l_list l_l_cachedIntegerCanBeNull jm_add_1__hO drop
+                l_l_list l_l_cachedIntegerCanBeNull jm_contains_1__hO__xInteger 0 number= not not [
+                    l_l_list l_l_cachedIntegerCanBeNull jm_add_1__hO__xInteger drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

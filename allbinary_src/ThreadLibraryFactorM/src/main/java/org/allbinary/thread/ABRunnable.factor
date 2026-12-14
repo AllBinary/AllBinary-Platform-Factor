@@ -61,7 +61,7 @@ SYMBOL: ABRunnable__sinit 0 ABRunnable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ABRunnable__m_setThread_1__pO ( l_this l_p_thread -- jres )
+:: ABRunnable__m_setThread_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     l_p_thread l_l_thread!
     0 ;

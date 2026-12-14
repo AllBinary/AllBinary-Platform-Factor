@@ -46,7 +46,7 @@ SYMBOL: VectorToImageArrayRotationAnimationFactory__sinit 0 VectorToImageArrayRo
     l_p_vectorInfo l_l_vectorInfo!
     l_p_basicColor l_l_basicColor!
     l_p_animationBehaviorFactory l_l_animationBehaviorFactory!
-    l_this AnimationFrameToImageUtil__s_getInstance_0 l_l_vectorInfo jm_getWidth_0 l_l_vectorInfo jm_getHeight_0 l_l_vectorInfo jm_getPoints_0 l_l_basicColor l_l_animationBehaviorFactory jm_getOrCreateInstance_0 VectorAnimation__s_createVectorAnimation_3__hUOU jm_getInstanceTranslate_3__hIIU PrimitiveIntUtil__s_getArrayInstance_0 0 0 0 0 l_l_animationBehaviorFactory BaseImageAnimationFactory__init_7 drop
+    l_this AnimationFrameToImageUtil__s_getInstance_0 l_l_vectorInfo jm_getWidth_0 l_l_vectorInfo jm_getHeight_0 l_l_vectorInfo jm_getPoints_0 l_l_basicColor l_l_animationBehaviorFactory jm_getOrCreateInstance_0 VectorAnimation__s_createVectorAnimation_3__hUOU__xintAA_BasicColor_AnimationBehavior jm_getInstanceTranslate_3__hIIU__xint_int_VectorAnimation PrimitiveIntUtil__s_getArrayInstance_0 0 0 0 0 l_l_animationBehaviorFactory BaseImageAnimationFactory__init_7 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -117,7 +117,7 @@ SYMBOL: VectorToImageArrayRotationAnimationFactory__sinit 0 VectorToImageArrayRo
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

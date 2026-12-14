@@ -61,7 +61,7 @@ SYMBOL: DragVelocityBehavior__sv_instance 0 DragVelocityBehavior__sv_instance se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DragVelocityBehavior__m_reduce_3__pOII ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
+:: DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> l_l_denominator!
@@ -112,7 +112,7 @@ SYMBOL: DragVelocityBehavior__sv_instance 0 DragVelocityBehavior__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: DragVelocityBehavior__m_reduceX_3__pOII ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
+:: DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> l_l_denominator!
@@ -143,7 +143,7 @@ SYMBOL: DragVelocityBehavior__sv_instance 0 DragVelocityBehavior__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: DragVelocityBehavior__m_reduceY_3__pOII ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
+:: DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int ( l_this l_p_velocityProperties l_p_nominator l_p_denominator -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_nominator!
     0 :> l_l_denominator!

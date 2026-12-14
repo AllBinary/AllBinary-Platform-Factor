@@ -89,7 +89,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         ] when
     ] when
     jx 0 = [
-        l_this l_l_total l_l_countedPickedUpLayerInterfaceFactory jm_init_2__hIO drop
+        l_this l_l_total l_l_countedPickedUpLayerInterfaceFactory jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -111,7 +111,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -136,13 +136,13 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_init_2__pIO ( l_this l_p_total l_p_countedPickedUpLayerInterfaceFactory -- jres )
+:: CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory ( l_this l_p_total l_p_countedPickedUpLayerInterfaceFactory -- jres )
     0 :> l_l_total!
     0 :> l_l_countedPickedUpLayerInterfaceFactory!
     0 :> jret! 0 :> jx!
     l_p_total l_l_total!
     l_p_countedPickedUpLayerInterfaceFactory l_l_countedPickedUpLayerInterfaceFactory!
-    l_this l_l_countedPickedUpLayerInterfaceFactory jm_setCountedPickedUpLayerInterfaceFactory_1__hO drop
+    l_this l_l_countedPickedUpLayerInterfaceFactory jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -151,7 +151,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
+:: CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -167,7 +167,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this jm_getCountedPickedUpLayerInterfaceFactory_0 l_l_hashtable l_l_x l_l_y l_l_z jm_getNextInstance_4__hOIII jret! 1 jx!
+            l_this jm_getCountedPickedUpLayerInterfaceFactory_0 l_l_hashtable l_l_x l_l_y l_l_z jm_getNextInstance_4__hOIII__xABHashtable_int_int_int jret! 1 jx!
         ] when
     ] [
         "No more left. Could use a listener to automatically remove" jr_str Exception__new_1 jthrow drop
@@ -200,11 +200,11 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this CountedLayerInterfaceFactoryPart__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this CountedLayerInterfaceFactoryPart__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -212,7 +212,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
@@ -223,7 +223,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO ( l_this l_p_animationInterface -- jres )
+:: CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     l_p_animationInterface l_l_animationInterface!
     l_this l_l_animationInterface CountedLayerInterfaceFactoryPart__uset_animationInterface drop
@@ -254,7 +254,7 @@ SYMBOL: CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO ( l_this l_p_countedPickedUpLayerInterfaceFactory -- jres )
+:: CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory ( l_this l_p_countedPickedUpLayerInterfaceFactory -- jres )
     0 :> l_l_countedPickedUpLayerInterfaceFactory!
     l_p_countedPickedUpLayerInterfaceFactory l_l_countedPickedUpLayerInterfaceFactory!
     l_this l_l_countedPickedUpLayerInterfaceFactory CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory drop

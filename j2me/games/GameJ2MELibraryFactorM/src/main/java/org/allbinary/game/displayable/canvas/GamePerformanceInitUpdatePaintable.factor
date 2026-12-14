@@ -85,7 +85,7 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -95,7 +95,7 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_font 2 MyFontProcessor__s_defaultStringWidth_2__hOI GamePerformanceInitUpdatePaintable__uset_defaultStringWidth drop
+        l_this l_l_font 2 MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int GamePerformanceInitUpdatePaintable__uset_defaultStringWidth drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -122,7 +122,7 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
         0 jret! 1 jx!
     ] when
     jret ;
-:: GamePerformanceInitUpdatePaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_charArray!
     0 :> l_l_charArray2!
@@ -133,7 +133,7 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
     f :> l_jfirst_N71240!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this GamePerformanceInitUpdatePaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this GamePerformanceInitUpdatePaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -174,13 +174,13 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
             jx 0 = [
                 l_l_charArray jr_alen l_l_size2!
                 l_l_charArray2 jr_alen l_l_size3!
-                l_l_graphics l_l_charArray 0 l_l_size2 0 l_this GamePerformanceInitUpdatePaintable__uget_yArray l_l_index jr_aget 0 jm_drawChars_6__hAIIIII drop
+                l_l_graphics l_l_charArray 0 l_l_size2 0 l_this GamePerformanceInitUpdatePaintable__uget_yArray l_l_index jr_aget 0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_graphics l_l_charArray2 0 l_l_size3 l_l_size2 l_this GamePerformanceInitUpdatePaintable__uget_defaultStringWidth * ji l_this GamePerformanceInitUpdatePaintable__uget_yArray l_l_index 1 + ji jr_aget 0 jm_drawChars_6__hAIIIII drop
+                l_l_graphics l_l_charArray2 0 l_l_size3 l_l_size2 l_this GamePerformanceInitUpdatePaintable__uget_defaultStringWidth * ji l_this GamePerformanceInitUpdatePaintable__uget_yArray l_l_index 1 + ji jr_aget 0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

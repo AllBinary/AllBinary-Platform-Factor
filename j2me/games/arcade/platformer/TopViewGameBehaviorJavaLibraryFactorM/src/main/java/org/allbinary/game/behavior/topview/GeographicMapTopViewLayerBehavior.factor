@@ -55,7 +55,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -74,7 +74,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_geographicMapCellPosition!
@@ -91,7 +91,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPositionList l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPositionList l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_geographicMapCellPositionList!
@@ -108,7 +108,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO ( l_this l_p_velocityProperties l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition -- jres )
+:: GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ( l_this l_p_velocityProperties l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
@@ -118,7 +118,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     0 ;
-:: GeographicMapTopViewLayerBehavior__m_left_4__pAAOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -128,7 +128,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
     l_p_velocityProperties l_l_velocityProperties!
     l_p_layer l_l_layer!
     0 ;
-:: GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -147,7 +147,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_geographicMapCellPosition!
@@ -163,7 +163,7 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
     l_p_x l_l_x!
     l_p_y l_l_y!
     0 ;
-:: GeographicMapTopViewLayerBehavior__m_right_4__pAAOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -173,25 +173,25 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
     l_p_velocityProperties l_l_velocityProperties!
     l_p_layer l_l_layer!
     0 ;
-:: GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray -- jres )
+:: GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_size!
     0 :> l_l_basicTopViewGeographicMapCellTypeFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N72557!
+    f :> l_jfirst_N72572!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterfaceArray l_l_geographicMapInterfaceArray!
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_l_geographicMapInterfaceArray jr_alen l_l_size!
     0 l_l_basicTopViewGeographicMapCellTypeFactory!
     0 l_l_index!
-    t l_jfirst_N72557!
+    t l_jfirst_N72572!
     [
-        l_jfirst_N72557 not [
+        l_jfirst_N72572 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N72557!
+        f l_jfirst_N72572!
         l_l_index l_l_size < not [
             2 jx!
         ] when
@@ -220,25 +220,25 @@ SYMBOL: GeographicMapTopViewLayerBehavior__sinit 0 GeographicMapTopViewLayerBeha
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray -- jres )
+:: GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_size!
     0 :> l_l_basicTopViewGeographicMapCellTypeFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N72922!
+    f :> l_jfirst_N72937!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterfaceArray l_l_geographicMapInterfaceArray!
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_l_geographicMapInterfaceArray jr_alen l_l_size!
     0 l_l_basicTopViewGeographicMapCellTypeFactory!
     0 l_l_index!
-    t l_jfirst_N72922!
+    t l_jfirst_N72937!
     [
-        l_jfirst_N72922 not [
+        l_jfirst_N72937 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N72922!
+        f l_jfirst_N72937!
         l_l_index l_l_size < not [
             2 jx!
         ] when

@@ -76,7 +76,7 @@ SYMBOL: Unit1DecalGameResources__sv_instance 0 Unit1DecalGameResources__sv_insta
         l_l_SMALL l_l_SIZE_FIVE!
         l_l_SMALL l_l_SIZE_SIX!
         5 jr_avec l_l_SMALL suffix! l_l_MEDIUM suffix! l_l_SIZE_FOUR suffix! l_l_SIZE_FIVE suffix! l_l_SIZE_SIX suffix! jr_arrayOf l_l_SIZE!
-        l_this l_l_ROOT l_l_SIZE BasicGameResources__m_init_2__hSA drop
+        l_this l_l_ROOT l_l_SIZE BasicGameResources__m_init_2__hSA__xString_StringA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

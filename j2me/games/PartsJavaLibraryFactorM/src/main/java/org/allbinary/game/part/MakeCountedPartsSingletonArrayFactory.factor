@@ -84,7 +84,7 @@ SYMBOL: MakeCountedPartsSingletonArrayFactory__sv_instance 0 MakeCountedPartsSin
         0 jret! 1 jx!
     ] when
     jret ;
-:: MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA ( l_this l_p_partInterfaceArray -- jres )
+:: MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA ( l_this l_p_partInterfaceArray -- jres )
     0 :> l_l_partInterfaceArray!
     0 :> l_l_index!
     f :> l_jfirst_N69594!
@@ -157,7 +157,7 @@ SYMBOL: MakeCountedPartsSingletonArrayFactory__sv_instance 0 MakeCountedPartsSin
                 ] when
             ] when
             jx 0 = [
-                l_this MakeCountedPartsSingletonArrayFactory__uget_list 0 l_l_layerInterfaceFactoryInterface CountedLayerInterfaceFactoryPart__new_2 jm_add_1__hO drop
+                l_this MakeCountedPartsSingletonArrayFactory__uget_list 0 l_l_layerInterfaceFactoryInterface CountedLayerInterfaceFactoryPart__new_2 jm_add_1__hO__xCountedLayerInterfaceFactoryPart drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

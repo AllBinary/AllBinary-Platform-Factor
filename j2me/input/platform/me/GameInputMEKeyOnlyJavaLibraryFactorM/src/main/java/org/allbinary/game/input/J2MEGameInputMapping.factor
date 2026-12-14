@@ -53,7 +53,7 @@ SYMBOL: J2MEGameInputMapping__sinit 0 J2MEGameInputMapping__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: J2MEGameInputMapping__m_init_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -68,7 +68,7 @@ SYMBOL: J2MEGameInputMapping__sinit 0 J2MEGameInputMapping__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_abeClientInformation PersistentInputMapping__m_init_1__hO drop
+        l_this l_l_abeClientInformation PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -80,7 +80,7 @@ SYMBOL: J2MEGameInputMapping__sinit 0 J2MEGameInputMapping__sinit set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation jm_save_1__hO drop
+                l_this l_l_abeClientInformation jm_save_1__hO__xAbeClientInformationInterface drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -91,7 +91,7 @@ SYMBOL: J2MEGameInputMapping__sinit 0 J2MEGameInputMapping__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEGameInputMapping__m_isDelete_1__pO ( l_this l_p_input -- jres )
+:: J2MEGameInputMapping__m_isDelete_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -104,7 +104,7 @@ SYMBOL: J2MEGameInputMapping__sinit 0 J2MEGameInputMapping__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEGameInputMapping__m_isSystemInput_1__pO ( l_this l_p_input -- jres )
+:: J2MEGameInputMapping__m_isSystemInput_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!

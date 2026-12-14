@@ -61,7 +61,7 @@ SYMBOL: NullRecordComparator__sv_NULL_RECORD_COMPARATOR 0 NullRecordComparator__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullRecordComparator__m_compare_2__pAA ( l_this l_p_rec1 l_p_rec2 -- jres )
+:: NullRecordComparator__m_compare_2__pAA__xbyteA_byteA ( l_this l_p_rec1 l_p_rec2 -- jres )
     0 :> l_l_rec1!
     0 :> l_l_rec2!
     0 :> jret! 0 :> jx!

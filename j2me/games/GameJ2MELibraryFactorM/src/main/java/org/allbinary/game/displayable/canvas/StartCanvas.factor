@@ -273,7 +273,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
     jx 0 = [
         l_this l_l_overlayPaintable StartCanvas__uset_overlayPaintable drop
         l_this l_l_highScoresFactoryInterface StartCanvas__uset_highScoresFactoryInterface drop
-        l_this l_l_paintable jm_setDefaultPaintableInterface_1__hO drop
+        l_this l_l_paintable jm_setDefaultPaintableInterface_1__hO__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -323,7 +323,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -335,7 +335,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> l_l_scrollSelectionForm!
     0 :> l_l_formType!
@@ -361,7 +361,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO drop
+                    l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO__xRectangle_FormType drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -442,7 +442,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_l_list jm_size_0 0 > [ l_l_inApplicationPurchaseFactory l_l_list 0 jm_get_1__hI jm_isPurchased_1__hO 0 number= not not ] [ f ] if [
+                        l_l_list jm_size_0 0 > [ l_l_inApplicationPurchaseFactory l_l_list 0 jm_get_1__hI jm_isPurchased_1__hO__xLockableFeature 0 number= not not ] [ f ] if [
                             l_l_commandList l_l_gameCommandsFactory jgetf_BUY_COMMAND jm_add_1__hU drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
@@ -524,12 +524,12 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: StartCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> l_l_commandArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N100178!
+    f :> l_jfirst_N100746!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
     l_this jm_removeAllCommands_0 drop
@@ -545,17 +545,17 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
     jx 0 = [
         l_l_commandArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N100178!
+        t l_jfirst_N100746!
         [
-            l_jfirst_N100178 not [
+            l_jfirst_N100746 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N100178!
+            f l_jfirst_N100746!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_commandArray l_l_index jr_aget jm_addCommand_1__hO drop
+                l_this l_l_commandArray l_l_index jr_aget jm_addCommand_1__hO__xCommand drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -573,7 +573,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -586,7 +586,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
     0 ;
 :: StartCanvas__m_mediaInit_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    EarlySoundsFactory__s_getInstance_0 AllBinaryMediaManager__s_init_1__hU drop
+    EarlySoundsFactory__s_getInstance_0 AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -594,7 +594,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_itemStateChanged_1__pO ( l_this l_p_item -- jres )
+:: StartCanvas__m_itemStateChanged_1__pO__xLcduiItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_item l_l_item!
@@ -762,7 +762,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
                     2 jx!
                 ] when
                 jx 0 = [
-                    DownGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    DownGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -817,7 +817,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
                     2 jx!
                 ] when
                 jx 0 = [
-                    UpGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    UpGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -907,7 +907,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setLoadStateHashtable_1__pO ( l_this l_p_hashtable -- jres )
+:: StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
@@ -949,40 +949,40 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
     0 :> l_l_isNotUsed!
     l_p_isNotUsed l_l_isNotUsed!
     0 ;
-:: StartCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: StartCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this StartCanvas__uget_paintableInterface l_l_graphics jm_paint_1__hO drop
+    l_this StartCanvas__uget_paintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this StartCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 jm_paintXY_3__hOII drop
+        l_this StartCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this StartCanvas__uget_highScoresPaintable l_l_graphics jm_paint_1__hO drop
+        l_this StartCanvas__uget_highScoresPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this jm_getBasicGameDemoPaintable_0 l_l_graphics jm_paint_1__hO drop
+        l_this jm_getBasicGameDemoPaintable_0 l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this StartCanvas__uget_overlayPaintable l_l_graphics jm_paint_1__hO drop
+        l_this StartCanvas__uget_overlayPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this StartCanvas__uget_progressPaintable l_l_graphics jm_paint_1__hO drop
+        l_this StartCanvas__uget_progressPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -991,16 +991,16 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: StartCanvas__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this StartCanvas__uget_paintableInterface l_l_graphics jm_paintThreed_1__hO drop
+    l_this StartCanvas__uget_paintableInterface l_l_graphics jm_paintThreed_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this StartCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 0 jm_paintThreedXYZ_4__hOIII drop
+        l_this StartCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 0 jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1039,7 +1039,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
                     l_l_highScores NullHighScoresSingletonFactory__s_getInstance_0 number= [
                         0 l_l_newState!
                     ] [
-                        l_this jm_getRealHighScoresPaintable_0 l_l_highScores jm_setHighScores_1__hO drop
+                        l_this jm_getRealHighScoresPaintable_0 l_l_highScores jm_setHighScores_1__hO__xHighScores drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -1494,7 +1494,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setGameState_1__pO ( l_this l_p_gameState -- jres )
+:: StartCanvas__m_setGameState_1__pO__xGameState ( l_this l_p_gameState -- jres )
     0 :> l_l_gameState!
     l_p_gameState l_l_gameState!
     0 ;
@@ -1537,7 +1537,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setSpecialAnimationInterface_1__pO ( l_this l_p_specialAnimationInterface -- jres )
+:: StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation ( l_this l_p_specialAnimationInterface -- jres )
     0 :> l_l_specialAnimationInterface!
     0 :> jret! 0 :> jx!
     l_p_specialAnimationInterface l_l_specialAnimationInterface!
@@ -1557,7 +1557,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setPaintableInterface_1__pO ( l_this l_p_paintableInterface -- jres )
+:: StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface ( l_this l_p_paintableInterface -- jres )
     0 :> l_l_paintableInterface!
     l_p_paintableInterface l_l_paintableInterface!
     l_this l_l_paintableInterface StartCanvas__uset_paintableInterface drop
@@ -1569,7 +1569,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setDefaultPaintableInterface_1__pO ( l_this l_p_defaultPaintableInterface -- jres )
+:: StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable ( l_this l_p_defaultPaintableInterface -- jres )
     0 :> l_l_defaultPaintableInterface!
     l_p_defaultPaintableInterface l_l_defaultPaintableInterface!
     l_this l_l_defaultPaintableInterface StartCanvas__uset_defaultPaintableInterface drop
@@ -1588,7 +1588,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setMenuInputProcessor_1__pO ( l_this l_p_menuInputProcessor -- jres )
+:: StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ( l_this l_p_menuInputProcessor -- jres )
     0 :> l_l_menuInputProcessor!
     l_p_menuInputProcessor l_l_menuInputProcessor!
     l_this l_l_menuInputProcessor StartCanvas__uset_menuInputProcessor drop
@@ -1607,7 +1607,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setMenuForm_1__pO ( l_this l_p_menuForm -- jres )
+:: StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm ( l_this l_p_menuForm -- jres )
     0 :> l_l_menuForm!
     l_p_menuForm l_l_menuForm!
     l_this l_l_menuForm StartCanvas__uset_menuForm drop
@@ -1626,7 +1626,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartCanvas__m_setBasicGameDemoPaintable_1__pO ( l_this l_p_basicGameDemoPaintable -- jres )
+:: StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable ( l_this l_p_basicGameDemoPaintable -- jres )
     0 :> l_l_basicGameDemoPaintable!
     l_p_basicGameDemoPaintable l_l_basicGameDemoPaintable!
     l_this l_l_basicGameDemoPaintable StartCanvas__uset_basicGameDemoPaintable drop

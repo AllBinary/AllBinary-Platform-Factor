@@ -124,7 +124,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO ( l_this l_p_abeClientInformation l_p_gameInfo -- jres )
+:: HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo ( l_this l_p_abeClientInformation l_p_gameInfo -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_gameInfo!
     0 :> l_l_size!
@@ -156,7 +156,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation l_l_gameInfo l_l_integer jm_intValue_0 jm_delete_3__hOOI drop
+                l_this l_l_abeClientInformation l_l_gameInfo l_l_integer jm_intValue_0 jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -177,16 +177,16 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreNamePersistanceSingleton__m_getRecordId_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil l_l_abeClientInformation l_this HighScoreNamePersistanceSingleton__uget_RECORD_ID jm_getRecordId_2__hOS jret! 1 jx!
+    l_this HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil l_l_abeClientInformation l_this HighScoreNamePersistanceSingleton__uget_RECORD_ID jm_getRecordId_2__hOS__xAbeClientInformationInterface_String jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreNamePersistanceSingleton__m_delete_3__pOOI ( l_this l_p_abeClientInformation l_p_gameInfo l_p_deleteId -- jres )
+:: HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int ( l_this l_p_abeClientInformation l_p_gameInfo l_p_deleteId -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_gameInfo!
     0 :> l_l_deleteId!
@@ -204,7 +204,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
             2 jx!
         ] when
         jx 0 = [
-            l_this l_l_abeClientInformation jm_getRecordId_1__hO 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
+            l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -265,7 +265,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreNamePersistanceSingleton__m_load_2__pOO ( l_this l_p_abeClientInformation l_p_gameInfo -- jres )
+:: HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo ( l_this l_p_abeClientInformation l_p_gameInfo -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_gameInfo!
     0 :> l_l_recordStore!
@@ -285,7 +285,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     [
         l_this HighScoreNamePersistanceSingleton__uget_name StringUtil__s_getInstance_0 jgetf_EMPTY_STRING number= [
             "Loading id: " jr_str l_l_LOADING_ID!
-            l_this l_l_abeClientInformation jm_getRecordId_1__hO 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
+            l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -317,7 +317,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
                         ] when
                     ] when
                     jx 0 = [
-                        l_this HighScoreNamePersistanceSingleton__uget_tsUtil l_l_recordStore l_l_id jm_getRecord_2__hOI l_l_recordAsBytes!
+                        l_this HighScoreNamePersistanceSingleton__uget_tsUtil l_l_recordStore l_l_id jm_getRecord_2__hOI__xRecordStore_int l_l_recordAsBytes!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -346,7 +346,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
                         ] when
                     ] when
                     jx 0 = [
-                        l_this HighScoreNamePersistanceSingleton__uget_nameBasicArrayList l_l_smallIntegerSingletonFactory l_l_id jm_getAt_1__hI jm_add_1__hU drop
+                        l_this HighScoreNamePersistanceSingleton__uget_nameBasicArrayList l_l_smallIntegerSingletonFactory l_l_id jm_getAt_1__hI jm_add_1__hU__xInteger drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -365,7 +365,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     jexc get-global 0 number= not [ jcid_Exception jr_catch ] [ f ] if [
         jexc get-global l_l_e!
         0 jexc set-global
-        l_this l_l_abeClientInformation l_l_gameInfo l_this HighScoreNamePersistanceSingleton__uget_name jm_save_3__hOOS drop
+        l_this l_l_abeClientInformation l_l_gameInfo l_this HighScoreNamePersistanceSingleton__uget_name jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -428,7 +428,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreNamePersistanceSingleton__m_save_3__pOOS ( l_this l_p_abeClientInformation l_p_gameInfo l_p_name -- jres )
+:: HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String ( l_this l_p_abeClientInformation l_p_gameInfo l_p_name -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_gameInfo!
     0 :> l_l_name!
@@ -449,7 +449,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
             2 jx!
         ] when
         jx 0 = [
-            l_this l_l_abeClientInformation jm_getRecordId_1__hO 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
+            l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -479,7 +479,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
             ] when
         ] when
         jx 0 = [
-            l_l_recordStore l_l_savedGameBytes 0 l_l_savedGameBytes jr_alen jm_addRecord_3__hAII drop
+            l_l_recordStore l_l_savedGameBytes 0 l_l_savedGameBytes jr_alen jm_addRecord_3__hAII__xbyteA_int_int drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

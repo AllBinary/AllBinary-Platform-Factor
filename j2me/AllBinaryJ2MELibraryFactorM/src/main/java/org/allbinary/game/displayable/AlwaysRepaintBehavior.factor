@@ -78,7 +78,7 @@ SYMBOL: AlwaysRepaintBehavior__sv_instanceC 0 AlwaysRepaintBehavior__sv_instance
         0 jret! 1 jx!
     ] when
     jret ;
-:: AlwaysRepaintBehavior__m_repaint_1__pO ( l_this l_p_canvas -- jres )
+:: AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas ( l_this l_p_canvas -- jres )
     0 :> l_l_canvas!
     0 :> l_l_features!
     0 :> l_l_openGLFeatureFactory!
@@ -118,7 +118,7 @@ SYMBOL: AlwaysRepaintBehavior__sv_instanceC 0 AlwaysRepaintBehavior__sv_instance
         0 jret! 1 jx!
     ] when
     jret ;
-:: AlwaysRepaintBehavior__m_onChangeRepaint_1__pO ( l_this l_p_canvas -- jres )
+:: AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas ( l_this l_p_canvas -- jres )
     0 :> l_l_canvas!
     l_p_canvas l_l_canvas!
     0 ;

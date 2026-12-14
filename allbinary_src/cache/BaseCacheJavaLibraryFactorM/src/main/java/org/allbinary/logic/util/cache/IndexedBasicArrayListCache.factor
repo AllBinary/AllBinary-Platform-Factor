@@ -150,11 +150,11 @@ SYMBOL: IndexedBasicArrayListCache__sinit 0 IndexedBasicArrayListCache__sinit se
     jret ;
 :: IndexedBasicArrayListCache__m_addDefault_0 ( l_this -- jres )
     0 ;
-:: IndexedBasicArrayListCache__m_addObject_1__pO ( l_this l_p_anyType -- jres )
+:: IndexedBasicArrayListCache__m_addObject_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
-    l_this IndexedBasicArrayListCache__uget_list l_l_anyType jm_add_1__hO drop
+    l_this IndexedBasicArrayListCache__uget_list l_l_anyType jm_add_1__hO__xAny drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -162,11 +162,11 @@ SYMBOL: IndexedBasicArrayListCache__sinit 0 IndexedBasicArrayListCache__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: IndexedBasicArrayListCache__m_add_1__pO ( l_this l_p_cacheableInterface -- jres )
+:: IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface ( l_this l_p_cacheableInterface -- jres )
     0 :> l_l_cacheableInterface!
     0 :> jret! 0 :> jx!
     l_p_cacheableInterface l_l_cacheableInterface!
-    l_this IndexedBasicArrayListCache__uget_list l_l_cacheableInterface jm_add_1__hO drop
+    l_this IndexedBasicArrayListCache__uget_list l_l_cacheableInterface jm_add_1__hO__xCacheableInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -174,7 +174,7 @@ SYMBOL: IndexedBasicArrayListCache__sinit 0 IndexedBasicArrayListCache__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: IndexedBasicArrayListCache__m_addArray_1__pA ( l_this l_p_cacheableInterfaces -- jres )
+:: IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA ( l_this l_p_cacheableInterfaces -- jres )
     0 :> l_l_cacheableInterfaces!
     0 :> jret! 0 :> jx!
     l_p_cacheableInterfaces l_l_cacheableInterfaces!

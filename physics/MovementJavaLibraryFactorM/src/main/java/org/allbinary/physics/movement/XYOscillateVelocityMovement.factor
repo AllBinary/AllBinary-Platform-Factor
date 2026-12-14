@@ -62,11 +62,11 @@ SYMBOL: XYOscillateVelocityMovement__sinit 0 XYOscillateVelocityMovement__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: XYOscillateVelocityMovement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     0 :> jret! 0 :> jx!
     l_p_layer l_l_layer!
-    l_this l_l_layer BasicConstantVelocityMovement__m_process_1__hO drop
+    l_this l_l_layer BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -69,7 +69,7 @@ SYMBOL: EnumerationUtil__sv_instance 0 EnumerationUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: EnumerationUtil__m_hasMoreElements_1__pO ( l_this l_p_enumeration -- jres )
+:: EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration ( l_this l_p_enumeration -- jres )
     0 :> l_l_enumeration!
     0 :> jret! 0 :> jx!
     l_p_enumeration l_l_enumeration!
@@ -78,7 +78,7 @@ SYMBOL: EnumerationUtil__sv_instance 0 EnumerationUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: EnumerationUtil__m_nextElement_1__pO ( l_this l_p_enumeration -- jres )
+:: EnumerationUtil__m_nextElement_1__pO__xEnumeration ( l_this l_p_enumeration -- jres )
     0 :> l_l_enumeration!
     0 :> jret! 0 :> jx!
     l_p_enumeration l_l_enumeration!
@@ -87,7 +87,7 @@ SYMBOL: EnumerationUtil__sv_instance 0 EnumerationUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: EnumerationUtil__m_getAsArray_1__pO ( l_this l_p_enumeration -- jres )
+:: EnumerationUtil__m_getAsArray_1__pO__xEnumeration ( l_this l_p_enumeration -- jres )
     0 :> l_l_enumeration!
     0 :> l_l_basicArrayList!
     0 :> jret! 0 :> jx!
@@ -97,8 +97,8 @@ SYMBOL: EnumerationUtil__sv_instance 0 EnumerationUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        [ jx 0 = [ l_this l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_l_basicArrayList l_this l_l_enumeration jm_nextElement_1__hO jm_add_1__hO drop
+        [ jx 0 = [ l_this l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_l_basicArrayList l_this l_l_enumeration jm_nextElement_1__hO__xEnumeration jm_add_1__hO drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

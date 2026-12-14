@@ -75,7 +75,7 @@ SYMBOL: OrientationToGameKeyEvent__sinit 0 OrientationToGameKeyEvent__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO ( l_this l_p_allBinaryGyroSensor -- jres )
+:: OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor ( l_this l_p_allBinaryGyroSensor -- jres )
     0 :> l_l_allBinaryGyroSensor!
     l_p_allBinaryGyroSensor l_l_allBinaryGyroSensor!
     l_this l_l_allBinaryGyroSensor OrientationToGameKeyEvent__uset_allBinaryGyroSensor drop
@@ -89,7 +89,7 @@ SYMBOL: OrientationToGameKeyEvent__sinit 0 OrientationToGameKeyEvent__sinit set-
     jret ;
 :: OrientationToGameKeyEvent__m_process_0 ( l_this -- jres )
     0 ;
-:: OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII ( l_this l_p_orientation l_p_yaw l_p_pitch l_p_roll -- jres )
+:: OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int ( l_this l_p_orientation l_p_yaw l_p_pitch l_p_roll -- jres )
     0 :> l_l_orientation!
     0 :> l_l_yaw!
     0 :> l_l_pitch!

@@ -179,7 +179,7 @@ SYMBOL: RunnableCanvas__sinit 0 RunnableCanvas__sinit set-global
     ] when
     jx 0 = [
         l_l_commandListener 0 number= not [
-            l_this l_l_commandListener jm_initCommands_1__hO drop
+            l_this l_l_commandListener jm_initCommands_1__hO__xCommandListener drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -209,7 +209,7 @@ SYMBOL: RunnableCanvas__sinit 0 RunnableCanvas__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RunnableCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: RunnableCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -232,7 +232,7 @@ SYMBOL: RunnableCanvas__sinit 0 RunnableCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RunnableCanvas__m_setThread_1__pO ( l_this l_p_thread -- jres )
+:: RunnableCanvas__m_setThread_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     l_p_thread l_l_thread!
     l_this l_l_thread RunnableCanvas__uset_thread drop

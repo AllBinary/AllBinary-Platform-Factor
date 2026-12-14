@@ -52,7 +52,7 @@ SYMBOL: LicenseCheckRunnableFactory__sinit 0 LicenseCheckRunnableFactory__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LicenseCheckRunnableFactory__m_getInstance_1__pO ( l_this l_p_specialDemoGameMidlet -- jres )
+:: LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet ( l_this l_p_specialDemoGameMidlet -- jres )
     0 :> l_l_specialDemoGameMidlet!
     0 :> jret! 0 :> jx!
     l_p_specialDemoGameMidlet l_l_specialDemoGameMidlet!

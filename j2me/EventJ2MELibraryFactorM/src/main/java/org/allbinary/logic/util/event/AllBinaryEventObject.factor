@@ -73,7 +73,7 @@ SYMBOL: AllBinaryEventObject__sv_NULL_EVENT 0 AllBinaryEventObject__sv_NULL_EVEN
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryEventObject__m_setSource_1__pO ( l_this l_p_source -- jres )
+:: AllBinaryEventObject__m_setSource_1__pO__xAny ( l_this l_p_source -- jres )
     0 :> l_l_source!
     l_p_source l_l_source!
     l_this l_l_source AllBinaryEventObject__uset_source drop

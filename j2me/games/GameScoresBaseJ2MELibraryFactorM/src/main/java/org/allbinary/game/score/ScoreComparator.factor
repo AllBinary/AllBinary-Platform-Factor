@@ -72,7 +72,7 @@ SYMBOL: ScoreComparator__sinit 0 ScoreComparator__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScoreComparator__m_compare_2__pAA ( l_this l_p_recordOne l_p_recordTwo -- jres )
+:: ScoreComparator__m_compare_2__pAA__xbyteA_byteA ( l_this l_p_recordOne l_p_recordTwo -- jres )
     0 :> l_l_recordOne!
     0 :> l_l_recordTwo!
     0 :> l_l_byteArrayInputStreamOne!

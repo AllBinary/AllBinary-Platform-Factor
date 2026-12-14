@@ -351,7 +351,7 @@ SYMBOL: ResourceUtil__sv_instance 0 ResourceUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ResourceUtil__m_addResource_2__pSO ( l_this l_p_resource l_p_value -- jres )
+:: ResourceUtil__m_addResource_2__pSO__xString_Integer ( l_this l_p_resource l_p_value -- jres )
     0 :> l_l_resource!
     0 :> l_l_value!
     l_p_resource l_l_resource!

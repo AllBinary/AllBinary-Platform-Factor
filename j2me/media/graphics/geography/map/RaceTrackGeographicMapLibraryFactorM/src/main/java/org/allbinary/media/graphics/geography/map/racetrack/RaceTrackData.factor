@@ -137,7 +137,7 @@ SYMBOL: RaceTrackData__sinit 0 RaceTrackData__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackData__m_setMapArray_1__pA ( l_this l_p_mapArray -- jres )
+:: RaceTrackData__m_setMapArray_1__pA__xintAA ( l_this l_p_mapArray -- jres )
     0 :> l_l_mapArray!
     l_p_mapArray l_l_mapArray!
     l_this l_l_mapArray RaceTrackData__uset_mapArray drop
@@ -149,7 +149,7 @@ SYMBOL: RaceTrackData__sinit 0 RaceTrackData__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA ( l_this l_p_cellTypeIdToGeographicMapCellTypeArray -- jres )
+:: RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA ( l_this l_p_cellTypeIdToGeographicMapCellTypeArray -- jres )
     0 :> l_l_cellTypeIdToGeographicMapCellTypeArray!
     l_p_cellTypeIdToGeographicMapCellTypeArray l_l_cellTypeIdToGeographicMapCellTypeArray!
     l_this l_l_cellTypeIdToGeographicMapCellTypeArray RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray drop
@@ -192,7 +192,7 @@ SYMBOL: RaceTrackData__sinit 0 RaceTrackData__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA ( l_this l_p_overPassGeographicMapCellPositionArray -- jres )
+:: RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA ( l_this l_p_overPassGeographicMapCellPositionArray -- jres )
     0 :> l_l_overPassGeographicMapCellPositionArray!
     l_p_overPassGeographicMapCellPositionArray l_l_overPassGeographicMapCellPositionArray!
     l_this l_l_overPassGeographicMapCellPositionArray RaceTrackData__uset_overPassGeographicMapCellPositionArray drop
@@ -204,7 +204,7 @@ SYMBOL: RaceTrackData__sinit 0 RaceTrackData__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackData__m_setTileSetImage_1__pO ( l_this l_p_tileSetImage -- jres )
+:: RaceTrackData__m_setTileSetImage_1__pO__xImage ( l_this l_p_tileSetImage -- jres )
     0 :> l_l_tileSetImage!
     l_p_tileSetImage l_l_tileSetImage!
     l_this l_l_tileSetImage RaceTrackData__uset_tileSetImage drop
@@ -216,7 +216,7 @@ SYMBOL: RaceTrackData__sinit 0 RaceTrackData__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackData__m_setMiniTileSetImage_1__pO ( l_this l_p_miniTileSetImage -- jres )
+:: RaceTrackData__m_setMiniTileSetImage_1__pO__xImage ( l_this l_p_miniTileSetImage -- jres )
     0 :> l_l_miniTileSetImage!
     l_p_miniTileSetImage l_l_miniTileSetImage!
     l_this l_l_miniTileSetImage RaceTrackData__uset_miniTileSetImage drop
@@ -245,7 +245,7 @@ SYMBOL: RaceTrackData__sinit 0 RaceTrackData__sinit set-global
     l_p_miniCellHeight l_l_miniCellHeight!
     l_this l_l_miniCellHeight RaceTrackData__uset_miniCellHeight drop
     0 ;
-:: RaceTrackData__m_setId_1__pO ( l_this l_p_id -- jres )
+:: RaceTrackData__m_setId_1__pO__xInteger ( l_this l_p_id -- jres )
     0 :> l_l_id!
     l_p_id l_l_id!
     l_this l_l_id RaceTrackData__uset_id drop

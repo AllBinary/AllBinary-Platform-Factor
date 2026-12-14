@@ -89,7 +89,7 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -101,11 +101,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -113,11 +113,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -125,11 +125,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -137,11 +137,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -149,11 +149,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -161,11 +161,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -173,11 +173,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -185,11 +185,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -197,11 +197,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this GameMotionGestureListener__uget_touchGestureCollection l_l_ev jm_getMotionGesture_0 jm_add_1__hU drop
+    l_this GameMotionGestureListener__uget_touchGestureCollection l_l_ev jm_getMotionGesture_0 jm_add_1__hU__xMotionGestureInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -209,14 +209,14 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_released_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> l_l_e!
     0 :> l_l_stringBuffer!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
     [
-        l_this GameMotionGestureListener__uget_touchGestureCollection l_l_ev jm_getMotionGesture_0 jm_add_1__hU drop
+        l_this GameMotionGestureListener__uget_touchGestureCollection l_l_ev jm_getMotionGesture_0 jm_add_1__hU__xMotionGestureInput drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -251,7 +251,7 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer StringUtil__s_getInstance_0 l_l_ev jm_getMotionGesture_0 jm_toString_1__hU jm_append_1__hS drop
+            l_l_stringBuffer StringUtil__s_getInstance_0 l_l_ev jm_getMotionGesture_0 jm_toString_1__hU__xMotionGestureInput jm_append_1__hS drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -272,11 +272,11 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     0 ;
-:: GameMotionGestureListener__m_onMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> l_l_motionGestureInput!
     0 :> l_l_e!
@@ -290,18 +290,18 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
         ] when
         jx 0 = [
             l_l_motionGestureInput TouchMotionGestureFactory__s_getInstance_0 jgetf_PRESSED number= [
-                l_this l_l_ev jm_onPressedMotionGestureEvent_1__hO drop
+                l_this l_l_ev jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] [
                 l_l_motionGestureInput TouchMotionGestureFactory__s_getInstance_0 jgetf_RELEASED number= [
-                    l_this l_l_ev jm_released_1__hO drop
+                    l_this l_l_ev jm_released_1__hO__xMotionGestureEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] [
-                    l_this GameMotionGestureListener__uget_motionGestureCollection l_l_motionGestureInput jm_add_1__hO drop
+                    l_this GameMotionGestureListener__uget_motionGestureCollection l_l_motionGestureInput jm_add_1__hO__xMotionGestureInput drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -345,7 +345,7 @@ SYMBOL: GameMotionGestureListener__sinit 0 GameMotionGestureListener__sinit set-
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer StringUtil__s_getInstance_0 l_l_ev jm_getMotionGesture_0 jm_toString_1__hU jm_append_1__hS drop
+            l_l_stringBuffer StringUtil__s_getInstance_0 l_l_ev jm_getMotionGesture_0 jm_toString_1__hU__xMotionGestureInput jm_append_1__hS drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

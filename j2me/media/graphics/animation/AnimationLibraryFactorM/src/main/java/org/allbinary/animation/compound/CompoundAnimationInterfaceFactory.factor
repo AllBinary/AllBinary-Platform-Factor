@@ -97,7 +97,7 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
         ] when
     ] when
     jx 0 = [
-        l_this l_l_animationInterfaceArray jm_createAnimation_1__hA jret! 1 jx!
+        l_this l_l_animationInterfaceArray jm_createAnimation_1__hA__xAnimationA jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
@@ -112,7 +112,7 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompoundAnimationInterfaceFactory__m_createAnimation_1__pA ( l_this l_p_animationInterfaceArray -- jres )
+:: CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA ( l_this l_p_animationInterfaceArray -- jres )
     0 :> l_l_animationInterfaceArray!
     0 :> jret! 0 :> jx!
     l_p_animationInterfaceArray l_l_animationInterfaceArray!
@@ -128,7 +128,7 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -147,7 +147,7 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
             2 jx!
         ] when
         jx 0 = [
-            l_this CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_l_index jr_aget l_l_scaleProperties jm_setInitialScale_1__hO drop
+            l_this CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP l_l_index jr_aget l_l_scaleProperties jm_setInitialScale_1__hO__xScaleProperties drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

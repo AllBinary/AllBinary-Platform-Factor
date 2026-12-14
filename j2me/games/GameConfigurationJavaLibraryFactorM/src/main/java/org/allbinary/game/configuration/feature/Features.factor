@@ -111,17 +111,17 @@ SYMBOL: Features__sv_SINGLETON 0 Features__sv_SINGLETON set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Features__m_addDefault_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_addDefault_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this l_l_gameFeature jm_add_1__hO drop
+    l_this l_l_gameFeature jm_add_1__hO__xFeature drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this Features__uget_defaultList l_l_gameFeature jm_contains_1__hO 0 number= not not [
-            l_this Features__uget_defaultList l_l_gameFeature jm_add_1__hO drop
+        l_this Features__uget_defaultList l_l_gameFeature jm_contains_1__hO__xFeature 0 number= not not [
+            l_this Features__uget_defaultList l_l_gameFeature jm_add_1__hO__xFeature drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -131,23 +131,23 @@ SYMBOL: Features__sv_SINGLETON 0 Features__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Features__m_add_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_add_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this Features__uget_list l_l_gameFeature jm_contains_1__hO 0 number= not not [
+    l_this Features__uget_list l_l_gameFeature jm_contains_1__hO__xFeature 0 number= not not [
         l_this Features__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS l_l_gameFeature jm_toString_0 jm_append_1__hS jm_toString_0 l_this l_this Features__uget_commonStrings jgetf_ADD jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this Features__uget_list l_l_gameFeature jm_add_1__hO drop
+            l_this Features__uget_list l_l_gameFeature jm_add_1__hO__xFeature drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            GameFeatureEventHandler__s_getInstance_0 l_l_gameFeature l_l_gameFeature jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO drop
+            GameFeatureEventHandler__s_getInstance_0 l_l_gameFeature l_l_gameFeature jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO__xGameFeatureEvent drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -157,7 +157,7 @@ SYMBOL: Features__sv_SINGLETON 0 Features__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Features__m_removeDefault_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_removeDefault_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
@@ -166,13 +166,13 @@ SYMBOL: Features__sv_SINGLETON 0 Features__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_gameFeature jm_remove_1__hO drop
+        l_this l_l_gameFeature jm_remove_1__hO__xFeature drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this Features__uget_defaultList l_l_gameFeature jm_remove_1__hO drop
+        l_this Features__uget_defaultList l_l_gameFeature jm_remove_1__hO__xFeature drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -181,23 +181,23 @@ SYMBOL: Features__sv_SINGLETON 0 Features__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Features__m_remove_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_remove_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this Features__uget_list l_l_gameFeature jm_contains_1__hO 0 number= not [
+    l_this Features__uget_list l_l_gameFeature jm_contains_1__hO__xFeature 0 number= not [
         l_this Features__uget_logUtil l_this Features__uget_commonStrings jgetf_START l_this l_this Features__uget_commonStrings jgetf_REMOVE jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this Features__uget_list l_l_gameFeature jm_remove_1__hO drop
+            l_this Features__uget_list l_l_gameFeature jm_remove_1__hO__xFeature drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            GameFeatureEventHandler__s_getInstance_0 l_l_gameFeature l_l_gameFeature jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO drop
+            GameFeatureEventHandler__s_getInstance_0 l_l_gameFeature l_l_gameFeature jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO__xGameFeatureEvent drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -357,35 +357,35 @@ SYMBOL: Features__sv_SINGLETON 0 Features__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Features__m_isDefault_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_isDefault_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this Features__uget_defaultList l_l_gameFeature jm_contains_1__hO jret! 1 jx!
+    l_this Features__uget_defaultList l_l_gameFeature jm_contains_1__hO__xFeature jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: Features__m_isFeature_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_isFeature_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this Features__uget_list l_l_gameFeature jm_contains_1__hO jret! 1 jx!
+    l_this Features__uget_list l_l_gameFeature jm_contains_1__hO__xFeature jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: Features__m_toggle_1__pO ( l_this l_p_gameFeature -- jres )
+:: Features__m_toggle_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
-    l_this l_l_gameFeature jm_isFeature_1__hO 0 number= not [
-        l_this l_l_gameFeature jm_remove_1__hO drop
+    l_this l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
+        l_this l_l_gameFeature jm_remove_1__hO__xFeature drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] [
-        l_this l_l_gameFeature jm_add_1__hO drop
+        l_this l_l_gameFeature jm_add_1__hO__xFeature drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

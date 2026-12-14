@@ -82,7 +82,7 @@ SYMBOL: GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT 0 GameNotification__sv
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameNotification__m_add_3__pSOO ( l_this l_p_string l_p_seconds l_p_basicColor -- jres )
+:: GameNotification__m_add_3__pSOO__xString_Integer_BasicColor ( l_this l_p_string l_p_seconds l_p_basicColor -- jres )
     0 :> l_l_string!
     0 :> l_l_seconds!
     0 :> l_l_basicColor!
@@ -96,13 +96,13 @@ SYMBOL: GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT 0 GameNotification__sv
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this GameNotification__uget_timeList l_l_seconds jm_add_1__hO drop
+            l_this GameNotification__uget_timeList l_l_seconds jm_add_1__hO__xInteger drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this GameNotification__uget_colorList l_l_basicColor jm_add_1__hO drop
+            l_this GameNotification__uget_colorList l_l_basicColor jm_add_1__hO__xBasicColor drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

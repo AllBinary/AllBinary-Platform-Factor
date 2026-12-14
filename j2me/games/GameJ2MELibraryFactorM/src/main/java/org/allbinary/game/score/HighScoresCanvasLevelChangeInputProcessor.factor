@@ -88,7 +88,7 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -137,7 +137,7 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79925!
+    f :> l_jfirst_N80030!
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
@@ -153,12 +153,12 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N79925!
+        t l_jfirst_N80030!
         [
-            l_jfirst_N79925 not [
+            l_jfirst_N80030 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N79925!
+            f l_jfirst_N80030!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -169,7 +169,7 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
                 ] when
             ] when
             jx 0 = [
-                l_l_anyType GameKeyEventUtil__s_getKey_1__hO l_l_key!
+                l_l_anyType GameKeyEventUtil__s_getKey_1__hO__xAny l_l_key!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -211,13 +211,13 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_width!
     0 :> l_l_topScoresWidth!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

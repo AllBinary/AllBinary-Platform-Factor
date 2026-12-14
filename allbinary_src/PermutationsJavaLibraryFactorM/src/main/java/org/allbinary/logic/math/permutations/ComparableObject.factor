@@ -52,14 +52,14 @@ SYMBOL: ComparableObject__sinit 0 ComparableObject__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ComparableObject__m_compareTo_1__pO ( l_this l_p_anyType -- jres )
+:: ComparableObject__m_compareTo_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
-    TsUtil__s_getInstance_0 l_this jm_hashCode_1__hO TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO < [
+    TsUtil__s_getInstance_0 l_this jm_hashCode_1__hO TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny < [
         -1 jret! 1 jx!
     ] [
-        TsUtil__s_getInstance_0 l_this jm_hashCode_1__hO TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO > [
+        TsUtil__s_getInstance_0 l_this jm_hashCode_1__hO TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny > [
             1 jret! 1 jx!
         ] when
     ] if

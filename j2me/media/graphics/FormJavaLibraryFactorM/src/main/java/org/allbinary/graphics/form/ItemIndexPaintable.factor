@@ -69,7 +69,7 @@ SYMBOL: ItemIndexPaintable__sv_instance 0 ItemIndexPaintable__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ItemIndexPaintable__m_paint_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!

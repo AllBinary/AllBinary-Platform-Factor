@@ -97,7 +97,7 @@ SYMBOL: SmallBasicColorCacheFactory__sv_instance 0 SmallBasicColorCacheFactory__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SmallBasicColorCacheFactory__m_add_1__pO ( l_this l_p_basicDefaultColor -- jres )
+:: SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor ( l_this l_p_basicDefaultColor -- jres )
     0 :> l_l_basicDefaultColor!
     0 :> jret! 0 :> jx!
     l_p_basicDefaultColor l_l_basicDefaultColor!
@@ -155,7 +155,7 @@ SYMBOL: SmallBasicColorCacheFactory__sv_instance 0 SmallBasicColorCacheFactory__
         ] when
     ] when
     jx 0 = [
-        l_this l_l_basicColor jm_add_1__hO drop
+        l_this l_l_basicColor jm_add_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

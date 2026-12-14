@@ -85,7 +85,7 @@ SYMBOL: DamageUtil__sv_instance 0 DamageUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DamageUtil__m_process_2__pOO ( l_this l_p_damageableInterface l_p_damageableInterface2 -- jres )
+:: DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface ( l_this l_p_damageableInterface l_p_damageableInterface2 -- jres )
     0 :> l_l_damageableInterface!
     0 :> l_l_damageableInterface2!
     0 :> jret! 0 :> jx!
@@ -99,7 +99,7 @@ SYMBOL: DamageUtil__sv_instance 0 DamageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DamageUtil__m_debugDamage_2__pOO ( l_this l_p_collidableInterfaceCompositeInterface1 l_p_collidableInterfaceCompositeInterface -- jres )
+:: DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_collidableInterfaceCompositeInterface1 l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_collidableInterfaceCompositeInterface1!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_collidableDestroyableDamageableLayer!
@@ -156,7 +156,7 @@ SYMBOL: DamageUtil__sv_instance 0 DamageUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_this DamageUtil__uget_logUtil l_l_stringBuffer jm_toString_0 l_l_collidableInterfaceCompositeInterface1 l_this DamageUtil__uget_COLLIDE jm_putF_3__hSOS drop
+                l_this DamageUtil__uget_logUtil l_l_stringBuffer jm_toString_0 l_l_collidableInterfaceCompositeInterface1 l_this DamageUtil__uget_COLLIDE jm_putF_3__hSOS__xString_CollidableCompositeLayer_String drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

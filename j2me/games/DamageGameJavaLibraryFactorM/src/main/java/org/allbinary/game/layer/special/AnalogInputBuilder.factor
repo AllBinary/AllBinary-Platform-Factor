@@ -69,7 +69,7 @@ SYMBOL: AnalogInputBuilder__sv_instance 0 AnalogInputBuilder__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnalogInputBuilder__m_disable_2__pAO ( l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer -- jres )
+:: AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer ( l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer -- jres )
     0 :> l_l_inputProcessorArray!
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> jret! 0 :> jx!
@@ -113,7 +113,7 @@ SYMBOL: AnalogInputBuilder__sv_instance 0 AnalogInputBuilder__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnalogInputBuilder__m_enable_2__pAO ( l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer -- jres )
+:: AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer ( l_this l_p_inputProcessorArray l_p_collidableDestroyableDamageableLayer -- jres )
     0 :> l_l_inputProcessorArray!
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> jret! 0 :> jx!

@@ -52,7 +52,7 @@ SYMBOL: TileMapPlacementVisitor__sinit 0 TileMapPlacementVisitor__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TileMapPlacementVisitor__m_visit_2__pOA ( l_this l_p_lastMap l_p_mapData -- jres )
+:: TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA ( l_this l_p_lastMap l_p_mapData -- jres )
     0 :> l_l_lastMap!
     0 :> l_l_mapData!
     l_p_lastMap l_l_lastMap!

@@ -67,13 +67,13 @@ SYMBOL: Driver__sv_NULL_DRIVER 0 Driver__sv_NULL_DRIVER set-global
     ] when
     jx 0 = [
         l_this Driver__initFields drop
-        l_this l_l_turnSpeed jm_setTurnSpeed_1__hO drop
+        l_this l_l_turnSpeed jm_setTurnSpeed_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_trackPathSelectionSkill jm_setTrackPathSelectionSkill_1__hO drop
+        l_this l_l_trackPathSelectionSkill jm_setTrackPathSelectionSkill_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -103,7 +103,7 @@ SYMBOL: Driver__sv_NULL_DRIVER 0 Driver__sv_NULL_DRIVER set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Driver__m_setTurnSpeed_1__pO ( l_this l_p_turnSpeed -- jres )
+:: Driver__m_setTurnSpeed_1__pO__xInteger ( l_this l_p_turnSpeed -- jres )
     0 :> l_l_turnSpeed!
     l_p_turnSpeed l_l_turnSpeed!
     l_this l_l_turnSpeed Driver__uset_turnSpeed drop
@@ -115,7 +115,7 @@ SYMBOL: Driver__sv_NULL_DRIVER 0 Driver__sv_NULL_DRIVER set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Driver__m_setTrackPathSelectionSkill_1__pO ( l_this l_p_trackPathSelectionSkill -- jres )
+:: Driver__m_setTrackPathSelectionSkill_1__pO__xInteger ( l_this l_p_trackPathSelectionSkill -- jres )
     0 :> l_l_trackPathSelectionSkill!
     l_p_trackPathSelectionSkill l_l_trackPathSelectionSkill!
     l_this l_l_trackPathSelectionSkill Driver__uset_trackPathSelectionSkill drop
@@ -127,7 +127,7 @@ SYMBOL: Driver__sv_NULL_DRIVER 0 Driver__sv_NULL_DRIVER set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Driver__m_setAggression_1__pO ( l_this l_p_aggression -- jres )
+:: Driver__m_setAggression_1__pO__xAggression ( l_this l_p_aggression -- jres )
     0 :> l_l_aggression!
     l_p_aggression l_l_aggression!
     l_this l_l_aggression Driver__uset_aggression drop

@@ -61,7 +61,7 @@ SYMBOL: PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
+:: PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition l_p_costFromStart l_p_costToEnd -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_comingFromGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!
@@ -81,7 +81,7 @@ SYMBOL: PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
+:: PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_geographicMapInterface l_p_comingFromGeographicMapCellPosition l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_comingFromGeographicMapCellPosition!
     0 :> l_l_geographicMapCellPosition!

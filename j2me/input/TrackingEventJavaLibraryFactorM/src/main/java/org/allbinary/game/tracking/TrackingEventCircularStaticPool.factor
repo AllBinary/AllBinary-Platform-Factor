@@ -80,7 +80,7 @@ SYMBOL: TrackingEventCircularStaticPool__sv_instance 0 TrackingEventCircularStat
     jret ;
 :: TrackingEventCircularStaticPool__m_init_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this TrackingEventCircularStaticPool__uget_EVENT_POOL TrackingEventFactory__new_0 jm_initAllBinaryEventCircularPool_1__hO drop
+    l_this TrackingEventCircularStaticPool__uget_EVENT_POOL TrackingEventFactory__new_0 jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -88,7 +88,7 @@ SYMBOL: TrackingEventCircularStaticPool__sv_instance 0 TrackingEventCircularStat
         0 jret! 1 jx!
     ] when
     jret ;
-:: TrackingEventCircularStaticPool__m_getNextInstance_1__pO ( l_this l_p_layerInterface -- jres )
+:: TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_trackingEvent!
     0 :> jret! 0 :> jx!
@@ -98,7 +98,7 @@ SYMBOL: TrackingEventCircularStaticPool__sv_instance 0 TrackingEventCircularStat
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_trackingEvent l_l_layerInterface jm_setLayerInterfaceForCircularStaticPool_1__hO drop
+        l_l_trackingEvent l_l_layerInterface jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

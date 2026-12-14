@@ -89,7 +89,7 @@ SYMBOL: ViewPositionBase__sv_NULL_VIEW_POSITION 0 ViewPositionBase__sv_NULL_VIEW
         0 jret! 1 jx!
     ] when
     jret ;
-:: ViewPositionBase__m_setAllbinaryLayer_1__pO ( l_this l_p_allbinaryLayer -- jres )
+:: ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny ( l_this l_p_allbinaryLayer -- jres )
     0 :> l_l_allbinaryLayer!
     l_p_allbinaryLayer l_l_allbinaryLayer!
     0 ;

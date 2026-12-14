@@ -52,7 +52,7 @@ SYMBOL: OpenGLESGL11VBOImageFactory__sinit 0 OpenGLESGL11VBOImageFactory__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO ( l_this l_p_image l_p_bitmapFactory l_p_textureFactory -- jres )
+:: OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory ( l_this l_p_image l_p_bitmapFactory l_p_textureFactory -- jres )
     0 :> l_l_image!
     0 :> l_l_bitmapFactory!
     0 :> l_l_textureFactory!

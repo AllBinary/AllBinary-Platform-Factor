@@ -114,7 +114,7 @@ SYMBOL: TimeHudWidget__sinit 0 TimeHudWidget__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TimeHudWidget__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: TimeHudWidget__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -130,13 +130,13 @@ SYMBOL: TimeHudWidget__sinit 0 TimeHudWidget__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_font l_this TimeHudWidget__uget_TIME_STRING jm_stringWidth_1__hS l_l_font 3 MyFontProcessor__s_defaultStringWidth_2__hOI + ji TimeHudWidget__uset_offset drop
+        l_this l_l_font l_this TimeHudWidget__uget_TIME_STRING jm_stringWidth_1__hS l_l_font 3 MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int + ji TimeHudWidget__uset_offset drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -184,7 +184,7 @@ SYMBOL: TimeHudWidget__sinit 0 TimeHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TimeHudWidget__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: TimeHudWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!

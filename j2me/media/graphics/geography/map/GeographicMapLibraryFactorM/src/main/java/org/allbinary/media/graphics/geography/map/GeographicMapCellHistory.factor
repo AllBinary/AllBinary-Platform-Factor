@@ -131,7 +131,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -177,7 +177,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_trackAll_1__pO ( l_this l_p_list -- jres )
+:: GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_geographicMapCellPosition!
@@ -220,7 +220,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_geographicMapCellPosition jm_track_1__hO drop
+                l_this l_l_geographicMapCellPosition jm_track_1__hO__xGeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -235,12 +235,12 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_track_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_contains_1__hO 0 number= not not [
-        l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_add_1__hO drop
+    l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not [
+        l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -269,14 +269,14 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_getAfterIfNotLast_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_localList!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_this GeographicMapCellHistory__uget_list l_l_localList!
-    l_l_localList l_l_geographicMapCellPosition jm_indexOf_1__hO l_l_index!
+    l_l_localList l_l_geographicMapCellPosition jm_indexOf_1__hO__xGeographicMapCellPosition l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -394,7 +394,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_getInPathButNotTracked_1__pO ( l_this l_p_pathList -- jres )
+:: GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList ( l_this l_p_pathList -- jres )
     0 :> l_l_pathList!
     0 :> l_l_inPathButNotTrackedList!
     0 :> l_l_localList!
@@ -434,8 +434,8 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
                 ] when
             ] when
             jx 0 = [
-                l_l_localList l_l_geographicMapCellPosition jm_contains_1__hO 0 number= not not [
-                    l_l_inPathButNotTrackedList l_l_geographicMapCellPosition jm_add_1__hO drop
+                l_l_localList l_l_geographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not [
+                    l_l_inPathButNotTrackedList l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -454,13 +454,13 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_isVisited_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_index!
     0 :> l_l_value!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_indexOf_1__hO l_l_index!
+    l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_indexOf_1__hO__xGeographicMapCellPosition l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -485,14 +485,14 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_visit_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_index!
     0 :> l_l_value!
     0 :> l_l_TRUE!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_indexOf_1__hO l_l_index!
+    l_this GeographicMapCellHistory__uget_list l_l_geographicMapCellPosition jm_indexOf_1__hO__xGeographicMapCellPosition l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -506,7 +506,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
             jx 0 = [
                 l_this GeographicMapCellHistory__uget_booleanFactory jgetf_TRUE l_l_TRUE!
                 l_l_value l_l_TRUE number= not [
-                    l_this GeographicMapCellHistory__uget_visitedList l_l_index l_l_TRUE jm_set_2__hIO drop
+                    l_this GeographicMapCellHistory__uget_visitedList l_l_index l_l_TRUE jm_set_2__hIO__xint_Boolean drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -548,7 +548,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_isPortionVisited_1__pO ( l_this l_p_basicDecimal -- jres )
+:: GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal ( l_this l_p_basicDecimal -- jres )
     0 :> l_l_basicDecimal!
     0 :> l_l_size!
     0 :> l_l_numberRequired!
@@ -607,7 +607,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
                 2 jx!
             ] when
             jx 0 = [
-                l_l_localVisitedList l_l_index l_l_localFalseBoolean jm_set_2__hIO drop
+                l_l_localVisitedList l_l_index l_l_localFalseBoolean jm_set_2__hIO__xint_Boolean drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -623,7 +623,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO ( l_this l_p_graphics l_p_tiledLayer l_p_point -- jres )
+:: GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint ( l_this l_p_graphics l_p_tiledLayer l_p_point -- jres )
     0 :> l_l_graphics!
     0 :> l_l_tiledLayer!
     0 :> l_l_point!
@@ -654,7 +654,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
     ] when
     jx 0 = [
         2 l_this GeographicMapCellHistory__uget_fontHeight * ji l_l_height!
-        l_this GeographicMapCellHistory__uget_animation l_l_graphics l_l_x l_this GeographicMapCellHistory__uget_halfWidth + ji l_l_y l_l_height + ji jm_paintXY_3__hOII drop
+        l_this GeographicMapCellHistory__uget_animation l_l_graphics l_l_x l_this GeographicMapCellHistory__uget_halfWidth + ji l_l_y l_l_height + ji jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -663,7 +663,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellHistory__m_paintNotVisited_2__pOO ( l_this l_p_graphics l_p_geographicMapInterface -- jres )
+:: GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap ( l_this l_p_graphics l_p_geographicMapInterface -- jres )
     0 :> l_l_graphics!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_localVisitedList!
@@ -678,7 +678,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
     l_p_graphics l_l_graphics!
     l_p_geographicMapInterface l_l_geographicMapInterface!
     [
-        l_this GeographicMapCellHistory__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+        l_this GeographicMapCellHistory__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -719,7 +719,7 @@ SYMBOL: GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY 0 Geograp
                 ] when
                 jx 0 = [
                     l_l_isCellVisitedBoolean jm_booleanValue_0 0 number= not not [
-                        l_this l_l_graphics l_l_geographicMapInterface jm_getAllBinaryTiledLayer_0 l_l_geographicMapCellPosition jm_getPoint_0 jm_paintNotVisitedRelativeToPoint_3__hOUU drop
+                        l_this l_l_graphics l_l_geographicMapInterface jm_getAllBinaryTiledLayer_0 l_l_geographicMapCellPosition jm_getPoint_0 jm_paintNotVisitedRelativeToPoint_3__hOUU__xGraphics_AllBinaryTiledLayer_GPoint drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

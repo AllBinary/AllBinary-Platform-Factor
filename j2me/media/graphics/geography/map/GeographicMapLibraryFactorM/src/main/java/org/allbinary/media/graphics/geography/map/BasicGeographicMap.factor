@@ -97,7 +97,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_getCellPosition_2__pIO ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
+:: BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
     0 :> l_l_direction!
     0 :> l_l_oldGeographicMapCellPosition!
     f :> l_jcont_N69613!
@@ -142,7 +142,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_getCellPositionNoThrow_2__pIO ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
+:: BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
     0 :> l_l_direction!
     0 :> l_l_oldGeographicMapCellPosition!
     f :> l_jcont_N70084!
@@ -200,7 +200,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_isOfFourDirections_2__pOO ( l_this l_p_oldGeographicMapCellPosition l_p_newGeographicMapCellPosition -- jres )
+:: BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_oldGeographicMapCellPosition l_p_newGeographicMapCellPosition -- jres )
     0 :> l_l_oldGeographicMapCellPosition!
     0 :> l_l_newGeographicMapCellPosition!
     0 :> l_l_index!
@@ -219,7 +219,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
             2 jx!
         ] when
         jx 0 = [
-            l_l_newGeographicMapCellPosition l_this l_l_index l_l_oldGeographicMapCellPosition jm_getCellPositionNoThrow_2__hIO number= [
+            l_l_newGeographicMapCellPosition l_this l_l_index l_l_oldGeographicMapCellPosition jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition number= [
                 1 jret! 1 jx!
             ] when
         ] when
@@ -324,7 +324,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_isOnMap_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_allBinaryTiledLayer!
     0 :> l_l_i_column!
@@ -358,7 +358,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO ( l_this l_p_x l_p_y l_p_x2 l_p_y2 l_p_geographicMapCellPositionList -- jres )
+:: BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList ( l_this l_p_x l_p_y l_p_x2 l_p_y2 l_p_geographicMapCellPositionList -- jres )
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_x2!
@@ -437,7 +437,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
                     ] when
                     jx 0 = [
                         l_l_allBinaryTiledLayer jm_getColumns_0 l_l_columnIndex > [ l_l_allBinaryTiledLayer jm_getRows_0 l_l_rowIndex > ] [ f ] if [
-                            l_l_geographicMapCellPositionList l_this BasicGeographicMap__uget_geographicMapCellPositionFactory l_l_columnIndex l_l_rowIndex jm_getAt_2__hII jm_add_1__hU drop
+                            l_l_geographicMapCellPositionList l_this BasicGeographicMap__uget_geographicMapCellPositionFactory l_l_columnIndex l_l_rowIndex jm_getAt_2__hII jm_add_1__hU__xGeographicMapCellPosition drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -462,7 +462,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_getCellPositionsAt_3__pOAA ( l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray -- jres )
+:: BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA ( l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray -- jres )
     0 :> l_l_layer!
     0 :> l_l_currentCellPositionArray!
     0 :> l_l_cellPositionArray!
@@ -565,7 +565,7 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_cellPosition jm_getCellTypeAt_1__hO jret! 1 jx!
+        l_this l_l_cellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
@@ -632,11 +632,11 @@ SYMBOL: BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0 BasicGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMap__m_getCellTypeAt_1__pO ( l_this l_p_cellPosition -- jres )
+:: BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
-    l_this l_l_cellPosition SimpleGeographicMap__m_getCellTypeAt_1__hO jret! 1 jx!
+    l_this l_l_cellPosition SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

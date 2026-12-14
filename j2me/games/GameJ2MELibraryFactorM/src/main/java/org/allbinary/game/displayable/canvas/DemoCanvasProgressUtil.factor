@@ -57,7 +57,7 @@ SYMBOL: DemoCanvasProgressUtil__sinit 0 DemoCanvasProgressUtil__sinit set-global
     0 :> jret! 0 :> jx!
     DemoCanvasProgressUtil__clinit drop
     l_p_demoCanvas l_l_demoCanvas!
-    l_l_demoCanvas 0 DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ drop
+    l_l_demoCanvas 0 DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -103,13 +103,13 @@ SYMBOL: DemoCanvasProgressUtil__sinit 0 DemoCanvasProgressUtil__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_demoCanvas l_l_paintableArray PaintableComposite__new_1 jm_setDefaultPaintableInterface_1__hO drop
+        l_l_demoCanvas l_l_paintableArray PaintableComposite__new_1 jm_setDefaultPaintableInterface_1__hO__xPaintableComposite drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_demoCanvas l_l_demoCanvas jm_getDefaultPaintableInterface_0 jm_setPaintableInterface_1__hU drop
+        l_l_demoCanvas l_l_demoCanvas jm_getDefaultPaintableInterface_0 jm_setPaintableInterface_1__hU__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

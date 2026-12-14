@@ -90,7 +90,7 @@ SYMBOL: BasicCryptUtil__sv_instance 0 BasicCryptUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicCryptUtil__m_getDecryptedInputStream_2__pOO ( l_this l_p_inputStream l_p_cryptInterface -- jres )
+:: BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface ( l_this l_p_inputStream l_p_cryptInterface -- jres )
     0 :> l_l_inputStream!
     0 :> l_l_cryptInterface!
     0 :> l_l_buffer!
@@ -129,7 +129,7 @@ SYMBOL: BasicCryptUtil__sv_instance 0 BasicCryptUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_cryptInterface l_l_buffer jm_toByteArray_0 jm_decrypt_1__hU l_l_decrypted!
+        l_l_cryptInterface l_l_buffer jm_toByteArray_0 jm_decrypt_1__hU__xbyteA l_l_decrypted!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

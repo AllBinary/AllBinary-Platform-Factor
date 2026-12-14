@@ -78,7 +78,7 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_getBorderingRow_2__pIO ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
+:: BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
     0 :> l_l_direction!
     0 :> l_l_oldGeographicMapCellPosition!
     0 :> l_l_LOCATION_CHANGE!
@@ -125,7 +125,7 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_getBorderingColumn_2__pIO ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
+:: BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition ( l_this l_p_direction l_p_oldGeographicMapCellPosition -- jres )
     0 :> l_l_direction!
     0 :> l_l_oldGeographicMapCellPosition!
     0 :> l_l_LOCATION_CHANGE!
@@ -172,7 +172,7 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_isSameCellPosition_2__pOO ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
+:: BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
     0 :> l_l_fromGeographicMapCellPosition!
     0 :> l_l_toGeographicMapCellPosition!
     0 :> l_l_fromColumn!
@@ -215,7 +215,7 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA ( l_this l_p_geographicMapInterfaceArray -- jres )
+:: BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA ( l_this l_p_geographicMapInterfaceArray -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_tiledLayerArray!
     0 :> jret! 0 :> jx!
@@ -225,13 +225,13 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_tiledLayerArray 0 jm_getAllBinaryTiledLayerArray_3__hAAI jret! 1 jx!
+        l_this l_l_geographicMapInterfaceArray l_l_tiledLayerArray 0 jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI ( l_this l_p_geographicMapInterfaceArray l_p_tiledLayerArray l_p_startIndex -- jres )
+:: BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int ( l_this l_p_geographicMapInterfaceArray l_p_tiledLayerArray l_p_startIndex -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_tiledLayerArray!
     0 :> l_l_startIndex!
@@ -278,7 +278,7 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_move_3__pAII ( l_this l_p_geographicMapInterfaceArray l_p_dx l_p_dy -- jres )
+:: BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int ( l_this l_p_geographicMapInterfaceArray l_p_dx l_p_dy -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_dx!
     0 :> l_l_dy!
@@ -320,7 +320,7 @@ SYMBOL: BasicGeographicMapUtil__sv_instance 0 BasicGeographicMapUtil__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapUtil__m_setPosition_3__pAII ( l_this l_p_geographicMapInterfaceArray l_p_x l_p_y -- jres )
+:: BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int ( l_this l_p_geographicMapInterfaceArray l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_x!
     0 :> l_l_y!

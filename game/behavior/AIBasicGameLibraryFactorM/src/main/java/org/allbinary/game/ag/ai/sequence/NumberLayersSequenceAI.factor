@@ -63,7 +63,7 @@ SYMBOL: NumberLayersSequenceAI__sinit 0 NumberLayersSequenceAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NumberLayersSequenceAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -76,7 +76,7 @@ SYMBOL: NumberLayersSequenceAI__sinit 0 NumberLayersSequenceAI__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_allBinaryLayerManager SequenceAI__m_processAI_1__hO drop
+        l_this l_l_allBinaryLayerManager SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

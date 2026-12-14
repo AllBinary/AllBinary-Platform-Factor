@@ -53,7 +53,7 @@ SYMBOL: BasicGameDemoPaintable__sinit 0 BasicGameDemoPaintable__sinit set-global
     jx 0 = [
         l_this BasicGameDemoPaintable__initFields drop
         l_this l_l_mainDemoStatePaintable BasicGameDemoPaintable__uset_mainDemoStatePaintable drop
-        l_this NullPaintable__s_getInstance_0 jm_setCurrentStatePaintable_1__hU drop
+        l_this NullPaintable__s_getInstance_0 jm_setCurrentStatePaintable_1__hU__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -103,11 +103,11 @@ SYMBOL: BasicGameDemoPaintable__sinit 0 BasicGameDemoPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGameDemoPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: BasicGameDemoPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this jm_getCurrentStatePaintable_0 l_l_graphics jm_paint_1__hO drop
+    l_this jm_getCurrentStatePaintable_0 l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -122,7 +122,7 @@ SYMBOL: BasicGameDemoPaintable__sinit 0 BasicGameDemoPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO ( l_this l_p_currentStatePaintable -- jres )
+:: BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable ( l_this l_p_currentStatePaintable -- jres )
     0 :> l_l_currentStatePaintable!
     l_p_currentStatePaintable l_l_currentStatePaintable!
     l_this l_l_currentStatePaintable BasicGameDemoPaintable__uset_currentStatePaintable drop

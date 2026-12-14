@@ -68,7 +68,7 @@ SYMBOL: LastKeyAIVisitor__sinit 0 LastKeyAIVisitor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LastKeyAIVisitor__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: LastKeyAIVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_basicAI!
     0 :> l_l_key!

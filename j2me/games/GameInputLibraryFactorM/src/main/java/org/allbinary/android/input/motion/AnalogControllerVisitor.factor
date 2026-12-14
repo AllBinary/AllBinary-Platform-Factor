@@ -52,7 +52,7 @@ SYMBOL: AnalogControllerVisitor__sinit 0 AnalogControllerVisitor__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AnalogControllerVisitor__m_process_2__pOO ( l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor -- jres )
+:: AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor ( l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_analogLocationInputProcessor!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!

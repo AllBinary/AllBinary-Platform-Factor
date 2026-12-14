@@ -62,7 +62,7 @@ SYMBOL: NoCompleteMotionGestureInputEventListener__sv_instance 0 NoCompleteMotio
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -74,7 +74,7 @@ SYMBOL: NoCompleteMotionGestureInputEventListener__sv_instance 0 NoCompleteMotio
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO ( l_this l_p_completeMotionGestureInputEvent -- jres )
+:: NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ( l_this l_p_completeMotionGestureInputEvent -- jres )
     0 :> l_l_completeMotionGestureInputEvent!
     l_p_completeMotionGestureInputEvent l_l_completeMotionGestureInputEvent!
     0 ;

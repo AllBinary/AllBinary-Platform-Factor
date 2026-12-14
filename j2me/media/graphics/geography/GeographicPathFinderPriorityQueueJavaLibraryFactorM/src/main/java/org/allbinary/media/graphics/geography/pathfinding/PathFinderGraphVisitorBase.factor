@@ -52,7 +52,7 @@ SYMBOL: PathFinderGraphVisitorBase__sinit 0 PathFinderGraphVisitorBase__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFinderGraphVisitorBase__m_visit_3__pOOO ( l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList -- jres )
+:: PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList ( l_this l_p_graph l_p_startPathFindingNodeList l_p_endPathFindingNodeList -- jres )
     0 :> l_l_graph!
     0 :> l_l_startPathFindingNodeList!
     0 :> l_l_endPathFindingNodeList!
@@ -68,7 +68,7 @@ SYMBOL: PathFinderGraphVisitorBase__sinit 0 PathFinderGraphVisitorBase__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinderGraphVisitorBase__m_fixPath_3__pOOO ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList -- jres )
+:: PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_pathList -- jres )
     0 :> l_l_startPathFindingNodeList!
     0 :> l_l_endPathFindingNodeList!
     0 :> l_l_pathList!
@@ -84,7 +84,7 @@ SYMBOL: PathFinderGraphVisitorBase__sinit 0 PathFinderGraphVisitorBase__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinderGraphVisitorBase__m_isValid_1__pO ( l_this l_p_graphPath -- jres )
+:: PathFinderGraphVisitorBase__m_isValid_1__pO__xAny ( l_this l_p_graphPath -- jres )
     0 :> l_l_graphPath!
     0 :> jret! 0 :> jx!
     l_p_graphPath l_l_graphPath!
@@ -96,7 +96,7 @@ SYMBOL: PathFinderGraphVisitorBase__sinit 0 PathFinderGraphVisitorBase__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinderGraphVisitorBase__m_getInvalidReason_1__pO ( l_this l_p_graphPath -- jres )
+:: PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny ( l_this l_p_graphPath -- jres )
     0 :> l_l_graphPath!
     0 :> jret! 0 :> jx!
     l_p_graphPath l_l_graphPath!

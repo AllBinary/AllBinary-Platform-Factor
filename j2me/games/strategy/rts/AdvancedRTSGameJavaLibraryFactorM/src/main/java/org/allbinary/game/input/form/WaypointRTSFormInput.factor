@@ -123,13 +123,13 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -141,37 +141,37 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_dragToSpotGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this WaypointRTSFormInput__uget_dragToSpotGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_spotTakenGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this WaypointRTSFormInput__uget_spotTakenGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_buildingCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this WaypointRTSFormInput__uget_buildingCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_roadCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this WaypointRTSFormInput__uget_roadCollisionGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_newWaypointGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this WaypointRTSFormInput__uget_newWaypointGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this WaypointRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -180,7 +180,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointRTSFormInput__m_processAtPoint_4__pOOOO ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
+:: WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_point -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -196,7 +196,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_p_layerManager l_l_layerManager!
     l_p_point l_l_point!
-    l_this l_l_layerManager RTSFormInput__m_process_1__hO drop
+    l_this l_l_layerManager RTSFormInput__m_process_1__hO__xAllBinaryLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -233,7 +233,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
                     ] when
                 ] when
                 jx 0 = [
-                    l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_geographicMapCellPosition jm_processCellPosition_3__hOOO drop
+                    l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_l_geographicMapCellPosition jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -259,7 +259,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointRTSFormInput__m_processCellPosition_3__pOOO ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_geographicMapCellPosition -- jres )
+:: WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_geographicMapCellPosition -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
     0 :> l_l_geographicMapCellPosition!
@@ -307,7 +307,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_rtsLayer jgetf_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO drop
+                l_l_rtsLayer jgetf_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO__xBasicGeographicMap drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -315,7 +315,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         ] if
     ] when
     jx 0 = [
-        l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_this WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex jr_aget l_l_itemIndex jm_attemptBuild_4__hOOOI drop
+        l_this l_l_rtsPlayerLayerInterface l_l_layerManager l_this WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray l_l_itemIndex jr_aget l_l_itemIndex jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -324,7 +324,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
+:: WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_index -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -341,7 +341,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_item jm_setSelectedStickyItem_1__hO drop
+        l_this l_l_item jm_setSelectedStickyItem_1__hO__xABCustomItem drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -369,7 +369,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointRTSFormInput__m_attemptBuild_4__pOOOI ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex -- jres )
+:: WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ( l_this l_p_rtsPlayerLayerInterface l_p_layerManager l_p_layerInterface l_p_itemIndex -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
     0 :> l_l_layerInterface!
@@ -381,7 +381,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
     0 :> l_l_raceTrackGeographicMapCellTypeFactory!
     0 :> l_l_geographicMapCellType!
     0 :> l_l_index!
-    f :> l_jfirst_N92894!
+    f :> l_jfirst_N93658!
     0 :> l_l_cost!
     0 :> l_l_capital!
     0 :> l_l_stringBuffer!
@@ -418,8 +418,8 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        DropCellPositionHistory__s_getInstance_0 l_l_list jm_anyCellPositionWithDrop_1__hO 0 number= not [ t ] [ WaypointCellPositionHistory__s_getInstance_0 l_l_list jm_anyCellPositionWithDrop_1__hO 0 number= not ] if [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+        DropCellPositionHistory__s_getInstance_0 l_l_list jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not [ t ] [ WaypointCellPositionHistory__s_getInstance_0 l_l_list jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not ] if [
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -452,21 +452,21 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
     jx 0 = [
         0 l_l_geographicMapCellType!
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N92894!
+        t l_jfirst_N93658!
         [
-            f l_jfirst_N92894!
+            f l_jfirst_N93658!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_geographicMapInterface l_l_list l_l_index jm_get_1__hI jm_getCellTypeAt_1__hO l_l_geographicMapCellType!
+                l_l_geographicMapInterface l_l_list l_l_index jm_get_1__hI jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapCellType!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO 0 number= not [
-                    l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+                l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO__xGeographicMapCellType 0 number= not [
+                    l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -553,7 +553,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
     ] when
     jx 0 = [
         l_l_cost l_l_capital jm_getTotalMoney_0 <= [
-            l_l_layerInterface l_l_rtsPlayerLayerInterface jm_construct_1__hO drop
+            l_l_layerInterface l_l_rtsPlayerLayerInterface jm_construct_1__hO__xRTSPlayerLayerInterface drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -570,7 +570,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                WaypointCellPositionHistory__s_getInstance_0 l_l_list l_l_layerInterface jm_addList_2__hOO drop
+                WaypointCellPositionHistory__s_getInstance_0 l_l_list l_l_layerInterface jm_addList_2__hOO__xBasicArrayList_RTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -583,7 +583,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
             ] when
             jx 0 = [
                 l_l_layerInterface l_l_waypointLayer!
-                l_this l_l_waypointLayer jm_addWayPoint_1__hO drop
+                l_this l_l_waypointLayer jm_addWayPoint_1__hO__xWaypointLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -595,14 +595,14 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_rtsPlayerGameInput l_l_layerInterface l_l_geographicMapCellPosition jm_setSelectedRTSLayer_2__hOO drop
+                l_l_rtsPlayerGameInput l_l_layerInterface l_l_geographicMapCellPosition jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_rtsPlayerLayerInterface l_l_advancedRTSPlayerLayerInterface!
-                l_l_advancedRTSPlayerLayerInterface jm_getAdvancedPlayerOwnedRTSLayers_0 l_l_layerInterface jm_addWaypoint_1__hO drop
+                l_l_advancedRTSPlayerLayerInterface jm_getAdvancedPlayerOwnedRTSLayers_0 l_l_layerInterface jm_addWaypoint_1__hO__xRTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -632,7 +632,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
                 1 jret! 1 jx!
             ] when
         ] [
-            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+            l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -653,7 +653,7 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointRTSFormInput__m_addWayPoint_1__pO ( l_this l_p_layerInterface -- jres )
+:: WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_stickyAssociatedAdvandedRtsLayer!
     0 :> l_l_list!
@@ -665,27 +665,27 @@ SYMBOL: WaypointRTSFormInput__sinit 0 WaypointRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        RTSLayerUtil__s_getInstance_0 l_l_list jm_destroyAndClear_1__hO drop
+        RTSLayerUtil__s_getInstance_0 l_l_list jm_destroyAndClear_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_list l_l_layerInterface jm_add_1__hO drop
+        l_l_list l_l_layerInterface jm_add_1__hO__xWaypointLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_this WaypointRTSFormInput__uget_isPrimaryWaypointCreator 0 number= not [
-            PrimaryWaypointHelper__s_getInstance_0 l_l_layerInterface jm_setWaypointLayer_1__hO drop
+            PrimaryWaypointHelper__s_getInstance_0 l_l_layerInterface jm_setWaypointLayer_1__hO__xWaypointLayer drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
     ] when
     jx 0 = [
-        l_this WaypointRTSFormInput__uget_WAYPOINT_EVENT l_l_layerInterface jm_setRtsLayer_1__hO drop
+        l_this WaypointRTSFormInput__uget_WAYPOINT_EVENT l_l_layerInterface jm_setRtsLayer_1__hO__xWaypointLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

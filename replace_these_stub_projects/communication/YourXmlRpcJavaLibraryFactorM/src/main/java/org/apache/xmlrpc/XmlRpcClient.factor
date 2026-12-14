@@ -61,7 +61,7 @@ SYMBOL: XmlRpcClient__sinit 0 XmlRpcClient__sinit set-global
     l_p_user l_l_user!
     l_p_password l_l_password!
     0 ;
-:: XmlRpcClient__m_execute_2__pSO ( l_this l_p_method l_p_params -- jres )
+:: XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList ( l_this l_p_method l_p_params -- jres )
     0 :> l_l_method!
     0 :> l_l_params!
     0 :> jret! 0 :> jx!
@@ -72,7 +72,7 @@ SYMBOL: XmlRpcClient__sinit 0 XmlRpcClient__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: XmlRpcClient__m_executeWithCrypt_3__pSOO ( l_this l_p_method l_p_params l_p_cryptInterface -- jres )
+:: XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface ( l_this l_p_method l_p_params l_p_cryptInterface -- jres )
     0 :> l_l_method!
     0 :> l_l_params!
     0 :> l_l_cryptInterface!

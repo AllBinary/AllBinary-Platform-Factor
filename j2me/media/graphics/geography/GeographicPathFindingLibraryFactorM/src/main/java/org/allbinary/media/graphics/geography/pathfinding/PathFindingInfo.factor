@@ -101,11 +101,11 @@ SYMBOL: PathFindingInfo__sv_NULL_PATH_FINDING_INFO 0 PathFindingInfo__sv_NULL_PA
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingInfo__m_addStartPathFindingNode_1__pO ( l_this l_p_startPathFindingNode -- jres )
+:: PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode ( l_this l_p_startPathFindingNode -- jres )
     0 :> l_l_startPathFindingNode!
     0 :> jret! 0 :> jx!
     l_p_startPathFindingNode l_l_startPathFindingNode!
-    l_this PathFindingInfo__uget_startPathFindingNodeList l_l_startPathFindingNode jm_add_1__hO drop
+    l_this PathFindingInfo__uget_startPathFindingNodeList l_l_startPathFindingNode jm_add_1__hO__xPathFindingNode drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -113,11 +113,11 @@ SYMBOL: PathFindingInfo__sv_NULL_PATH_FINDING_INFO 0 PathFindingInfo__sv_NULL_PA
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingInfo__m_addEndPathFindingNode_1__pO ( l_this l_p_endPathFindingNode -- jres )
+:: PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode ( l_this l_p_endPathFindingNode -- jres )
     0 :> l_l_endPathFindingNode!
     0 :> jret! 0 :> jx!
     l_p_endPathFindingNode l_l_endPathFindingNode!
-    l_this PathFindingInfo__uget_endPathFindingNodeList l_l_endPathFindingNode jm_add_1__hO drop
+    l_this PathFindingInfo__uget_endPathFindingNodeList l_l_endPathFindingNode jm_add_1__hO__xPathFindingNode drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -125,7 +125,7 @@ SYMBOL: PathFindingInfo__sv_NULL_PATH_FINDING_INFO 0 PathFindingInfo__sv_NULL_PA
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingInfo__m_setPathFinder_1__pO ( l_this l_p_pathFinder -- jres )
+:: PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase ( l_this l_p_pathFinder -- jres )
     0 :> l_l_pathFinder!
     l_p_pathFinder l_l_pathFinder!
     l_this l_l_pathFinder PathFindingInfo__uset_pathFinder drop

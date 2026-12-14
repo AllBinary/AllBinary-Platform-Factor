@@ -57,7 +57,7 @@ SYMBOL: MultipleScrollSelectionFormVerticalPaintable__sinit 0 MultipleScrollSele
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!
@@ -69,7 +69,7 @@ SYMBOL: MultipleScrollSelectionFormVerticalPaintable__sinit 0 MultipleScrollSele
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintVertical_5__hOIOII jret! 1 jx!
+    l_this MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

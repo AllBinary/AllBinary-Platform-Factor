@@ -160,7 +160,7 @@ SYMBOL: TouchScreenFactory__sv_SINGLETON 0 TouchScreenFactory__sv_SINGLETON set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchScreenFactory__m_setTouchScreenType_1__pO ( l_this l_p_touchScreenType -- jres )
+:: TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType ( l_this l_p_touchScreenType -- jres )
     0 :> l_l_touchScreenType!
     l_p_touchScreenType l_l_touchScreenType!
     l_this l_l_touchScreenType TouchScreenFactory__uset_touchScreenType drop

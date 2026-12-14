@@ -39,23 +39,23 @@ SYMBOL: ShaderOpenGLProcessor__sinit 0 ShaderOpenGLProcessor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ShaderOpenGLProcessor__m_process0_1__pO ( l_this l_p_gl -- jres )
+:: ShaderOpenGLProcessor__m_process0_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;
-:: ShaderOpenGLProcessor__m_process1_1__pO ( l_this l_p_gl -- jres )
+:: ShaderOpenGLProcessor__m_process1_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;
-:: ShaderOpenGLProcessor__m_process_1__pO ( l_this l_p_gl -- jres )
+:: ShaderOpenGLProcessor__m_process_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;
-:: ShaderOpenGLProcessor__m_process2_1__pO ( l_this l_p_gl -- jres )
+:: ShaderOpenGLProcessor__m_process2_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;
-:: ShaderOpenGLProcessor__m_process3_1__pO ( l_this l_p_gl -- jres )
+:: ShaderOpenGLProcessor__m_process3_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;

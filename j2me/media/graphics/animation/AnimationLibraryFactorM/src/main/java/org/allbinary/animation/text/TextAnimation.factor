@@ -108,7 +108,7 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TextAnimation__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: TextAnimation__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_adjustedFontHeight!
@@ -155,7 +155,7 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
     jret ;
 :: TextAnimation__m_nextFrame_0 ( l_this -- jres )
     0 ;
-:: TextAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: TextAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -163,12 +163,12 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this TextAnimation__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this TextAnimation__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_l_x l_l_y jm_paintXYNoUpdate_3__hOII drop
+        l_this l_l_graphics l_l_x l_l_y jm_paintXYNoUpdate_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -177,7 +177,7 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TextAnimation__m_paintXYNoUpdate_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -220,7 +220,7 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TextAnimation__m_setTextWithOnMeasure_2__pSO ( l_this l_p_text l_p_textChangeListener -- jres )
+:: TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener ( l_this l_p_text l_p_textChangeListener -- jres )
     0 :> l_l_text!
     0 :> l_l_textChangeListener!
     0 :> jret! 0 :> jx!

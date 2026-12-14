@@ -56,7 +56,7 @@ SYMBOL: NullDisplayable__sv_SINGLETON 0 NullDisplayable__sv_SINGLETON set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullDisplayable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: NullDisplayable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

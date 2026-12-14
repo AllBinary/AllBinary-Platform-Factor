@@ -52,7 +52,7 @@ SYMBOL: NoGeographicMapCellPositionFactoryInitVisitor__sinit 0 NoGeographicMapCe
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO ( l_this l_p_tiledLayer l_p_cellPosition -- jres )
+:: NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition ( l_this l_p_tiledLayer l_p_cellPosition -- jres )
     0 :> l_l_tiledLayer!
     0 :> l_l_cellPosition!
     l_p_tiledLayer l_l_tiledLayer!

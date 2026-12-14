@@ -99,11 +99,11 @@ SYMBOL: GameConfigurationSingleton__sv_SINGLETON 0 GameConfigurationSingleton__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfigurationSingleton__m_add_1__pO ( l_this l_p_gameConfiguration -- jres )
+:: GameConfigurationSingleton__m_add_1__pO__xGameConfiguration ( l_this l_p_gameConfiguration -- jres )
     0 :> l_l_gameConfiguration!
     0 :> jret! 0 :> jx!
     l_p_gameConfiguration l_l_gameConfiguration!
-    l_this GameConfigurationSingleton__uget_list l_l_gameConfiguration jm_add_1__hO drop
+    l_this GameConfigurationSingleton__uget_list l_l_gameConfiguration jm_add_1__hO__xGameConfiguration drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

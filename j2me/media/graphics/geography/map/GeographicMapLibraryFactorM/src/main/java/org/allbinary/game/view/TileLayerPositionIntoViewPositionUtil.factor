@@ -79,7 +79,7 @@ SYMBOL: TileLayerPositionIntoViewPositionUtil__sinit 0 TileLayerPositionIntoView
         ] when
     ] when
     jx 0 = [
-        l_l_viewPosition l_l_tiledLayer jm_setTiledLayer_1__hO drop
+        l_l_viewPosition l_l_tiledLayer jm_setTiledLayer_1__hO__xAllBinaryTiledLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

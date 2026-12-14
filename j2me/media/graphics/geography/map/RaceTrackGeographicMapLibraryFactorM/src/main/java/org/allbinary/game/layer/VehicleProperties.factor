@@ -67,7 +67,7 @@ SYMBOL: VehicleProperties__sinit 0 VehicleProperties__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VehicleProperties__m_setVehicleFrictionProperties_1__pO ( l_this l_p_vehicleFrictionProperties -- jres )
+:: VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties ( l_this l_p_vehicleFrictionProperties -- jres )
     0 :> l_l_vehicleFrictionProperties!
     l_p_vehicleFrictionProperties l_l_vehicleFrictionProperties!
     l_this l_l_vehicleFrictionProperties VehicleProperties__uset_vehicleFrictionProperties drop

@@ -105,7 +105,7 @@ SYMBOL: PreLogUtil__sv_LOG_SUCCESS 0 PreLogUtil__sv_LOG_SUCCESS set-global
         ] when
     ] when
     jx 0 = [
-        LogFormatUtil__s_getInstance_0 l_l_className l_l_functionName l_l_specialMessage l_l_exception jm_get_4__hSSSO l_l_message!
+        LogFormatUtil__s_getInstance_0 l_l_className l_l_functionName l_l_specialMessage l_l_exception jm_get_4__hSSSO__xString_String_String_Any l_l_message!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -155,7 +155,7 @@ SYMBOL: PreLogUtil__sv_LOG_SUCCESS 0 PreLogUtil__sv_LOG_SUCCESS set-global
     l_p_className l_l_className!
     l_p_functionName l_l_functionName!
     l_p_exception l_l_exception!
-    LogFormatUtil__s_getInstance_0 l_l_className l_l_functionName l_l_specialMessage l_l_exception jm_get_4__hSSSO l_l_message!
+    LogFormatUtil__s_getInstance_0 l_l_className l_l_functionName l_l_specialMessage l_l_exception jm_get_4__hSSSO__xString_String_String_Any l_l_message!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

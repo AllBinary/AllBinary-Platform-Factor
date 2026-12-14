@@ -79,12 +79,12 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DestroyedEventHandler__m_addListener_1__pO ( l_this l_p_collidableDestroyableDamageableLayer -- jres )
+:: DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer ( l_this l_p_collidableDestroyableDamageableLayer -- jres )
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> jret! 0 :> jx!
     l_p_collidableDestroyableDamageableLayer l_l_collidableDestroyableDamageableLayer!
-    l_this DestroyedEventHandler__uget_list l_l_collidableDestroyableDamageableLayer jm_contains_1__hO 0 number= not not [
-        l_this DestroyedEventHandler__uget_list l_l_collidableDestroyableDamageableLayer jm_add_1__hO drop
+    l_this DestroyedEventHandler__uget_list l_l_collidableDestroyableDamageableLayer jm_contains_1__hO__xCollidableDestroyableDamageableLayer 0 number= not not [
+        l_this DestroyedEventHandler__uget_list l_l_collidableDestroyableDamageableLayer jm_add_1__hO__xCollidableDestroyableDamageableLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -109,16 +109,16 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: DestroyedEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this DestroyedEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this DestroyedEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -127,18 +127,18 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: DestroyedEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N74330!
+    f :> l_jfirst_N74345!
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this DestroyedEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N74330!
+    t l_jfirst_N74345!
     [
-        f l_jfirst_N74330!
+        f l_jfirst_N74345!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -149,7 +149,7 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_collidableDestroyableDamageableLayer l_l_eventObject jm_onDestroyed_1__hO drop
+                    l_l_collidableDestroyableDamageableLayer l_l_eventObject jm_onDestroyed_1__hO__xDestroyedEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -179,7 +179,7 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO drop
+        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -188,7 +188,7 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: DestroyedEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_destroyedEventListenerInterface!
@@ -196,7 +196,7 @@ SYMBOL: DestroyedEventHandler__sv_instance 0 DestroyedEventHandler__sv_instance 
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_destroyedEventListenerInterface!
-    l_l_destroyedEventListenerInterface l_l_eventObject jm_onDestroyed_1__hO drop
+    l_l_destroyedEventListenerInterface l_l_eventObject jm_onDestroyed_1__hO__xDestroyedEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

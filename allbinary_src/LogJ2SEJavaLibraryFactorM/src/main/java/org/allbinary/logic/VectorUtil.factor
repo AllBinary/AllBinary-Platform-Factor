@@ -69,7 +69,7 @@ SYMBOL: VectorUtil__sv_instance 0 VectorUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorUtil__m_getSize_1__pO ( l_this l_p_anyType -- jres )
+:: VectorUtil__m_getSize_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_vector!
     0 :> jret! 0 :> jx!
@@ -80,7 +80,7 @@ SYMBOL: VectorUtil__sv_instance 0 VectorUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorUtil__m_elementAt_2__pOI ( l_this l_p_anyType l_p_index -- jres )
+:: VectorUtil__m_elementAt_2__pOI__xAny_int ( l_this l_p_anyType l_p_index -- jres )
     0 :> l_l_anyType!
     0 :> l_l_index!
     0 :> l_l_vector!

@@ -130,7 +130,7 @@ SYMBOL: GeographicMapCellTypeFactory__sv_instance 0 GeographicMapCellTypeFactory
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellTypeFactory__m_isPath_1__pO ( l_this l_p_cellType -- jres )
+:: GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ( l_this l_p_cellType -- jres )
     0 :> l_l_cellType!
     0 :> jret! 0 :> jx!
     l_p_cellType l_l_cellType!

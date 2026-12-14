@@ -67,7 +67,7 @@ SYMBOL: HorizontalManeuverAI__sinit 0 HorizontalManeuverAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HorizontalManeuverAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_x!

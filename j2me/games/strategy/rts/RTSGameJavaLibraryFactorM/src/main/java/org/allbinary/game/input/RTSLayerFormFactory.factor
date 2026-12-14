@@ -52,7 +52,7 @@ SYMBOL: RTSLayerFormFactory__sinit 0 RTSLayerFormFactory__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerFormFactory__m_getInstance_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!

@@ -159,7 +159,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII ( l_this l_p_current l_p_deviceId l_p_button -- jres )
+:: MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int ( l_this l_p_current l_p_deviceId l_p_button -- jres )
     0 :> l_l_current!
     0 :> l_l_deviceId!
     0 :> l_l_button!
@@ -181,13 +181,13 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_current jm_setCurrentPoint_1__hO drop
+        l_l_event l_l_current jm_setCurrentPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_motionGesturesHandler l_l_event jm_fireEvent_1__hO drop
+        l_this MotionGestureRecognizer__uget_motionGesturesHandler l_l_event jm_fireEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -199,7 +199,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII ( l_this l_p_current l_p_deviceId l_p_button -- jres )
+:: MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int ( l_this l_p_current l_p_deviceId l_p_button -- jres )
     0 :> l_l_current!
     0 :> l_l_deviceId!
     0 :> l_l_button!
@@ -219,13 +219,13 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_current jm_setCurrentPoint_1__hO drop
+        l_l_event l_l_current jm_setCurrentPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_motionGesturesHandler l_l_event jm_fireEvent_1__hO drop
+        l_this MotionGestureRecognizer__uget_motionGesturesHandler l_l_event jm_fireEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -237,7 +237,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII ( l_this l_p_current l_p_deviceId l_p_buttonMask -- jres )
+:: MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int ( l_this l_p_current l_p_deviceId l_p_buttonMask -- jres )
     0 :> l_l_current!
     0 :> l_l_deviceId!
     0 :> l_l_buttonMask!
@@ -266,7 +266,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_line l_l_current jm_setP2_1__hO drop
+        l_this MotionGestureRecognizer__uget_line l_l_current jm_setP2_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -356,7 +356,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] if
         l_this l_l_current MotionGestureRecognizer__uset_previous drop
         l_this l_l_current MotionGestureRecognizer__uset_intermediate drop
-        l_this MotionGestureRecognizer__uget_motionEventCircularPool l_l_newMotionGesture jm_getInstance_1__hO l_l_event!
+        l_this MotionGestureRecognizer__uget_motionEventCircularPool l_l_newMotionGesture jm_getInstance_1__hO__xMotionGestureInput l_l_event!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -368,13 +368,13 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_current jm_setCurrentPoint_1__hO drop
+        l_l_event l_l_current jm_setCurrentPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_motionGesturesHandler l_l_event jm_fireEvent_1__hO drop
+        l_this MotionGestureRecognizer__uget_motionGesturesHandler l_l_event jm_fireEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -386,7 +386,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII ( l_this l_p_current l_p_deviceId l_p_button -- jres )
+:: MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int ( l_this l_p_current l_p_deviceId l_p_button -- jres )
     0 :> l_l_current!
     0 :> l_l_deviceId!
     0 :> l_l_button!
@@ -406,13 +406,13 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_current jm_setCurrentPoint_1__hO drop
+        l_l_event l_l_current jm_setCurrentPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_movedMotionGesturesHandler l_l_event jm_fireEvent_1__hO drop
+        l_this MotionGestureRecognizer__uget_movedMotionGesturesHandler l_l_event jm_fireEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -424,7 +424,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII ( l_this l_p_current l_p_deviceId l_p_button -- jres )
+:: MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int ( l_this l_p_current l_p_deviceId l_p_button -- jres )
     0 :> l_l_current!
     0 :> l_l_deviceId!
     0 :> l_l_button!
@@ -448,7 +448,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
                 l_l_touchMotionGestureFactory jgetf_SCROLL_DOWN l_l_newMotionGesture!
             ] when
         ] if
-        l_this MotionGestureRecognizer__uget_motionEventCircularPool l_l_newMotionGesture jm_getInstance_1__hO l_l_event!
+        l_this MotionGestureRecognizer__uget_motionEventCircularPool l_l_newMotionGesture jm_getInstance_1__hO__xMotionGestureInput l_l_event!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -460,13 +460,13 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_current jm_setCurrentPoint_1__hO drop
+        l_l_event l_l_current jm_setCurrentPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_scrolledMotionGesturesHandler l_l_event jm_fireEvent_1__hO drop
+        l_this MotionGestureRecognizer__uget_scrolledMotionGesturesHandler l_l_event jm_fireEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

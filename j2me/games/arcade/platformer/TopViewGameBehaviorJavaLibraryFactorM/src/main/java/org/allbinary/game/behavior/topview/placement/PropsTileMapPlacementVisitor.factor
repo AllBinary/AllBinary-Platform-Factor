@@ -67,7 +67,7 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PropsTileMapPlacementVisitor__m_visit_2__pOA ( l_this l_p_lastMap l_p_mapData -- jres )
+:: PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA ( l_this l_p_lastMap l_p_mapData -- jres )
     0 :> l_l_lastMap!
     0 :> l_l_mapData!
     0 :> l_l_layerIndex!
@@ -76,9 +76,9 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
     0 :> l_l_size!
     0 :> l_l_size2!
     0 :> l_l_index!
-    f :> l_jfirst_N70340!
+    f :> l_jfirst_N70367!
     0 :> l_l_index2!
-    f :> l_jfirst_N70348!
+    f :> l_jfirst_N70375!
     0 :> l_l_randomInt!
     0 :> jret! 0 :> jx!
     l_p_lastMap l_l_lastMap!
@@ -103,30 +103,30 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N70340!
+        t l_jfirst_N70367!
         [
-            l_jfirst_N70340 not [
+            l_jfirst_N70367 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70340!
+            f l_jfirst_N70367!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N70348!
+                t l_jfirst_N70375!
                 [
-                    l_jfirst_N70348 not [
+                    l_jfirst_N70375 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N70348!
+                    f l_jfirst_N70375!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when
                     jx 0 = [
                         l_l_mapArray l_l_index jr_aget l_l_index2 jr_aget 14 number= [
                         ] [
-                            l_this l_l_mapArray l_l_mapData l_l_index l_l_index2 jm_visit2_4__hAAII drop
+                            l_this l_l_mapArray l_l_mapData l_l_index l_l_index2 jm_visit2_4__hAAII__xintAA_intAA_int_int drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -248,7 +248,7 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: PropsTileMapPlacementVisitor__m_visit2_4__pAAII ( l_this l_p_mapArray l_p_mapData l_p_index l_p_index2 -- jres )
+:: PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int ( l_this l_p_mapArray l_p_mapData l_p_index l_p_index2 -- jres )
     0 :> l_l_mapArray!
     0 :> l_l_mapData!
     0 :> l_l_index!
@@ -258,11 +258,11 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
     0 :> l_l_countY!
     0 :> l_l_index3!
     0 :> l_l_index4!
-    f :> l_jfirst_N71962!
+    f :> l_jfirst_N71989!
     0 :> l_l_index5!
-    f :> l_jfirst_N72182!
+    f :> l_jfirst_N72209!
     0 :> l_l_index6!
-    f :> l_jfirst_N72190!
+    f :> l_jfirst_N72217!
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> jret! 0 :> jx!
@@ -279,12 +279,12 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
         0 l_l_countY!
         l_l_index 1 - ji l_l_index3!
         l_l_index2 1 - ji l_l_index4!
-        t l_jfirst_N71962!
+        t l_jfirst_N71989!
         [
-            l_jfirst_N71962 not [
+            l_jfirst_N71989 not [
                 l_l_index4 1 - ji l_l_index4!
             ] when
-            f l_jfirst_N71962!
+            f l_jfirst_N71989!
             l_l_index4 0 > not [
                 2 jx!
             ] when
@@ -298,23 +298,23 @@ SYMBOL: PropsTileMapPlacementVisitor__sinit 0 PropsTileMapPlacementVisitor__sini
                 l_l_mapArray l_l_index3 jr_aget l_l_index4 jr_aget 14 number= not [ t ] [ l_l_mapData l_l_index3 jr_aget l_l_index4 jr_aget 0 number= not ] if [
                     l_l_countX 10 > [ l_l_countY 10 > ] [ f ] if [
                         l_l_index3 1 + ji l_l_index5!
-                        t l_jfirst_N72182!
+                        t l_jfirst_N72209!
                         [
-                            l_jfirst_N72182 not [
+                            l_jfirst_N72209 not [
                                 l_l_index5 1 + ji l_l_index5!
                             ] when
-                            f l_jfirst_N72182!
+                            f l_jfirst_N72209!
                             l_l_index5 l_l_index 1 - ji < not [
                                 2 jx!
                             ] when
                             jx 0 = [
                                 l_l_index4 1 + ji l_l_index6!
-                                t l_jfirst_N72190!
+                                t l_jfirst_N72217!
                                 [
-                                    l_jfirst_N72190 not [
+                                    l_jfirst_N72217 not [
                                         l_l_index6 1 + ji l_l_index6!
                                     ] when
-                                    f l_jfirst_N72190!
+                                    f l_jfirst_N72217!
                                     l_l_index6 l_l_index2 1 - ji < not [
                                         2 jx!
                                     ] when

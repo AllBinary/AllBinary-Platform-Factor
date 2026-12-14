@@ -52,7 +52,7 @@ SYMBOL: TiledLayerFactory__sinit 0 TiledLayerFactory__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TiledLayerFactory__m_getInstance_1__pO ( l_this l_p_raceTrackData -- jres )
+:: TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData ( l_this l_p_raceTrackData -- jres )
     0 :> l_l_raceTrackData!
     0 :> l_l_mapArray!
     0 :> jret! 0 :> jx!
@@ -68,7 +68,7 @@ SYMBOL: TiledLayerFactory__sinit 0 TiledLayerFactory__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TiledLayerFactory__m_getMiniInstance_1__pO ( l_this l_p_raceTrackData -- jres )
+:: TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData ( l_this l_p_raceTrackData -- jres )
     0 :> l_l_raceTrackData!
     0 :> l_l_mapArray!
     0 :> jret! 0 :> jx!

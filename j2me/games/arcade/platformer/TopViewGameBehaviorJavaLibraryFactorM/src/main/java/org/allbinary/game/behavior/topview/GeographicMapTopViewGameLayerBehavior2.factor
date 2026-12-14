@@ -82,7 +82,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO ( l_this l_p_velocityProperties l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ( l_this l_p_velocityProperties l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
@@ -94,19 +94,19 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_l_geographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [
-        l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition jm_getCellTypeAt_3__hAAO drop
+        l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA l_l_hasSolidBlock!
+            l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA l_l_hasSolidBlock!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
             l_l_hasSolidBlock 0 number= not not [
-                l_this GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil l_l_velocityProperties l_this GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil jgetf_GAME_GRAVITY_VELOCITY jm_process_2__hOI drop
+                l_this GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil l_l_velocityProperties l_this GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil jgetf_GAME_GRAVITY_VELOCITY jm_process_2__hOI__xVelocityProperties_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -130,7 +130,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_layer!
     0 :> l_l_x!
@@ -159,7 +159,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_layer!
     0 :> l_l_x!
@@ -188,7 +188,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_layer!
     0 :> l_l_x!
@@ -217,7 +217,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_layer!
     0 :> l_l_x!
@@ -246,7 +246,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO ( l_this l_p_geographicMapInterfaceArray l_p_layer -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_layer!
     0 :> l_l_xCellPosition!
@@ -271,7 +271,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO ( l_this l_p_geographicMapInterfaceArray l_p_layer -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_layer!
     0 :> l_l_xCellPosition!
@@ -296,7 +296,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -316,12 +316,12 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
     l_p_x l_l_x!
     l_p_y l_l_y!
     SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION l_l_geographicMapCellPosition!
-    l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionTopLeft_4__hAOII l_l_topLeftGeographicMapCellPosition!
+    l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionTopLeft_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int l_l_topLeftGeographicMapCellPosition!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_topLeftGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO l_l_geographicMapCellPosition!
+        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_topLeftGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer l_l_geographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -332,30 +332,13 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionTopRight_4__hAOII l_l_topRightGeographicMapCellPosition!
+        l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionTopRight_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int l_l_topRightGeographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_topRightGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO l_l_geographicMapCellPosition!
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_l_geographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= [
-            SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionBottomLeft_4__hAOII l_l_bottomLeftGeographicMapCellPosition!
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_bottomLeftGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO l_l_geographicMapCellPosition!
+        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_topRightGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer l_l_geographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -366,13 +349,30 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionBottomRight_4__hAOII l_l_bottomRightGeographicMapCellPosition!
+        l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionBottomLeft_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int l_l_bottomLeftGeographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_bottomRightGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO l_l_geographicMapCellPosition!
+        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_bottomLeftGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer l_l_geographicMapCellPosition!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_geographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= [
+            SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_geographicMapInterfaceArray l_l_layer l_l_x l_l_y jm_getPositionBottomRight_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int l_l_bottomRightGeographicMapCellPosition!
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_bottomRightGeographicMapCellPosition l_l_velocityProperties l_l_layer jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer l_l_geographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -387,7 +387,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_geographicMapCellPosition!
@@ -411,18 +411,18 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         ] when
         jx 0 = [
             l_l_possibleStepGeographicMapCellPosition jm_getColumn_0 0 > [ l_l_possibleStepGeographicMapCellPosition jm_getRow_0 0 > ] [ f ] if [ l_l_possibleStepGeographicMapCellPosition jm_getColumn_0 l_l_tiledLayer jm_getColumns_0 < ] [ f ] if [ l_l_possibleStepGeographicMapCellPosition jm_getRow_0 l_l_tiledLayer jm_getRows_0 < ] [ f ] if [
-                l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_possibleStepGeographicMapCellPosition jm_getCellTypeAt_3__hAAO drop
+                l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_possibleStepGeographicMapCellPosition jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA l_l_hasSolidBlock!
+                    l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA l_l_hasSolidBlock!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_isOffMap_2__hAA l_l_hasOffMap!
+                    l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_isOffMap_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA l_l_hasOffMap!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -448,7 +448,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAAOOOII ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_geographicMapCellPosition!
@@ -467,7 +467,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
     l_p_y l_l_y!
     l_l_geographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [
         l_l_layer l_l_topViewCharacterInterface!
-        l_l_topViewCharacterInterface l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_x l_l_y jm_terrainMove_4__hAAII drop
+        l_l_topViewCharacterInterface l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_x l_l_y jm_terrainMove_4__hAAII__xBasicGeographicMapA_GeographicMapCellTypeA_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -477,7 +477,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_move_6__pAAOOII ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer l_p_x l_p_y -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -492,12 +492,12 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
     l_p_layer l_l_layer!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_velocityProperties l_l_layer l_l_x l_l_y jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII l_l_geographicMapCellPosition!
+    l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_velocityProperties l_l_layer l_l_x l_l_y jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int l_l_geographicMapCellPosition!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition l_l_velocityProperties l_l_layer l_l_x l_l_y jm_moveAndLand_7__hAAOOOII drop
+        l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_geographicMapCellPosition l_l_velocityProperties l_l_layer l_l_x l_l_y jm_moveAndLand_7__hAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -513,7 +513,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -527,7 +527,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_p_velocityProperties l_l_velocityProperties!
     l_p_layer l_l_layer!
-    l_this l_l_geographicMapInterfaceArray l_l_layer jm_getLeftPosition_2__hAO l_l_geographicMapCellPosition!
+    l_this l_l_geographicMapInterfaceArray l_l_layer jm_getLeftPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer l_l_geographicMapCellPosition!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -538,13 +538,13 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_possibleStepGeographicMapCellPosition jm_getCellTypeAt_3__hAAO drop
+                l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_possibleStepGeographicMapCellPosition jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA l_l_hasSolidBlock!
+                l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA l_l_hasSolidBlock!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -577,7 +577,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
+:: GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_velocityProperties l_p_layer -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_velocityProperties!
@@ -591,7 +591,7 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_p_velocityProperties l_l_velocityProperties!
     l_p_layer l_l_layer!
-    l_this l_l_geographicMapInterfaceArray l_l_layer jm_getRightPosition_2__hAO l_l_geographicMapCellPosition!
+    l_this l_l_geographicMapInterfaceArray l_l_layer jm_getRightPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer l_l_geographicMapCellPosition!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -602,13 +602,13 @@ SYMBOL: GeographicMapTopViewGameLayerBehavior2__sinit 0 GeographicMapTopViewGame
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_possibleStepGeographicMapCellPosition jm_getCellTypeAt_3__hAAO drop
+                l_this GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray l_l_possibleStepGeographicMapCellPosition jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA l_l_hasSolidBlock!
+                l_this l_l_geographicMapInterfaceArray l_l_geographicMapCellTypeArray jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA l_l_hasSolidBlock!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

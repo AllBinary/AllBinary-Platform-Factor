@@ -174,13 +174,13 @@ SYMBOL: OpenGLESGL11VBOImage__sinit 0 OpenGLESGL11VBOImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11VBOImage__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESGL11VBOImage__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_gl10!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_l_gl l_l_gl10!
-    l_this l_l_gl10 OpenGLESImage__m_initTexture_1__hO 0 number= not [
+    l_this l_l_gl10 OpenGLESImage__m_initTexture_1__hO__xGL10 0 number= not [
         l_this OpenGLESGL11VBOImage__uget_textureFactory l_l_gl10 GL10__sget_GL_TEXTURE_2D 0 l_this 0 1 jm_load_6__hOIIOIZ drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
@@ -202,7 +202,7 @@ SYMBOL: OpenGLESGL11VBOImage__sinit 0 OpenGLESGL11VBOImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_viewHeight!
     0 :> l_l_x_src!
@@ -392,7 +392,7 @@ SYMBOL: OpenGLESGL11VBOImage__sinit 0 OpenGLESGL11VBOImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11VBOImage__m_draw_4__pOIII ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_x!
     0 :> l_l_y!

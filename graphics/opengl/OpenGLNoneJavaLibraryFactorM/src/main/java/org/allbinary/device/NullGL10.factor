@@ -184,7 +184,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glColorPointer_4__pIIIO ( l_this l_p_size l_p_type l_p_stride l_p_pointer -- jres )
+:: NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer ( l_this l_p_size l_p_type l_p_stride l_p_pointer -- jres )
     0 :> l_l_size!
     0 :> l_l_type!
     0 :> l_l_stride!
@@ -199,7 +199,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO ( l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_imageSize l_p_data -- jres )
+:: NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer ( l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_imageSize l_p_data -- jres )
     0 :> l_l_target!
     0 :> l_l_level!
     0 :> l_l_internalformat!
@@ -222,7 +222,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO ( l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_imageSize l_p_data -- jres )
+:: NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ( l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_imageSize l_p_data -- jres )
     0 :> l_l_target!
     0 :> l_l_level!
     0 :> l_l_xoffset!
@@ -302,7 +302,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glDeleteTextures_3__pIAI ( l_this l_p_n l_p_textures l_p_offset -- jres )
+:: NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int ( l_this l_p_n l_p_textures l_p_offset -- jres )
     0 :> l_l_n!
     0 :> l_l_textures!
     0 :> l_l_offset!
@@ -315,7 +315,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glDeleteTextures_2__pIO ( l_this l_p_n l_p_textures -- jres )
+:: NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer ( l_this l_p_n l_p_textures -- jres )
     0 :> l_l_n!
     0 :> l_l_textures!
     0 :> jret! 0 :> jx!
@@ -386,7 +386,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glDrawElements_4__pIIIO ( l_this l_p_mode l_p_count l_p_type l_p_indices -- jres )
+:: NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer ( l_this l_p_mode l_p_count l_p_type l_p_indices -- jres )
     0 :> l_l_mode!
     0 :> l_l_count!
     0 :> l_l_type!
@@ -444,7 +444,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glFogfv_3__pIAI ( l_this l_p_pname l_p_params l_p_offset -- jres )
+:: NullGL10__m_glFogfv_3__pIAI__xint_floatA_int ( l_this l_p_pname l_p_params l_p_offset -- jres )
     0 :> l_l_pname!
     0 :> l_l_params!
     0 :> l_l_offset!
@@ -457,7 +457,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glFogfv_2__pIO ( l_this l_p_pname l_p_params -- jres )
+:: NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer ( l_this l_p_pname l_p_params -- jres )
     0 :> l_l_pname!
     0 :> l_l_params!
     0 :> jret! 0 :> jx!
@@ -496,7 +496,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glGenTextures_3__pIAI ( l_this l_p_n l_p_textures l_p_offset -- jres )
+:: NullGL10__m_glGenTextures_3__pIAI__xint_intA_int ( l_this l_p_n l_p_textures l_p_offset -- jres )
     0 :> l_l_n!
     0 :> l_l_textures!
     0 :> l_l_offset!
@@ -509,7 +509,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glGenTextures_2__pIO ( l_this l_p_n l_p_textures -- jres )
+:: NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer ( l_this l_p_n l_p_textures -- jres )
     0 :> l_l_n!
     0 :> l_l_textures!
     0 :> jret! 0 :> jx!
@@ -527,7 +527,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glGetIntegerv_3__pIAI ( l_this l_p_pname l_p_params l_p_offset -- jres )
+:: NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int ( l_this l_p_pname l_p_params l_p_offset -- jres )
     0 :> l_l_pname!
     0 :> l_l_params!
     0 :> l_l_offset!
@@ -540,7 +540,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glGetIntegerv_2__pIO ( l_this l_p_pname l_p_params -- jres )
+:: NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer ( l_this l_p_pname l_p_params -- jres )
     0 :> l_l_pname!
     0 :> l_l_params!
     0 :> jret! 0 :> jx!
@@ -582,7 +582,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glLightModelfv_3__pIAI ( l_this l_p_pname l_p_params l_p_offset -- jres )
+:: NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int ( l_this l_p_pname l_p_params l_p_offset -- jres )
     0 :> l_l_pname!
     0 :> l_l_params!
     0 :> l_l_offset!
@@ -595,7 +595,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glLightModelfv_2__pIO ( l_this l_p_pname l_p_params -- jres )
+:: NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer ( l_this l_p_pname l_p_params -- jres )
     0 :> l_l_pname!
     0 :> l_l_params!
     0 :> jret! 0 :> jx!
@@ -619,7 +619,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glLightfv_4__pIIAI ( l_this l_p_light l_p_pname l_p_params l_p_offset -- jres )
+:: NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int ( l_this l_p_light l_p_pname l_p_params l_p_offset -- jres )
     0 :> l_l_light!
     0 :> l_l_pname!
     0 :> l_l_params!
@@ -634,7 +634,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glLightfv_3__pIIO ( l_this l_p_light l_p_pname l_p_params -- jres )
+:: NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer ( l_this l_p_light l_p_pname l_p_params -- jres )
     0 :> l_l_light!
     0 :> l_l_pname!
     0 :> l_l_params!
@@ -663,7 +663,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glLoadMatrixf_2__pAI ( l_this l_p_m l_p_offset -- jres )
+:: NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int ( l_this l_p_m l_p_offset -- jres )
     0 :> l_l_m!
     0 :> l_l_offset!
     0 :> jret! 0 :> jx!
@@ -674,7 +674,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glLoadMatrixf_1__pO ( l_this l_p_m -- jres )
+:: NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer ( l_this l_p_m -- jres )
     0 :> l_l_m!
     0 :> jret! 0 :> jx!
     l_p_m l_l_m!
@@ -705,7 +705,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glMaterialfv_4__pIIAI ( l_this l_p_face l_p_pname l_p_params l_p_offset -- jres )
+:: NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int ( l_this l_p_face l_p_pname l_p_params l_p_offset -- jres )
     0 :> l_l_face!
     0 :> l_l_pname!
     0 :> l_l_params!
@@ -720,7 +720,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glMaterialfv_3__pIIO ( l_this l_p_face l_p_pname l_p_params -- jres )
+:: NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer ( l_this l_p_face l_p_pname l_p_params -- jres )
     0 :> l_l_face!
     0 :> l_l_pname!
     0 :> l_l_params!
@@ -742,7 +742,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glMultMatrixf_2__pAI ( l_this l_p_m l_p_offset -- jres )
+:: NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int ( l_this l_p_m l_p_offset -- jres )
     0 :> l_l_m!
     0 :> l_l_offset!
     0 :> jret! 0 :> jx!
@@ -753,7 +753,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glMultMatrixf_1__pO ( l_this l_p_m -- jres )
+:: NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer ( l_this l_p_m -- jres )
     0 :> l_l_m!
     0 :> jret! 0 :> jx!
     l_p_m l_l_m!
@@ -792,7 +792,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glNormalPointer_3__pIIO ( l_this l_p_type l_p_stride l_p_pointer -- jres )
+:: NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer ( l_this l_p_type l_p_stride l_p_pointer -- jres )
     0 :> l_l_type!
     0 :> l_l_stride!
     0 :> l_l_pointer!
@@ -869,7 +869,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glReadPixels_7__pIIIIIIO ( l_this l_p_x l_p_y l_p_width l_p_height l_p_format l_p_type l_p_pixels -- jres )
+:: NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer ( l_this l_p_x l_p_y l_p_width l_p_height l_p_format l_p_type l_p_pixels -- jres )
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_width!
@@ -1016,7 +1016,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glTexCoordPointer_4__pIIIO ( l_this l_p_size l_p_type l_p_stride l_p_pointer -- jres )
+:: NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer ( l_this l_p_size l_p_type l_p_stride l_p_pointer -- jres )
     0 :> l_l_size!
     0 :> l_l_type!
     0 :> l_l_stride!
@@ -1044,7 +1044,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glTexEnvfv_4__pIIAI ( l_this l_p_target l_p_pname l_p_params l_p_offset -- jres )
+:: NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int ( l_this l_p_target l_p_pname l_p_params l_p_offset -- jres )
     0 :> l_l_target!
     0 :> l_l_pname!
     0 :> l_l_params!
@@ -1059,7 +1059,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glTexEnvfv_3__pIIO ( l_this l_p_target l_p_pname l_p_params -- jres )
+:: NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer ( l_this l_p_target l_p_pname l_p_params -- jres )
     0 :> l_l_target!
     0 :> l_l_pname!
     0 :> l_l_params!
@@ -1072,7 +1072,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glTexImage2D_9__pIIIIIIIIO ( l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_format l_p_type l_p_pixels -- jres )
+:: NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ( l_this l_p_target l_p_level l_p_internalformat l_p_width l_p_height l_p_border l_p_format l_p_type l_p_pixels -- jres )
     0 :> l_l_target!
     0 :> l_l_level!
     0 :> l_l_internalformat!
@@ -1123,7 +1123,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO ( l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_type l_p_pixels -- jres )
+:: NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ( l_this l_p_target l_p_level l_p_xoffset l_p_yoffset l_p_width l_p_height l_p_format l_p_type l_p_pixels -- jres )
     0 :> l_l_target!
     0 :> l_l_level!
     0 :> l_l_xoffset!
@@ -1161,7 +1161,7 @@ SYMBOL: NullGL10__sv_NULL_GL10 0 NullGL10__sv_NULL_GL10 set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGL10__m_glVertexPointer_4__pIIIO ( l_this l_p_size l_p_type l_p_stride l_p_pointer -- jres )
+:: NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer ( l_this l_p_size l_p_type l_p_stride l_p_pointer -- jres )
     0 :> l_l_size!
     0 :> l_l_type!
     0 :> l_l_stride!

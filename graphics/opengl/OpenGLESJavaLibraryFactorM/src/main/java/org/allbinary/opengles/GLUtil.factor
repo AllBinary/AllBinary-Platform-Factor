@@ -129,7 +129,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_buffer 0 jm_position_2__hOI drop
+        l_this l_l_buffer 0 jm_position_2__hOI__xFloatBuffer_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -194,7 +194,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_buffer 0 jm_position_2__hOI drop
+        l_this l_l_buffer 0 jm_position_2__hOI__xFloatBuffer_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -206,7 +206,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GLUtil__m_makeFloatBuffer_1__pO ( l_this l_p_byteBuffer -- jres )
+:: GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer ( l_this l_p_byteBuffer -- jres )
     0 :> l_l_byteBuffer!
     0 :> l_l_b!
     0 :> l_l_buffer!
@@ -251,7 +251,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_buffer 0 jm_position_2__hOI drop
+        l_this l_l_buffer 0 jm_position_2__hOI__xFloatBuffer_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -263,7 +263,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GLUtil__m_position_2__pOI ( l_this l_p_buffer l_p_newPosition -- jres )
+:: GLUtil__m_position_2__pOI__xBuffer_int ( l_this l_p_buffer l_p_newPosition -- jres )
     0 :> l_l_buffer!
     0 :> l_l_newPosition!
     0 :> jret! 0 :> jx!
@@ -274,7 +274,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GLUtil__m_rotateUVs_4__pADDD ( l_this l_p_uvs l_p_angleDegrees l_p_pivotU l_p_pivotV -- jres )
+:: GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float ( l_this l_p_uvs l_p_angleDegrees l_p_pivotU l_p_pivotV -- jres )
     0 :> l_l_uvs!
     0 :> l_l_angleDegrees!
     0 :> l_l_pivotU!

@@ -86,7 +86,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_pause_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> l_l_features!
     0 :> l_l_currentDisplayableFactory!
@@ -114,7 +114,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_unPause_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> l_l_currentDisplayableFactory!
     0 :> jret! 0 :> jx!
@@ -131,7 +131,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
             ] when
         ] when
         jx 0 = [
-            l_l_currentDisplayableFactory l_l_allBinaryGameCanvas jm_setDisplayable_1__hO drop
+            l_l_currentDisplayableFactory l_l_allBinaryGameCanvas jm_setDisplayable_1__hO__xAllBinaryGameCanvas drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -141,7 +141,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_updateTouch_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -153,7 +153,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_updateScreenButtonPaintable_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -165,7 +165,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_setGameState_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -177,7 +177,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -189,7 +189,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_updateEndGameProcessor_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -201,7 +201,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_buildGame_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -213,7 +213,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_run_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -225,7 +225,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameBehavior__m_setHighScore_6__pOOSLZZ ( l_this l_p_abeClientInformation l_p_allBinaryGameCanvas l_p_name l_p_score l_p_autoSubmit l_p_isLast -- jres )
+:: BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean ( l_this l_p_abeClientInformation l_p_allBinaryGameCanvas l_p_name l_p_score l_p_autoSubmit l_p_isLast -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_allBinaryGameCanvas!
     0 :> l_l_name!
@@ -239,7 +239,7 @@ SYMBOL: BaseGameBehavior__sv_instanceC 0 BaseGameBehavior__sv_instanceC set-glob
     l_p_score l_l_score!
     l_p_autoSubmit l_l_autoSubmit!
     l_p_isLast l_l_isLast!
-    l_l_allBinaryGameCanvas l_l_abeClientInformation l_l_name l_l_score l_l_autoSubmit l_l_isLast jm_setHighScore2_5__hOSLZZ drop
+    l_l_allBinaryGameCanvas l_l_abeClientInformation l_l_name l_l_score l_l_autoSubmit l_l_isLast jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

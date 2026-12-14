@@ -52,7 +52,7 @@ SYMBOL: NoCrypt__sinit 0 NoCrypt__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoCrypt__m_encrypt_1__pA ( l_this l_p_array -- jres )
+:: NoCrypt__m_encrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
@@ -61,7 +61,7 @@ SYMBOL: NoCrypt__sinit 0 NoCrypt__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCrypt__m_decrypt_1__pA ( l_this l_p_array -- jres )
+:: NoCrypt__m_decrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!

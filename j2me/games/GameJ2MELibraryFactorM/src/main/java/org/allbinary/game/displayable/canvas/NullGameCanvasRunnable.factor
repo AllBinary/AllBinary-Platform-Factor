@@ -115,7 +115,7 @@ SYMBOL: NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE 0 NullGameCanvasRun
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGameCanvasRunnable__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     l_p_cmdListener l_l_cmdListener!
     0 ;
@@ -133,7 +133,7 @@ SYMBOL: NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE 0 NullGameCanvasRun
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO ( l_this l_p_hashtable -- jres )
+:: NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     l_p_hashtable l_l_hashtable!
     0 ;
@@ -144,7 +144,7 @@ SYMBOL: NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE 0 NullGameCanvasRun
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGameCanvasRunnable__m_setGameState_1__pO ( l_this l_p_gameState -- jres )
+:: NullGameCanvasRunnable__m_setGameState_1__pO__xGameState ( l_this l_p_gameState -- jres )
     0 :> l_l_gameState!
     l_p_gameState l_l_gameState!
     0 ;
@@ -155,15 +155,15 @@ SYMBOL: NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE 0 NullGameCanvasRun
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGameCanvasRunnable__m_itemStateChanged_1__pO ( l_this l_p_item -- jres )
+:: NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     l_p_item l_l_item!
     0 ;
-:: NullGameCanvasRunnable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: NullGameCanvasRunnable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: NullGameCanvasRunnable__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
@@ -178,7 +178,7 @@ SYMBOL: NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE 0 NullGameCanvasRun
     0 :> l_l_isRunning!
     l_p_isRunning l_l_isRunning!
     0 ;
-:: NullGameCanvasRunnable__m_setThread_1__pO ( l_this l_p_thread -- jres )
+:: NullGameCanvasRunnable__m_setThread_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     l_p_thread l_l_thread!
     0 ;

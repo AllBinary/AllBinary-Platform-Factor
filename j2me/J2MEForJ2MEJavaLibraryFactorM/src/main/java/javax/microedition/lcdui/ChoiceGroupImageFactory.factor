@@ -163,7 +163,7 @@ SYMBOL: ChoiceGroupImageFactory__sv_instance 0 ChoiceGroupImageFactory__sv_insta
         0 jret! 1 jx!
     ] when
     jret ;
-:: ChoiceGroupImageFactory__m_init_1__pA ( l_this l_p_imageArray -- jres )
+:: ChoiceGroupImageFactory__m_init_1__pA__xImageA ( l_this l_p_imageArray -- jres )
     0 :> l_l_imageArray!
     0 :> jret! 0 :> jx!
     l_p_imageArray l_l_imageArray!

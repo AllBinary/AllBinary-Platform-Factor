@@ -70,7 +70,7 @@ SYMBOL: SWTRunnableProcessor__sv_instanceR 0 SWTRunnableProcessor__sv_instanceR 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SWTRunnableProcessor__m_process_1__pO ( l_this l_p_display -- jres )
+:: SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay ( l_this l_p_display -- jres )
     0 :> l_l_display!
     0 :> jret! 0 :> jx!
     l_p_display l_l_display!

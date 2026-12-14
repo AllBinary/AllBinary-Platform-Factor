@@ -69,7 +69,7 @@ SYMBOL: OpenGLESImageProcessor__sv_instance 0 OpenGLESImageProcessor__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImageProcessor__m_translate_3__pODD ( l_this l_p_gl l_p_translateX l_p_translateY -- jres )
+:: OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float ( l_this l_p_gl l_p_translateX l_p_translateY -- jres )
     0 :> l_l_gl!
     0 :> l_l_translateX!
     0 :> l_l_translateY!
@@ -77,13 +77,13 @@ SYMBOL: OpenGLESImageProcessor__sv_instance 0 OpenGLESImageProcessor__sv_instanc
     l_p_translateX l_l_translateX!
     l_p_translateY l_l_translateY!
     0 ;
-:: OpenGLESImageProcessor__m_rotate_2__pOD ( l_this l_p_gl l_p_angle -- jres )
+:: OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float ( l_this l_p_gl l_p_angle -- jres )
     0 :> l_l_gl!
     0 :> l_l_angle!
     l_p_gl l_l_gl!
     l_p_angle l_l_angle!
     0 ;
-:: OpenGLESImageProcessor__m_scale_3__pODD ( l_this l_p_gl l_p_scaleX l_p_scaleY -- jres )
+:: OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float ( l_this l_p_gl l_p_scaleX l_p_scaleY -- jres )
     0 :> l_l_gl!
     0 :> l_l_scaleX!
     0 :> l_l_scaleY!
@@ -91,7 +91,7 @@ SYMBOL: OpenGLESImageProcessor__sv_instance 0 OpenGLESImageProcessor__sv_instanc
     l_p_scaleX l_l_scaleX!
     l_p_scaleY l_l_scaleY!
     0 ;
-:: OpenGLESImageProcessor__m_colorMask_5__pODDDD ( l_this l_p_gl l_p_red l_p_green l_p_blue l_p_alpha -- jres )
+:: OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float ( l_this l_p_gl l_p_red l_p_green l_p_blue l_p_alpha -- jres )
     0 :> l_l_gl!
     0 :> l_l_red!
     0 :> l_l_green!

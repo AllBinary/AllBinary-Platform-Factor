@@ -103,14 +103,14 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_init_2__pOO ( l_this l_p_rectangle l_p_formType -- jres )
+:: ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType ( l_this l_p_rectangle l_p_formType -- jres )
     0 :> l_l_rectangle!
     0 :> l_l_formType!
     0 :> l_l_formTypeFactory!
     0 :> jret! 0 :> jx!
     l_p_rectangle l_l_rectangle!
     l_p_formType l_l_formType!
-    l_this l_l_rectangle l_l_formType ScrollSelectionForm__m_init_2__hOO drop
+    l_this l_l_rectangle l_l_formType ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -173,7 +173,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -201,7 +201,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     0 :> l_l_totalWidth!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N75084!
+    f :> l_jfirst_N75104!
     0 :> l_l_maxTitleHeight!
     0 :> jret! 0 :> jx!
     l_this jm_size_0 l_l_size!
@@ -212,12 +212,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         0 l_l_totalWidth!
         0 l_l_item!
         0 l_l_index!
-        t l_jfirst_N75084!
+        t l_jfirst_N75104!
         [
-            l_jfirst_N75084 not [
+            l_jfirst_N75104 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75084!
+            f l_jfirst_N75104!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -266,7 +266,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     0 :> l_l_size!
     0 :> l_l_item2!
     0 :> l_l_index!
-    f :> l_jfirst_N75641!
+    f :> l_jfirst_N75661!
     0 :> l_l_maxTitleHeight!
     0 :> jret! 0 :> jx!
     0 l_l_totalHeight!
@@ -277,12 +277,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     jx 0 = [
         0 l_l_item2!
         0 l_l_index!
-        t l_jfirst_N75641!
+        t l_jfirst_N75661!
         [
-            l_jfirst_N75641 not [
+            l_jfirst_N75661 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75641!
+            f l_jfirst_N75661!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -340,7 +340,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_index!
     0 :> l_l_item!
     0 :> l_l_dx!
@@ -350,12 +350,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this l_l_item jm_getDiffX_1__hO jret! 1 jx!
+    l_this l_l_item jm_getDiffX_1__hO__xABCustomItem jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_index!
     0 :> l_l_item!
     0 :> l_l_dx!
@@ -370,7 +370,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_index!
     0 :> l_l_item!
     0 :> l_l_dx!
@@ -380,12 +380,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this l_l_item jm_getDiffX_1__hO l_this ScrollCurrentSelectionForm__uget_halfBorder + ji jret! 1 jx!
+    l_this l_l_item jm_getDiffX_1__hO__xABCustomItem l_this ScrollCurrentSelectionForm__uget_halfBorder + ji jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_getDiffX_1__pO ( l_this l_p_item -- jres )
+:: ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_item l_l_item!
@@ -408,7 +408,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollCurrentSelectionForm__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_delta!
     0 :> l_l_deltaX!
@@ -417,7 +417,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     0 :> l_l_formTypeFactory!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N77097!
+    f :> l_jfirst_N77117!
     0 :> l_l_diffX!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -455,12 +455,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         jx 0 = [
             0 l_l_item!
             0 l_l_index!
-            t l_jfirst_N77097!
+            t l_jfirst_N77117!
             [
-                l_jfirst_N77097 not [
+                l_jfirst_N77117 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N77097!
+                f l_jfirst_N77117!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -471,30 +471,30 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
                     ] when
                 ] when
                 jx 0 = [
-                    l_this ScrollCurrentSelectionForm__uget_preItemIndexDx l_l_index l_l_item l_this ScrollCurrentSelectionForm__uget_dx l_this ScrollCurrentSelectionForm__uget_dy jm_getDx_4__hIOII l_l_diffX!
+                    l_this ScrollCurrentSelectionForm__uget_preItemIndexDx l_l_index l_l_item l_this ScrollCurrentSelectionForm__uget_dx l_this ScrollCurrentSelectionForm__uget_dy jm_getDx_4__hIOII__xint_ABCustomItem_int_int l_l_diffX!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
                     l_l_index l_this jm_getSelectedIndex_0 number= [
-                        l_this l_l_graphics l_l_index l_l_item l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paintItem_5__hOIOII l_l_delta!
+                        l_this l_l_graphics l_l_index l_l_item l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_l_delta!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                         jx 0 = [
-                            l_this ScrollCurrentSelectionForm__uget_paintable l_l_graphics l_l_index l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paint_4__hOIII drop
+                            l_this ScrollCurrentSelectionForm__uget_paintable l_l_graphics l_l_index l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paint_4__hOIII__xGraphics_int_int_int drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                         ] when
                     ] [
-                        l_this l_l_graphics l_l_index l_l_item l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paintUnselectedItem_5__hOIOII l_l_delta!
+                        l_this l_l_graphics l_l_index l_l_item l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_l_delta!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                         jx 0 = [
-                            l_this ScrollCurrentSelectionForm__uget_paintable l_l_graphics l_l_index l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paint_4__hOIII drop
+                            l_this ScrollCurrentSelectionForm__uget_paintable l_l_graphics l_l_index l_l_deltaX l_l_diffX + ji l_l_deltaY jm_paint_4__hOIII__xGraphics_int_int_int drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when

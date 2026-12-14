@@ -63,7 +63,7 @@ SYMBOL: NumberOnOwnGroupSequenceAI__sinit 0 NumberOnOwnGroupSequenceAI__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NumberOnOwnGroupSequenceAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
@@ -82,7 +82,7 @@ SYMBOL: NumberOnOwnGroupSequenceAI__sinit 0 NumberOnOwnGroupSequenceAI__sinit se
     ] when
     jx 0 = [
         l_this NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam jr_alen l_l_index > [
-            GroupLayerManagerListener__s_getInstance_0 l_l_layerInterface jm_getGroupSizeFromInterface_1__hO l_l_size!
+            GroupLayerManagerListener__s_getInstance_0 l_l_layerInterface jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer l_l_size!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -97,7 +97,7 @@ SYMBOL: NumberOnOwnGroupSequenceAI__sinit 0 NumberOnOwnGroupSequenceAI__sinit se
         ] when
     ] when
     jx 0 = [
-        l_this l_l_allBinaryLayerManager SequenceAI__m_processAI_1__hO drop
+        l_this l_l_allBinaryLayerManager SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

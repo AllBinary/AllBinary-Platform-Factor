@@ -68,7 +68,7 @@ SYMBOL: Intermission__sinit 0 Intermission__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Intermission__m_setListener_1__pO ( l_this l_p_enableListener -- jres )
+:: Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface ( l_this l_p_enableListener -- jres )
     0 :> l_l_enableListener!
     l_p_enableListener l_l_enableListener!
     l_this l_l_enableListener Intermission__uset_intermissionEnableListener drop

@@ -109,7 +109,7 @@ SYMBOL: MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFacto
         0 jret! 1 jx!
     ] when
     jret ;
-:: MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
+:: MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -122,12 +122,12 @@ SYMBOL: MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFacto
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
-    l_l_hashtable l_this MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory 0 jm_getAt_1__hI jm_get_1__hO l_l_sourceLayerInterface!
+    l_l_hashtable l_this MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory 0 jm_getAt_1__hI jm_get_1__hO__xAny l_l_sourceLayerInterface!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_hashtable l_this MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory 1 jm_getAt_1__hI jm_get_1__hO l_l_angle!
+        l_l_hashtable l_this MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory 1 jm_getAt_1__hI jm_get_1__hO__xAny l_l_angle!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

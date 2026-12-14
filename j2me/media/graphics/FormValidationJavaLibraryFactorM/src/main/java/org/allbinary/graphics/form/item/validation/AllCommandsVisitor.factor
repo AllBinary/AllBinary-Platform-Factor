@@ -53,7 +53,7 @@ SYMBOL: AllCommandsVisitor__sinit 0 AllCommandsVisitor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllCommandsVisitor__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: AllCommandsVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!

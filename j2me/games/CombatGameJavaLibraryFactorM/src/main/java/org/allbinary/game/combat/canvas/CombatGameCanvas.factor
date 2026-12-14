@@ -88,7 +88,7 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
         0 jret! 1 jx!
     ] when
     jret ;
-:: CombatGameCanvas__m_initApp_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -97,7 +97,7 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_abeClientInformation AllBinaryGameCanvas__m_initApp_1__hO drop
+        l_this l_l_abeClientInformation AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -171,7 +171,7 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     jret ;
 :: CombatGameCanvas__m_processPlayingGame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N84425!
+    f :> l_jfirst_N84503!
     0 :> jret! 0 :> jx!
     l_this AllBinaryGameCanvas__m_processPlayingGame_0 drop
     jexc get-global 0 number= not [
@@ -179,9 +179,9 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     ] when
     jx 0 = [
         CombatGameCanvas__sget_basicLayerProcessor jr_alen l_l_index!
-        t l_jfirst_N84425!
+        t l_jfirst_N84503!
         [
-            f l_jfirst_N84425!
+            f l_jfirst_N84503!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -203,7 +203,7 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     jret ;
 :: CombatGameCanvas__m_cleanupGame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N84620!
+    f :> l_jfirst_N84698!
     0 :> jret! 0 :> jx!
     l_this AllBinaryGameCanvas__m_cleanupGame_0 drop
     jexc get-global 0 number= not [
@@ -211,9 +211,9 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     ] when
     jx 0 = [
         CombatGameCanvas__sget_basicLayerProcessor jr_alen l_l_index!
-        t l_jfirst_N84620!
+        t l_jfirst_N84698!
         [
-            f l_jfirst_N84620!
+            f l_jfirst_N84698!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

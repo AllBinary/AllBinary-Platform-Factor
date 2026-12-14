@@ -92,14 +92,14 @@ SYMBOL: PathAnimation__sinit 0 PathAnimation__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathAnimation__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
     l_this l_l_allBinaryGameLayerManager PathAnimation__uset_allBinaryGameLayerManagerP drop
     0 ;
 :: PathAnimation__m_nextFrame_0 ( l_this -- jres )
     0 ;
-:: PathAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: PathAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -115,7 +115,7 @@ SYMBOL: PathAnimation__sinit 0 PathAnimation__sinit set-global
     0 :> l_l_point!
     0 :> l_l_start!
     0 :> l_l_index!
-    f :> l_jfirst_N76923!
+    f :> l_jfirst_N76938!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -163,12 +163,12 @@ SYMBOL: PathAnimation__sinit 0 PathAnimation__sinit set-global
                             0 l_l_point!
                             l_l_size 2 - ji l_l_start!
                             0 l_l_index!
-                            t l_jfirst_N76923!
+                            t l_jfirst_N76938!
                             [
-                                l_jfirst_N76923 not [
+                                l_jfirst_N76938 not [
                                     l_l_index 1 + ji l_l_index!
                                 ] when
-                                f l_jfirst_N76923!
+                                f l_jfirst_N76938!
                                 l_l_index l_l_size 1 - ji < not [
                                     2 jx!
                                 ] when
@@ -185,7 +185,7 @@ SYMBOL: PathAnimation__sinit 0 PathAnimation__sinit set-global
                                             ] when
                                         ] when
                                     ] [
-                                        l_l_geographicMapCellHistory l_l_geographicMapCellPosition jm_isVisited_1__hO 0 number= not [
+                                        l_l_geographicMapCellHistory l_l_geographicMapCellPosition jm_isVisited_1__hO__xGeographicMapCellPosition 0 number= not [
                                             l_this l_this PathAnimation__uget_endColor jm_setBasicColorP_1__hO drop
                                             jexc get-global 0 number= not [
                                                 2 jx!
@@ -235,7 +235,7 @@ SYMBOL: PathAnimation__sinit 0 PathAnimation__sinit set-global
                                     ] when
                                 ] when
                                 jx 0 = [
-                                    l_this PathAnimation__uget_linePathAnimation l_l_graphics l_l_point l_l_nextPoint l_l_tiledLayer jm_paint_4__hOOOO drop
+                                    l_this PathAnimation__uget_linePathAnimation l_l_graphics l_l_point l_l_nextPoint l_l_tiledLayer jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer drop
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when

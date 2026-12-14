@@ -14,7 +14,7 @@
 ! 
 ! Generated Code Do Not Modify
 ! jpackage org.allbinary.media.audio
-! jclass NullJ2SEControl extends Control
+! jclass NullJ2SEControl extends SoundControl
 SYMBOL: NullJ2SEControl__sinit 0 NullJ2SEControl__sinit set-global
 :: NullJ2SEControl__clinit ( -- jres )
     0 :> jret! 0 :> jx!
@@ -23,7 +23,7 @@ SYMBOL: NullJ2SEControl__sinit 0 NullJ2SEControl__sinit set-global
     ] when
     jx 0 = [
         1 NullJ2SEControl__sinit set-global
-        Control__clinit drop
+        SoundControl__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
@@ -33,7 +33,7 @@ SYMBOL: NullJ2SEControl__sinit 0 NullJ2SEControl__sinit set-global
     0 :> l_l_type!
     0 :> jret! 0 :> jx!
     l_p_type l_l_type!
-    l_this l_l_type Control__init_1 drop
+    l_this l_l_type SoundControl__init_1 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

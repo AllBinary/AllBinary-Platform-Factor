@@ -111,12 +111,12 @@ SYMBOL: GameKeyCompleteMotionGestureInputEvent__sinit 0 GameKeyCompleteMotionGes
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
     [
-        l_this l_this GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping l_this jm_getMotionGestureInput_0 jm_getId_0 jm_getInstance_1__hI jm_setGameKey_1__hU drop
+        l_this l_this GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping l_this jm_getMotionGestureInput_0 jm_getId_0 jm_getInstance_1__hI jm_setGameKey_1__hU__xGameKey drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
         jx 0 = [
-            l_this l_this GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory l_this l_this jm_getGameKey_0 jm_getInstanceForInput_2__hOO jm_setGameKeyEvent_1__hU drop
+            l_this l_this GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory l_this l_this jm_getGameKey_0 jm_getInstanceForInput_2__hOO jm_setGameKeyEvent_1__hU__xGameKeyEvent drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -149,7 +149,7 @@ SYMBOL: GameKeyCompleteMotionGestureInputEvent__sinit 0 GameKeyCompleteMotionGes
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_this l_l_gameKeyEvent GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent drop
@@ -161,7 +161,7 @@ SYMBOL: GameKeyCompleteMotionGestureInputEvent__sinit 0 GameKeyCompleteMotionGes
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO ( l_this l_p_gameKey -- jres )
+:: GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey ( l_this l_p_gameKey -- jres )
     0 :> l_l_gameKey!
     l_p_gameKey l_l_gameKey!
     l_this l_l_gameKey GameKeyCompleteMotionGestureInputEvent__uset_gameKey drop

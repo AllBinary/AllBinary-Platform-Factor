@@ -69,7 +69,7 @@ SYMBOL: OpenGLESImageDraw__sv_instance 0 OpenGLESImageDraw__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_viewHeight!
     0 :> l_l_x_src!
@@ -89,7 +89,7 @@ SYMBOL: OpenGLESImageDraw__sv_instance 0 OpenGLESImageDraw__sv_instance set-glob
     l_p_y l_l_y!
     l_p_z l_l_z!
     0 ;
-:: OpenGLESImageDraw__m_draw_4__pOIII ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_x!
     0 :> l_l_y!

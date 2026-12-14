@@ -77,13 +77,13 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonsPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: TouchButtonsPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_list!
     0 :> l_l_touchButton!
     0 :> l_l_index!
-    f :> l_jfirst_N68955!
-    f :> l_jfirst_N69114!
+    f :> l_jfirst_N68982!
+    f :> l_jfirst_N69141!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this TouchButtonsPaintable__uget_touchButtonFactory jm_getList_0 l_l_list!
@@ -99,9 +99,9 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
     jx 0 = [
         0 l_l_touchButton!
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N68955!
+        t l_jfirst_N68982!
         [
-            f l_jfirst_N68955!
+            f l_jfirst_N68982!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -112,7 +112,7 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_touchButton l_l_graphics jm_paint_1__hO drop
+                l_l_touchButton l_l_graphics jm_paint_1__hO__xGraphics drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -125,9 +125,9 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
     ] when
     jx 0 = [
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N69114!
+        t l_jfirst_N69141!
         [
-            f l_jfirst_N69114!
+            f l_jfirst_N69141!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -138,7 +138,7 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_touchButton l_l_graphics jm_paintHint_1__hO drop
+                l_l_touchButton l_l_graphics jm_paintHint_1__hO__xGraphics drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

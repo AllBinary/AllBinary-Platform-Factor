@@ -84,7 +84,7 @@ SYMBOL: ThreadUtil__sv_instance 0 ThreadUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadUtil__m_isRunning_1__pO ( l_this l_p_thread -- jres )
+:: ThreadUtil__m_isRunning_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     0 :> jret! 0 :> jx!
     l_p_thread l_l_thread!
@@ -97,11 +97,11 @@ SYMBOL: ThreadUtil__sv_instance 0 ThreadUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadUtil__m_join_1__pO ( l_this l_p_thread -- jres )
+:: ThreadUtil__m_join_1__pO__xThread ( l_this l_p_thread -- jres )
     0 :> l_l_thread!
     0 :> jret! 0 :> jx!
     l_p_thread l_l_thread!
-    ThreadUtil__s_getInstance_0 l_l_thread jm_isRunning_1__hO 0 number= not [
+    ThreadUtil__s_getInstance_0 l_l_thread jm_isRunning_1__hO__xThread 0 number= not [
         l_this ThreadUtil__uget_logUtil "Waiting for Thread To Join/End" jr_str l_this l_this ThreadUtil__uget_JOIN jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!

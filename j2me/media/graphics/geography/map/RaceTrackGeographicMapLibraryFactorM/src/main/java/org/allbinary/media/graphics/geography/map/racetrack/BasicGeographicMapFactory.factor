@@ -52,7 +52,7 @@ SYMBOL: BasicGeographicMapFactory__sinit 0 BasicGeographicMapFactory__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapFactory__m_getInstance_5__pOOOOO ( l_this l_p_raceTrackInfo l_p_raceTrackData l_p_tiledLayerFactoryInterface l_p_geographicMapCellPositionFactoryInterface l_p_geographicMapCellTypeFactory -- jres )
+:: BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory ( l_this l_p_raceTrackInfo l_p_raceTrackData l_p_tiledLayerFactoryInterface l_p_geographicMapCellPositionFactoryInterface l_p_geographicMapCellTypeFactory -- jres )
     0 :> l_l_raceTrackInfo!
     0 :> l_l_raceTrackData!
     0 :> l_l_tiledLayerFactoryInterface!
@@ -64,7 +64,7 @@ SYMBOL: BasicGeographicMapFactory__sinit 0 BasicGeographicMapFactory__sinit set-
     l_p_tiledLayerFactoryInterface l_l_tiledLayerFactoryInterface!
     l_p_geographicMapCellPositionFactoryInterface l_l_geographicMapCellPositionFactoryInterface!
     l_p_geographicMapCellTypeFactory l_l_geographicMapCellTypeFactory!
-    SmallIntegerSingletonFactory__s_getInstance_0 l_l_raceTrackInfo jm_getId_0 jm_intValue_0 100 + ji 1 + ji jm_getAt_1__hI l_l_raceTrackInfo jm_getName_0 l_l_raceTrackData jm_getCellTypeIdToGeographicMapCellTypeArray_0 l_l_tiledLayerFactoryInterface l_l_raceTrackData jm_getMiniInstance_1__hO BasicColorFactory__s_getInstance_0 jgetf_CLEAR_COLOR BasicColorFactory__s_getInstance_0 jgetf_CLEAR_COLOR l_l_geographicMapCellPositionFactoryInterface GeographicMapCellPositionBaseFactory__new_0 l_l_geographicMapCellTypeFactory BasicGeographicMap__new_9 jret! 1 jx!
+    SmallIntegerSingletonFactory__s_getInstance_0 l_l_raceTrackInfo jm_getId_0 jm_intValue_0 100 + ji 1 + ji jm_getAt_1__hI l_l_raceTrackInfo jm_getName_0 l_l_raceTrackData jm_getCellTypeIdToGeographicMapCellTypeArray_0 l_l_tiledLayerFactoryInterface l_l_raceTrackData jm_getMiniInstance_1__hO__xRaceTrackData BasicColorFactory__s_getInstance_0 jgetf_CLEAR_COLOR BasicColorFactory__s_getInstance_0 jgetf_CLEAR_COLOR l_l_geographicMapCellPositionFactoryInterface GeographicMapCellPositionBaseFactory__new_0 l_l_geographicMapCellTypeFactory BasicGeographicMap__new_9 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

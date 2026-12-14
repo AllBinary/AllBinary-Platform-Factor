@@ -70,7 +70,7 @@ SYMBOL: LastDisplayChangeEventHandler__sv_SINGLETON 0 LastDisplayChangeEventHand
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LastDisplayChangeEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: LastDisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_displayChangeEventListener!
@@ -78,7 +78,7 @@ SYMBOL: LastDisplayChangeEventHandler__sv_SINGLETON 0 LastDisplayChangeEventHand
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_displayChangeEventListener!
-    l_l_displayChangeEventListener l_l_eventObject jm_onDisplayChangeEvent_1__hO drop
+    l_l_displayChangeEventListener l_l_eventObject jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

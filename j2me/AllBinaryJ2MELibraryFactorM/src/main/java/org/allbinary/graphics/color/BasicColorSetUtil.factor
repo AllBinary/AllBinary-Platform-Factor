@@ -70,7 +70,7 @@ SYMBOL: BasicColorSetUtil__sv_instance 0 BasicColorSetUtil__sv_instance set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicColorSetUtil__m_setBasicColorP_2__pOO ( l_this l_p_graphics l_p_basicColor -- jres )
+:: BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor ( l_this l_p_graphics l_p_basicColor -- jres )
     0 :> l_l_graphics!
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
@@ -84,7 +84,7 @@ SYMBOL: BasicColorSetUtil__sv_instance 0 BasicColorSetUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicColorSetUtil__m_setBasicColorP3_3__pOOI ( l_this l_p_graphics l_p_basicColor l_p_value -- jres )
+:: BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int ( l_this l_p_graphics l_p_basicColor l_p_value -- jres )
     0 :> l_l_graphics!
     0 :> l_l_basicColor!
     0 :> l_l_value!

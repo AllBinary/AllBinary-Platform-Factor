@@ -83,7 +83,7 @@ SYMBOL: BasicHighScoresFactory__sinit 0 BasicHighScoresFactory__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicHighScoresFactory__m_fetchHighScores_2__pOO ( l_this l_p_gameInfo l_p_highScoresResultsListener -- jres )
+:: BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ( l_this l_p_gameInfo l_p_highScoresResultsListener -- jres )
     0 :> l_l_gameInfo!
     0 :> l_l_highScoresResultsListener!
     0 :> jret! 0 :> jx!
@@ -94,7 +94,7 @@ SYMBOL: BasicHighScoresFactory__sinit 0 BasicHighScoresFactory__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_gameInfo l_l_highScoresResultsListener 1 jm_fetchHighScoresPreload_3__hOOZ drop
+        l_this l_l_gameInfo l_l_highScoresResultsListener 1 jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -103,7 +103,7 @@ SYMBOL: BasicHighScoresFactory__sinit 0 BasicHighScoresFactory__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ ( l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload -- jres )
+:: BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean ( l_this l_p_gameInfo l_p_highScoresResultsListener l_p_preload -- jres )
     0 :> l_l_gameInfo!
     0 :> l_l_highScoresResultsListener!
     0 :> l_l_preload!

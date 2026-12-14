@@ -73,7 +73,7 @@ SYMBOL: BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO 0 BasicTerrainInfo__sv_NULL
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTerrainInfo__m_setAngle_1__pO ( l_this l_p_angle -- jres )
+:: BasicTerrainInfo__m_setAngle_1__pO__xAngle ( l_this l_p_angle -- jres )
     0 :> l_l_angle!
     l_p_angle l_l_angle!
     l_this l_l_angle BasicTerrainInfo__uset_angle drop

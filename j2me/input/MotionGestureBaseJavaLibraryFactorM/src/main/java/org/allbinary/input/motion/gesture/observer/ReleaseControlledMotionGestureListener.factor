@@ -95,7 +95,7 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -107,11 +107,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -119,11 +119,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -131,11 +131,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -143,11 +143,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -155,11 +155,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -167,11 +167,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -179,11 +179,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -191,11 +191,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
-    l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+    l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -203,7 +203,7 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> jret! 0 :> jx!
     l_p_ev l_l_ev!
@@ -213,7 +213,7 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_ev jm_onMotionGestureEvent_1__hO drop
+        l_this l_l_ev jm_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -222,11 +222,11 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     0 ;
-:: ReleaseControlledMotionGestureListener__m_released_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -257,7 +257,7 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         jexc get-global 0 number= not [ jcid_Exception jr_catch ] [ f ] if [
             jexc get-global l_l_e!
             0 jexc set-global
-            l_this ReleaseControlledMotionGestureListener__uget_logUtil StringMaker__new_0 l_this ReleaseControlledMotionGestureListener__uget_commonStrings jgetf_EXCEPTION_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_ev jm_getMotionGesture_0 jm_toString_1__hU jm_append_1__hS jm_toString_0 l_this "release" jr_str l_l_e jm_put_4__hSOSU drop
+            l_this ReleaseControlledMotionGestureListener__uget_logUtil StringMaker__new_0 l_this ReleaseControlledMotionGestureListener__uget_commonStrings jgetf_EXCEPTION_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_ev jm_getMotionGesture_0 jm_toString_1__hU__xMotionGestureInput jm_append_1__hS jm_toString_0 l_this "release" jr_str l_l_e jm_put_4__hSOSU drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -272,7 +272,7 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
         0 jret! 1 jx!
     ] when
     jret ;
-:: ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO ( l_this l_p_ev -- jres )
+:: ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_ev -- jres )
     0 :> l_l_ev!
     0 :> l_l_motionGestureInput!
     0 :> jret! 0 :> jx!
@@ -288,20 +288,20 @@ SYMBOL: ReleaseControlledMotionGestureListener__sinit 0 ReleaseControlledMotionG
     ] when
     jx 0 = [
         l_l_motionGestureInput TouchMotionGestureFactory__s_getInstance_0 jgetf_PRESSED number= [
-            l_this l_l_ev jm_onPressedMotionGestureEvent_1__hO drop
+            l_this l_l_ev jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             l_l_motionGestureInput TouchMotionGestureFactory__s_getInstance_0 jgetf_RELEASED number= [
-                l_this l_l_ev jm_released_1__hO drop
+                l_this l_l_ev jm_released_1__hO__xMotionGestureEvent drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
                 l_this ReleaseControlledMotionGestureListener__uget_currentMotionGesture l_l_motionGestureInput number= not [
                     l_this l_l_motionGestureInput ReleaseControlledMotionGestureListener__uset_currentMotionGesture drop
-                    l_this ReleaseControlledMotionGestureListener__uget_motionGestureCollection l_l_ev jm_getMotionGesture_0 jm_add_1__hU drop
+                    l_this ReleaseControlledMotionGestureListener__uget_motionGestureCollection l_l_ev jm_getMotionGesture_0 jm_add_1__hU__xMotionGestureInput drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when

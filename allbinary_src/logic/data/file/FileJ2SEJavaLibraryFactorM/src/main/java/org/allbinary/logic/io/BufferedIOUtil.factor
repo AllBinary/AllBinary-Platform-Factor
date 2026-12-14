@@ -67,13 +67,13 @@ SYMBOL: BufferedIOUtil__sinit 0 BufferedIOUtil__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_backupFileBak AbFileNativeUtil__s_get_1__hO FileWriter__new_1 BufferedWriter__new_1 l_l_tmpOut!
+        l_l_backupFileBak AbFileNativeUtil__s_get_1__hO__xAbFile FileWriter__new_1 BufferedWriter__new_1 l_l_tmpOut!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_backupFile AbFileNativeUtil__s_get_1__hO FileReader__new_1 BufferedReader__new_1 l_l_tmpIn!
+        l_l_backupFile AbFileNativeUtil__s_get_1__hO__xAbFile FileReader__new_1 BufferedReader__new_1 l_l_tmpIn!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

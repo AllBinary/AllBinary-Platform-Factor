@@ -49,13 +49,13 @@ SYMBOL: Line__sinit 0 Line__sinit set-global
     ] when
     jx 0 = [
         l_this l_this Line__uget_p1 Line__uset_p2 drop
-        l_this l_l_p1 jm_setP1_1__hO drop
+        l_this l_l_p1 jm_setP1_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_p2 jm_setP2_1__hO drop
+        l_this l_l_p2 jm_setP2_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -128,7 +128,7 @@ SYMBOL: Line__sinit 0 Line__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Line__m_setP1_1__pO ( l_this l_p_p1 -- jres )
+:: Line__m_setP1_1__pO__xGPoint ( l_this l_p_p1 -- jres )
     0 :> l_l_p1!
     0 :> jret! 0 :> jx!
     l_p_p1 l_l_p1!
@@ -141,7 +141,7 @@ SYMBOL: Line__sinit 0 Line__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Line__m_setP2_1__pO ( l_this l_p_p2 -- jres )
+:: Line__m_setP2_1__pO__xGPoint ( l_this l_p_p2 -- jres )
     0 :> l_l_p2!
     0 :> jret! 0 :> jx!
     l_p_p2 l_l_p2!

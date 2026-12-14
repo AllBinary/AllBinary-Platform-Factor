@@ -108,7 +108,7 @@ SYMBOL: CreateGameRunnable__sinit 0 CreateGameRunnable__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_this CreateGameRunnable__uget_demoGameMidlet l_this CreateGameRunnable__uget_demoGameMidlet jm_createGameCanvasRunnableInterface_0 jm_setGameCanvasRunnableInterface_1__hU drop
+            l_this CreateGameRunnable__uget_demoGameMidlet l_this CreateGameRunnable__uget_demoGameMidlet jm_createGameCanvasRunnableInterface_0 jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

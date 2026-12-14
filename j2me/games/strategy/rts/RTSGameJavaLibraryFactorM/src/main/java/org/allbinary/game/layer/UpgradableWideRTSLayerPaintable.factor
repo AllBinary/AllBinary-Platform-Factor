@@ -64,11 +64,11 @@ SYMBOL: UpgradableWideRTSLayerPaintable__sinit 0 UpgradableWideRTSLayerPaintable
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UpgradableWideRTSLayerPaintable__m_update_1__pO ( l_this l_p_rtsLayer -- jres )
+:: UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this l_l_rtsLayer RTSLayerCompositePaintable__m_update_1__hO drop
+    l_this l_l_rtsLayer RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -82,7 +82,7 @@ SYMBOL: UpgradableWideRTSLayerPaintable__sinit 0 UpgradableWideRTSLayerPaintable
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpgradableWideRTSLayerPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!

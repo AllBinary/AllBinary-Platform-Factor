@@ -47,7 +47,7 @@ SYMBOL: NullCommandListener__sv_NULL_COMMAND_LISTENER 0 NullCommandListener__sv_
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullCommandListener__m_commandAction_2__pOO ( l_this l_p_c l_p_d -- jres )
+:: NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable ( l_this l_p_c l_p_d -- jres )
     0 :> l_l_c!
     0 :> l_l_d!
     l_p_c l_l_c!

@@ -52,7 +52,7 @@ SYMBOL: RaceTracksPathPrinter__sinit 0 RaceTracksPathPrinter__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RaceTracksPathPrinter__m_printPath_1__pO ( l_this l_p_list -- jres )
+:: RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -97,7 +97,7 @@ SYMBOL: RaceTracksPathPrinter__sinit 0 RaceTracksPathPrinter__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTracksPathPrinter__m_printPaths_1__pO ( l_this l_p_list -- jres )
+:: RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -126,7 +126,7 @@ SYMBOL: RaceTracksPathPrinter__sinit 0 RaceTracksPathPrinter__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_list l_l_index jm_get_1__hI jm_printPath_1__hO drop
+                l_this l_l_list l_l_index jm_get_1__hI jm_printPath_1__hO__xBasicArrayList drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

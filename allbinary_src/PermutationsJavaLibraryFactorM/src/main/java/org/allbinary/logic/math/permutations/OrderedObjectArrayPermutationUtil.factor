@@ -85,7 +85,7 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OrderedObjectArrayPermutationUtil__m_getNext_1__pA ( l_this l_p_data -- jres )
+:: OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA ( l_this l_p_data -- jres )
     0 :> l_l_data!
     0 :> l_l_length!
     0 :> l_l_i!
@@ -117,7 +117,7 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
         ] when
     ] when
     jx 0 = [
-        l_this l_l_data l_l_i 1 - ji l_l_j 1 - ji jm_swap_3__hAII drop
+        l_this l_l_data l_l_i 1 - ji l_l_j 1 - ji jm_swap_3__hAII__xAnyA_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -126,7 +126,7 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
         l_l_i 1 + ji l_l_i!
         l_l_length l_l_j!
         [ jx 0 = [ l_l_i l_l_j < ] [ f ] if ] [
-            l_this l_l_data l_l_i 1 - ji l_l_j 1 - ji jm_swap_3__hAII drop
+            l_this l_l_data l_l_i 1 - ji l_l_j 1 - ji jm_swap_3__hAII__xAnyA_int_int drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -143,7 +143,7 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
         0 jret! 1 jx!
     ] when
     jret ;
-:: OrderedObjectArrayPermutationUtil__m_swap_3__pAII ( l_this l_p_data l_p_a l_p_b -- jres )
+:: OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int ( l_this l_p_data l_p_a l_p_b -- jres )
     0 :> l_l_data!
     0 :> l_l_a!
     0 :> l_l_b!
@@ -202,7 +202,7 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
         0 jret! 1 jx!
     ] when
     jret ;
-:: OrderedObjectArrayPermutationUtil__m_generate_2__pAO ( l_this l_p_data l_p_visitor -- jres )
+:: OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor ( l_this l_p_data l_p_visitor -- jres )
     0 :> l_l_data!
     0 :> l_l_visitor!
     0 :> l_l_iterations!
@@ -239,7 +239,7 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_data jm_getNext_1__hA drop
+                l_this l_l_data jm_getNext_1__hA__xAnyA drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -325,13 +325,13 @@ SYMBOL: OrderedObjectArrayPermutationUtil__sv_instance 0 OrderedObjectArrayPermu
         ] when
     ] when
     jx 0 = [
-        l_l_permutationVisitor l_l_data jm_visit_1__hA drop
+        l_l_permutationVisitor l_l_data jm_visit_1__hA__xAnyA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        OrderedObjectArrayPermutationUtil__s_getInstance_0 l_l_data l_l_permutationVisitor jm_generate_2__hAO drop
+        OrderedObjectArrayPermutationUtil__s_getInstance_0 l_l_data l_l_permutationVisitor jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

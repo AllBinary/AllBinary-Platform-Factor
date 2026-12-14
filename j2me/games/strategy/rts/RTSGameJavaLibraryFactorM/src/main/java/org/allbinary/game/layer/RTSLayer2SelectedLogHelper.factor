@@ -90,7 +90,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_steeringUp_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
@@ -102,7 +102,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
@@ -114,7 +114,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
@@ -126,7 +126,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
@@ -140,7 +140,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
@@ -154,7 +154,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingDown_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
@@ -166,7 +166,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
@@ -180,7 +180,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int ( l_this l_p_pathFindingLayerInterface l_p_angle -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
@@ -194,7 +194,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
@@ -206,7 +206,7 @@ SYMBOL: RTSLayer2SelectedLogHelper__sv_instanceC 0 RTSLayer2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayer2SelectedLogHelper__m_buildingRight_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!

@@ -144,13 +144,13 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL10Image__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESGL10Image__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_gl10!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_l_gl l_l_gl10!
-    l_this l_l_gl10 OpenGLESImage__m_initTexture_1__hO 0 number= not [
+    l_this l_l_gl10 OpenGLESImage__m_initTexture_1__hO__xGL10 0 number= not [
         l_this OpenGLESGL10Image__uget_textureFactory l_l_gl10 GL10__sget_GL_TEXTURE_2D 0 l_this 0 1 jm_load_6__hOIIOIZ drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
@@ -173,7 +173,7 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_viewHeight!
     0 :> l_l_x_src!
@@ -193,7 +193,7 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
-    l_this OpenGLESGL10Image__uget_openGLESImageDraw l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z jm_drawRegion_9__hOIDDDDIII drop
+    l_this OpenGLESGL10Image__uget_openGLESImageDraw l_l_gl l_l_viewHeight l_l_x_src l_l_y_src l_l_width l_l_height l_l_x l_l_y l_l_z jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -201,7 +201,7 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL10Image__m_draw_4__pOIII ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -211,7 +211,7 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
-    l_this OpenGLESGL10Image__uget_openGLESImageDraw l_l_gl l_l_x l_l_y l_l_z jm_draw_4__hOIII drop
+    l_this OpenGLESGL10Image__uget_openGLESImageDraw l_l_gl l_l_x l_l_y l_l_z jm_draw_4__hOIII__xGL10_int_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -295,7 +295,7 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_viewHeight!
     0 :> l_l_x_src!
@@ -446,13 +446,13 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleX l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleY jm_scale_3__hUDD drop
+        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleX l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleY jm_scale_3__hUDD__xGL10_float_float drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_redf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_greenf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_bluef l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_alphaf jm_colorMask_5__hUDDDD drop
+        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_redf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_greenf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_bluef l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_alphaf jm_colorMask_5__hUDDDD__xGL10_float_float_float_float drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -557,7 +557,7 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL10Image_1__m_draw_4__pOIII ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -678,13 +678,13 @@ SYMBOL: OpenGLESGL10Image__sinit 0 OpenGLESGL10Image__sinit set-global
     ] when
     jx 0 = [
         l_this OpenGLESGL10Image_1__uget_imageProcessor l_l_imageProcessor!
-        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleX l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleY jm_scale_3__hUDD drop
+        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleX l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_scaleY jm_scale_3__hUDD__xGL10_float_float drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_redf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_greenf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_bluef l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_alphaf jm_colorMask_5__hUDDDD drop
+        l_l_imageProcessor l_l_gl l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_redf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_greenf l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_bluef l_this OpenGLESGL10Image_1__uget_openGLESImageProperties jgetf_alphaf jm_colorMask_5__hUDDDD__xGL10_float_float_float_float drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -55,7 +55,7 @@ SYMBOL: PGUtil__sv_instance 0 PGUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI ( l_this l_p_x0 l_p_y0 l_p_x1 l_p_y1 l_p_x2 l_p_y2 l_p_x3 l_p_y3 l_p_outX l_p_outY l_p_count l_p_maxPoints -- jres )
+:: PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int ( l_this l_p_x0 l_p_y0 l_p_x1 l_p_y1 l_p_x2 l_p_y2 l_p_x3 l_p_y3 l_p_outX l_p_outY l_p_count l_p_maxPoints -- jres )
     0 :> l_l_x0!
     0 :> l_l_y0!
     0 :> l_l_x1!

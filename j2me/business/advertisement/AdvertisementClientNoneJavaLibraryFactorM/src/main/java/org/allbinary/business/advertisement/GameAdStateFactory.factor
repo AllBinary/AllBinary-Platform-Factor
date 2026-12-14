@@ -77,7 +77,7 @@ SYMBOL: GameAdStateFactory__sv_instance 0 GameAdStateFactory__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameAdStateFactory__m_getInstanceForApp_1__pO ( l_this l_p_softwareInformation -- jres )
+:: GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation ( l_this l_p_softwareInformation -- jres )
     0 :> l_l_softwareInformation!
     0 :> jret! 0 :> jx!
     l_p_softwareInformation l_l_softwareInformation!

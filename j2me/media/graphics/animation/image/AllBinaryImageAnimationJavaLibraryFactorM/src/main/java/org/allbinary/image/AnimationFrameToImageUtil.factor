@@ -69,7 +69,7 @@ SYMBOL: AnimationFrameToImageUtil__sv_instance 0 AnimationFrameToImageUtil__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO ( l_this l_p_width l_p_height l_p_animationInterface -- jres )
+:: AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation ( l_this l_p_width l_p_height l_p_animationInterface -- jres )
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_animationInterface!
@@ -100,7 +100,7 @@ SYMBOL: AnimationFrameToImageUtil__sv_instance 0 AnimationFrameToImageUtil__sv_i
         ] when
     ] when
     jx 0 = [
-        l_l_animationInterface l_l_graphics 0 0 jm_paintXY_3__hOII drop
+        l_l_animationInterface l_l_graphics 0 0 jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -118,7 +118,7 @@ SYMBOL: AnimationFrameToImageUtil__sv_instance 0 AnimationFrameToImageUtil__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO ( l_this l_p_width l_p_height l_p_animationInterface -- jres )
+:: AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation ( l_this l_p_width l_p_height l_p_animationInterface -- jres )
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_animationInterface!
@@ -139,7 +139,7 @@ SYMBOL: AnimationFrameToImageUtil__sv_instance 0 AnimationFrameToImageUtil__sv_i
         ] when
     ] when
     jx 0 = [
-        l_l_animationInterface l_l_graphics 0 0 jm_paintXY_3__hOII drop
+        l_l_animationInterface l_l_graphics 0 0 jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

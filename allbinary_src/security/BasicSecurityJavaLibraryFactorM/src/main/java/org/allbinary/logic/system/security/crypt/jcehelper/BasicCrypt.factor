@@ -105,13 +105,13 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicCrypt__m_encrypt_1__pA ( l_this l_p_array -- jres )
+:: BasicCrypt__m_encrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     [
-        l_this l_l_array jm_mutilate_1__hA jret! 1 jx!
+        l_this l_l_array jm_mutilate_1__hA__xbyteA jret! 1 jx!
         jx 0 = [
             2 jx!
         ] when
@@ -139,13 +139,13 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicCrypt__m_decrypt_1__pA ( l_this l_p_array -- jres )
+:: BasicCrypt__m_decrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     [
-        l_this l_l_array jm_mutilate_1__hA jret! 1 jx!
+        l_this l_l_array jm_mutilate_1__hA__xbyteA jret! 1 jx!
         jx 0 = [
             2 jx!
         ] when
@@ -173,7 +173,7 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicCrypt__m_mutilate_1__pA ( l_this l_p_array -- jres )
+:: BasicCrypt__m_mutilate_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_value!
     0 :> l_l_index!
@@ -198,7 +198,7 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_this BasicCrypt__uget_byteUtil l_l_array l_l_value jm_xor_2__hAI l_l_array!
+            l_this BasicCrypt__uget_byteUtil l_l_array l_l_value jm_xor_2__hAI__xbyteA_byte l_l_array!
             jexc get-global 0 number= not [
                 2 jx!
             ] when

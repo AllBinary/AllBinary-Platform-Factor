@@ -84,7 +84,7 @@ SYMBOL: RandomRotationFactory__sv_instance 0 RandomRotationFactory__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: RandomRotationFactory__m_getInstanceList_2__pOI ( l_this l_p_vector l_p_howMuch -- jres )
+:: RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int ( l_this l_p_vector l_p_howMuch -- jres )
     0 :> l_l_vector!
     0 :> l_l_howMuch!
     0 :> l_l_graphicsPipe!
@@ -102,7 +102,7 @@ SYMBOL: RandomRotationFactory__sv_instance 0 RandomRotationFactory__sv_instance 
         ] when
     ] when
     jx 0 = [
-        l_l_graphicsPipe l_this RandomRotationFactory__uget_angleFactory l_this l_l_howMuch jm_getNextRandomAngle_1__hI jm_getAt_1__hI jm_rotateToAngle_1__hU drop
+        l_l_graphicsPipe l_this RandomRotationFactory__uget_angleFactory l_this l_l_howMuch jm_getNextRandomAngle_1__hI jm_getAt_1__hI jm_rotateToAngle_1__hU__xAngle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

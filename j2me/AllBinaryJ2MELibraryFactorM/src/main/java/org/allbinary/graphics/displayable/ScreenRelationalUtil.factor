@@ -55,7 +55,7 @@ SYMBOL: ScreenRelationalUtil__sv_instance 0 ScreenRelationalUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScreenRelationalUtil__m_getScaleImage_1__pO ( l_this l_p_image -- jres )
+:: ScreenRelationalUtil__m_getScaleImage_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!

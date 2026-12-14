@@ -70,7 +70,7 @@ SYMBOL: NullLayer__sv_instance 0 NullLayer__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: NullLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

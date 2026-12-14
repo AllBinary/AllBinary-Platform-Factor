@@ -70,7 +70,7 @@ SYMBOL: CustomMapGeneratorBaseFactory__sv_instance 0 CustomMapGeneratorBaseFacto
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CustomMapGeneratorBaseFactory__m_create_1__pO ( l_this l_p_raceTrackGeographicMap -- jres )
+:: CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap ( l_this l_p_raceTrackGeographicMap -- jres )
     0 :> l_l_raceTrackGeographicMap!
     0 :> jret! 0 :> jx!
     l_p_raceTrackGeographicMap l_l_raceTrackGeographicMap!

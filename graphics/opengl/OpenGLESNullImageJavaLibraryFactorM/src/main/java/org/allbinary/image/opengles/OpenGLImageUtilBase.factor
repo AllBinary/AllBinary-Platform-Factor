@@ -52,7 +52,7 @@ SYMBOL: OpenGLImageUtilBase__sinit 0 OpenGLImageUtilBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageUtilBase__m_paint_3__pOOI ( l_this l_p_alphaBitmap l_p_originalBitmap l_p_index -- jres )
+:: OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int ( l_this l_p_alphaBitmap l_p_originalBitmap l_p_index -- jres )
     0 :> l_l_alphaBitmap!
     0 :> l_l_originalBitmap!
     0 :> l_l_index!
@@ -68,7 +68,7 @@ SYMBOL: OpenGLImageUtilBase__sinit 0 OpenGLImageUtilBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageUtilBase__m_paint_4__pOOIO ( l_this l_p_colorBitmap l_p_originalBitmap l_p_alpha l_p_basicColor -- jres )
+:: OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor ( l_this l_p_colorBitmap l_p_originalBitmap l_p_alpha l_p_basicColor -- jres )
     0 :> l_l_colorBitmap!
     0 :> l_l_originalBitmap!
     0 :> l_l_alpha!
@@ -98,7 +98,7 @@ SYMBOL: OpenGLImageUtilBase__sinit 0 OpenGLImageUtilBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageUtilBase__m_createImageFromInputStream_1__pO ( l_this l_p_inputStream -- jres )
+:: OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream ( l_this l_p_inputStream -- jres )
     0 :> l_l_inputStream!
     0 :> jret! 0 :> jx!
     l_p_inputStream l_l_inputStream!

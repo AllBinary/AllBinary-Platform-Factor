@@ -85,7 +85,7 @@ SYMBOL: NoHighScoresFactory__sv_instance 0 NoHighScoresFactory__sv_instance set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoHighScoresFactory__m_fetchHighScores_2__pOO ( l_this l_p_gameInfo l_p_highScoresResultsListener -- jres )
+:: NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ( l_this l_p_gameInfo l_p_highScoresResultsListener -- jres )
     0 :> l_l_gameInfo!
     0 :> l_l_highScoresResultsListener!
     0 :> jret! 0 :> jx!

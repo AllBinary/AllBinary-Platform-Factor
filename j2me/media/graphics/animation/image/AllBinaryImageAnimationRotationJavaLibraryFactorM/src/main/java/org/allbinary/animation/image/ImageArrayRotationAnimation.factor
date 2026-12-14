@@ -60,7 +60,7 @@ SYMBOL: ImageArrayRotationAnimation__sinit 0 ImageArrayRotationAnimation__sinit 
     ] when
     jx 0 = [
         l_this ImageArrayRotationAnimation__initFields drop
-        l_this l_l_imageArray l_l_angleInfo l_l_totalAngle jm_initImageArray_3__hAOI drop
+        l_this l_l_imageArray l_l_angleInfo l_l_totalAngle jm_initImageArray_3__hAOI__xImageA_AngleInfo_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -82,7 +82,7 @@ SYMBOL: ImageArrayRotationAnimation__sinit 0 ImageArrayRotationAnimation__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayRotationAnimation__m_initImageArray_3__pAOI ( l_this l_p_imageArray l_p_angleInfo l_p_totalAngle -- jres )
+:: ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int ( l_this l_p_imageArray l_p_angleInfo l_p_totalAngle -- jres )
     0 :> l_l_imageArray!
     0 :> l_l_angleInfo!
     0 :> l_l_totalAngle!
@@ -112,11 +112,11 @@ SYMBOL: ImageArrayRotationAnimation__sinit 0 ImageArrayRotationAnimation__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayRotationAnimation__m_setImageArray_1__pA ( l_this l_p_imageArray -- jres )
+:: ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA ( l_this l_p_imageArray -- jres )
     0 :> l_l_imageArray!
     0 :> jret! 0 :> jx!
     l_p_imageArray l_l_imageArray!
-    l_this l_l_imageArray ImageArrayBaseRotationAnimation__m_setImageArray_1__hA drop
+    l_this l_l_imageArray ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

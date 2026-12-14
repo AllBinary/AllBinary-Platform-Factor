@@ -113,7 +113,7 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
     l_p_filePath l_l_filePath!
     l_this l_l_filePath LicenseInitInfoUtil__uset_filePath drop
     0 ;
-:: LicenseInitInfoUtil__m_write_1__pO ( l_this l_p_initData -- jres )
+:: LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo ( l_this l_p_initData -- jres )
     0 :> l_l_initData!
     0 :> l_l_tsUtil!
     0 :> l_l_dataOutputStream!
@@ -121,7 +121,7 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
     0 :> l_l_numberOfLicenseServers!
     0 :> l_l_licenseServerCrypted!
     0 :> l_l_index!
-    f :> l_jfirst_N71528!
+    f :> l_jfirst_N71648!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_initData l_l_initData!
@@ -144,13 +144,13 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
                 ] when
             ] when
             jx 0 = [
-                l_l_tsUtil 1 WeakCrypt__new_1 l_l_initData jm_getLicenseId_0 jm_encrypt_1__hS jm_getByteArray_1__hU l_l_licenseIdCrypted!
+                l_l_tsUtil 1 WeakCrypt__new_1 l_l_initData jm_getLicenseId_0 jm_encrypt_1__hS jm_getByteArray_1__hU__xString l_l_licenseIdCrypted!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_dataOutputStream l_l_licenseIdCrypted DatabaseEncoder__s_encode_1__hA jm_writeUTF_1__hS drop
+                l_l_dataOutputStream l_l_licenseIdCrypted DatabaseEncoder__s_encode_1__hA__xbyteA jm_writeUTF_1__hS drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -170,23 +170,23 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
             jx 0 = [
                 0 l_l_licenseServerCrypted!
                 0 l_l_index!
-                t l_jfirst_N71528!
+                t l_jfirst_N71648!
                 [
-                    l_jfirst_N71528 not [
+                    l_jfirst_N71648 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N71528!
+                    f l_jfirst_N71648!
                     l_l_index l_l_numberOfLicenseServers < not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_tsUtil 3 WeakCrypt__new_1 l_l_initData l_l_index jm_getServer_1__hI jm_encrypt_1__hS jm_getByteArray_1__hU l_l_licenseServerCrypted!
+                        l_l_tsUtil 3 WeakCrypt__new_1 l_l_initData l_l_index jm_getServer_1__hI jm_encrypt_1__hS jm_getByteArray_1__hU__xString l_l_licenseServerCrypted!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_dataOutputStream l_l_licenseServerCrypted DatabaseEncoder__s_encode_1__hA jm_writeUTF_1__hS drop
+                        l_l_dataOutputStream l_l_licenseServerCrypted DatabaseEncoder__s_encode_1__hA__xbyteA jm_writeUTF_1__hS drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -252,7 +252,7 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
     0 :> l_l_NEXT_FILE!
     0 :> l_l_licenseServerDecoded!
     0 :> l_l_index!
-    f :> l_jfirst_N72911!
+    f :> l_jfirst_N73031!
     0 :> l_l_e!
     0 :> l_l_e2!
     0 :> jret! 0 :> jx!
@@ -307,7 +307,7 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_initInfo 1 WeakCrypt__new_1 l_l_licenseIdDecoded jm_decrypt_1__hS jm_setLicenseId_1__hU drop
+                        l_l_initInfo 1 WeakCrypt__new_1 l_l_licenseIdDecoded jm_decrypt_1__hS jm_setLicenseId_1__hU__xString drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -327,12 +327,12 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
                     jx 0 = [
                         0 l_l_licenseServerDecoded!
                         0 l_l_index!
-                        t l_jfirst_N72911!
+                        t l_jfirst_N73031!
                         [
-                            l_jfirst_N72911 not [
+                            l_jfirst_N73031 not [
                                 l_l_index 1 + ji l_l_index!
                             ] when
-                            f l_jfirst_N72911!
+                            f l_jfirst_N73031!
                             l_l_index l_l_numberOfLicenseServers < not [
                                 2 jx!
                             ] when
@@ -349,7 +349,7 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
                                 ] when
                             ] when
                             jx 0 = [
-                                l_l_initInfo 3 WeakCrypt__new_1 l_l_licenseServerDecoded jm_decrypt_1__hS l_l_index jm_setServer_2__hUI drop
+                                l_l_initInfo 3 WeakCrypt__new_1 l_l_licenseServerDecoded jm_decrypt_1__hS l_l_index jm_setServer_2__hUI__xString_int drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when

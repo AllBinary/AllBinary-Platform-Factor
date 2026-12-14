@@ -61,7 +61,7 @@ SYMBOL: NullRecordFilter__sv_NULL_RECORD_FILTER 0 NullRecordFilter__sv_NULL_RECO
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullRecordFilter__m_matches_1__pA ( l_this l_p_candidate -- jres )
+:: NullRecordFilter__m_matches_1__pA__xbyteA ( l_this l_p_candidate -- jres )
     0 :> l_l_candidate!
     0 :> jret! 0 :> jx!
     l_p_candidate l_l_candidate!

@@ -148,13 +148,13 @@ SYMBOL: UpGameKeyEventHandler__sv_instanceArray 0 UpGameKeyEventHandler__sv_inst
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
     f :> l_jfirst_N67640!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this l_l_eventListenerInterface UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO drop
+    l_this l_l_eventListenerInterface UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -170,7 +170,7 @@ SYMBOL: UpGameKeyEventHandler__sv_instanceArray 0 UpGameKeyEventHandler__sv_inst
                 2 jx!
             ] when
             jx 0 = [
-                UpGameKeyEventHandler__sget_instanceArray l_l_index jr_aget l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO drop
+                UpGameKeyEventHandler__sget_instanceArray l_l_index jr_aget l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -185,13 +185,13 @@ SYMBOL: UpGameKeyEventHandler__sv_instanceArray 0 UpGameKeyEventHandler__sv_inst
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpGameKeyEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
     f :> l_jfirst_N67872!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this l_l_eventListenerInterface UpGameKeyEventHandlerBase__m_removeListener_1__hO drop
+    l_this l_l_eventListenerInterface UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -207,7 +207,7 @@ SYMBOL: UpGameKeyEventHandler__sv_instanceArray 0 UpGameKeyEventHandler__sv_inst
                 2 jx!
             ] when
             jx 0 = [
-                UpGameKeyEventHandler__sget_instanceArray l_l_index jr_aget l_l_eventListenerInterface jm_removeListener_1__hO drop
+                UpGameKeyEventHandler__sget_instanceArray l_l_index jr_aget l_l_eventListenerInterface jm_removeListener_1__hO__xEventListenerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

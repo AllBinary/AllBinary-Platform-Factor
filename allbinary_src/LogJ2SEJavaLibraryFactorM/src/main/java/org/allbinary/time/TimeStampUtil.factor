@@ -94,7 +94,7 @@ SYMBOL: TimeStampUtil__sv_instance 0 TimeStampUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this TimeStampUtil__uget_simpleDataFormat l_l_date jm_format_1__hO jret! 1 jx!
+        l_this TimeStampUtil__uget_simpleDataFormat l_l_date jm_format_1__hO__xDate jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

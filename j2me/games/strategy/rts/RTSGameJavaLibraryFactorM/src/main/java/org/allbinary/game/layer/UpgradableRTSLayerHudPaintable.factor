@@ -91,12 +91,12 @@ SYMBOL: UpgradableRTSLayerHudPaintable__sv_instance 0 UpgradableRTSLayerHudPaint
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -113,7 +113,7 @@ SYMBOL: UpgradableRTSLayerHudPaintable__sv_instance 0 UpgradableRTSLayerHudPaint
         ] when
     ] when
     jx 0 = [
-        l_this l_l_font MyFontProcessor__s_defaultCharWidth_1__hO UpgradableRTSLayerHudPaintable__uset_charWidth drop
+        l_this l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont UpgradableRTSLayerHudPaintable__uset_charWidth drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -170,13 +170,13 @@ SYMBOL: UpgradableRTSLayerHudPaintable__sv_instance 0 UpgradableRTSLayerHudPaint
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit l_l_rtsLayer jm_update_1__hO drop
+        l_this UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit l_l_rtsLayer jm_update_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_rtsLayer jm_getVerticleBuildAnimationInterface_0 jm_setAnimationInterface_1__hU drop
+        l_this l_l_rtsLayer jm_getVerticleBuildAnimationInterface_0 jm_setAnimationInterface_1__hU__xAnimation drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -229,16 +229,16 @@ SYMBOL: UpgradableRTSLayerHudPaintable__sv_instance 0 UpgradableRTSLayerHudPaint
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpgradableRTSLayerHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit l_l_graphics jm_paint_1__hO drop
+        l_this UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -265,7 +265,7 @@ SYMBOL: UpgradableRTSLayerHudPaintable__sv_instance 0 UpgradableRTSLayerHudPaint
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO ( l_this l_p_rtsLayer -- jres )
+:: UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     l_p_rtsLayer l_l_rtsLayer!
     l_this l_l_rtsLayer UpgradableRTSLayerHudPaintable__uset_rtsLayer drop

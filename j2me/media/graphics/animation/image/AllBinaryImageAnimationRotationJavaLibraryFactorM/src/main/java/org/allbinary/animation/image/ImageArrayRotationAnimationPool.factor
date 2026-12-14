@@ -72,21 +72,21 @@ SYMBOL: ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL 0 Imag
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayRotationAnimationPool__m_remove_1__pO ( l_this l_p_key -- jres )
+:: ImageArrayRotationAnimationPool__m_remove_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> l_l_cacheableInterface!
     0 :> l_l_allBinaryImageRotationAnimationInfo!
     0 :> l_l_imageArrayRotationAnimationCacheable!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
-    l_this l_l_key BasicArrayListResetablePool__m_remove_1__hO l_l_cacheableInterface!
+    l_this l_l_key BasicArrayListResetablePool__m_remove_1__hO__xAny l_l_cacheableInterface!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_l_key l_l_allBinaryImageRotationAnimationInfo!
         l_l_cacheableInterface l_l_imageArrayRotationAnimationCacheable!
-        l_l_imageArrayRotationAnimationCacheable l_l_allBinaryImageRotationAnimationInfo jm_getImageArray_0 jm_setImageArray_1__hU drop
+        l_l_imageArrayRotationAnimationCacheable l_l_allBinaryImageRotationAnimationInfo jm_getImageArray_0 jm_setImageArray_1__hU__xImageA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -103,16 +103,16 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_unitsList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_unitsList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -121,16 +121,16 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_waypointsList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_waypointsList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -139,22 +139,22 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_baseList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_baseList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -163,22 +163,22 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_garrisonList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_garrisonList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -187,22 +187,22 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_houseList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_houseList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -211,22 +211,22 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_labList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_labList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -235,22 +235,22 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO ( l_this l_p_rtsLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_factoryList l_l_rtsLayer jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_factoryList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_rtsLayer jm_add_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -259,16 +259,16 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO ( l_this l_p_gameLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer ( l_this l_p_gameLayer -- jres )
     0 :> l_l_gameLayer!
     0 :> jret! 0 :> jx!
     l_p_gameLayer l_l_gameLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_unitsList l_l_gameLayer jm_remove_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_unitsList l_l_gameLayer jm_remove_1__hO__xAllBinaryGameLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_gameLayer jm_remove_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_gameLayer jm_remove_1__hO__xAllBinaryGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -277,16 +277,16 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO ( l_this l_p_gameLayer -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer ( l_this l_p_gameLayer -- jres )
     0 :> l_l_gameLayer!
     0 :> jret! 0 :> jx!
     l_p_gameLayer l_l_gameLayer!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_waypointsList l_l_gameLayer jm_remove_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_waypointsList l_l_gameLayer jm_remove_1__hO__xAllBinaryGameLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_gameLayer jm_remove_1__hO drop
+        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_gameLayer jm_remove_1__hO__xAllBinaryGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -351,41 +351,41 @@ SYMBOL: AdvancedPlayerOwnedRTSLayers__sinit 0 AdvancedPlayerOwnedRTSLayers__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO ( l_this l_p_layerInterface -- jres )
+:: AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_layerInterface jm_add_1__hO drop
+    l_this AdvancedPlayerOwnedRTSLayers__uget_buildingList l_l_layerInterface jm_add_1__hO__xAllBinaryGameLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this jm_getBaseList_0 l_l_layerInterface jm_remove_1__hO 0 number= not [
-            l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO drop
+        l_this jm_getBaseList_0 l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer 0 number= not [
+            l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
-            l_this jm_getFactoryList_0 l_l_layerInterface jm_remove_1__hO 0 number= not [
-                l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO drop
+            l_this jm_getFactoryList_0 l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer 0 number= not [
+                l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
-                l_this jm_getGarrisonList_0 l_l_layerInterface jm_remove_1__hO 0 number= not [
-                    l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO drop
+                l_this jm_getGarrisonList_0 l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer 0 number= not [
+                    l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] [
-                    l_this jm_getLabList_0 l_l_layerInterface jm_remove_1__hO 0 number= not [
-                        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO drop
+                    l_this jm_getLabList_0 l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer 0 number= not [
+                        l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] [
-                        l_this jm_getHouseList_0 l_l_layerInterface jm_remove_1__hO 0 number= not [
-                            l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO drop
+                        l_this jm_getHouseList_0 l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer 0 number= not [
+                            l_this AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList l_l_layerInterface jm_remove_1__hO__xAllBinaryGameLayer drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when

@@ -57,7 +57,7 @@ SYMBOL: TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__si
     0 :> l_l_level!
     0 :> jret! 0 :> jx!
     l_p_level l_l_level!
-    l_this OpenGLImageCacheFactory__s_getInstance_0 l_l_level TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI drop
+    l_this OpenGLImageCacheFactory__s_getInstance_0 l_l_level TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

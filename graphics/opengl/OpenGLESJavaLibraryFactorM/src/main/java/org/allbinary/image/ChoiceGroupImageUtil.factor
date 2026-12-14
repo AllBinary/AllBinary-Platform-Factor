@@ -76,7 +76,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
     0 :> l_l_preResourceImageUtil!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71876!
+    f :> l_jfirst_N71903!
     0 :> jret! 0 :> jx!
     Features__s_getInstance_0 l_l_features!
     jexc get-global 0 number= not [
@@ -103,12 +103,12 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
             jx 0 = [
                 l_l_imageArray jr_alen l_l_size!
                 0 l_l_index!
-                t l_jfirst_N71876!
+                t l_jfirst_N71903!
                 [
-                    l_jfirst_N71876 not [
+                    l_jfirst_N71903 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N71876!
+                    f l_jfirst_N71903!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -125,7 +125,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
                 ] when
             ] when
             jx 0 = [
-                l_l_choiceGroupFactory l_l_imageArray jm_init_1__hA drop
+                l_l_choiceGroupFactory l_l_imageArray jm_init_1__hA__xImageA drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -136,7 +136,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ChoiceGroupImageUtil__m_update_1__pO ( l_this l_p_gl -- jres )
+:: ChoiceGroupImageUtil__m_update_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_features!
     0 :> l_l_choiceGroupFactory!
@@ -144,7 +144,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
     0 :> l_l_preResourceImageUtil!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N72379!
+    f :> l_jfirst_N72406!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     Features__s_getInstance_0 l_l_features!
@@ -172,12 +172,12 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
             jx 0 = [
                 l_l_imageArray jr_alen l_l_size!
                 0 l_l_index!
-                t l_jfirst_N72379!
+                t l_jfirst_N72406!
                 [
-                    l_jfirst_N72379 not [
+                    l_jfirst_N72406 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N72379!
+                    f l_jfirst_N72406!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -196,7 +196,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
         ] when
     ] when
     jx 0 = [
-        l_l_choiceGroupFactory l_l_imageArray jm_init_1__hA drop
+        l_l_choiceGroupFactory l_l_imageArray jm_init_1__hA__xImageA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -205,7 +205,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ChoiceGroupImageUtil__m_update_1__pO ( l_this l_p_graphics -- jres )
+:: ChoiceGroupImageUtil__m_update_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_features!
     0 :> l_l_choiceGroupFactory!
@@ -213,7 +213,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
     0 :> l_l_preResourceImageUtil!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N72885!
+    f :> l_jfirst_N72912!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     Features__s_getInstance_0 l_l_features!
@@ -241,12 +241,12 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
             jx 0 = [
                 l_l_imageArray jr_alen l_l_size!
                 0 l_l_index!
-                t l_jfirst_N72885!
+                t l_jfirst_N72912!
                 [
-                    l_jfirst_N72885 not [
+                    l_jfirst_N72912 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N72885!
+                    f l_jfirst_N72912!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -265,7 +265,7 @@ SYMBOL: ChoiceGroupImageUtil__sv_instance 0 ChoiceGroupImageUtil__sv_instance se
         ] when
     ] when
     jx 0 = [
-        l_l_choiceGroupFactory l_l_imageArray jm_init_1__hA drop
+        l_l_choiceGroupFactory l_l_imageArray jm_init_1__hA__xImageA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

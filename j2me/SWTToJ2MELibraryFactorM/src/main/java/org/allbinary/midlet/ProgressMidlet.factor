@@ -104,7 +104,7 @@ SYMBOL: ProgressMidlet__sinit 0 ProgressMidlet__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_primaryThreadPool l_l_runnable jm_runTask_1__hO drop
+                l_l_primaryThreadPool l_l_runnable jm_runTask_1__hO__xRunnable drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

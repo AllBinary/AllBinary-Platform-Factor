@@ -69,7 +69,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_setColor_4__pOOIO ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
+:: ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
     0 :> l_l_unusedOriginalImage!
     0 :> l_l_image!
     0 :> l_l_imageIndex!
@@ -79,7 +79,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     l_p_imageIndex l_l_imageIndex!
     l_p_basicColor l_l_basicColor!
     0 ;
-:: ImageModifierUtil__m_changeColor_4__pOOIO ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
+:: ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
     0 :> l_l_unusedOriginalImage!
     0 :> l_l_image!
     0 :> l_l_imageIndex!
@@ -89,7 +89,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     l_p_imageIndex l_l_imageIndex!
     l_p_basicColor l_l_basicColor!
     0 ;
-:: ImageModifierUtil__m_setAlpha_4__pOOII ( l_this l_p_originalImage l_p_image l_p_imageIndex l_p_alphaInt -- jres )
+:: ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int ( l_this l_p_originalImage l_p_image l_p_imageIndex l_p_alphaInt -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_image!
     0 :> l_l_imageIndex!
@@ -99,7 +99,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     l_p_imageIndex l_l_imageIndex!
     l_p_alphaInt l_l_alphaInt!
     0 ;
-:: ImageModifierUtil__m_getImageArray_1__pA ( l_this l_p_originalImageArray -- jres )
+:: ImageModifierUtil__m_getImageArray_1__pA__xImageA ( l_this l_p_originalImageArray -- jres )
     0 :> l_l_originalImageArray!
     0 :> jret! 0 :> jx!
     l_p_originalImageArray l_l_originalImageArray!
@@ -108,7 +108,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_handleImage_3__pAIO ( l_this l_p_imageArray l_p_index l_p_image -- jres )
+:: ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image ( l_this l_p_imageArray l_p_index l_p_image -- jres )
     0 :> l_l_imageArray!
     0 :> l_l_index!
     0 :> l_l_image!

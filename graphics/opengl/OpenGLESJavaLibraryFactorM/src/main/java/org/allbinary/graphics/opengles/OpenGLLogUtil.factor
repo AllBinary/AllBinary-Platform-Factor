@@ -76,7 +76,7 @@ SYMBOL: OpenGLLogUtil__sv_instance 0 OpenGLLogUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLLogUtil__m_logError_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLLogUtil__m_logError_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_error!
     0 :> l_l_stringBuffer!
@@ -118,7 +118,7 @@ SYMBOL: OpenGLLogUtil__sv_instance 0 OpenGLLogUtil__sv_instance set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_gl GL10__sget_GL_MAX_TEXTURE_SIZE l_l_maxTextureSize 0 jm_glGetIntegerv_3__hIAI drop
+                        l_l_gl GL10__sget_GL_MAX_TEXTURE_SIZE l_l_maxTextureSize 0 jm_glGetIntegerv_3__hIAI__xint_intA_int drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -150,7 +150,7 @@ SYMBOL: OpenGLLogUtil__sv_instance 0 OpenGLLogUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLLogUtil__m_logError_2__pOO ( l_this l_p_gl l_p_image -- jres )
+:: OpenGLLogUtil__m_logError_2__pOO__xGL10_Image ( l_this l_p_gl l_p_image -- jres )
     0 :> l_l_gl!
     0 :> l_l_image!
     0 :> l_l_error!
@@ -194,7 +194,7 @@ SYMBOL: OpenGLLogUtil__sv_instance 0 OpenGLLogUtil__sv_instance set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_gl GL10__sget_GL_MAX_TEXTURE_SIZE l_l_maxTextureSize 0 jm_glGetIntegerv_3__hIAI drop
+                        l_l_gl GL10__sget_GL_MAX_TEXTURE_SIZE l_l_maxTextureSize 0 jm_glGetIntegerv_3__hIAI__xint_intA_int drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when

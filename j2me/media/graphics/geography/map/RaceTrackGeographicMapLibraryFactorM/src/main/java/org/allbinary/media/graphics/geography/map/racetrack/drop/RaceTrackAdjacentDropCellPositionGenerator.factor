@@ -113,7 +113,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_raceTrackGeographicMapCellType!
     0 :> l_l_index!
-    f :> l_jfirst_N75470!
+    f :> l_jfirst_N75528!
     0 :> jret! 0 :> jx!
     l_p_column l_l_column!
     l_p_row l_l_row!
@@ -157,9 +157,9 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
         0 l_l_geographicMapCellPosition!
         0 l_l_raceTrackGeographicMapCellType!
         l_this RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions jr_alen l_l_index!
-        t l_jfirst_N75470!
+        t l_jfirst_N75528!
         [
-            f l_jfirst_N75470!
+            f l_jfirst_N75528!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -170,13 +170,13 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
                 ] when
             ] when
             jx 0 = [
-                l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO l_l_raceTrackGeographicMapCellType!
+                l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_raceTrackGeographicMapCellType!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_raceTrackGeographicMapCellTypeFactory l_l_raceTrackGeographicMapCellType jm_isPath_1__hO 0 number= not not [
+                l_l_raceTrackGeographicMapCellTypeFactory l_l_raceTrackGeographicMapCellType jm_isPath_1__hO__xRaceTrackGeographicMapCellType 0 number= not not [
                     l_l_geographicMapCellPosition l_l_nonRoadGeographicMapCellPosition!
                     2 jx!
                 ] when
@@ -194,7 +194,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
+:: RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
@@ -205,7 +205,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface RaceTrackDropCellPositionGenerator__m_update_2__hOO drop
+        l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -214,7 +214,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI ( l_this l_p_allBinaryLayerManager l_p_index -- jres )
+:: RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int ( l_this l_p_allBinaryLayerManager l_p_index -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_index!
     0 :> l_l_geographicMapCellPosition!
@@ -231,7 +231,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
     0 :> l_l_list!
     0 :> l_l_geographicMapCellType!
     0 :> l_l_index2!
-    f :> l_jfirst_N77226!
+    f :> l_jfirst_N77284!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_p_index l_l_index!
@@ -257,8 +257,8 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
         ] when
     ] when
     jx 0 = [
-        l_l_dropCellPositionHistory l_l_geographicMapCellPosition jm_isCellPositionWithDrop_1__hO 0 number= not not [
-            l_this RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil l_l_randomGeographicMapCellPosition l_l_geographicMapCellPosition jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO l_l_direction!
+        l_l_dropCellPositionHistory l_l_geographicMapCellPosition jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition 0 number= not not [
+            l_this RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil l_l_randomGeographicMapCellPosition l_l_geographicMapCellPosition jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_direction!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -278,7 +278,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
                 ] if
             ] when
             jx 0 = [
-                l_this RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable DirectionFactory__s_getInstance_0 jgetf_NAME l_l_direction jm_put_2__hSO drop
+                l_this RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable DirectionFactory__s_getInstance_0 jgetf_NAME l_l_direction jm_put_2__hSO__xString_Direction drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -308,40 +308,40 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
                 ] when
             ] when
             jx 0 = [
-                RaceTrackAdjacentDropLayerFactory__s_getInstance_0 jm_getRandomInstance_0 l_this RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_l_x l_l_y l_l_z jm_getNextInstance_4__hOIII l_l_layerInterface!
+                RaceTrackAdjacentDropLayerFactory__s_getInstance_0 jm_getRandomInstance_0 l_this RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable l_l_x l_l_y l_l_z jm_getNextInstance_4__hOIII__xABHashtable_int_int_int l_l_layerInterface!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
                 l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_baseRaceTrackGeographicMap!
-                l_this RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil l_l_baseRaceTrackGeographicMap l_l_randomGeographicMapCellPosition l_l_layerInterface BasicArrayListD__new_0 jm_getAll_4__hOOOO l_l_list!
+                l_this RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil l_l_baseRaceTrackGeographicMap l_l_randomGeographicMapCellPosition l_l_layerInterface BasicArrayListD__new_0 jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD l_l_list!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_dropCellPositionHistory l_l_list jm_anyCellPositionWithDrop_1__hO 0 number= not [
+                l_l_dropCellPositionHistory l_l_list jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
                 0 l_l_geographicMapCellType!
                 l_l_list jm_size_0 l_l_index2!
-                t l_jfirst_N77226!
+                t l_jfirst_N77284!
                 [
-                    f l_jfirst_N77226!
+                    f l_jfirst_N77284!
                     l_l_index2 1 - ji dup l_l_index2! 0 >= not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_list l_l_index2 jm_get_1__hI jm_getCellTypeAt_1__hO l_l_geographicMapCellType!
+                        l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_list l_l_index2 jm_get_1__hI jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_geographicMapCellType!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO 0 number= not [
+                        l_this RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellType jm_isPath_1__hO__xGeographicMapCellType 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] when
@@ -354,7 +354,7 @@ SYMBOL: RaceTrackAdjacentDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackAdja
                 ] when
             ] when
             jx 0 = [
-                l_l_dropCellPositionHistory l_l_list l_l_layerInterface jm_addAll_2__hOO drop
+                l_l_dropCellPositionHistory l_l_list l_l_layerInterface jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

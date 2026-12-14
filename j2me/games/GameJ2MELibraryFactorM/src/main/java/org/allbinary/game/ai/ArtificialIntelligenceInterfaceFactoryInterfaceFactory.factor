@@ -88,14 +88,14 @@ SYMBOL: ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON 0 A
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO ( l_this l_p_hashtable -- jres )
+:: ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_typeInteger!
     0 :> l_l_type!
     0 :> l_l_artificialIntelligenceInterfaceFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
-    l_l_hashtable BasicAI__sget_ID jm_get_1__hO l_l_typeInteger!
+    l_l_hashtable BasicAI__sget_ID jm_get_1__hO__xAny l_l_typeInteger!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -118,11 +118,11 @@ SYMBOL: ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON 0 A
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO ( l_this l_p_artificialIntelligenceInterfaceFactoryInterface -- jres )
+:: ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface ( l_this l_p_artificialIntelligenceInterfaceFactoryInterface -- jres )
     0 :> l_l_artificialIntelligenceInterfaceFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_artificialIntelligenceInterfaceFactoryInterface l_l_artificialIntelligenceInterfaceFactoryInterface!
-    l_this ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list l_l_artificialIntelligenceInterfaceFactoryInterface jm_add_1__hO drop
+    l_this ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list l_l_artificialIntelligenceInterfaceFactoryInterface jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -67,7 +67,7 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
     0 :> l_l_level!
     0 :> jret! 0 :> jx!
     l_p_level l_l_level!
-    l_this ImageCacheFactory__s_getInstance_0 l_l_level jm_initImageCache_2__hUI drop
+    l_this ImageCacheFactory__s_getInstance_0 l_l_level jm_initImageCache_2__hUI__xImageCache_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -75,7 +75,7 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI ( l_this l_p_imageCache l_p_level -- jres )
+:: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int ( l_this l_p_imageCache l_p_level -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_level!
     0 :> l_l_portion!
@@ -270,43 +270,19 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         ] when
     ] when
     jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonBlankResourceImage l_l_touchButtonBlankResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
+        l_l_imageCompleteUtil l_l_touchButtonBlankResourceImage l_l_touchButtonBlankResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonBlankResource jgetf_RESOURCE l_l_touchButtonBlankResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
+        l_this l_l_touchButtonBlankResource jgetf_RESOURCE l_l_touchButtonBlankResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonBlankResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_l_progressCanvas l_l_portion l_l_loadingString l_l_index dup 1 + ji l_l_index! jm_addPortion_3__hISI drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonGenericActionResourceImage l_l_touchButtonGenericActionResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonGenericActionResource jgetf_RESOURCE l_l_touchButtonGenericActionResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonGenericActionResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+        l_this l_l_touchButtonBlankResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -318,37 +294,19 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         ] when
     ] when
     jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonStartResourceImage l_l_touchButtonStartResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
+        l_l_imageCompleteUtil l_l_touchButtonGenericActionResourceImage l_l_touchButtonGenericActionResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonStartResource jgetf_RESOURCE l_l_touchButtonStartResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
+        l_this l_l_touchButtonGenericActionResource jgetf_RESOURCE l_l_touchButtonGenericActionResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_progressCanvas l_l_portion l_l_loadingString l_l_index dup 1 + ji l_l_index! jm_addPortion_3__hISI drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonUpResourceImage l_l_touchButtonUpResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonUpResource jgetf_RESOURCE l_l_touchButtonUpResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonUpResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+        l_this l_l_touchButtonGenericActionResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -360,19 +318,13 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         ] when
     ] when
     jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonDownResourceImage l_l_touchButtonDownResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
+        l_l_imageCompleteUtil l_l_touchButtonStartResourceImage l_l_touchButtonStartResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonDownResource jgetf_RESOURCE l_l_touchButtonDownResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonDownResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+        l_this l_l_touchButtonStartResource jgetf_RESOURCE l_l_touchButtonStartResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -384,43 +336,19 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         ] when
     ] when
     jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonTurnLeftResourceImage l_l_touchButtonTurnLeftResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
+        l_l_imageCompleteUtil l_l_touchButtonUpResourceImage l_l_touchButtonUpResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonTurnLeftResource jgetf_RESOURCE l_l_touchButtonTurnLeftResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
+        l_this l_l_touchButtonUpResource jgetf_RESOURCE l_l_touchButtonUpResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonTurnLeftResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_l_progressCanvas l_l_portion l_l_loadingString l_l_index dup 1 + ji l_l_index! jm_addPortion_3__hISI drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonTurnRightResourceImage l_l_touchButtonTurnRightResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonTurnRightResource jgetf_RESOURCE l_l_touchButtonTurnRightResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
-        jexc get-global 0 number= not [
-            0 jret! 1 jx!
-        ] when
-    ] when
-    jx 0 = [
-        l_this l_l_touchButtonTurnRightResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+        l_this l_l_touchButtonUpResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -432,19 +360,19 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         ] when
     ] when
     jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonStrafeLeftResourceImage l_l_touchButtonStrafeLeftResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
+        l_l_imageCompleteUtil l_l_touchButtonDownResourceImage l_l_touchButtonDownResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonStrafeLeftResource jgetf_RESOURCE l_l_touchButtonStrafeLeftResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
+        l_this l_l_touchButtonDownResource jgetf_RESOURCE l_l_touchButtonDownResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonStrafeLeftResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+        l_this l_l_touchButtonDownResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -456,19 +384,91 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         ] when
     ] when
     jx 0 = [
-        l_l_imageCompleteUtil l_l_touchButtonStrafeRightResourceImage l_l_touchButtonStrafeRightResource jgetf_RESOURCE jm_waitForImage_2__hOS drop
+        l_l_imageCompleteUtil l_l_touchButtonTurnLeftResourceImage l_l_touchButtonTurnLeftResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonStrafeRightResource jgetf_RESOURCE l_l_touchButtonStrafeRightResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
+        l_this l_l_touchButtonTurnLeftResource jgetf_RESOURCE l_l_touchButtonTurnLeftResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_touchButtonStrafeRightResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+        l_this l_l_touchButtonTurnLeftResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_progressCanvas l_l_portion l_l_loadingString l_l_index dup 1 + ji l_l_index! jm_addPortion_3__hISI drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_imageCompleteUtil l_l_touchButtonTurnRightResourceImage l_l_touchButtonTurnRightResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_touchButtonTurnRightResource jgetf_RESOURCE l_l_touchButtonTurnRightResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_touchButtonTurnRightResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_progressCanvas l_l_portion l_l_loadingString l_l_index dup 1 + ji l_l_index! jm_addPortion_3__hISI drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_imageCompleteUtil l_l_touchButtonStrafeLeftResourceImage l_l_touchButtonStrafeLeftResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_touchButtonStrafeLeftResource jgetf_RESOURCE l_l_touchButtonStrafeLeftResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_touchButtonStrafeLeftResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_progressCanvas l_l_portion l_l_loadingString l_l_index dup 1 + ji l_l_index! jm_addPortion_3__hISI drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_l_imageCompleteUtil l_l_touchButtonStrafeRightResourceImage l_l_touchButtonStrafeRightResource jgetf_RESOURCE jm_waitForImage_2__hOS__xImage_String drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_touchButtonStrafeRightResource jgetf_RESOURCE l_l_touchButtonStrafeRightResourceImage AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        l_this l_l_touchButtonStrafeRightResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -480,13 +480,13 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_touchButtonStartResource jgetf_HINT l_l_touchButtonStartHintResource AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU jm_add_2__hSU drop
+                l_this l_l_touchButtonStartResource jgetf_HINT l_l_touchButtonStartHintResource AnimationBehaviorFactory__s_getInstance_0 OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
         ] [
-            l_this l_l_touchButtonStartResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO drop
+            l_this l_l_touchButtonStartResource jgetf_HINT l_l_nullAnimationFactory jm_add_2__hSO__xString_NullAnimationFactory drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

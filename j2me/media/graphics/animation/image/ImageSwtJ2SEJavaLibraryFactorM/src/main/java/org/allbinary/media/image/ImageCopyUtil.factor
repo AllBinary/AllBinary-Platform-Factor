@@ -139,7 +139,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImageForRotation_1__pO ( l_this l_p_originalImage -- jres )
+:: ImageCopyUtil__m_createImageForRotation_1__pO__xImage ( l_this l_p_originalImage -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
@@ -154,13 +154,13 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
             l_l_image jret! 1 jx!
         ] when
     ] [
-        l_this l_l_originalImage jm_createImage_1__hO jret! 1 jx!
+        l_this l_l_originalImage jm_createImage_1__hO__xImage jret! 1 jx!
     ] if
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImage_1__pO ( l_this l_p_originalImage -- jres )
+:: ImageCopyUtil__m_createImage_1__pO__xImage ( l_this l_p_originalImage -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_originalImage2!
     0 :> l_l_openGLESImage!
@@ -182,12 +182,12 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         l_l_originalImage l_l_originalImage2!
         l_this ImageCopyUtil__uget_features l_this ImageCopyUtil__uget_openGLFeatureFactory jgetf_OPENGL jm_isFeature_1__hU 0 number= not [
             l_l_originalImage jm_getType_0 OpenGLESImage__sget_TYPE >= [
-                l_l_originalImage SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_openGLESImage!
+                l_l_originalImage SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_openGLESImage!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_l_openGLESImage SwtOpenGLESImageBridge__s_getBitmapImage_1__hO l_l_originalImage2!
+                    l_l_openGLESImage SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage l_l_originalImage2!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -199,13 +199,13 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         0 l_l_image!
         l_l_originalImage2 jm_isMutable_0 0 number= not [
             l_l_originalImage2 l_l_originalMutableImage!
-            l_l_originalMutableImage jgetf_image jm_getImageData_0 SwtDeviceComponent__s_createImage_1__hU SwtMutableImage__new_1 l_l_image!
+            l_l_originalMutableImage jgetf_image jm_getImageData_0 SwtDeviceComponent__s_createImage_1__hU SwtMutableImage__new_b_1 l_l_image!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             l_l_originalImage2 l_l_originalImmutableImage!
-            l_l_originalImmutableImage jgetf_image jm_getImageData_0 SwtDeviceComponent__s_createImage_1__hU SwtMutableImage__new_1 l_l_image!
+            l_l_originalImmutableImage jgetf_image jm_getImageData_0 SwtDeviceComponent__s_createImage_1__hU SwtMutableImage__new_b_1 l_l_image!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -224,7 +224,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImageWH_4__pOIIZ ( l_this l_p_originalImage l_p_width l_p_height l_p_mutable -- jres )
+:: ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean ( l_this l_p_originalImage l_p_width l_p_height l_p_mutable -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -254,16 +254,16 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
     jx 0 = [
         l_this ImageCopyUtil__uget_features l_this ImageCopyUtil__uget_openGLFeatureFactory jgetf_OPENGL jm_isFeature_1__hU 0 number= not [
             l_this ImageCopyUtil__uget_openGLESImageExclusionUtil l_l_originalImage SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO 0 number= not [
-                l_this l_l_originalImage l_l_width l_l_height l_l_mutable jm_createImage2_4__hOIIZ jret! 1 jx!
+                l_this l_l_originalImage l_l_width l_l_height l_l_mutable jm_createImage2_4__hOIIZ__xImage_int_int_boolean jret! 1 jx!
             ] when
             jx 0 = [
                 l_l_originalImage jm_getType_0 OpenGLESImage__sget_TYPE >= [
-                    l_l_originalImage SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_openGLESImage!
+                    l_l_originalImage SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_openGLESImage!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_l_openGLESImage SwtOpenGLESImageBridge__s_getBitmapImage_1__hO l_l_originalImage2!
+                        l_l_openGLESImage SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage l_l_originalImage2!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -288,7 +288,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_imageData SwtDeviceComponent__s_createImage_1__hO SwtMutableImage__new_1 l_l_image!
+                    l_l_imageData SwtDeviceComponent__s_createImage_1__hO__xImageData SwtMutableImage__new_b_1 l_l_image!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -313,7 +313,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                             0 jret! 1 jx!
                         ] when
                         jx 0 = [
-                            l_l_originalImage jm_getName_0 l_l_imageData SwtDeviceComponent__s_createImage_1__hO SwtImmutableImage__new_2 l_l_image!
+                            l_l_originalImage jm_getName_0 l_l_imageData SwtDeviceComponent__s_createImage_1__hO__xImageData SwtImmutableImage__new_b_2 l_l_image!
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -352,7 +352,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImage2_4__pOIIZ ( l_this l_p_originalImage l_p_width l_p_height l_p_mutable -- jres )
+:: ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean ( l_this l_p_originalImage l_p_width l_p_height l_p_mutable -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -393,7 +393,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
             ] when
             jx 0 = [
                 l_l_originalImage jm_getType_0 OpenGLESImage__sget_TYPE >= [
-                    l_l_originalImage SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_openGLESImage!
+                    l_l_originalImage SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_openGLESImage!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -421,14 +421,14 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                             l_l_openGLESImageProperties l_l_openGLESImageProperties jgetf_scaleX2 1.0 l_l_openGLWidth >float jd2f /f jd2f + jd2f jsetf_scaleX2 drop
                             l_l_openGLESImageProperties l_l_openGLESImageProperties jgetf_scaleY2 1.0 l_l_openGLHeight >float jd2f /f jd2f + jd2f jsetf_scaleY2 drop
                         ] when
-                        l_l_openGLESImage SwtOpenGLESImageBridge__s_asImage_1__hO l_l_image!
+                        l_l_openGLESImage SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage l_l_image!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] when
                 ] [
                     l_l_originalImage l_l_image!
-                    l_this ImageCopyUtil__uget_openGLUtil l_l_image SwtOpenGLESImageBridge__s_addImage_2__hOO SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU l_l_openGLESImage!
+                    l_this ImageCopyUtil__uget_openGLUtil l_l_image SwtOpenGLESImageBridge__s_addImage_2__hOO SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage l_l_openGLESImage!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -496,7 +496,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                         ] if
                     ] when
                     jx 0 = [
-                        l_l_openGLESImage SwtOpenGLESImageBridge__s_asImage_1__hO l_l_image!
+                        l_l_openGLESImage SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage l_l_image!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -518,7 +518,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_imageData SwtDeviceComponent__s_createImage_1__hO SwtMutableImage__new_1 l_l_image!
+                        l_l_imageData SwtDeviceComponent__s_createImage_1__hO__xImageData SwtMutableImage__new_b_1 l_l_image!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -543,7 +543,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_originalImage jm_getName_0 l_l_imageData SwtDeviceComponent__s_createImage_1__hO SwtImmutableImage__new_2 l_l_image!
+                        l_l_originalImage jm_getName_0 l_l_imageData SwtDeviceComponent__s_createImage_1__hO__xImageData SwtImmutableImage__new_b_2 l_l_image!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -570,7 +570,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImageScale_3__pODZ ( l_this l_p_originalImage l_p_canvasScale l_p_resize -- jres )
+:: ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean ( l_this l_p_originalImage l_p_canvasScale l_p_resize -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_canvasScale!
     0 :> l_l_resize!
@@ -586,15 +586,15 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_i!
-    f :> l_jfirst_N91548!
+    f :> l_jfirst_N91888!
     0 :> l_l_index!
-    f :> l_jfirst_N91698!
+    f :> l_jfirst_N92038!
     0 :> l_l_index2!
-    f :> l_jfirst_N91706!
+    f :> l_jfirst_N92046!
     0 :> l_l_originalImmutableImage!
-    f :> l_jfirst_N90394!
-    f :> l_jfirst_N90544!
-    f :> l_jfirst_N90552!
+    f :> l_jfirst_N90734!
+    f :> l_jfirst_N90884!
+    f :> l_jfirst_N90892!
     0 :> jret! 0 :> jx!
     l_p_originalImage l_l_originalImage!
     l_p_canvasScale l_l_canvasScale!
@@ -629,7 +629,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                 l_l_newWidth l_l_newHeight!
             ] when
         ] when
-        l_this l_l_originalImage l_l_newWidth l_l_newHeight 1 jm_createImageWH_4__hOIIZ l_l_image!
+        l_this l_l_originalImage l_l_newWidth l_l_newHeight 1 jm_createImageWH_4__hOIIZ__xImage_int_int_boolean l_l_image!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -679,17 +679,17 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
             ] when
             jx 0 = [
                 0 l_l_i!
-                t l_jfirst_N91548!
+                t l_jfirst_N91888!
                 [
-                    l_jfirst_N91548 not [
+                    l_jfirst_N91888 not [
                         l_l_i 1 + ji l_l_i!
                     ] when
-                    f l_jfirst_N91548!
+                    f l_jfirst_N91888!
                     l_l_i l_l_height < not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_originalImageData 0 l_l_i l_l_width l_l_originalPixelArray l_l_i l_l_width * ji jm_getPixels_5__hIIIAI drop
+                        l_l_originalImageData 0 l_l_i l_l_width l_l_originalPixelArray l_l_i l_l_width * ji jm_getPixels_5__hIIIAI__xint_int_int_intA_int drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -702,23 +702,23 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
             ] when
             jx 0 = [
                 l_l_halfWidthDelta l_l_index!
-                t l_jfirst_N91698!
+                t l_jfirst_N92038!
                 [
-                    l_jfirst_N91698 not [
+                    l_jfirst_N92038 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N91698!
+                    f l_jfirst_N92038!
                     l_l_index l_l_width < not [
                         2 jx!
                     ] when
                     jx 0 = [
                         l_l_halfHeightDelta l_l_index2!
-                        t l_jfirst_N91706!
+                        t l_jfirst_N92046!
                         [
-                            l_jfirst_N91706 not [
+                            l_jfirst_N92046 not [
                                 l_l_index2 1 + ji l_l_index2!
                             ] when
-                            f l_jfirst_N91706!
+                            f l_jfirst_N92046!
                             l_l_index2 l_l_height < not [
                                 2 jx!
                             ] when
@@ -741,7 +741,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_mutableImage2 jm_getImage_0 jm_getImageData_0 0 0 l_l_image jm_getWidth_0 l_l_newPixelArray 0 jm_setPixels_5__hIIIAI drop
+                l_l_mutableImage2 jm_getImage_0 jm_getImageData_0 0 0 l_l_image jm_getWidth_0 l_l_newPixelArray 0 jm_setPixels_5__hIIIAI__xint_int_int_intA_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -793,17 +793,17 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
             ] when
             jx 0 = [
                 0 l_l_i!
-                t l_jfirst_N90394!
+                t l_jfirst_N90734!
                 [
-                    l_jfirst_N90394 not [
+                    l_jfirst_N90734 not [
                         l_l_i 1 + ji l_l_i!
                     ] when
-                    f l_jfirst_N90394!
+                    f l_jfirst_N90734!
                     l_l_i l_l_height < not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_originalImageData 0 l_l_i l_l_width l_l_originalPixelArray l_l_i l_l_width * ji jm_getPixels_5__hIIIAI drop
+                        l_l_originalImageData 0 l_l_i l_l_width l_l_originalPixelArray l_l_i l_l_width * ji jm_getPixels_5__hIIIAI__xint_int_int_intA_int drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -816,23 +816,23 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
             ] when
             jx 0 = [
                 l_l_halfWidthDelta l_l_index!
-                t l_jfirst_N90544!
+                t l_jfirst_N90884!
                 [
-                    l_jfirst_N90544 not [
+                    l_jfirst_N90884 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N90544!
+                    f l_jfirst_N90884!
                     l_l_index l_l_width < not [
                         2 jx!
                     ] when
                     jx 0 = [
                         l_l_halfHeightDelta l_l_index2!
-                        t l_jfirst_N90552!
+                        t l_jfirst_N90892!
                         [
-                            l_jfirst_N90552 not [
+                            l_jfirst_N90892 not [
                                 l_l_index2 1 + ji l_l_index2!
                             ] when
-                            f l_jfirst_N90552!
+                            f l_jfirst_N90892!
                             l_l_index2 l_l_height < not [
                                 2 jx!
                             ] when
@@ -855,7 +855,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_originalImmutableImage jm_getImage_0 jm_getImageData_0 0 0 l_l_image jm_getWidth_0 l_l_newPixelArray 0 jm_setPixels_5__hIIIAI drop
+                l_l_originalImmutableImage jm_getImage_0 jm_getImageData_0 0 0 l_l_image jm_getWidth_0 l_l_newPixelArray 0 jm_setPixels_5__hIIIAI__xint_int_int_intA_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

@@ -70,7 +70,7 @@ SYMBOL: ImageToRotationImageArrayUtil__sv_instance 0 ImageToRotationImageArrayUt
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageToRotationImageArrayUtil__m_generate_3__pOII ( l_this l_p_image l_p_angleIncrement l_p_totalAngle -- jres )
+:: ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int ( l_this l_p_image l_p_angleIncrement l_p_totalAngle -- jres )
     0 :> l_l_image!
     0 :> l_l_angleIncrement!
     0 :> l_l_totalAngle!
@@ -78,7 +78,7 @@ SYMBOL: ImageToRotationImageArrayUtil__sv_instance 0 ImageToRotationImageArrayUt
     0 :> l_l_totalFrames!
     0 :> l_l_imageArray!
     0 :> l_l_index!
-    f :> l_jfirst_N70815!
+    f :> l_jfirst_N70842!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!
     l_p_angleIncrement l_l_angleIncrement!
@@ -102,17 +102,17 @@ SYMBOL: ImageToRotationImageArrayUtil__sv_instance 0 ImageToRotationImageArrayUt
     ] when
     jx 0 = [
         1 l_l_index!
-        t l_jfirst_N70815!
+        t l_jfirst_N70842!
         [
-            l_jfirst_N70815 not [
+            l_jfirst_N70842 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70815!
+            f l_jfirst_N70842!
             l_l_index l_l_totalFrames < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_imageArray l_l_index l_l_imageRotationUtil l_l_image l_l_index l_l_angleIncrement * ji jm_createRotatedImage_2__hOI jr_aset drop
+                l_l_imageArray l_l_index l_l_imageRotationUtil l_l_image l_l_index l_l_angleIncrement * ji jm_createRotatedImage_2__hOI__xImage_int jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

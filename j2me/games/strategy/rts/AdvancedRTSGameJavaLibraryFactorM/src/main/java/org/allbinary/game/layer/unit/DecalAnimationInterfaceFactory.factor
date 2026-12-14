@@ -69,7 +69,7 @@ SYMBOL: DecalAnimationInterfaceFactory__sv_instance 0 DecalAnimationInterfaceFac
         0 jret! 1 jx!
     ] when
     jret ;
-:: DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO ( l_this l_p_basicGameResources l_p_basicColor -- jres )
+:: DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor ( l_this l_p_basicGameResources l_p_basicColor -- jres )
     0 :> l_l_basicGameResources!
     0 :> l_l_basicColor!
     0 :> l_l_animationInterfaceFactoryInterface!

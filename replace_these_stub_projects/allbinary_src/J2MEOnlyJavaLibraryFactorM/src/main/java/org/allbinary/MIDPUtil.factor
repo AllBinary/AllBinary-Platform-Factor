@@ -80,7 +80,7 @@ SYMBOL: MIDPUtil__sv_instance 0 MIDPUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MIDPUtil__m_createImageFromByteArray_3__pAII ( l_this l_p_imageData l_p_imageOffset l_p_imageLength -- jres )
+:: MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int ( l_this l_p_imageData l_p_imageOffset l_p_imageLength -- jres )
     0 :> l_l_imageData!
     0 :> l_l_imageOffset!
     0 :> l_l_imageLength!
@@ -93,7 +93,7 @@ SYMBOL: MIDPUtil__sv_instance 0 MIDPUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MIDPUtil__m_createImageFromInputStream_1__pO ( l_this l_p_inputStream -- jres )
+:: MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream ( l_this l_p_inputStream -- jres )
     0 :> l_l_inputStream!
     0 :> jret! 0 :> jx!
     l_p_inputStream l_l_inputStream!
@@ -102,7 +102,7 @@ SYMBOL: MIDPUtil__sv_instance 0 MIDPUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MIDPUtil__m_createPlayerFromInputStream_2__pOS ( l_this l_p_inputStream l_p_type -- jres )
+:: MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String ( l_this l_p_inputStream l_p_type -- jres )
     0 :> l_l_inputStream!
     0 :> l_l_type!
     0 :> jret! 0 :> jx!
@@ -113,7 +113,7 @@ SYMBOL: MIDPUtil__sv_instance 0 MIDPUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MIDPUtil__m_appendItem_2__pOO ( l_this l_p_form l_p_item -- jres )
+:: MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem ( l_this l_p_form l_p_item -- jres )
     0 :> l_l_form!
     0 :> l_l_item!
     0 :> jret! 0 :> jx!

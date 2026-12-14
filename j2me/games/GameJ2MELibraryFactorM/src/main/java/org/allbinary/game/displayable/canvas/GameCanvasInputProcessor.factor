@@ -135,13 +135,13 @@ SYMBOL: GameCanvasInputProcessor__sinit 0 GameCanvasInputProcessor__sinit set-gl
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this GameCanvasInputProcessor__uget_downGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCanvasInputProcessor__uget_downGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this GameCanvasInputProcessor__uget_downGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCanvasInputProcessor__uget_downGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -160,13 +160,13 @@ SYMBOL: GameCanvasInputProcessor__sinit 0 GameCanvasInputProcessor__sinit set-gl
             ] when
         ] when
         jx 0 = [
-            l_this GameCanvasInputProcessor__uget_downKeyEventHandler l_l_keyCodeAsInteger jm_fireEventI_1__hO drop
+            l_this GameCanvasInputProcessor__uget_downKeyEventHandler l_l_keyCodeAsInteger jm_fireEventI_1__hO__xInteger drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this GameCanvasInputProcessor__uget_downKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_keyCodeAsInteger jm_fireEventI_1__hO drop
+            l_this GameCanvasInputProcessor__uget_downKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_keyCodeAsInteger jm_fireEventI_1__hO__xInteger drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -193,7 +193,7 @@ SYMBOL: GameCanvasInputProcessor__sinit 0 GameCanvasInputProcessor__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII ( l_this l_p_canvas l_p_keyCode l_p_deviceId -- jres )
+:: GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int ( l_this l_p_canvas l_p_keyCode l_p_deviceId -- jres )
     0 :> l_l_canvas!
     0 :> l_l_keyCode!
     0 :> l_l_deviceId!
@@ -201,7 +201,7 @@ SYMBOL: GameCanvasInputProcessor__sinit 0 GameCanvasInputProcessor__sinit set-gl
     l_p_canvas l_l_canvas!
     l_p_keyCode l_l_keyCode!
     l_p_deviceId l_l_deviceId!
-    l_this l_l_canvas l_l_keyCode l_l_deviceId 0 jm_removeGameKeyEvent_4__hOIIZ drop
+    l_this l_l_canvas l_l_keyCode l_l_deviceId 0 jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -209,7 +209,7 @@ SYMBOL: GameCanvasInputProcessor__sinit 0 GameCanvasInputProcessor__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ ( l_this l_p_canvas l_p_keyCode l_p_deviceId l_p_repeated -- jres )
+:: GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean ( l_this l_p_canvas l_p_keyCode l_p_deviceId l_p_repeated -- jres )
     0 :> l_l_canvas!
     0 :> l_l_keyCode!
     0 :> l_l_deviceId!
@@ -224,25 +224,25 @@ SYMBOL: GameCanvasInputProcessor__sinit 0 GameCanvasInputProcessor__sinit set-gl
     l_p_deviceId l_l_deviceId!
     l_p_repeated l_l_repeated!
     [
-        l_this GameCanvasInputProcessor__uget_inputToGameKeyMapping l_l_canvas l_l_keyCode jm_getInstanceForCanvas_2__hOI l_l_gameKey!
+        l_this GameCanvasInputProcessor__uget_inputToGameKeyMapping l_l_canvas l_l_keyCode jm_getInstanceForCanvas_2__hOI__xCanvas_int l_l_gameKey!
         jexc get-global 0 number= not [
             2 jx!
         ] when
         jx 0 = [
             l_l_gameKey l_this GameCanvasInputProcessor__uget_NONE number= not [
                 l_l_canvas l_l_gameKeyEventSourceInterface!
-                l_this GameCanvasInputProcessor__uget_gameKeyEventFactory l_l_gameKeyEventSourceInterface l_l_gameKey jm_getInstanceForInput_2__hOO l_l_gameKeyEvent!
+                l_this GameCanvasInputProcessor__uget_gameKeyEventFactory l_l_gameKeyEventSourceInterface l_l_gameKey jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey l_l_gameKeyEvent!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this GameCanvasInputProcessor__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCanvasInputProcessor__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this GameCanvasInputProcessor__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCanvasInputProcessor__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

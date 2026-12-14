@@ -84,18 +84,18 @@ SYMBOL: WaypointCellPositionHistory__sv_SINGLETON 0 WaypointCellPositionHistory_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_add_2__pOO ( l_this l_p_cellPosition l_p_layerInterface -- jres )
+:: WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer ( l_this l_p_cellPosition l_p_layerInterface -- jres )
     0 :> l_l_cellPosition!
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
     l_p_layerInterface l_l_layerInterface!
-    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_add_1__hO drop
+    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_add_1__hO__xCellPosition drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this WaypointCellPositionHistory__uget_layerList l_l_layerInterface jm_add_1__hO drop
+        l_this WaypointCellPositionHistory__uget_layerList l_l_layerInterface jm_add_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -104,26 +104,26 @@ SYMBOL: WaypointCellPositionHistory__sv_SINGLETON 0 WaypointCellPositionHistory_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_addList_2__pOO ( l_this l_p_list l_p_layerInterface -- jres )
+:: WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer ( l_this l_p_list l_p_layerInterface -- jres )
     0 :> l_l_list!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N68961!
+    f :> l_jfirst_N68976!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_p_layerInterface l_l_layerInterface!
     l_l_list jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N68961!
+    t l_jfirst_N68976!
     [
-        l_jfirst_N68961 not [
+        l_jfirst_N68976 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N68961!
+        f l_jfirst_N68976!
         l_l_index 0 >= not [
             2 jx!
         ] when
         jx 0 = [
-            l_this l_l_list l_l_index jm_get_1__hI l_l_layerInterface jm_add_2__hOO drop
+            l_this l_l_list l_l_index jm_get_1__hI l_l_layerInterface jm_add_2__hOO__xCellPosition_AllBinaryLayer drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -137,12 +137,12 @@ SYMBOL: WaypointCellPositionHistory__sv_SINGLETON 0 WaypointCellPositionHistory_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_remove_1__pO ( l_this l_p_cellPosition -- jres )
+:: WaypointCellPositionHistory__m_remove_1__pO__xCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
-    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_indexOf_1__hO l_l_index!
+    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_indexOf_1__hO__xCellPosition l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -164,14 +164,14 @@ SYMBOL: WaypointCellPositionHistory__sv_SINGLETON 0 WaypointCellPositionHistory_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_removeLayer_1__pO ( l_this l_p_layerInterface -- jres )
+:: WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     0 l_l_index!
     [ jx 0 = [ l_l_index -1 number= not ] [ f ] if ] [
-        l_this WaypointCellPositionHistory__uget_layerList l_l_layerInterface jm_indexOf_1__hO l_l_index!
+        l_this WaypointCellPositionHistory__uget_layerList l_l_layerInterface jm_indexOf_1__hO__xAllBinaryLayer l_l_index!
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -213,33 +213,33 @@ SYMBOL: WaypointCellPositionHistory__sv_SINGLETON 0 WaypointCellPositionHistory_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO ( l_this l_p_cellPosition -- jres )
+:: WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
-    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_contains_1__hO jret! 1 jx!
+    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_contains_1__hO__xCellPosition jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO ( l_this l_p_list -- jres )
+:: WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N69772!
+    f :> l_jfirst_N69787!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_l_list jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N69772!
+    t l_jfirst_N69787!
     [
-        l_jfirst_N69772 not [
+        l_jfirst_N69787 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N69772!
+        f l_jfirst_N69787!
         l_l_index 0 >= not [
             2 jx!
         ] when
         jx 0 = [
-            l_this l_l_list l_l_index jm_get_1__hI jm_isCellPositionWithDrop_1__hO 0 number= not [
+            l_this l_l_list l_l_index jm_get_1__hI jm_isCellPositionWithDrop_1__hO__xCellPosition 0 number= not [
                 1 jret! 1 jx!
             ] when
         ] when
@@ -257,12 +257,12 @@ SYMBOL: WaypointCellPositionHistory__sv_SINGLETON 0 WaypointCellPositionHistory_
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointCellPositionHistory__m_getLayerInterface_1__pO ( l_this l_p_cellPosition -- jres )
+:: WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition ( l_this l_p_cellPosition -- jres )
     0 :> l_l_cellPosition!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
     l_p_cellPosition l_l_cellPosition!
-    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_indexOf_1__hO l_l_index!
+    l_this WaypointCellPositionHistory__uget_positionList l_l_cellPosition jm_indexOf_1__hO__xCellPosition l_l_index!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

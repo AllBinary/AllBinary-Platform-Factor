@@ -70,13 +70,13 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathGenerator__m_init_2__pOI ( l_this l_p_geographicMapInterface l_p_totalPaths -- jres )
+:: PathGenerator__m_init_2__pOI__xAny_int ( l_this l_p_geographicMapInterface l_p_totalPaths -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_totalPaths!
     l_p_geographicMapInterface l_l_geographicMapInterface!
     l_p_totalPaths l_l_totalPaths!
     0 ;
-:: PathGenerator__m_getInstanceNoCache_3__pOOI ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_totalPaths -- jres )
+:: PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_totalPaths -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_totalPaths!
@@ -85,7 +85,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
     l_p_geographicMapInterface l_l_geographicMapInterface!
     l_p_pathFindingInfo l_l_pathFindingInfo!
     l_p_totalPaths l_l_totalPaths!
-    l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_totalPaths jm_create_3__hOOI l_l_geographicMapCellPositionBasicArrayList!
+    l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_totalPaths jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int l_l_geographicMapCellPositionBasicArrayList!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -96,7 +96,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathGenerator__m_createList_4__pOOOI ( l_this l_p_geographicMapInterface l_p_geographicMapCellHistory l_p_pathFindingInfo l_p_totalPaths -- jres )
+:: PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int ( l_this l_p_geographicMapInterface l_p_geographicMapCellHistory l_p_pathFindingInfo l_p_totalPaths -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_geographicMapCellHistory!
     0 :> l_l_pathFindingInfo!
@@ -114,7 +114,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathGenerator__m_create_3__pOOI ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_totalPaths -- jres )
+:: PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_totalPaths -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_totalPaths!
@@ -143,7 +143,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         ] when
     ] when
     jx 0 = [
-        l_l_geographicPathFinderInterface l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths jm_searchTotalPath_3__hOOI l_l_geographicMapCellPositionBasicArrayList!
+        l_l_geographicPathFinderInterface l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int l_l_geographicMapCellPositionBasicArrayList!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -155,7 +155,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathGenerator__m_createN_4__pOOIO ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_totalPaths l_p_multipassState -- jres )
+:: PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_totalPaths l_p_multipassState -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_totalPaths!
@@ -186,7 +186,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         ] when
     ] when
     jx 0 = [
-        l_l_geographicPathFinderInterface l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths l_l_multipassState jm_searchTotalPathN_4__hOOIO l_l_geographicMapCellPositionBasicArrayList!
+        l_l_geographicPathFinderInterface l_l_startPathFindingNodeList l_l_endPathFindingNodeList l_l_totalPaths l_l_multipassState jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState l_l_geographicMapCellPositionBasicArrayList!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -198,7 +198,7 @@ SYMBOL: PathGenerator__sv_SINGLETON 0 PathGenerator__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathGenerator__m_isValid_2__pOO ( l_this l_p_pathList l_p_geographicMapCellHistory -- jres )
+:: PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory ( l_this l_p_pathList l_p_geographicMapCellHistory -- jres )
     0 :> l_l_pathList!
     0 :> l_l_geographicMapCellHistory!
     0 :> jret! 0 :> jx!

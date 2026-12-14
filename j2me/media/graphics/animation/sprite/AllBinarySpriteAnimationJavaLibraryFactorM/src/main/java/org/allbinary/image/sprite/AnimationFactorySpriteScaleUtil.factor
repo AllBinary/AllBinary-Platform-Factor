@@ -102,7 +102,7 @@ SYMBOL: AnimationFactorySpriteScaleUtil__sv_instance 0 AnimationFactorySpriteSca
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII ( l_this l_p_image l_p_width l_p_height l_p_scaleWidth l_p_scaleHeight -- jres )
+:: AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int ( l_this l_p_image l_p_width l_p_height l_p_scaleWidth l_p_scaleHeight -- jres )
     0 :> l_l_image!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -136,18 +136,18 @@ SYMBOL: AnimationFactorySpriteScaleUtil__sv_instance 0 AnimationFactorySpriteSca
             l_l_scaleWidth >float jd2f l_l_width >float jd2f /f jd2f l_l_scaleX!
             l_l_scaleHeight >float jd2f l_l_height >float jd2f /f jd2f l_l_scaleY!
             l_l_scaleX 1.0 number= [ l_l_scaleY 1.0 number= ] [ f ] if [ t ] [ l_l_scaleX 0.0 number= [ t ] [ l_l_scaleY 0.0 number= ] if ] if [
-                l_this AnimationFactorySpriteScaleUtil__uget_openGLUtil l_l_image jm_addImage_1__hO l_l_scaledImage!
+                l_this AnimationFactorySpriteScaleUtil__uget_openGLUtil l_l_image jm_addImage_1__hO__xImage l_l_scaledImage!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_l_spriteFactory l_l_scaledImage l_l_width l_l_height jm_createSprite_3__hOII l_l_sprite!
+                    l_l_spriteFactory l_l_scaledImage l_l_width l_l_height jm_createSprite_3__hOII__xImage_int_int l_l_sprite!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] when
             ] [
-                l_this AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil l_l_image jm_isCustomScaling_1__hO 0 number= not [
+                l_this AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil l_l_image jm_isCustomScaling_1__hO__xImage 0 number= not [
                     l_this AnimationFactorySpriteScaleUtil__uget_j2seMath l_l_scaleWidth >float jd2f 0.5 - jd2f jm_round_1__hD l_l_width2!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
@@ -180,19 +180,19 @@ SYMBOL: AnimationFactorySpriteScaleUtil__sv_instance 0 AnimationFactorySpriteSca
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_spriteFactory l_l_scaledImage l_l_width >float jd2f l_l_scaleX * jd2f jr_d2i l_l_height >float jd2f l_l_scaleY * jd2f jr_d2i jm_createSprite_3__hOII l_l_sprite!
+                    l_l_spriteFactory l_l_scaledImage l_l_width >float jd2f l_l_scaleX * jd2f jr_d2i l_l_height >float jd2f l_l_scaleY * jd2f jr_d2i jm_createSprite_3__hOII__xImage_int_int l_l_sprite!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] when
             ] if
         ] [
-            l_this AnimationFactorySpriteScaleUtil__uget_openGLUtil l_l_image jm_addImage_1__hO l_l_scaledImage!
+            l_this AnimationFactorySpriteScaleUtil__uget_openGLUtil l_l_image jm_addImage_1__hO__xImage l_l_scaledImage!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_l_spriteFactory l_l_scaledImage l_l_width l_l_height jm_createSprite_3__hOII l_l_sprite!
+                l_l_spriteFactory l_l_scaledImage l_l_width l_l_height jm_createSprite_3__hOII__xImage_int_int l_l_sprite!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

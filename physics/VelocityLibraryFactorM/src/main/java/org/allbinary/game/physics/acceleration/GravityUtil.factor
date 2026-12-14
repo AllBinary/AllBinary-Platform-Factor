@@ -84,7 +84,7 @@ SYMBOL: GravityUtil__sv_instance 0 GravityUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GravityUtil__m_process_2__pOI ( l_this l_p_velocityProperties l_p_customGravity -- jres )
+:: GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int ( l_this l_p_velocityProperties l_p_customGravity -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_customGravity!
     0 :> jret! 0 :> jx!

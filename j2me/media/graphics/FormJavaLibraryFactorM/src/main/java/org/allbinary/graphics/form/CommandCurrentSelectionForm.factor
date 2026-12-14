@@ -70,7 +70,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         ] when
     ] when
     jx 0 = [
-        l_this l_l_items jm_addAll_1__hA drop
+        l_this l_l_items jm_addAll_1__hA__xABCustomItemA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -92,7 +92,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -101,7 +101,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics ScrollCurrentSelectionForm__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -113,8 +113,8 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
 :: CommandCurrentSelectionForm__m_initAnimations_0 ( l_this -- jres )
     0 :> l_l_nullAnimation!
     0 :> l_l_index!
-    f :> l_jfirst_N75324!
-    f :> l_jfirst_N75438!
+    f :> l_jfirst_N75437!
+    f :> l_jfirst_N75551!
     0 :> jret! 0 :> jx!
     NullAnimationFactory__s_getFactoryInstance_0 0 jm_getInstance_1__hI l_l_nullAnimation!
     jexc get-global 0 number= not [
@@ -122,9 +122,9 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     ] when
     jx 0 = [
         l_this CommandCurrentSelectionForm__uget_selectedAnimationArray jr_alen l_l_index!
-        t l_jfirst_N75324!
+        t l_jfirst_N75437!
         [
-            f l_jfirst_N75324!
+            f l_jfirst_N75437!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -142,9 +142,9 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     ] when
     jx 0 = [
         l_this CommandCurrentSelectionForm__uget_unSelectedAnimationArray jr_alen l_l_index!
-        t l_jfirst_N75438!
+        t l_jfirst_N75551!
         [
-            f l_jfirst_N75438!
+            f l_jfirst_N75551!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -164,16 +164,16 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_addAll_1__pA ( l_this l_p_items -- jres )
+:: CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA ( l_this l_p_items -- jres )
     0 :> l_l_items!
     0 :> l_l_index!
-    f :> l_jfirst_N75577!
+    f :> l_jfirst_N75690!
     0 :> jret! 0 :> jx!
     l_p_items l_l_items!
     l_l_items jr_alen l_l_index!
-    t l_jfirst_N75577!
+    t l_jfirst_N75690!
     [
-        f l_jfirst_N75577!
+        f l_jfirst_N75690!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -192,7 +192,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_addAt_2__pIO ( l_this l_p_index l_p_item -- jres )
+:: CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem ( l_this l_p_index l_p_item -- jres )
     0 :> l_l_index!
     0 :> l_l_item!
     0 :> l_l_basicColorFactory!
@@ -260,23 +260,23 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_updateAll_2__pOA ( l_this l_p_graphics l_p_items -- jres )
+:: CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA ( l_this l_p_graphics l_p_items -- jres )
     0 :> l_l_graphics!
     0 :> l_l_items!
     0 :> l_l_index!
-    f :> l_jfirst_N76762!
+    f :> l_jfirst_N76875!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_items l_l_items!
     l_l_items jr_alen l_l_index!
-    t l_jfirst_N76762!
+    t l_jfirst_N76875!
     [
-        f l_jfirst_N76762!
+        f l_jfirst_N76875!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
         jx 0 = [
-            l_l_items l_l_index jr_aget l_l_graphics jm_preMeasurement_1__hO drop
+            l_l_items l_l_index jr_aget l_l_graphics jm_preMeasurement_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -296,7 +296,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_updateAt_2__pIO ( l_this l_p_index l_p_item -- jres )
+:: CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem ( l_this l_p_index l_p_item -- jres )
     0 :> l_l_index!
     0 :> l_l_item!
     0 :> l_l_basicColorFactory!
@@ -365,7 +365,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
                 ] when
             ] when
             jx 0 = [
-                l_l_rectangleAdjustedAnimation l_l_selectedButtonColor jm_setBasicColorP_1__hO drop
+                l_l_rectangleAdjustedAnimation l_l_selectedButtonColor jm_setBasicColorP_1__hO__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -400,7 +400,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
                 ] when
             ] when
             jx 0 = [
-                l_l_rectangleAdjustedAnimation l_l_selectedButtonColor jm_setBasicColorP_1__hO drop
+                l_l_rectangleAdjustedAnimation l_l_selectedButtonColor jm_setBasicColorP_1__hO__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -439,7 +439,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
                 ] when
             ] when
             jx 0 = [
-                l_l_rectangleAdjustedAnimation l_l_buttonColor jm_setBasicColorP_1__hO drop
+                l_l_rectangleAdjustedAnimation l_l_buttonColor jm_setBasicColorP_1__hO__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -474,7 +474,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
                 ] when
             ] when
             jx 0 = [
-                l_l_rectangleAdjustedAnimation l_l_buttonColor jm_setBasicColorP_1__hO drop
+                l_l_rectangleAdjustedAnimation l_l_buttonColor jm_setBasicColorP_1__hO__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -506,17 +506,17 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_append_1__pO ( l_this l_p_item -- jres )
+:: CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> l_l_result!
     0 :> jret! 0 :> jx!
     l_p_item l_l_item!
-    l_this l_l_item ScrollCurrentSelectionForm__m_append_1__hO l_l_result!
+    l_this l_l_item ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem l_l_result!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_result l_l_item jm_addAt_2__hIO drop
+        l_this l_l_result l_l_item jm_addAt_2__hIO__xint_ABCustomItem drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -556,13 +556,13 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_insert_2__pIO ( l_this l_p_itemNum l_p_item -- jres )
+:: CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem ( l_this l_p_itemNum l_p_item -- jres )
     0 :> l_l_itemNum!
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_itemNum l_l_itemNum!
     l_p_item l_l_item!
-    l_this l_l_itemNum l_l_item ScrollCurrentSelectionForm__m_insert_2__hIO drop
+    l_this l_l_itemNum l_l_item ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -570,13 +570,13 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_set_2__pIO ( l_this l_p_itemNum l_p_item -- jres )
+:: CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem ( l_this l_p_itemNum l_p_item -- jres )
     0 :> l_l_itemNum!
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_itemNum l_l_itemNum!
     l_p_item l_l_item!
-    l_this l_l_itemNum l_l_item ScrollCurrentSelectionForm__m_set_2__hIO drop
+    l_this l_l_itemNum l_l_item ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -584,16 +584,16 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: CommandCurrentSelectionForm__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this CommandCurrentSelectionForm__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this CommandCurrentSelectionForm__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics ScrollCurrentSelectionForm__m_paint_1__hO drop
+        l_this l_l_graphics ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -602,7 +602,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_paintItem_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y -- jres )
+:: CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!
@@ -614,18 +614,18 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     l_p_item l_l_item!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this CommandCurrentSelectionForm__uget_selectedAnimationArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+    l_this CommandCurrentSelectionForm__uget_selectedAnimationArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y ScrollCurrentSelectionForm__m_paintItem_5__hOIOII jret! 1 jx!
+        l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y -- jres )
+:: CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!
@@ -637,12 +637,12 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     l_p_item l_l_item!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+    l_this CommandCurrentSelectionForm__uget_unSelectedAnimationArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII jret! 1 jx!
+        l_this l_l_graphics l_l_index l_l_item l_l_x l_l_y ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

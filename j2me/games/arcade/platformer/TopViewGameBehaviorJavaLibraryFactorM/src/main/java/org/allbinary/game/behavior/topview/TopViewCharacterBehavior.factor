@@ -52,7 +52,7 @@ SYMBOL: TopViewCharacterBehavior__sinit 0 TopViewCharacterBehavior__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO ( l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellPosition -- jres )
+:: TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition ( l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellPosition -- jres )
     0 :> l_l_layer!
     0 :> l_l_direction!
     0 :> l_l_x!
@@ -66,7 +66,7 @@ SYMBOL: TopViewCharacterBehavior__sinit 0 TopViewCharacterBehavior__sinit set-gl
     l_p_geographicMapInterfaceArray l_l_geographicMapInterfaceArray!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     0 ;
-:: TopViewCharacterBehavior__m_terrainMove_4__pOAII ( l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y -- jres )
+:: TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int ( l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y -- jres )
     0 :> l_l_layer!
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_x!
@@ -76,25 +76,25 @@ SYMBOL: TopViewCharacterBehavior__sinit 0 TopViewCharacterBehavior__sinit set-gl
     l_p_x l_l_x!
     l_p_y l_l_y!
     0 ;
-:: TopViewCharacterBehavior__m_hasSolidBlock_2__pAA ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray -- jres )
+:: TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_size!
     0 :> l_l_basicTopViewGeographicMapCellTypeFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N70375!
+    f :> l_jfirst_N70390!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterfaceArray l_l_geographicMapInterfaceArray!
     l_p_geographicMapCellTypeArray l_l_geographicMapCellTypeArray!
     l_l_geographicMapInterfaceArray jr_alen l_l_size!
     0 l_l_basicTopViewGeographicMapCellTypeFactory!
     0 l_l_index!
-    t l_jfirst_N70375!
+    t l_jfirst_N70390!
     [
-        l_jfirst_N70375 not [
+        l_jfirst_N70390 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N70375!
+        f l_jfirst_N70390!
         l_l_index l_l_size < not [
             2 jx!
         ] when

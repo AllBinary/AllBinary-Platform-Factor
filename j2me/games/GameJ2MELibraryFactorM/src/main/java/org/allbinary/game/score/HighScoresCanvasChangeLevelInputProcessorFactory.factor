@@ -52,7 +52,7 @@ SYMBOL: HighScoresCanvasChangeLevelInputProcessorFactory__sinit 0 HighScoresCanv
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO ( l_this l_p_highScoresCanvas -- jres )
+:: HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas ( l_this l_p_highScoresCanvas -- jres )
     0 :> l_l_highScoresCanvas!
     0 :> jret! 0 :> jx!
     l_p_highScoresCanvas l_l_highScoresCanvas!

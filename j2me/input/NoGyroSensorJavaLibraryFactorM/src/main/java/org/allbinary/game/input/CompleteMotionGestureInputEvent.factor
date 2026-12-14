@@ -71,7 +71,7 @@ SYMBOL: CompleteMotionGestureInputEvent__sinit 0 CompleteMotionGestureInputEvent
     ] when
     jx 0 = [
         [
-            l_this l_l_motionGestureInput jm_setMotionGestureInput_1__hO drop
+            l_this l_l_motionGestureInput jm_setMotionGestureInput_1__hO__xMotionGestureInput drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -129,7 +129,7 @@ SYMBOL: CompleteMotionGestureInputEvent__sinit 0 CompleteMotionGestureInputEvent
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO ( l_this l_p_motionGestureInput -- jres )
+:: CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput ( l_this l_p_motionGestureInput -- jres )
     0 :> l_l_motionGestureInput!
     l_p_motionGestureInput l_l_motionGestureInput!
     l_this l_l_motionGestureInput CompleteMotionGestureInputEvent__uset_motionGestureInput drop

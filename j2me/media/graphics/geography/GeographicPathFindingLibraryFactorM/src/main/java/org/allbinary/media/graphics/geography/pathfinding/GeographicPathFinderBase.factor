@@ -70,7 +70,7 @@ SYMBOL: GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE 0 Geograph
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicPathFinderBase__m_searchTotalPath_3__pOOI ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths -- jres )
+:: GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths -- jres )
     0 :> l_l_startPathFindingNodeList!
     0 :> l_l_endPathFindingNodeList!
     0 :> l_l_totalPaths!
@@ -86,7 +86,7 @@ SYMBOL: GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE 0 Geograph
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths l_p_multipassState -- jres )
+:: GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths l_p_multipassState -- jres )
     0 :> l_l_startPathFindingNodeList!
     0 :> l_l_endPathFindingNodeList!
     0 :> l_l_totalPaths!

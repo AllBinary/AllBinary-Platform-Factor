@@ -70,21 +70,21 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableUnitBehavior__m_collideNone_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
-    l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_chase_2__hOO drop
+    l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_l_collidableInterfaceCompositeInterface l_l_rtsLayer!
         l_l_rtsLayer jm_getType_0 UnitLayer__s_getStaticType_0 number= [
-            l_this l_l_ownerLayer l_l_rtsLayer jm_collideUnit_2__hOO drop
+            l_this l_l_ownerLayer l_l_rtsLayer jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -94,7 +94,7 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableUnitBehavior__m_steer_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_ownerUnitLayer!
@@ -128,7 +128,7 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
             1 jret! 1 jx!
         ] [
             l_l_angle 90 >= [ t ] [ l_l_angle 270 <= ] if [
-                l_l_ownerUnitLayer jm_getGameKeyEventList_0 GameKeyEventFactory__s_getInstance_0 l_l_ownerUnitLayer Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                l_l_ownerUnitLayer jm_getGameKeyEventList_0 GameKeyEventFactory__s_getInstance_0 l_l_ownerUnitLayer Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -148,7 +148,7 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableUnitBehavior__m_chase_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_rtsLayer!
@@ -159,8 +159,8 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
     l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
     l_l_collidableInterfaceCompositeInterface l_l_rtsLayer!
     l_l_rtsLayer jm_getType_0 UnitLayer__s_getStaticType_0 number= [
-        l_this CollidableUnitBehavior__uget_simpleSteeringVisitor jm_getList_0 l_l_collidableInterfaceCompositeInterface jm_contains_1__hO 0 number= not not [
-            l_this CollidableUnitBehavior__uget_simpleSteeringVisitor jm_getList_0 l_l_collidableInterfaceCompositeInterface jm_add_1__hO drop
+        l_this CollidableUnitBehavior__uget_simpleSteeringVisitor jm_getList_0 l_l_collidableInterfaceCompositeInterface jm_contains_1__hO__xCollidableCompositeLayer 0 number= not not [
+            l_this CollidableUnitBehavior__uget_simpleSteeringVisitor jm_getList_0 l_l_collidableInterfaceCompositeInterface jm_add_1__hO__xCollidableCompositeLayer drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -185,7 +185,7 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableUnitBehavior__m_collideUnit_2__pOO ( l_this l_p_ownerLayer l_p_unitLayer -- jres )
+:: CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer ( l_this l_p_ownerLayer l_p_unitLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_unitLayer!
     0 :> l_l_ownerUnitLayer!
@@ -240,13 +240,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_ownerLayer 0 l_l_diff - ji 0 l_l_partialPositionList jm_getAllDXY_5__hOOIIO drop
+                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_ownerLayer 0 l_l_diff - ji 0 l_l_partialPositionList jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO 0 number= not not [
+                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not not [
                     l_l_unitLayer jm_getXP_0 l_l_diff - ji l_l_x!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
@@ -258,13 +258,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_ownerLayer jm_getWidth_0 jm_keepOnMapX_3__hOII l_l_x!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_ownerLayer jm_getWidth_0 jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int l_l_x!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_ownerLayer jm_getHeight_0 jm_keepOnMapY_3__hOII l_l_y!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_ownerLayer jm_getHeight_0 jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int l_l_y!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -278,13 +278,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_unitLayer l_l_diff 0 l_l_partialPositionList jm_getAllDXY_5__hOOIIO drop
+                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_unitLayer l_l_diff 0 l_l_partialPositionList jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO 0 number= not not [
+                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not not [
                     l_l_unitLayer jm_getXP_0 l_l_diff + ji l_l_x!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
@@ -296,13 +296,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_unitLayer jm_getWidth_0 jm_keepOnMapX_3__hOII l_l_x!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_unitLayer jm_getWidth_0 jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int l_l_x!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_unitLayer jm_getHeight_0 jm_keepOnMapY_3__hOII l_l_y!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_unitLayer jm_getHeight_0 jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int l_l_y!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -324,13 +324,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_ownerLayer 0 0 l_l_diff - ji l_l_partialPositionList jm_getAllDXY_5__hOOIIO drop
+                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_ownerLayer 0 0 l_l_diff - ji l_l_partialPositionList jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO 0 number= not not [
+                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not not [
                     l_l_ownerLayer jm_getXP_0 l_l_x!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
@@ -342,13 +342,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_ownerLayer jm_getWidth_0 jm_keepOnMapX_3__hOII l_l_x!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_ownerLayer jm_getWidth_0 jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int l_l_x!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_ownerLayer jm_getHeight_0 jm_keepOnMapY_3__hOII l_l_y!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_ownerLayer jm_getHeight_0 jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int l_l_y!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -362,13 +362,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_unitLayer 0 l_l_diff l_l_partialPositionList jm_getAllDXY_5__hOOIIO drop
+                l_this CollidableUnitBehavior__uget_layerPartialCellPositionsUtil l_l_basicGeographicMap l_l_unitLayer 0 l_l_diff l_l_partialPositionList jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO 0 number= not not [
+                l_l_dropCellPositionHistory l_l_partialPositionList jm_anyCellPositionWithDrop_1__hO__xBasicArrayList 0 number= not not [
                     l_l_unitLayer jm_getXP_0 l_l_x!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
@@ -380,13 +380,13 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_unitLayer jm_getWidth_0 jm_keepOnMapX_3__hOII l_l_x!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_x l_l_unitLayer jm_getWidth_0 jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int l_l_x!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_unitLayer jm_getHeight_0 jm_keepOnMapY_3__hOII l_l_y!
+                        l_l_tiledLayerUtil l_l_tiledLayer l_l_y l_l_unitLayer jm_getHeight_0 jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int l_l_y!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -405,7 +405,7 @@ SYMBOL: CollidableUnitBehavior__sinit 0 CollidableUnitBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+! jclass SimpleSteeringVisitor extends SteeringVisitor
 ! jfield SimpleSteeringVisitor jouter
 ! jouter SimpleSteeringVisitor CollidableUnitBehavior
 SYMBOL: SimpleSteeringVisitor__sinit 0 SimpleSteeringVisitor__sinit set-global
@@ -416,7 +416,7 @@ SYMBOL: SimpleSteeringVisitor__sinit 0 SimpleSteeringVisitor__sinit set-global
     ] when
     jx 0 = [
         1 SimpleSteeringVisitor__sinit set-global
-        CollidableRTSBehavior__clinit drop
+        SteeringVisitor__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
@@ -425,7 +425,7 @@ SYMBOL: SimpleSteeringVisitor__sinit 0 SimpleSteeringVisitor__sinit set-global
 :: SimpleSteeringVisitor__init_1 ( l_this l_p_jouter -- jres )
     0 :> jret! 0 :> jx!
     l_this l_p_jouter SimpleSteeringVisitor__uset_jouter drop
-    l_this CollidableRTSBehavior__init_0 drop
+    l_this SteeringVisitor__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -446,7 +446,7 @@ SYMBOL: SimpleSteeringVisitor__sinit 0 SimpleSteeringVisitor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableUnitBehavior__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: SimpleSteeringVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_logUtil!
     0 :> l_l_ownerLayer!
@@ -469,7 +469,7 @@ SYMBOL: SimpleSteeringVisitor__sinit 0 SimpleSteeringVisitor__sinit set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_ownerLayer l_l_allbinaryLayer jm_steer_2__hOO l_l_clear!
+                    l_this SimpleSteeringVisitor__uget_jouter l_l_ownerLayer l_l_allbinaryLayer jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer l_l_clear!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

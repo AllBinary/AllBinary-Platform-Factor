@@ -140,7 +140,7 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO ( l_this l_p_backgroundBasicColor -- jres )
+:: AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor ( l_this l_p_backgroundBasicColor -- jres )
     0 :> l_l_backgroundBasicColor!
     0 :> jret! 0 :> jx!
     l_p_backgroundBasicColor l_l_backgroundBasicColor!
@@ -160,7 +160,7 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO ( l_this l_p_foregroundBasicColor -- jres )
+:: AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor ( l_this l_p_foregroundBasicColor -- jres )
     0 :> l_l_foregroundBasicColor!
     0 :> jret! 0 :> jx!
     l_p_foregroundBasicColor l_l_foregroundBasicColor!
@@ -180,12 +180,12 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayerManager__m_setGameInfo_1__pO ( l_this l_p_gameInfo -- jres )
+:: AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo ( l_this l_p_gameInfo -- jres )
     0 :> l_l_gameInfo!
     l_p_gameInfo l_l_gameInfo!
     l_this l_l_gameInfo AllBinaryGameLayerManager__uset_gameInfo drop
     0 ;
-:: AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO ( l_this l_p_list -- jres )
+:: AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_layerProcessorInterfaceArray!
     0 :> l_l_size!
@@ -222,7 +222,7 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
         ] when
     ] when
     jx 0 = [
-        l_this l_l_layerProcessorInterfaceArray jm_setLayerProcessorArray_1__hA drop
+        l_this l_l_layerProcessorInterfaceArray jm_setLayerProcessorArray_1__hA__xLayerProcessorA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -231,7 +231,7 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO ( l_this l_p_playerGameInputCompositeInterface -- jres )
+:: AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface ( l_this l_p_playerGameInputCompositeInterface -- jres )
     0 :> l_l_playerGameInputCompositeInterface!
     l_p_playerGameInputCompositeInterface l_l_playerGameInputCompositeInterface!
     l_this l_l_playerGameInputCompositeInterface AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface drop

@@ -127,7 +127,7 @@ SYMBOL: BasicUserRole__sinit 0 BasicUserRole__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicUserRole__m_equals_1__pO ( l_this l_p_basicUserRole -- jres )
+:: BasicUserRole__m_equals_1__pO__xBasicUserRole ( l_this l_p_basicUserRole -- jres )
     0 :> l_l_basicUserRole!
     0 :> jret! 0 :> jx!
     l_p_basicUserRole l_l_basicUserRole!

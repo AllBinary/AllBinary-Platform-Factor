@@ -70,7 +70,7 @@ SYMBOL: ByteUtil__sv_instance 0 ByteUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ByteUtil__m_xor_2__pAI ( l_this l_p_array l_p_mask -- jres )
+:: ByteUtil__m_xor_2__pAI__xbyteA_byte ( l_this l_p_array l_p_mask -- jres )
     0 :> l_l_array!
     0 :> l_l_mask!
     0 :> l_l_bytes!
@@ -114,7 +114,7 @@ SYMBOL: ByteUtil__sv_instance 0 ByteUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ByteUtil__m_not_1__pA ( l_this l_p_array -- jres )
+:: ByteUtil__m_not_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_bytes!
     0 :> l_l_size!
@@ -148,7 +148,7 @@ SYMBOL: ByteUtil__sv_instance 0 ByteUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ByteUtil__m_xorByte_2__pAI ( l_this l_p_array l_p_index -- jres )
+:: ByteUtil__m_xorByte_2__pAI__xbyteA_int ( l_this l_p_array l_p_index -- jres )
     0 :> l_l_array!
     0 :> l_l_index!
     0 :> l_l_mask!
@@ -180,12 +180,12 @@ SYMBOL: ByteUtil__sv_instance 0 ByteUtil__sv_instance set-global
     l_l_index 7 number= [
         -127 jr_i8 l_l_mask!
     ] when
-    l_this l_l_array l_l_mask jm_xor_2__hAI jret! 1 jx!
+    l_this l_l_array l_l_mask jm_xor_2__hAI__xbyteA_byte jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ByteUtil__m_compare_2__pAA ( l_this l_p_newByteArray l_p_oldByteArray -- jres )
+:: ByteUtil__m_compare_2__pAA__xbyteA_byteA ( l_this l_p_newByteArray l_p_oldByteArray -- jres )
     0 :> l_l_newByteArray!
     0 :> l_l_oldByteArray!
     0 :> l_l_size!
@@ -230,7 +230,7 @@ SYMBOL: ByteUtil__sv_instance 0 ByteUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ByteUtil__m_compareWithStats_4__pAIAA ( l_this l_p_newByteArray l_p_newSize l_p_oldByteArray l_p_stats -- jres )
+:: ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA ( l_this l_p_newByteArray l_p_newSize l_p_oldByteArray l_p_stats -- jres )
     0 :> l_l_newByteArray!
     0 :> l_l_newSize!
     0 :> l_l_oldByteArray!

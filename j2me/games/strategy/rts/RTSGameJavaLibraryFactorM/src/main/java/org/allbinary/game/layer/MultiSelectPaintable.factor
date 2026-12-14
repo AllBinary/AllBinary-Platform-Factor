@@ -86,12 +86,12 @@ SYMBOL: MultiSelectPaintable__sinit 0 MultiSelectPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultiSelectPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -117,15 +117,15 @@ SYMBOL: MultiSelectPaintable__sinit 0 MultiSelectPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultiSelectPaintable__m_update_1__pO ( l_this l_p_list -- jres )
+:: MultiSelectPaintable__m_update_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N77804!
+    f :> l_jfirst_N77819!
     0 :> l_l_rtsLayer!
     0 :> l_l_COMMA_SEP!
     0 :> l_l_stringBuffer!
-    f :> l_jfirst_N78161!
+    f :> l_jfirst_N78176!
     0 :> l_l_rootName!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -147,12 +147,12 @@ SYMBOL: MultiSelectPaintable__sinit 0 MultiSelectPaintable__sinit set-global
     ] when
     jx 0 = [
         l_l_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N77804!
+        t l_jfirst_N77819!
         [
-            l_jfirst_N77804 not [
+            l_jfirst_N77819 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N77804!
+            f l_jfirst_N77819!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -190,12 +190,12 @@ SYMBOL: MultiSelectPaintable__sinit 0 MultiSelectPaintable__sinit set-global
     ] when
     jx 0 = [
         l_this MultiSelectPaintable__uget_rootNameList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N78161!
+        t l_jfirst_N78176!
         [
-            l_jfirst_N78161 not [
+            l_jfirst_N78176 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N78161!
+            f l_jfirst_N78176!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -245,7 +245,7 @@ SYMBOL: MultiSelectPaintable__sinit 0 MultiSelectPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultiSelectPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: MultiSelectPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!

@@ -70,7 +70,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageScaleUtil__m_createImage2_7__pOODDDDZ ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached -- jres )
+:: ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_originalImage!
     0 :> l_l_scaleNominatorX!
@@ -86,12 +86,12 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
     l_p_scaleNominatorY l_l_scaleNominatorY!
     l_p_scaleDenominatorY l_l_scaleDenominatorY!
     l_p_cached l_l_cached!
-    l_this l_l_imageCache l_l_originalImage l_l_scaleNominatorX l_l_scaleDenominatorX l_l_scaleNominatorY l_l_scaleDenominatorY l_l_cached 1 jm_createImage3_8__hOODDDDZZ jret! 1 jx!
+    l_this l_l_imageCache l_l_originalImage l_l_scaleNominatorX l_l_scaleDenominatorX l_l_scaleNominatorY l_l_scaleDenominatorY l_l_cached 1 jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageScaleUtil__m_createImage3_8__pOODDDDZZ ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached l_p_mutable -- jres )
+:: ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached l_p_mutable -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_originalImage!
     0 :> l_l_scaleNominatorX!

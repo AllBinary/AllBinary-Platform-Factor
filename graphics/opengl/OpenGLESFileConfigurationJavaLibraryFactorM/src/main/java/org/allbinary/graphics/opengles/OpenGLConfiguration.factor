@@ -361,7 +361,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     0 :> l_l_fileOutputStream!
     0 :> l_l_dataOutputStream!
     0 :> l_l_e!
-    0 :> l_jsave_N75077!
+    0 :> l_jsave_N75197!
     0 :> jret! 0 :> jx!
     NullCloseable__sget_NULL_CLOSEABLE l_l_closeable!
     [
@@ -445,15 +445,15 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N75077!
+        jexc get-global l_jsave_N75197!
         0 jexc set-global
-        StreamUtil__s_getInstance_0 l_l_closeable jm_close_1__hO drop
+        StreamUtil__s_getInstance_0 l_l_closeable jm_close_1__hO__xCloseable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N75077 jexc set-global
+                l_jsave_N75197 jexc set-global
             ] when
         ] when
     ] when
@@ -575,7 +575,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLConfiguration__m_update_2__pOZ ( l_this l_p_gameFeature l_p_colorLocked -- jres )
+:: OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean ( l_this l_p_gameFeature l_p_colorLocked -- jres )
     0 :> l_l_gameFeature!
     0 :> l_l_colorLocked!
     0 :> l_l_features!
@@ -597,7 +597,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     jx 0 = [
         0 l_l_modified!
         l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL number= [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                 l_this jm_isOpenGL_0 0 number= not not [
                     l_this 1 jm_setOpenGL_1__hZ drop
                     jexc get-global 0 number= not [
@@ -622,9 +622,9 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     ] when
     jx 0 = [
         l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS number= [ t ] [ l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_AS_GAME_THREAD number= ] if [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                 l_l_gameFeature l_this jm_getType_0 number= not [
-                    l_this l_l_gameFeature jm_setType_1__hO drop
+                    l_this l_l_gameFeature jm_setType_1__hO__xOpenGLFeature drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -637,9 +637,9 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     ] when
     jx 0 = [
         l_l_gameFeature l_l_openGLFeatureFactory jgetf_IMAGE_COLOR_DEPTH_4444 number= [ t ] [ l_l_gameFeature l_l_openGLFeatureFactory jgetf_IMAGE_COLOR_DEPTH_565 number= ] if [ t ] [ l_l_gameFeature l_l_openGLFeatureFactory jgetf_IMAGE_COLOR_DEPTH_8888 number= ] if [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                 l_this jm_getImageColor_0 l_l_gameFeature number= not [
-                    l_this l_l_gameFeature jm_setImageColor_1__hO drop
+                    l_this l_l_gameFeature jm_setImageColor_1__hO__xOpenGLFeature drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -676,9 +676,9 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     ] when
     jx 0 = [
         l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_COLOR_DEPTH_4444 number= [ t ] [ l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_COLOR_DEPTH_565 number= ] if [ t ] [ l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_COLOR_DEPTH_8888 number= ] if [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                 l_this jm_getColor_0 l_l_gameFeature number= not [
-                    l_this l_l_gameFeature jm_setColor_1__hO drop
+                    l_this l_l_gameFeature jm_setColor_1__hO__xOpenGLFeature drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -691,8 +691,8 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     ] when
     jx 0 = [
         l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_AUTO_SELECT number= [ t ] [ l_l_gameFeature l_l_openGLFeatureFactory jgetf_OPENGL_MINIMUM number= ] if [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
-                l_this l_l_gameFeature jm_setVersionSelector_1__hO drop
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
+                l_this l_l_gameFeature jm_setVersionSelector_1__hO__xOpenGLFeature drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -726,7 +726,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLConfiguration__m_setImageColor_1__pO ( l_this l_p_imageColor -- jres )
+:: OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature ( l_this l_p_imageColor -- jres )
     0 :> l_l_imageColor!
     l_p_imageColor l_l_imageColor!
     l_this l_l_imageColor OpenGLConfiguration__uset_imageColor drop
@@ -738,7 +738,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLConfiguration__m_setColor_1__pO ( l_this l_p_color -- jres )
+:: OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature ( l_this l_p_color -- jres )
     0 :> l_l_color!
     l_p_color l_l_color!
     l_this l_l_color OpenGLConfiguration__uset_color drop
@@ -750,7 +750,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLConfiguration__m_setVersionSelector_1__pO ( l_this l_p_versionSelector -- jres )
+:: OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature ( l_this l_p_versionSelector -- jres )
     0 :> l_l_versionSelector!
     l_p_versionSelector l_l_versionSelector!
     l_this l_l_versionSelector OpenGLConfiguration__uset_versionSelector drop
@@ -762,7 +762,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLConfiguration__m_setType_1__pO ( l_this l_p_type -- jres )
+:: OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature ( l_this l_p_type -- jres )
     0 :> l_l_type!
     l_p_type l_l_type!
     l_this l_l_type OpenGLConfiguration__uset_type drop

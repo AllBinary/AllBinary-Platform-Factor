@@ -93,7 +93,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
     jret ;
 :: TestingInputSingleton__m_initInputProcessors_0 ( l_this -- jres )
     0 ;
-:: TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO ( l_this l_p_aTestInputInterface -- jres )
+:: TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface ( l_this l_p_aTestInputInterface -- jres )
     0 :> l_l_aTestInputInterface!
     0 :> l_l_testInputInterface!
     0 :> jret! 0 :> jx!
@@ -144,14 +144,14 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton__m_processInputList_2__pOO ( l_this l_p_allbinaryLayerManager l_p_list -- jres )
+:: TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList ( l_this l_p_allbinaryLayerManager l_p_list -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_list!
     0 :> l_l_key!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79115!
+    f :> l_jfirst_N79235!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_list l_l_list!
@@ -163,12 +163,12 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N79115!
+        t l_jfirst_N79235!
         [
-            l_jfirst_N79115 not [
+            l_jfirst_N79235 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N79115!
+            f l_jfirst_N79235!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -200,7 +200,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton__m_processInput_1__pO ( l_this l_p_allbinaryLayerManager -- jres )
+:: TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_allbinaryLayerManager -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
@@ -218,11 +218,11 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: TestingInputSingleton__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this TestingInputSingleton__uget_testInputPaintable l_l_graphics jm_paint_1__hO drop
+    l_this TestingInputSingleton__uget_testInputPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -264,7 +264,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton_1__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
@@ -305,7 +305,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton_2__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
@@ -346,7 +346,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton_3__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
@@ -387,7 +387,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton_4__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
@@ -428,7 +428,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton_5__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
@@ -469,7 +469,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TestingInputSingleton_6__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!

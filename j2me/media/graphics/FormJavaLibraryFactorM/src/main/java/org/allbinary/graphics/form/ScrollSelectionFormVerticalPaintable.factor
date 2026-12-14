@@ -57,7 +57,7 @@ SYMBOL: ScrollSelectionFormVerticalPaintable__sinit 0 ScrollSelectionFormVertica
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!
@@ -69,7 +69,7 @@ SYMBOL: ScrollSelectionFormVerticalPaintable__sinit 0 ScrollSelectionFormVertica
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintItemVertical_5__hOIOII jret! 1 jx!
+    l_this ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintItemVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

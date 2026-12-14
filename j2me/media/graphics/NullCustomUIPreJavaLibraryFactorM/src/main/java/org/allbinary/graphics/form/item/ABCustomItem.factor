@@ -70,11 +70,11 @@ SYMBOL: ABCustomItem__sv_NULL_CUSTOM_ITEM 0 ABCustomItem__sv_NULL_CUSTOM_ITEM se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ABCustomItem__m_setOwner_1__pO ( l_this l_p_owner -- jres )
+:: ABCustomItem__m_setOwner_1__pO__xScreen ( l_this l_p_owner -- jres )
     0 :> l_l_owner!
     l_p_owner l_l_owner!
     0 ;
-:: ABCustomItem__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -82,7 +82,7 @@ SYMBOL: ABCustomItem__sv_NULL_CUSTOM_ITEM 0 ABCustomItem__sv_NULL_CUSTOM_ITEM se
     l_p_x l_l_x!
     l_p_y l_l_y!
     0 ;
-:: ABCustomItem__m_paintUnselected_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -144,7 +144,7 @@ SYMBOL: ABCustomItem__sv_NULL_CUSTOM_ITEM 0 ABCustomItem__sv_NULL_CUSTOM_ITEM se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ABCustomItem__m_preMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: ABCustomItem__m_preMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

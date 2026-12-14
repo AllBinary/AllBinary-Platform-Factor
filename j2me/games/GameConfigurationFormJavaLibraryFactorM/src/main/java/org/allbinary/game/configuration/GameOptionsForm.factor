@@ -85,13 +85,13 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_commandListener jm_initCommands_1__hO drop
+        l_this l_l_commandListener jm_initCommands_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_this GameFeatureItemStateListener__new_1 jm_setItemStateListener_1__hO drop
+        l_this l_this GameFeatureItemStateListener__new_1 jm_setItemStateListener_1__hO__xGameFeatureItemStateListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -119,7 +119,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameOptionsForm__m_closeClientInformation_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -128,7 +128,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_abeClientInformation jm_save_1__hO drop
+        l_this l_l_abeClientInformation jm_save_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -183,7 +183,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     0 :> l_l_gameConfigurationTextInput!
     0 :> l_l_textField!
     0 :> l_l_index!
-    f :> l_jfirst_N82421!
+    f :> l_jfirst_N83527!
     0 :> jret! 0 :> jx!
     GameConfigurationTextInput__s_getHashtable_0 l_l_hashtable!
     jexc get-global 0 number= not [
@@ -196,7 +196,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        HashtableUtil__s_getInstance_0 l_l_hashtable jm_getKeysAsArray_1__hO l_l_objectArray!
+        HashtableUtil__s_getInstance_0 l_l_hashtable jm_getKeysAsArray_1__hO__xABHashtable l_l_objectArray!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -205,17 +205,17 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 l_l_gameConfigurationTextInput!
         0 l_l_textField!
         0 l_l_index!
-        t l_jfirst_N82421!
+        t l_jfirst_N83527!
         [
-            l_jfirst_N82421 not [
+            l_jfirst_N83527 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N82421!
+            f l_jfirst_N83527!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_hashtable l_l_objectArray l_l_index jr_aget jm_get_1__hO l_l_gameConfigurationTextInput!
+                l_l_hashtable l_l_objectArray l_l_index jr_aget jm_get_1__hO__xAny l_l_gameConfigurationTextInput!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -252,7 +252,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     0 :> l_l_gameConfiguration!
     0 :> l_l_gauge!
     0 :> l_l_index!
-    f :> l_jfirst_N83059!
+    f :> l_jfirst_N84165!
     0 :> jret! 0 :> jx!
     "addConfiguration" jr_str l_l_METHOD_NAME!
     "Name: " jr_str l_l_NAME!
@@ -282,12 +282,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 l_l_gameConfiguration!
         0 l_l_gauge!
         0 l_l_index!
-        t l_jfirst_N83059!
+        t l_jfirst_N84165!
         [
-            l_jfirst_N83059 not [
+            l_jfirst_N84165 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N83059!
+            f l_jfirst_N84165!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -316,13 +316,13 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_gauge l_l_GAUGE_CHANGE jm_setDefaultCommand_1__hO drop
+                l_l_gauge l_l_GAUGE_CHANGE jm_setDefaultCommand_1__hO__xCommand drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_gauge l_this GameFeatureItemCommandListener__new_1 jm_setItemCommandListener_1__hO drop
+                l_l_gauge l_this GameFeatureItemCommandListener__new_1 jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -343,7 +343,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameOptionsForm__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: GameOptionsForm__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> l_l_gameCommandsFactory!
     0 :> jret! 0 :> jx!
@@ -371,7 +371,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -380,19 +380,19 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameOptionsForm__m_save_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_size!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N83800!
+    f :> l_jfirst_N84906!
     0 :> l_l_hashtable!
     0 :> l_l_SCALE!
     0 :> l_l_keyValuePersistance!
     0 :> l_l_list!
     0 :> l_l_size2!
     0 :> l_l_integer!
-    f :> l_jfirst_N84577!
+    f :> l_jfirst_N85683!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_this jm_size_0 l_l_size!
@@ -402,12 +402,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     jx 0 = [
         0 l_l_item!
         0 l_l_index!
-        t l_jfirst_N83800!
+        t l_jfirst_N84906!
         [
-            l_jfirst_N83800 not [
+            l_jfirst_N84906 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N83800!
+            f l_jfirst_N84906!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -419,13 +419,13 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
             ] when
             jx 0 = [
                 l_l_item jclass jcid_GameConfigurationGauge jisa [
-                    GameConfigurationUtil__s_getInstance_0 l_l_item jm_update_1__hO drop
+                    GameConfigurationUtil__s_getInstance_0 l_l_item jm_update_1__hO__xGameConfigurationGauge drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] [
                     l_l_item jclass jcid_TextField jisa [
-                        l_l_item GameConfigurationTextInput__s_update_1__hO drop
+                        l_l_item GameConfigurationTextInput__s_update_1__hO__xTextField drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -475,7 +475,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_keyValuePersistance l_l_abeClientInformation jm_loadAll_1__hO drop
+        l_l_keyValuePersistance l_l_abeClientInformation jm_loadAll_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -487,7 +487,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_keyValuePersistance l_l_abeClientInformation l_l_hashtable jm_save_2__hOO drop
+        l_l_keyValuePersistance l_l_abeClientInformation l_l_hashtable jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -501,12 +501,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     jx 0 = [
         0 l_l_integer!
         0 l_l_index!
-        t l_jfirst_N84577!
+        t l_jfirst_N85683!
         [
-            l_jfirst_N84577 not [
+            l_jfirst_N85683 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N84577!
+            f l_jfirst_N85683!
             l_l_index l_l_size2 < not [
                 2 jx!
             ] when
@@ -517,7 +517,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_keyValuePersistance l_l_abeClientInformation l_l_integer jm_intValue_0 jm_delete_2__hOI drop
+                l_l_keyValuePersistance l_l_abeClientInformation l_l_integer jm_intValue_0 jm_delete_2__hOI__xAbeClientInformationInterface_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

@@ -86,74 +86,74 @@ SYMBOL: PlatformKeyFactory__sv_instance 0 PlatformKeyFactory__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isSubmission_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isSubmission_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isSubmission_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isSubmission_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isDelete_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isDelete_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isDelete_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isDelete_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isBackSpace_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isBackSpace_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isBackSpace_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isBackSpace_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isUp_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isUp_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isUp_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isUp_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isDown_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isDown_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isDown_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isDown_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isEnter_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isEnter_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isEnter_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isEnter_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isLeft_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isLeft_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isLeft_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isLeft_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformKeyFactory__m_isRight_1__pO ( l_this l_p_input -- jres )
+:: PlatformKeyFactory__m_isRight_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    PCKeyFactory__s_getInstance_0 l_l_input jm_isRight_1__hO jret! 1 jx!
+    PCKeyFactory__s_getInstance_0 l_l_input jm_isRight_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

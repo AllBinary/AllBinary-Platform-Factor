@@ -57,11 +57,11 @@ SYMBOL: ProgressPaintable__sinit 0 ProgressPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ProgressPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: ProgressPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this ProgressPaintable__uget_progressCanvas l_l_graphics jm_paint2_1__hO drop
+    l_this ProgressPaintable__uget_progressCanvas l_l_graphics jm_paint2_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

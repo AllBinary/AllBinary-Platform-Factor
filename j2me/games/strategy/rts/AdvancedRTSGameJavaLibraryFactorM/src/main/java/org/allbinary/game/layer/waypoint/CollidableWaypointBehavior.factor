@@ -55,7 +55,7 @@ SYMBOL: CollidableWaypointBehavior__sinit 0 CollidableWaypointBehavior__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableWaypointBehavior__m_isCollision_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+:: CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collisionLayer!
     0 :> jret! 0 :> jx!
@@ -66,13 +66,13 @@ SYMBOL: CollidableWaypointBehavior__sinit 0 CollidableWaypointBehavior__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableWaypointBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+:: CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collisionLayer!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collisionLayer l_l_collisionLayer!
     0 ;
-:: CollidableWaypointBehavior__m_isCollisionInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterface -- jres )
+:: CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterface!
     0 :> jret! 0 :> jx!
@@ -83,7 +83,7 @@ SYMBOL: CollidableWaypointBehavior__sinit 0 CollidableWaypointBehavior__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableWaypointBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterface -- jres )
+:: CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterface!
     l_p_ownerLayer l_l_ownerLayer!

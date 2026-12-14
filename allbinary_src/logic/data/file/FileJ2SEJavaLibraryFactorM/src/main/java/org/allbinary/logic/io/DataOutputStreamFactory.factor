@@ -69,13 +69,13 @@ SYMBOL: DataOutputStreamFactory__sv_instance 0 DataOutputStreamFactory__sv_insta
         0 jret! 1 jx!
     ] when
     jret ;
-:: DataOutputStreamFactory__m_getInstanceForAbFile_1__pO ( l_this l_p_file -- jres )
+:: DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile ( l_this l_p_file -- jres )
     0 :> l_l_file!
     0 :> l_l_idFileOutputStream!
     0 :> l_l_idOutData!
     0 :> jret! 0 :> jx!
     l_p_file l_l_file!
-    l_l_file AbFileOutputStream__s_createFromAbFile_1__hO l_l_idFileOutputStream!
+    l_l_file AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile l_l_idFileOutputStream!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

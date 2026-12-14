@@ -57,7 +57,7 @@ SYMBOL: CompositeSound__sinit 0 CompositeSound__sinit set-global
     jret ;
 :: CompositeSound__m_init_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this l_this jm_getResource_0 AllBinaryMediaManager__s_createPlayer_1__hU 570 PlayerComposite__new_2 jm_setPlayerP_1__hO drop
+    l_this l_this jm_getResource_0 AllBinaryMediaManager__s_createPlayer_1__hU 570 PlayerComposite__new_2 jm_setPlayerP_1__hO__xPlayerComposite drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

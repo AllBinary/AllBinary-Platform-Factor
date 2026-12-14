@@ -41,7 +41,7 @@ SYMBOL: HealLayerCircularStaticPool__sinit 0 HealLayerCircularStaticPool__sinit 
     ] when
     jx 0 = [
         l_this HealLayerCircularStaticPool__initFields drop
-        l_this l_l_allbinaryLayerFactoryInterface l_l_total AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI drop
+        l_this l_l_allbinaryLayerFactoryInterface l_l_total AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -63,7 +63,7 @@ SYMBOL: HealLayerCircularStaticPool__sinit 0 HealLayerCircularStaticPool__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HealLayerCircularStaticPool__m_visit_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+:: HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer ( l_this l_p_sourceLayerInterface -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> l_l_healLayer!
     0 :> l_l_healthInterfaceCompositeInterface!
@@ -82,7 +82,7 @@ SYMBOL: HealLayerCircularStaticPool__sinit 0 HealLayerCircularStaticPool__sinit 
         ] when
     ] when
     jx 0 = [
-        l_l_healLayer l_l_healthInterface jm_visit_1__hO drop
+        l_l_healLayer l_l_healthInterface jm_visit_1__hO__xHealthInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

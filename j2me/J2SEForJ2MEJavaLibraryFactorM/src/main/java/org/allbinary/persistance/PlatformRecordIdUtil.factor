@@ -78,7 +78,7 @@ SYMBOL: PlatformRecordIdUtil__sv_instance 0 PlatformRecordIdUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlatformRecordIdUtil__m_getRecordId_2__pOS ( l_this l_p_abeClientInformation l_p_baseRecordId -- jres )
+:: PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String ( l_this l_p_abeClientInformation l_p_baseRecordId -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_baseRecordId!
     0 :> jret! 0 :> jx!

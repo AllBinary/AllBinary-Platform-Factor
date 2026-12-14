@@ -52,21 +52,21 @@ SYMBOL: LayerManagerLoggingBase__sinit 0 LayerManagerLoggingBase__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerLoggingBase__m_append_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     l_p_layerInterface l_l_layerInterface!
     0 ;
-:: LayerManagerLoggingBase__m_appendAt_2__pOI ( l_this l_p_layerInterface l_p_index -- jres )
+:: LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int ( l_this l_p_layerInterface l_p_index -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_index!
     l_p_layerInterface l_l_layerInterface!
     l_p_index l_l_index!
     0 ;
-:: LayerManagerLoggingBase__m_remove_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     l_p_layerInterface l_l_layerInterface!
     0 ;
-:: LayerManagerLoggingBase__m_removeResult_3__pOOZ ( l_this l_p_layerManager l_p_layerInterface l_p_result -- jres )
+:: LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean ( l_this l_p_layerManager l_p_layerInterface l_p_result -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_layerInterface!
     0 :> l_l_result!

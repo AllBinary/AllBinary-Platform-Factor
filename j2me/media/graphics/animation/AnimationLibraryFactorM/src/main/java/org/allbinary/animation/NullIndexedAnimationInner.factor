@@ -53,7 +53,7 @@ SYMBOL: NullIndexedAnimationInner__sinit 0 NullIndexedAnimationInner__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullIndexedAnimationInner__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: NullIndexedAnimationInner__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

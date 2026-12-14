@@ -61,7 +61,7 @@ SYMBOL: AllBinaryRendererBase3__sinit 0 AllBinaryRendererBase3__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryRendererBase3__m_update_1__pO ( l_this l_p_gl -- jres )
+:: AllBinaryRendererBase3__m_update_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_openGLESImage!
     0 :> jret! 0 :> jx!
@@ -73,7 +73,7 @@ SYMBOL: AllBinaryRendererBase3__sinit 0 AllBinaryRendererBase3__sinit set-global
         ] when
         jx 0 = [
             l_l_openGLESImage 0 number= not [
-                l_l_openGLESImage l_l_gl jm_set_1__hO drop
+                l_l_openGLESImage l_l_gl jm_set_1__hO__xGL10 drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -87,11 +87,11 @@ SYMBOL: AllBinaryRendererBase3__sinit 0 AllBinaryRendererBase3__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryRendererBase3__m_add_1__pO ( l_this l_p_image -- jres )
+:: AllBinaryRendererBase3__m_add_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!
-    l_this AllBinaryRendererBase3__uget_list l_l_image jm_add_1__hO drop
+    l_this AllBinaryRendererBase3__uget_list l_l_image jm_add_1__hO__xImage drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -91,14 +91,14 @@ SYMBOL: ImageFactory__sv_instance 0 ImageFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageFactory__m_createImageFromInputStream_2__pOO ( l_this l_p_key l_p_inputStream -- jres )
+:: ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream ( l_this l_p_key l_p_inputStream -- jres )
     0 :> l_l_key!
     0 :> l_l_inputStream!
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     l_p_inputStream l_l_inputStream!
-    MIDPUtil__s_getInstance_0 l_l_inputStream jm_createImageFromInputStream_1__hO l_l_image!
+    MIDPUtil__s_getInstance_0 l_l_inputStream jm_createImageFromInputStream_1__hO__xInputStream l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -109,11 +109,11 @@ SYMBOL: ImageFactory__sv_instance 0 ImageFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageFactory__m_createImageFromInputStream_1__pO ( l_this l_p_inputStream -- jres )
+:: ImageFactory__m_createImageFromInputStream_1__pO__xInputStream ( l_this l_p_inputStream -- jres )
     0 :> l_l_inputStream!
     0 :> jret! 0 :> jx!
     l_p_inputStream l_l_inputStream!
-    MIDPUtil__s_getInstance_0 l_l_inputStream jm_createImageFromInputStream_1__hO jret! 1 jx!
+    MIDPUtil__s_getInstance_0 l_l_inputStream jm_createImageFromInputStream_1__hO__xInputStream jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

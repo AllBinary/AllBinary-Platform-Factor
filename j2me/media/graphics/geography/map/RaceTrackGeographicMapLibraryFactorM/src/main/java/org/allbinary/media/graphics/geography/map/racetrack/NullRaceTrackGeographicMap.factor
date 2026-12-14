@@ -101,7 +101,7 @@ SYMBOL: NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP 0 NullRace
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA ( l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray -- jres )
+:: NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA ( l_this l_p_layer l_p_currentCellPositionArray l_p_cellPositionArray -- jres )
     0 :> l_l_layer!
     0 :> l_l_currentCellPositionArray!
     0 :> l_l_cellPositionArray!
@@ -171,7 +171,7 @@ SYMBOL: NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP 0 NullRace
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -233,7 +233,7 @@ SYMBOL: NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP 0 NullRace
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO ( l_this l_p_aRaceTrackInfo -- jres )
+:: NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo ( l_this l_p_aRaceTrackInfo -- jres )
     0 :> l_l_aRaceTrackInfo!
     0 :> jret! 0 :> jx!
     l_p_aRaceTrackInfo l_l_aRaceTrackInfo!
@@ -255,7 +255,7 @@ SYMBOL: NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP 0 NullRace
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO ( l_this l_p_raceTrackData -- jres )
+:: NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData ( l_this l_p_raceTrackData -- jres )
     0 :> l_l_raceTrackData!
     0 :> jret! 0 :> jx!
     l_p_raceTrackData l_l_raceTrackData!

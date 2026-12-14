@@ -78,7 +78,7 @@ SYMBOL: LayerDistanceUtil__sv_instance 0 LayerDistanceUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerDistanceUtil__m_getDistance_2__pOO ( l_this l_p_layerInterface l_p_layerInterface2 -- jres )
+:: LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer ( l_this l_p_layerInterface l_p_layerInterface2 -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_layerInterface2!
     0 :> l_l_dx!
@@ -103,7 +103,7 @@ SYMBOL: LayerDistanceUtil__sv_instance 0 LayerDistanceUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerDistanceUtil__m_getDistance3D_2__pOO ( l_this l_p_layerInterface l_p_layerInterface2 -- jres )
+:: LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer ( l_this l_p_layerInterface l_p_layerInterface2 -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_layerInterface2!
     0 :> l_l_dx!
@@ -135,7 +135,7 @@ SYMBOL: LayerDistanceUtil__sv_instance 0 LayerDistanceUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerDistanceUtil__m_getDistanceAt_2__pOO ( l_this l_p_layerInterface l_p_point -- jres )
+:: LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint ( l_this l_p_layerInterface l_p_point -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_point!
     0 :> l_l_dx!

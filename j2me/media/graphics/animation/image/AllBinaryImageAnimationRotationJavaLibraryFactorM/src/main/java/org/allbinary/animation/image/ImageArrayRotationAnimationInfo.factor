@@ -69,7 +69,7 @@ SYMBOL: ImageArrayRotationAnimationInfo__sinit 0 ImageArrayRotationAnimationInfo
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayRotationAnimationInfo__m_setImageArray_1__pA ( l_this l_p_imageArray -- jres )
+:: ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA ( l_this l_p_imageArray -- jres )
     0 :> l_l_imageArray!
     l_p_imageArray l_l_imageArray!
     l_this l_l_imageArray ImageArrayRotationAnimationInfo__uset_imageArray drop

@@ -71,11 +71,11 @@ SYMBOL: SecretComposite__sinit 0 SecretComposite__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SecretComposite__m_encrypt_1__pA ( l_this l_p_array -- jres )
+:: SecretComposite__m_encrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
-    l_this l_l_array jm_mutilate_1__hA l_l_array!
+    l_this l_l_array jm_mutilate_1__hA__xbyteA l_l_array!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -86,13 +86,13 @@ SYMBOL: SecretComposite__sinit 0 SecretComposite__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this SecretComposite__uget_cipher l_l_array jm_doFinal_1__hA jret! 1 jx!
+        l_this SecretComposite__uget_cipher l_l_array jm_doFinal_1__hA__xbyteA jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: SecretComposite__m_decrypt_1__pA ( l_this l_p_array -- jres )
+:: SecretComposite__m_decrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
@@ -101,13 +101,13 @@ SYMBOL: SecretComposite__sinit 0 SecretComposite__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_this SecretComposite__uget_cipher l_l_array jm_doFinal_1__hA jm_mutilate_1__hU jret! 1 jx!
+        l_this l_this SecretComposite__uget_cipher l_l_array jm_doFinal_1__hA__xbyteA jm_mutilate_1__hU jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: SecretComposite__m_mutilate_1__pA ( l_this l_p_array -- jres )
+:: SecretComposite__m_mutilate_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_index!
     f :> l_jfirst_N66844!
@@ -132,7 +132,7 @@ SYMBOL: SecretComposite__sinit 0 SecretComposite__sinit set-global
         ] when
         jx 0 = [
             l_l_value 8 < [ l_l_value 0 > ] [ f ] if [
-                l_this SecretComposite__uget_byteUtil l_l_array l_l_value jm_xorByte_2__hAI l_l_array!
+                l_this SecretComposite__uget_byteUtil l_l_array l_l_value jm_xorByte_2__hAI__xbyteA_int l_l_array!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

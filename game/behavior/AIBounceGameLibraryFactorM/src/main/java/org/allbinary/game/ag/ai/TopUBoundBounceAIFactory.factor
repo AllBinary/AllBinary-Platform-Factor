@@ -52,7 +52,7 @@ SYMBOL: TopUBoundBounceAIFactory__sinit 0 TopUBoundBounceAIFactory__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TopUBoundBounceAIFactory__m_getInstance_3__pOOO ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
+:: TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_gameInput!

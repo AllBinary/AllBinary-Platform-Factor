@@ -94,7 +94,7 @@ SYMBOL: TextNotificationUtil__sv_instance 0 TextNotificationUtil__sv_instance se
     0 :> l_l_message!
     0 :> jret! 0 :> jx!
     l_p_message l_l_message!
-    PrimaryPlayerQueueFactory__s_getInstance_0 ErrorSound__s_getInstance_0 jm_add_1__hU drop
+    PrimaryPlayerQueueFactory__s_getInstance_0 ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -112,7 +112,7 @@ SYMBOL: TextNotificationUtil__sv_instance 0 TextNotificationUtil__sv_instance se
     0 :> l_l_message!
     0 :> jret! 0 :> jx!
     l_p_message l_l_message!
-    PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+    PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -130,7 +130,7 @@ SYMBOL: TextNotificationUtil__sv_instance 0 TextNotificationUtil__sv_instance se
     0 :> l_l_message!
     0 :> jret! 0 :> jx!
     l_p_message l_l_message!
-    PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+    PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -154,7 +154,7 @@ SYMBOL: TextNotificationUtil__sv_instance 0 TextNotificationUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this TextNotificationUtil__uget_gameNotificationEventHandler l_l_gameNotificationEvent jm_fireEvent_1__hO drop
+        l_this TextNotificationUtil__uget_gameNotificationEventHandler l_l_gameNotificationEvent jm_fireEvent_1__hO__xGameNotificationEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

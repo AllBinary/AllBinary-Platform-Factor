@@ -102,7 +102,7 @@ SYMBOL: PreGameSelectionGameInputProcessor__sinit 0 PreGameSelectionGameInputPro
         0 jret! 1 jx!
     ] when
     jret ;
-:: PreGameSelectionGameInputProcessor__m_onInput_1__pO ( l_this l_p_list -- jres )
+:: PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -134,7 +134,7 @@ SYMBOL: PreGameSelectionGameInputProcessor__sinit 0 PreGameSelectionGameInputPro
                 ] when
             ] when
             jx 0 = [
-                l_l_anyType GameKeyEventUtil__s_getKey_1__hO l_l_key!
+                l_l_anyType GameKeyEventUtil__s_getKey_1__hO__xAny l_l_key!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -142,7 +142,7 @@ SYMBOL: PreGameSelectionGameInputProcessor__sinit 0 PreGameSelectionGameInputPro
             jx 0 = [
                 l_l_key Canvas__sget_LEFT number= [ t ] [ l_l_key Canvas__sget_RIGHT number= ] if [ t ] [ l_l_key Canvas__sget_UP number= ] if [ t ] [ l_l_key Canvas__sget_DOWN number= ] if [
                     l_this PreGameSelectionGameInputProcessor__uget_inputTimeHelper jm_isTimeTNT_0 0 number= not [
-                        SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+                        SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -170,7 +170,7 @@ SYMBOL: PreGameSelectionGameInputProcessor__sinit 0 PreGameSelectionGameInputPro
                                         2 jx!
                                     ] when
                                     jx 0 = [
-                                        ThreadObjectUtil__s_getInstance_0 l_this PreGameSelectionGameInputProcessor__uget_abRunnable jm_processThread_1__hO drop
+                                        ThreadObjectUtil__s_getInstance_0 l_this PreGameSelectionGameInputProcessor__uget_abRunnable jm_processThread_1__hO__xABRunnable drop
                                         jexc get-global 0 number= not [
                                             2 jx!
                                         ] when
@@ -212,7 +212,7 @@ SYMBOL: PreGameSelectionGameInputProcessor__sinit 0 PreGameSelectionGameInputPro
         0 jret! 1 jx!
     ] when
     jret ;
-:: PreGameSelectionGameInputProcessor__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     0 ;
@@ -232,7 +232,7 @@ SYMBOL: PreGameSelectionGameInputProcessor__sinit 0 PreGameSelectionGameInputPro
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass PreGameSelectionRunnable extends Processor
+! jclass PreGameSelectionRunnable extends ABRunnable
 ! jfield PreGameSelectionRunnable jouter inputProcessor
 ! jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 SYMBOL: PreGameSelectionRunnable__sinit 0 PreGameSelectionRunnable__sinit set-global
@@ -243,32 +243,33 @@ SYMBOL: PreGameSelectionRunnable__sinit 0 PreGameSelectionRunnable__sinit set-gl
     ] when
     jx 0 = [
         1 PreGameSelectionRunnable__sinit set-global
-        Processor__clinit drop
+        ABRunnable__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
 :: PreGameSelectionRunnable__initFields ( l_this -- jres )
     0 ;
-:: PreGameSelectionGameInputProcessor__init_1 ( l_this l_p_inputProcessor -- jres )
+:: PreGameSelectionRunnable__init_2 ( l_this l_p_jouter l_p_inputProcessor -- jres )
     0 :> l_l_inputProcessor!
     0 :> jret! 0 :> jx!
+    l_this l_p_jouter PreGameSelectionRunnable__uset_jouter drop
     l_p_inputProcessor l_l_inputProcessor!
-    l_this Processor__init_0 drop
+    l_this ABRunnable__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this PreGameSelectionGameInputProcessor__initFields drop
-        l_this l_l_inputProcessor PreGameSelectionGameInputProcessor__uset_inputProcessor drop
+        l_this PreGameSelectionRunnable__initFields drop
+        l_this l_l_inputProcessor PreGameSelectionRunnable__uset_inputProcessor drop
         0 jret! 1 jx!
     ] when
     jret ;
-:: PreGameSelectionGameInputProcessor__new_1 ( l_p_inputProcessor -- jres )
+:: PreGameSelectionRunnable__new_2 ( l_p_jouter l_p_inputProcessor -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    PreGameSelectionGameInputProcessor__clinit drop
-    jcid_PreGameSelectionGameInputProcessor jsize_PreGameSelectionGameInputProcessor jnew l_this!
-    l_this l_p_inputProcessor PreGameSelectionGameInputProcessor__init_1 drop
+    PreGameSelectionRunnable__clinit drop
+    jcid_PreGameSelectionRunnable jsize_PreGameSelectionRunnable jnew l_this!
+    l_this l_p_jouter l_p_inputProcessor PreGameSelectionRunnable__init_2 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -276,7 +277,7 @@ SYMBOL: PreGameSelectionRunnable__sinit 0 PreGameSelectionRunnable__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PreGameSelectionGameInputProcessor__m_run_0 ( l_this -- jres )
+:: PreGameSelectionRunnable__m_run_0 ( l_this -- jres )
     0 :> l_l_e!
     0 :> l_l_logUtil!
     0 :> l_l_commonStrings!
@@ -287,19 +288,19 @@ SYMBOL: PreGameSelectionRunnable__sinit 0 PreGameSelectionRunnable__sinit set-gl
             2 jx!
         ] when
         jx 0 = [
-            SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+            SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this PreGameSelectionGameInputProcessor__uget_inputProcessor jgetf_gameCanvas l_this PreGameSelectionGameInputProcessor__uget_inputProcessor jgetf_nextGameState jm_setGameState_1__hU drop
+            l_this PreGameSelectionRunnable__uget_inputProcessor jgetf_gameCanvas l_this PreGameSelectionRunnable__uget_inputProcessor jgetf_nextGameState jm_setGameState_1__hU drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            GameKeyEventHandler__s_getInstance_0 l_this PreGameSelectionGameInputProcessor__uget_inputProcessor jm_getPlayerGameInput_0 jm_removeListener_1__hU drop
+            GameKeyEventHandler__s_getInstance_0 l_this PreGameSelectionRunnable__uget_inputProcessor jm_getPlayerGameInput_0 jm_removeListener_1__hU__xPlayerGameInput drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

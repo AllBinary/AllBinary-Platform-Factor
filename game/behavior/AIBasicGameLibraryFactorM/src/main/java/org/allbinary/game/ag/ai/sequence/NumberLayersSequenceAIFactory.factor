@@ -52,7 +52,7 @@ SYMBOL: NumberLayersSequenceAIFactory__sinit 0 NumberLayersSequenceAIFactory__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO ( l_this l_p_numberOfEnemiesLeft l_p_artificialIntelligenceInterface l_p_ownerLayerInterface l_p_gameInput -- jres )
+:: NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput ( l_this l_p_numberOfEnemiesLeft l_p_artificialIntelligenceInterface l_p_ownerLayerInterface l_p_gameInput -- jres )
     0 :> l_l_numberOfEnemiesLeft!
     0 :> l_l_artificialIntelligenceInterface!
     0 :> l_l_ownerLayerInterface!

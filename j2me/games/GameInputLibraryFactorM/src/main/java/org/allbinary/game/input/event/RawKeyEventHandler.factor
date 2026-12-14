@@ -113,7 +113,7 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RawKeyEventHandler__m_addListeners_1__pO ( l_this l_p_vector -- jres )
+:: RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList ( l_this l_p_vector -- jres )
     0 :> l_l_vector!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_size!
@@ -144,7 +144,7 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_eventListenerInterface jm_addListener_1__hO drop
+                l_this l_l_eventListenerInterface jm_addListener_1__hO__xRawKeyEventListener drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -159,12 +159,12 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RawKeyEventHandler__m_addListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO 0 number= not not [
-        l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO drop
+    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO__xRawKeyEventListener 0 number= not not [
+        l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO__xRawKeyEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -173,12 +173,12 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RawKeyEventHandler__m_addListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO 0 number= not not [
-        l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO drop
+    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO__xRawKeyEventListener 0 number= not not [
+        l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO__xRawKeyEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -187,11 +187,11 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO__xRawKeyEventListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -199,11 +199,11 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RawKeyEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this RawKeyEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO__xRawKeyEventListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -232,7 +232,7 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_keyCode l_l_deviceId l_l_repeated l_l_eventListenerInterface jm_process_4__hIIZO drop
+                l_this l_l_keyCode l_l_deviceId l_l_repeated l_l_eventListenerInterface jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -272,7 +272,7 @@ SYMBOL: RawKeyEventHandler__sv_LISTENER_LABEL 0 RawKeyEventHandler__sv_LISTENER_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RawKeyEventHandler__m_process_4__pIIZO ( l_this l_p_keyCode l_p_deviceId l_p_repeated l_p_eventListenerInterface -- jres )
+:: RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener ( l_this l_p_keyCode l_p_deviceId l_p_repeated l_p_eventListenerInterface -- jres )
     0 :> l_l_keyCode!
     0 :> l_l_deviceId!
     0 :> l_l_repeated!

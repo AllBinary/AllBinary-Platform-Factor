@@ -57,7 +57,7 @@ SYMBOL: CollisionHelper__sinit 0 CollisionHelper__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollisionHelper__m_isCollidable_1__pO ( l_this l_p_layerInterface -- jres )
+:: CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
@@ -73,7 +73,7 @@ SYMBOL: CollisionHelper__sinit 0 CollisionHelper__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollisionHelper__m_setOwnerLayerInterface_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+:: CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer ( l_this l_p_sourceLayerInterface -- jres )
     0 :> l_l_sourceLayerInterface!
     l_p_sourceLayerInterface l_l_sourceLayerInterface!
     l_this l_l_sourceLayerInterface CollisionHelper__uset_sourceLayerInterface drop

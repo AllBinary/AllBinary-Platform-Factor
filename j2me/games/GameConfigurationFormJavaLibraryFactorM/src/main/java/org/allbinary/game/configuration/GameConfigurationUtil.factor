@@ -108,7 +108,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfigurationUtil__m_change_2__pOO ( l_this l_p_gameOptionsForm l_p_gauge -- jres )
+:: GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge ( l_this l_p_gameOptionsForm l_p_gauge -- jres )
     0 :> l_l_gameOptionsForm!
     0 :> l_l_gauge!
     0 :> l_l_gameConfigurationSingleton!
@@ -116,7 +116,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
     0 :> jret! 0 :> jx!
     l_p_gameOptionsForm l_l_gameOptionsForm!
     l_p_gauge l_l_gauge!
-    l_this l_l_gauge jm_update_1__hO drop
+    l_this l_l_gauge jm_update_1__hO__xGameConfigurationGauge drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -133,7 +133,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         ] when
     ] when
     jx 0 = [
-        l_this l_l_gameOptionsForm l_l_gameConfiguration jm_updateChallange_2__hOO drop
+        l_this l_l_gameOptionsForm l_l_gameConfiguration jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -142,7 +142,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfigurationUtil__m_update_1__pO ( l_this l_p_gauge -- jres )
+:: GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge ( l_this l_p_gauge -- jres )
     0 :> l_l_gauge!
     0 :> l_l_gameConfigurationSingleton!
     0 :> l_l_gameConfiguration!
@@ -222,7 +222,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         ] when
     ] when
     jx 0 = [
-        l_l_gameConfiguration l_l_value jm_setValue_1__hO drop
+        l_l_gameConfiguration l_l_value jm_setValue_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -231,7 +231,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfigurationUtil__m_setDefault_1__pO ( l_this l_p_gauge -- jres )
+:: GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge ( l_this l_p_gauge -- jres )
     0 :> l_l_gauge!
     0 :> l_l_gameConfigurationSingleton!
     0 :> l_l_gameConfiguration!
@@ -291,7 +291,7 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         ] when
     ] when
     jx 0 = [
-        l_l_gameConfiguration l_l_gameConfiguration jm_getDefaultValue_0 jm_setValue_1__hU drop
+        l_l_gameConfiguration l_l_gameConfiguration jm_getDefaultValue_0 jm_setValue_1__hU__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -300,14 +300,14 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfigurationUtil__m_updateChallange_2__pOO ( l_this l_p_gameOptionsForm l_p_gameConfiguration -- jres )
+:: GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration ( l_this l_p_gameOptionsForm l_p_gameConfiguration -- jres )
     0 :> l_l_gameOptionsForm!
     0 :> l_l_gameConfiguration!
     0 :> l_l_gameConfigurationSingleton!
     0 :> l_l_gameConfigurationCentral!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79827!
+    f :> l_jfirst_N81035!
     0 :> l_l_item!
     0 :> l_l_gauge!
     0 :> l_l_name!
@@ -332,25 +332,25 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_l_gameConfigurationCentral jgetf_COLLIDE_DAMAGE l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU drop
+                l_l_gameConfigurationCentral jgetf_COLLIDE_DAMAGE l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU__xInteger drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_gameConfigurationCentral jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU drop
+                l_l_gameConfigurationCentral jgetf_ATTACK_CHALLENGE_LEVEL l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU__xInteger drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_gameConfigurationCentral jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU drop
+                l_l_gameConfigurationCentral jgetf_DURABILITY_CHALLENGE_LEVEL l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU__xInteger drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_gameConfigurationCentral jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU drop
+                l_l_gameConfigurationCentral jgetf_SPEED_CHALLENGE_LEVEL l_l_gameConfiguration jm_getValue_0 jm_setValue_1__hU__xInteger drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -363,12 +363,12 @@ SYMBOL: GameConfigurationUtil__sv_instance 0 GameConfigurationUtil__sv_instance 
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N79827!
+                t l_jfirst_N81035!
                 [
-                    l_jfirst_N79827 not [
+                    l_jfirst_N81035 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N79827!
+                    f l_jfirst_N81035!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

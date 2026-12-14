@@ -247,7 +247,7 @@ SYMBOL: GameKeyMappingFactory__sv_instance 0 GameKeyMappingFactory__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyMappingFactory__m_setGameKey_1__pO ( l_this l_p_gameKey -- jres )
+:: GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey ( l_this l_p_gameKey -- jres )
     0 :> l_l_gameKey!
     0 :> jret! 0 :> jx!
     l_p_gameKey l_l_gameKey!

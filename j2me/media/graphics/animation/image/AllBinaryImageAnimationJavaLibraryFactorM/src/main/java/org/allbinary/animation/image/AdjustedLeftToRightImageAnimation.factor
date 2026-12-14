@@ -78,7 +78,7 @@ SYMBOL: AdjustedLeftToRightImageAnimation__sinit 0 AdjustedLeftToRightImageAnima
     l_this l_l_dx AdjustedLeftToRightImageAnimation__uset_dx drop
     l_this l_l_dy AdjustedLeftToRightImageAnimation__uset_dy drop
     0 ;
-:: AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -86,7 +86,7 @@ SYMBOL: AdjustedLeftToRightImageAnimation__sinit 0 AdjustedLeftToRightImageAnima
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this l_l_graphics l_l_x l_this AdjustedLeftToRightImageAnimation__uget_dx + ji l_l_y l_this AdjustedLeftToRightImageAnimation__uget_dy + ji LeftToRightImageAnimation__m_paintXY_3__hOII drop
+    l_this l_l_graphics l_l_x l_this AdjustedLeftToRightImageAnimation__uget_dx + ji l_l_y l_this AdjustedLeftToRightImageAnimation__uget_dy + ji LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

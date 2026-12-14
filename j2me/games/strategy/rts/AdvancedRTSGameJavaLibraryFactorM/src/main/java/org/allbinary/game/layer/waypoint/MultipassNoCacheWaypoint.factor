@@ -67,11 +67,11 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager WaypointBase__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -81,7 +81,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
     jret ;
 :: MultipassNoCacheWaypoint__m_releaseCachedPaths_0 ( l_this -- jres )
     0 ;
-:: MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_startGeographicMapCellPosition!
     0 :> l_l_endGeographicMapCellPosition!
@@ -95,7 +95,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_l_geographicMapCellPosition l_l_startGeographicMapCellPosition!
-    l_this l_l_startGeographicMapCellPosition jm_getEndGeographicMapCellPosition_1__hO l_l_endGeographicMapCellPosition!
+    l_this l_l_startGeographicMapCellPosition jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition l_l_endGeographicMapCellPosition!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -161,7 +161,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         ] when
     ] when
     jx 0 = [
-        PathFindingInfoFactory__s_getInstance_0 l_l_raceTrackGeographicMap l_l_customMapArray jm_getInstancePathFindingInfo_2__hOA l_l_pathFindingInfo!
+        PathFindingInfoFactory__s_getInstance_0 l_l_raceTrackGeographicMap l_l_customMapArray jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA l_l_pathFindingInfo!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -173,7 +173,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassNoCacheWaypoint__m_getPathsList_3__pOOO ( l_this l_p_geographicMapCellPosition l_p_pathFindingInfo l_p_multipassState -- jres )
+:: MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState ( l_this l_p_geographicMapCellPosition l_p_pathFindingInfo l_p_multipassState -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_multipassState!
@@ -204,7 +204,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
             ] when
         ] when
         jx 0 = [
-            PathGenerator__s_getInstance_0 l_l_geographicMapInterface l_l_pathFindingInfo 2 l_l_multipassState jm_createN_4__hOOIO l_l_list!
+            PathGenerator__s_getInstance_0 l_l_geographicMapInterface l_l_pathFindingInfo 2 l_l_multipassState jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState l_l_list!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -258,12 +258,12 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO ( l_this l_p_startGeographicMapCellPosition -- jres )
+:: MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_startGeographicMapCellPosition -- jres )
     0 :> l_l_startGeographicMapCellPosition!
     0 :> l_l_endList!
     0 :> l_l_endGeographicMapCellPosition!
     0 :> l_l_index!
-    f :> l_jfirst_N82012!
+    f :> l_jfirst_N82027!
     0 :> jret! 0 :> jx!
     l_p_startGeographicMapCellPosition l_l_startGeographicMapCellPosition!
     l_this MultipassNoCacheWaypoint__uget_ownerLayer jm_getEndGeographicMapCellPositionList_0 l_l_endList!
@@ -271,7 +271,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        BasicArrayListUtil__s_getInstance_0 l_l_endList jm_getRandom_1__hO l_l_endGeographicMapCellPosition!
+        BasicArrayListUtil__s_getInstance_0 l_l_endList jm_getRandom_1__hO__xBasicArrayList l_l_endGeographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -279,12 +279,12 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
     jx 0 = [
         l_l_startGeographicMapCellPosition l_l_endGeographicMapCellPosition number= [
             l_l_endList jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N82012!
+            t l_jfirst_N82027!
             [
-                l_jfirst_N82012 not [
+                l_jfirst_N82027 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N82012!
+                f l_jfirst_N82027!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -313,7 +313,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassNoCacheWaypoint__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -325,7 +325,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO ( l_this l_p_event -- jres )
+:: MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent ( l_this l_p_event -- jres )
     0 :> l_l_event!
     l_p_event l_l_event!
     0 ;
@@ -339,7 +339,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipassNoCacheWaypoint__m_visit_1__pO ( l_this l_p_unitLayer -- jres )
+:: MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface ( l_this l_p_unitLayer -- jres )
     0 :> l_l_unitLayer!
     0 :> l_l_size!
     0 :> l_l_unitWaypointBehavior!
@@ -369,7 +369,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
                     ] when
                     jx 0 = [
                         l_l_rtsLayer jm_isDestroyed_0 0 number= not [
-                            l_this jm_getConnectedWaypointList_0 l_l_rtsLayer jm_remove_1__hO drop
+                            l_this jm_getConnectedWaypointList_0 l_l_rtsLayer jm_remove_1__hO__xCollidableDestroyableDamageableLayer drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -379,7 +379,7 @@ SYMBOL: MultipassNoCacheWaypoint__sinit 0 MultipassNoCacheWaypoint__sinit set-gl
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_l_unitWaypointBehavior 0 l_l_rtsLayer jm_insertWaypoint_2__hIO drop
+                                l_l_unitWaypointBehavior 0 l_l_rtsLayer jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when

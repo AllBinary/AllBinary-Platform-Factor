@@ -55,7 +55,7 @@ SYMBOL: OpenGLGLU__sv_instance 0 OpenGLGLU__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD ( l_this l_p_gl l_p_eyeX l_p_eyeY l_p_eyeZ l_p_centerX l_p_centerY l_p_centerZ l_p_upX l_p_upY l_p_upZ -- jres )
+:: OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float ( l_this l_p_gl l_p_eyeX l_p_eyeY l_p_eyeZ l_p_centerX l_p_centerY l_p_centerZ l_p_upX l_p_upY l_p_upZ -- jres )
     0 :> l_l_gl!
     0 :> l_l_eyeX!
     0 :> l_l_eyeY!
@@ -85,7 +85,7 @@ SYMBOL: OpenGLGLU__sv_instance 0 OpenGLGLU__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI ( l_this l_p_gl l_p_objX l_p_objY l_p_objZ l_p_model l_p_modelOffset l_p_project l_p_projectOffset l_p_view l_p_viewOffset l_p_win l_p_winOffset -- jres )
+:: OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int ( l_this l_p_gl l_p_objX l_p_objY l_p_objZ l_p_model l_p_modelOffset l_p_project l_p_projectOffset l_p_view l_p_viewOffset l_p_win l_p_winOffset -- jres )
     0 :> l_l_gl!
     0 :> l_l_objX!
     0 :> l_l_objY!
@@ -119,7 +119,7 @@ SYMBOL: OpenGLGLU__sv_instance 0 OpenGLGLU__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI ( l_this l_p_gl l_p_winX l_p_winY l_p_winZ l_p_model l_p_modelOffset l_p_project l_p_projectOffset l_p_view l_p_viewOffset l_p_obj l_p_objOffset -- jres )
+:: OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int ( l_this l_p_gl l_p_winX l_p_winY l_p_winZ l_p_model l_p_modelOffset l_p_project l_p_projectOffset l_p_view l_p_viewOffset l_p_obj l_p_objOffset -- jres )
     0 :> l_l_gl!
     0 :> l_l_winX!
     0 :> l_l_winY!
@@ -153,7 +153,7 @@ SYMBOL: OpenGLGLU__sv_instance 0 OpenGLGLU__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLU__m_glFrustumf_7__pODDDDDD ( l_this l_p_gl l_p_lt l_p_rt l_p_btm l_p_top l_p_zNear l_p_zFar -- jres )
+:: OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float ( l_this l_p_gl l_p_lt l_p_rt l_p_btm l_p_top l_p_zNear l_p_zFar -- jres )
     0 :> l_l_gl!
     0 :> l_l_lt!
     0 :> l_l_rt!

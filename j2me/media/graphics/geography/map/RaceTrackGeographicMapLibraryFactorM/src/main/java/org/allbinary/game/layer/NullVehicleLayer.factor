@@ -335,7 +335,7 @@ SYMBOL: NullVehicleLayer__sv_NULL_VEHICLE_LAYER 0 NullVehicleLayer__sv_NULL_VEHI
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullVehicleLayer__m_setRotationAnimationInterface_1__pO ( l_this l_p_animationInterface -- jres )
+:: NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!
@@ -407,7 +407,7 @@ SYMBOL: NullVehicleLayer__sv_NULL_VEHICLE_LAYER 0 NullVehicleLayer__sv_NULL_VEHI
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA ( l_this l_p_geographicMapCellHistory -- jres )
+:: NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA ( l_this l_p_geographicMapCellHistory -- jres )
     0 :> l_l_geographicMapCellHistory!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellHistory l_l_geographicMapCellHistory!
@@ -419,11 +419,11 @@ SYMBOL: NullVehicleLayer__sv_NULL_VEHICLE_LAYER 0 NullVehicleLayer__sv_NULL_VEHI
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullVehicleLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: NullVehicleLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: NullVehicleLayer__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: NullVehicleLayer__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

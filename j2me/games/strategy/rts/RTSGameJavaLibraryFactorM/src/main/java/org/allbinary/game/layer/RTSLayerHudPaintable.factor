@@ -85,12 +85,12 @@ SYMBOL: RTSLayerHudPaintable__sv_instance 0 RTSLayerHudPaintable__sv_instance se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -140,26 +140,26 @@ SYMBOL: RTSLayerHudPaintable__sv_instance 0 RTSLayerHudPaintable__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: RTSLayerHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N77858!
+    f :> l_jfirst_N77873!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_this RTSLayerHudPaintable__uget_weaponProperties jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N77858!
+        t l_jfirst_N77873!
         [
-            l_jfirst_N77858 not [
+            l_jfirst_N77873 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77858!
+            f l_jfirst_N77873!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -179,7 +179,7 @@ SYMBOL: RTSLayerHudPaintable__sv_instance 0 RTSLayerHudPaintable__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerHudPaintable__m_setRtsLayer_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     l_p_rtsLayer l_l_rtsLayer!
     l_this l_l_rtsLayer RTSLayerHudPaintable__uset_rtsLayer drop

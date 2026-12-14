@@ -52,15 +52,15 @@ SYMBOL: AllAnimationsEverywhereTileMapPlacementVisitor__sinit 0 AllAnimationsEve
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA ( l_this l_p_lastMap l_p_mapData -- jres )
+:: AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA ( l_this l_p_lastMap l_p_mapData -- jres )
     0 :> l_l_lastMap!
     0 :> l_l_mapData!
     0 :> l_l_size!
     0 :> l_l_size2!
     0 :> l_l_index!
-    f :> l_jfirst_N67621!
+    f :> l_jfirst_N67648!
     0 :> l_l_index2!
-    f :> l_jfirst_N67629!
+    f :> l_jfirst_N67656!
     0 :> jret! 0 :> jx!
     l_p_lastMap l_l_lastMap!
     l_p_mapData l_l_mapData!
@@ -71,23 +71,23 @@ SYMBOL: AllAnimationsEverywhereTileMapPlacementVisitor__sinit 0 AllAnimationsEve
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N67621!
+        t l_jfirst_N67648!
         [
-            l_jfirst_N67621 not [
+            l_jfirst_N67648 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N67621!
+            f l_jfirst_N67648!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N67629!
+                t l_jfirst_N67656!
                 [
-                    l_jfirst_N67629 not [
+                    l_jfirst_N67656 not [
                         l_l_index2 7 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N67629!
+                    f l_jfirst_N67656!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when

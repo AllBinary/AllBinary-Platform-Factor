@@ -79,21 +79,21 @@ SYMBOL: RotationAnimationFactory__sinit 0 RotationAnimationFactory__sinit set-gl
     0 :> l_l_instanceId!
     0 :> jret! 0 :> jx!
     l_p_instanceId l_l_instanceId!
-    l_this RotationAnimationFactory__uget_angleIncrement AngleInfo__s_getInstance_1__hI l_this RotationAnimationFactory__uget_totalAngle AnimationBehavior__s_getInstance_0 NullRotationAnimation__s_createTotalAngle_3__hUIU jret! 1 jx!
+    l_this RotationAnimationFactory__uget_angleIncrement AngleInfo__s_getInstance_1__hI l_this RotationAnimationFactory__uget_totalAngle AnimationBehavior__s_getInstance_0 NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: RotationAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!
-    l_this RotationAnimationFactory__uget_angleIncrement AngleInfo__s_getInstance_1__hI l_this RotationAnimationFactory__uget_totalAngle AnimationBehavior__s_getInstance_0 NullRotationAnimation__s_createTotalAngle_3__hUIU jret! 1 jx!
+    l_this RotationAnimationFactory__uget_angleIncrement AngleInfo__s_getInstance_1__hI l_this RotationAnimationFactory__uget_totalAngle AnimationBehavior__s_getInstance_0 NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: RotationAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

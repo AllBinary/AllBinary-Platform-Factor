@@ -55,7 +55,7 @@ SYMBOL: SpecialAnalogDownGameInputProcessor__sinit 0 SpecialAnalogDownGameInputP
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue -- jres )
+:: SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_yAnalogValue!

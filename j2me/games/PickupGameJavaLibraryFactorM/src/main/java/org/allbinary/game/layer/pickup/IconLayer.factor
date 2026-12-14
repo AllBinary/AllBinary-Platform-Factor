@@ -70,7 +70,7 @@ SYMBOL: IconLayer__sv_NULL_ICON_LAYER 0 IconLayer__sv_NULL_ICON_LAYER set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: IconLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: IconLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -82,7 +82,7 @@ SYMBOL: IconLayer__sv_NULL_ICON_LAYER 0 IconLayer__sv_NULL_ICON_LAYER set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: IconLayer__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: IconLayer__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!

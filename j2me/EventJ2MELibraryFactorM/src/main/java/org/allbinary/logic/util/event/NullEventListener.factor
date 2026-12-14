@@ -61,7 +61,7 @@ SYMBOL: NullEventListener__sv_NULL_EVENT_LISTENER 0 NullEventListener__sv_NULL_E
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     l_p_eventObject l_l_eventObject!
     0 ;

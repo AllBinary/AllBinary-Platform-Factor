@@ -70,7 +70,7 @@ SYMBOL: LogFormatUtil__sv_instance 0 LogFormatUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LogFormatUtil__m_get_4__pSSSO ( l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception -- jres )
+:: LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any ( l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception -- jres )
     0 :> l_l_className!
     0 :> l_l_functionName!
     0 :> l_l_specialMessage!
@@ -104,7 +104,7 @@ SYMBOL: LogFormatUtil__sv_instance 0 LogFormatUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LogFormatUtil__m_getO_1__pO ( l_this l_p_exception -- jres )
+:: LogFormatUtil__m_getO_1__pO__xAny ( l_this l_p_exception -- jres )
     0 :> l_l_exception!
     0 :> jret! 0 :> jx!
     l_p_exception l_l_exception!

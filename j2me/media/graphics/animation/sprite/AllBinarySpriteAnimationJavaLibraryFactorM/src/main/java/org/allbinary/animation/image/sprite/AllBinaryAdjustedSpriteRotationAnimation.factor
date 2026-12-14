@@ -66,7 +66,7 @@ SYMBOL: AllBinaryAdjustedSpriteRotationAnimation__sinit 0 AllBinaryAdjustedSprit
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII ( l_this l_p_g l_p_x l_p_y -- jres )
+:: AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_g l_p_x l_p_y -- jres )
     0 :> l_l_g!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -79,7 +79,7 @@ SYMBOL: AllBinaryAdjustedSpriteRotationAnimation__sinit 0 AllBinaryAdjustedSprit
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_g jm_paint_1__hO drop
+        l_this l_l_g jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

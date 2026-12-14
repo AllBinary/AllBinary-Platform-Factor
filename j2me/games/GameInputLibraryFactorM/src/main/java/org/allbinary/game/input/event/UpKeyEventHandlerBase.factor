@@ -80,12 +80,12 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UpKeyEventHandlerBase__m_addListener_1__pO ( l_this l_p_playerGameInput -- jres )
+:: UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput ( l_this l_p_playerGameInput -- jres )
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_p_playerGameInput l_l_playerGameInput!
-    l_this UpKeyEventHandlerBase__uget_list l_l_playerGameInput jm_contains_1__hO 0 number= not not [
-        l_this UpKeyEventHandlerBase__uget_list l_l_playerGameInput jm_add_1__hO drop
+    l_this UpKeyEventHandlerBase__uget_list l_l_playerGameInput jm_contains_1__hO__xPlayerGameInput 0 number= not not [
+        l_this UpKeyEventHandlerBase__uget_list l_l_playerGameInput jm_add_1__hO__xPlayerGameInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -110,16 +110,16 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this UpKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this UpKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListenerSingleThreaded_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -128,16 +128,16 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpKeyEventHandlerBase__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this UpKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this UpKeyEventHandlerBase__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -146,7 +146,7 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpKeyEventHandlerBase__m_fireEventForInteger_1__pO ( l_this l_p_eventObject -- jres )
+:: UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     f :> l_jfirst_N68218!
@@ -169,7 +169,7 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_playerGameInput l_l_eventObject jm_onUpKeyEvent_1__hO drop
+                    l_l_playerGameInput l_l_eventObject jm_onUpKeyEvent_1__hO__xInteger drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -208,7 +208,7 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_eventObject l_l_eventListenerInterface jm_processForInteger_2__hOO drop
+                    l_this l_l_eventObject l_l_eventListenerInterface jm_processForInteger_2__hOO__xInteger_EventListenerInterface drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -243,7 +243,7 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
         0 jret! 1 jx!
     ] when
     jret ;
-:: UpKeyEventHandlerBase__m_processForInteger_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_upKeyEventListenerInterface!
@@ -251,7 +251,7 @@ SYMBOL: UpKeyEventHandlerBase__sv_LISTENER_LABEL 0 UpKeyEventHandlerBase__sv_LIS
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_upKeyEventListenerInterface!
-    l_l_upKeyEventListenerInterface l_l_eventObject jm_onUpKeyEvent_1__hO drop
+    l_l_upKeyEventListenerInterface l_l_eventObject jm_onUpKeyEvent_1__hO__xInteger drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

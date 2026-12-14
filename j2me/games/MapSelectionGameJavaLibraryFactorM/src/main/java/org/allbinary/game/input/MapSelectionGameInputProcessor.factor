@@ -102,7 +102,7 @@ SYMBOL: MapSelectionGameInputProcessor__sinit 0 MapSelectionGameInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-:: MapSelectionGameInputProcessor__m_onInput_1__pO ( l_this l_p_list -- jres )
+:: MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -134,7 +134,7 @@ SYMBOL: MapSelectionGameInputProcessor__sinit 0 MapSelectionGameInputProcessor__
                 ] when
             ] when
             jx 0 = [
-                l_l_anyType GameKeyEventUtil__s_getKey_1__hO l_l_key!
+                l_l_anyType GameKeyEventUtil__s_getKey_1__hO__xAny l_l_key!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -142,7 +142,7 @@ SYMBOL: MapSelectionGameInputProcessor__sinit 0 MapSelectionGameInputProcessor__
             jx 0 = [
                 l_l_key Canvas__sget_LEFT number= [ t ] [ l_l_key Canvas__sget_RIGHT number= ] if [ t ] [ l_l_key Canvas__sget_UP number= ] if [ t ] [ l_l_key Canvas__sget_DOWN number= ] if [
                     l_this MapSelectionGameInputProcessor__uget_inputTimeHelper jm_isTimeTNT_0 0 number= not [
-                        SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+                        SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -170,7 +170,7 @@ SYMBOL: MapSelectionGameInputProcessor__sinit 0 MapSelectionGameInputProcessor__
                                         2 jx!
                                     ] when
                                     jx 0 = [
-                                        ThreadObjectUtil__s_getInstance_0 l_this MapSelectionGameInputProcessor__uget_abRunnable jm_processThread_1__hO drop
+                                        ThreadObjectUtil__s_getInstance_0 l_this MapSelectionGameInputProcessor__uget_abRunnable jm_processThread_1__hO__xABRunnable drop
                                         jexc get-global 0 number= not [
                                             2 jx!
                                         ] when
@@ -205,7 +205,7 @@ SYMBOL: MapSelectionGameInputProcessor__sinit 0 MapSelectionGameInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-:: MapSelectionGameInputProcessor__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     0 ;
@@ -225,7 +225,7 @@ SYMBOL: MapSelectionGameInputProcessor__sinit 0 MapSelectionGameInputProcessor__
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass MapSelectionRunnable extends Processor
+! jclass MapSelectionRunnable extends ABRunnable
 ! jfield MapSelectionRunnable jouter inputProcessor
 ! jouter MapSelectionRunnable MapSelectionGameInputProcessor
 SYMBOL: MapSelectionRunnable__sinit 0 MapSelectionRunnable__sinit set-global
@@ -236,32 +236,33 @@ SYMBOL: MapSelectionRunnable__sinit 0 MapSelectionRunnable__sinit set-global
     ] when
     jx 0 = [
         1 MapSelectionRunnable__sinit set-global
-        Processor__clinit drop
+        ABRunnable__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
 :: MapSelectionRunnable__initFields ( l_this -- jres )
     0 ;
-:: MapSelectionGameInputProcessor__init_1 ( l_this l_p_inputProcessor -- jres )
+:: MapSelectionRunnable__init_2 ( l_this l_p_jouter l_p_inputProcessor -- jres )
     0 :> l_l_inputProcessor!
     0 :> jret! 0 :> jx!
+    l_this l_p_jouter MapSelectionRunnable__uset_jouter drop
     l_p_inputProcessor l_l_inputProcessor!
-    l_this Processor__init_0 drop
+    l_this ABRunnable__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MapSelectionGameInputProcessor__initFields drop
-        l_this l_l_inputProcessor MapSelectionGameInputProcessor__uset_inputProcessor drop
+        l_this MapSelectionRunnable__initFields drop
+        l_this l_l_inputProcessor MapSelectionRunnable__uset_inputProcessor drop
         0 jret! 1 jx!
     ] when
     jret ;
-:: MapSelectionGameInputProcessor__new_1 ( l_p_inputProcessor -- jres )
+:: MapSelectionRunnable__new_2 ( l_p_jouter l_p_inputProcessor -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    MapSelectionGameInputProcessor__clinit drop
-    jcid_MapSelectionGameInputProcessor jsize_MapSelectionGameInputProcessor jnew l_this!
-    l_this l_p_inputProcessor MapSelectionGameInputProcessor__init_1 drop
+    MapSelectionRunnable__clinit drop
+    jcid_MapSelectionRunnable jsize_MapSelectionRunnable jnew l_this!
+    l_this l_p_jouter l_p_inputProcessor MapSelectionRunnable__init_2 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -269,7 +270,7 @@ SYMBOL: MapSelectionRunnable__sinit 0 MapSelectionRunnable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MapSelectionGameInputProcessor__m_run_0 ( l_this -- jres )
+:: MapSelectionRunnable__m_run_0 ( l_this -- jres )
     0 :> l_l_track!
     0 :> l_l_wave!
     0 :> l_l_e!
@@ -282,37 +283,37 @@ SYMBOL: MapSelectionRunnable__sinit 0 MapSelectionRunnable__sinit set-global
             2 jx!
         ] when
         jx 0 = [
-            SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+            SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this MapSelectionGameInputProcessor__uget_inputProcessor jgetf_preGameSelectorPaintable jm_getPreGameSelectionForm_0 jm_getSelectedIndex_0 1 + ji l_l_track!
+            l_this MapSelectionRunnable__uget_inputProcessor jgetf_preGameSelectorPaintable jm_getPreGameSelectionForm_0 jm_getSelectedIndex_0 1 + ji l_l_track!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this MapSelectionGameInputProcessor__uget_inputProcessor jgetf_raceTrackGeographicMapInterfaceFactoryInterface l_l_track jm_getFirstWaveWithTrack_1__hI l_l_wave!
+            l_this MapSelectionRunnable__uget_inputProcessor jgetf_raceTrackGeographicMapInterfaceFactoryInterface l_l_track jm_getFirstWaveWithTrack_1__hI l_l_wave!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this MapSelectionGameInputProcessor__uget_inputProcessor jgetf_gameCanvas jm_getLayerManager_0 jm_getGameInfo_0 l_l_wave jm_setCurrentLevel_1__hI drop
+            l_this MapSelectionRunnable__uget_inputProcessor jgetf_gameCanvas jm_getLayerManager_0 jm_getGameInfo_0 l_l_wave jm_setCurrentLevel_1__hI drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this MapSelectionGameInputProcessor__uget_inputProcessor jgetf_gameCanvas 0 jm_buildGameInit_1__hZ drop
+            l_this MapSelectionRunnable__uget_inputProcessor jgetf_gameCanvas 0 jm_buildGameInit_1__hZ drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            GameKeyEventHandler__s_getInstance_0 l_this MapSelectionGameInputProcessor__uget_inputProcessor jm_getPlayerGameInput_0 jm_removeListener_1__hU drop
+            GameKeyEventHandler__s_getInstance_0 l_this MapSelectionRunnable__uget_inputProcessor jm_getPlayerGameInput_0 jm_removeListener_1__hU__xPlayerGameInput drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

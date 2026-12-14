@@ -76,16 +76,16 @@ SYMBOL: SecondaryThreadPool__sv_instance 0 SecondaryThreadPool__sv_instance set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SecondaryThreadPool__m_runTask_1__pO ( l_this l_p_task -- jres )
+:: SecondaryThreadPool__m_runTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
-    l_this SecondaryThreadPool__uget_logUtil StringMaker__new_0 StringUtil__s_getInstance_0 l_l_task jm_toString_1__hO jm_append_1__hS System__s_currentTimeMillis_0 jm_appendlong_1__hL jm_toString_0 l_this l_this SecondaryThreadPool__uget_threadPoolStrings jgetf_ADD_TASK jm_putF_3__hSOS drop
+    l_this SecondaryThreadPool__uget_logUtil StringMaker__new_0 StringUtil__s_getInstance_0 l_l_task jm_toString_1__hO__xRunnable jm_append_1__hS System__s_currentTimeMillis_0 jm_appendlong_1__hL jm_toString_0 l_this l_this SecondaryThreadPool__uget_threadPoolStrings jgetf_ADD_TASK jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_task ThreadPool__m_runTask_1__hO drop
+        l_this l_l_task ThreadPool__m_runTask_1__hO__xRunnable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -94,11 +94,11 @@ SYMBOL: SecondaryThreadPool__sv_instance 0 SecondaryThreadPool__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: SecondaryThreadPool__m_startTask_1__pO ( l_this l_p_task -- jres )
+:: SecondaryThreadPool__m_startTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
-    l_this SecondaryThreadPool__uget_logUtil StringMaker__new_0 l_this SecondaryThreadPool__uget_threadPoolStrings jgetf_START_TASK jm_append_1__hS StringUtil__s_getInstance_0 l_l_task jm_toString_1__hO jm_append_1__hS System__s_currentTimeMillis_0 jm_appendlong_1__hL jm_toString_0 l_this l_this SecondaryThreadPool__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
+    l_this SecondaryThreadPool__uget_logUtil StringMaker__new_0 l_this SecondaryThreadPool__uget_threadPoolStrings jgetf_START_TASK jm_append_1__hS StringUtil__s_getInstance_0 l_l_task jm_toString_1__hO__xRunnable jm_append_1__hS System__s_currentTimeMillis_0 jm_appendlong_1__hL jm_toString_0 l_this l_this SecondaryThreadPool__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -106,11 +106,11 @@ SYMBOL: SecondaryThreadPool__sv_instance 0 SecondaryThreadPool__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: SecondaryThreadPool__m_completedTask_1__pO ( l_this l_p_task -- jres )
+:: SecondaryThreadPool__m_completedTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
-    l_this SecondaryThreadPool__uget_logUtil StringMaker__new_0 l_this SecondaryThreadPool__uget_threadPoolStrings jgetf_COMPLETE_TASK jm_append_1__hS StringUtil__s_getInstance_0 l_l_task jm_toString_1__hO jm_append_1__hS System__s_currentTimeMillis_0 jm_appendlong_1__hL jm_toString_0 l_this l_this SecondaryThreadPool__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
+    l_this SecondaryThreadPool__uget_logUtil StringMaker__new_0 l_this SecondaryThreadPool__uget_threadPoolStrings jgetf_COMPLETE_TASK jm_append_1__hS StringUtil__s_getInstance_0 l_l_task jm_toString_1__hO__xRunnable jm_append_1__hS System__s_currentTimeMillis_0 jm_appendlong_1__hL jm_toString_0 l_this l_this SecondaryThreadPool__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -69,7 +69,7 @@ SYMBOL: NotificationUtil__sv_SINGLETON 0 NotificationUtil__sv_SINGLETON set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: NotificationUtil__m_notify_3__pOSS ( l_this l_p_command l_p_resource l_p_message -- jres )
+:: NotificationUtil__m_notify_3__pOSS__xCommand_String_String ( l_this l_p_command l_p_resource l_p_message -- jres )
     0 :> l_l_command!
     0 :> l_l_resource!
     0 :> l_l_message!

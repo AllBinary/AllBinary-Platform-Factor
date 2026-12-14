@@ -83,7 +83,7 @@ SYMBOL: GenericOperatingSystem__sinit 0 GenericOperatingSystem__sinit set-global
         ] if
     ] when
     jx 0 = [
-        l_l_stringValidationUtil l_l_systemProperties jm_getArch_0 jm_isEmpty_1__hU 0 number= not [
+        l_l_stringValidationUtil l_l_systemProperties jm_getArch_0 jm_isEmpty_1__hU__xString 0 number= not [
             l_this l_l_EMPTY_STRING GenericOperatingSystem__uset_osArch drop
         ] [
             l_this l_l_systemProperties jm_getArch_0 GenericOperatingSystem__uset_osArch drop
@@ -93,7 +93,7 @@ SYMBOL: GenericOperatingSystem__sinit 0 GenericOperatingSystem__sinit set-global
         ] if
     ] when
     jx 0 = [
-        l_l_stringValidationUtil l_l_systemProperties jm_getVersion_0 jm_isEmpty_1__hU 0 number= not [
+        l_l_stringValidationUtil l_l_systemProperties jm_getVersion_0 jm_isEmpty_1__hU__xString 0 number= not [
             l_this l_l_EMPTY_STRING GenericOperatingSystem__uset_osVersion drop
         ] [
             l_this l_l_systemProperties jm_getVersion_0 GenericOperatingSystem__uset_osVersion drop

@@ -74,7 +74,7 @@ SYMBOL: KeyValueDrawCharArray__sinit 0 KeyValueDrawCharArray__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: KeyValueDrawCharArray__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_labelWidth!
     0 :> jret! 0 :> jx!
@@ -94,13 +94,13 @@ SYMBOL: KeyValueDrawCharArray__sinit 0 KeyValueDrawCharArray__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: KeyValueDrawCharArray__m_paint_2__pOI ( l_this l_p_graphics l_p_y -- jres )
+:: KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int ( l_this l_p_graphics l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_y!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_y l_l_y!
-    l_this KeyValueDrawCharArray__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this KeyValueDrawCharArray__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -120,7 +120,7 @@ SYMBOL: KeyValueDrawCharArray__sinit 0 KeyValueDrawCharArray__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: KeyValueDrawCharArray__m_update_2__pAI ( l_this l_p_value l_p_len -- jres )
+:: KeyValueDrawCharArray__m_update_2__pAI__xcharA_int ( l_this l_p_value l_p_len -- jres )
     0 :> l_l_value!
     0 :> l_l_len!
     l_p_value l_l_value!

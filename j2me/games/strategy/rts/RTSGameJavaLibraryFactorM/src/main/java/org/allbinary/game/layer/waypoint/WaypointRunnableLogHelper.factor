@@ -69,11 +69,11 @@ SYMBOL: WaypointRunnableLogHelper__sv_instance 0 WaypointRunnableLogHelper__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointRunnableLogHelper__m_start_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
     0 ;
-:: WaypointRunnableLogHelper__m_end_1__pO ( l_this l_p_pathFindingLayerInterface -- jres )
+:: WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface ( l_this l_p_pathFindingLayerInterface -- jres )
     0 :> l_l_pathFindingLayerInterface!
     l_p_pathFindingLayerInterface l_l_pathFindingLayerInterface!
     0 ;

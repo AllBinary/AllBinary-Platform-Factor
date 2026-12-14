@@ -104,7 +104,7 @@ SYMBOL: BasicAI__sv_ID 0 BasicAI__sv_ID set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: BasicAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -121,7 +121,7 @@ SYMBOL: BasicAI__sv_ID 0 BasicAI__sv_ID set-global
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     l_l_key -1 number= not [
-        l_this BasicAI__uget_gameInput l_this BasicAI__uget_gameKeyEventFactory l_this l_l_key jm_getInstanceForKey_2__hOI jm_add_1__hU drop
+        l_this BasicAI__uget_gameInput l_this BasicAI__uget_gameKeyEventFactory l_this l_l_key jm_getInstanceForKey_2__hOI jm_add_1__hU__xGameKeyEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

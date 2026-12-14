@@ -53,7 +53,7 @@ SYMBOL: OptimizedGameInputLayerProcessorForCollidableLayer__sinit 0 OptimizedGam
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
+:: OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
@@ -63,7 +63,7 @@ SYMBOL: OptimizedGameInputLayerProcessorForCollidableLayer__sinit 0 OptimizedGam
     l_p_layerInterface l_l_layerInterface!
     l_p_index l_l_index!
     l_l_layerInterface l_l_gameInputInterface!
-    l_l_gameInputInterface l_l_allBinaryLayerManager jm_processInput_1__hO drop
+    l_l_gameInputInterface l_l_allBinaryLayerManager jm_processInput_1__hO__xAllBinaryLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -71,7 +71,7 @@ SYMBOL: OptimizedGameInputLayerProcessorForCollidableLayer__sinit 0 OptimizedGam
         0 jret! 1 jx!
     ] when
     jret ;
-:: OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO ( l_this l_p_layerInterface -- jres )
+:: OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

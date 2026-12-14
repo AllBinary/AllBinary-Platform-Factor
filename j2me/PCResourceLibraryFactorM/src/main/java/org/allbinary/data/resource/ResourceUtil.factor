@@ -99,7 +99,7 @@ SYMBOL: ResourceUtil__sv_instance 0 ResourceUtil__sv_instance set-global
     l_this l_l_path ResourceUtil__uset_path drop
     l_this l_l_ext ResourceUtil__uset_ext drop
     0 ;
-:: ResourceUtil__m_setClassLoader_1__pO ( l_this l_p_classLoader -- jres )
+:: ResourceUtil__m_setClassLoader_1__pO__xClassLoader ( l_this l_p_classLoader -- jres )
     0 :> l_l_classLoader!
     l_p_classLoader l_l_classLoader!
     0 ;
@@ -154,7 +154,7 @@ SYMBOL: ResourceUtil__sv_instance 0 ResourceUtil__sv_instance set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                StreamUtil__s_getInstance_0 l_l_inputStream ByteArrayOutputStream__new_0 l_l_byteArray jm_getByteArray_3__hOOA drop
+                StreamUtil__s_getInstance_0 l_l_inputStream ByteArrayOutputStream__new_0 l_l_byteArray jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -171,7 +171,7 @@ SYMBOL: ResourceUtil__sv_instance 0 ResourceUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ResourceUtil__m_addResource_2__pSO ( l_this l_p_resource l_p_value -- jres )
+:: ResourceUtil__m_addResource_2__pSO__xString_Integer ( l_this l_p_resource l_p_value -- jres )
     0 :> l_l_resource!
     0 :> l_l_value!
     l_p_resource l_l_resource!

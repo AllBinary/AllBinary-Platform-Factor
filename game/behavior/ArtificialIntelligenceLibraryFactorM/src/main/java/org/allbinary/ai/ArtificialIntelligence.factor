@@ -79,7 +79,7 @@ SYMBOL: ArtificialIntelligence__sv_instance 0 ArtificialIntelligence__sv_instanc
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ArtificialIntelligence__m_processAI_1__pO ( l_this l_p_layerManager -- jres )
+:: ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     0 ;

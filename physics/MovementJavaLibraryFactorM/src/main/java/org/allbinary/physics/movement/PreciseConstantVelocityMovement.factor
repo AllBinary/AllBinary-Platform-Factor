@@ -52,7 +52,7 @@ SYMBOL: PreciseConstantVelocityMovement__sinit 0 PreciseConstantVelocityMovement
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PreciseConstantVelocityMovement__m_init_3__pOII ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_speedBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -60,7 +60,7 @@ SYMBOL: PreciseConstantVelocityMovement__sinit 0 PreciseConstantVelocityMovement
     l_p_angle l_l_angle!
     l_p_otherAngle l_l_otherAngle!
     0 ;
-:: PreciseConstantVelocityMovement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     0 :> l_l_mathUtil!
     0 :> l_l_velocityProperties!

@@ -57,11 +57,11 @@ SYMBOL: GameCanvasNonBotPaintable__sinit 0 GameCanvasNonBotPaintable__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameCanvasNonBotPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this GameCanvasNonBotPaintable__uget_gameCanvas l_l_graphics jm_nonBotPaint_1__hO drop
+    l_this GameCanvasNonBotPaintable__uget_gameCanvas l_l_graphics jm_nonBotPaint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -84,7 +84,7 @@ SYMBOL: CellPositionsUtil__sv_instance 0 CellPositionsUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: CellPositionsUtil__m_getAll_5__pOOIIO ( l_this l_p_geographicMapInterface l_p_topRightGeographicMapCellPosition l_p_columns l_p_rows l_p_reusableList -- jres )
+:: CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList ( l_this l_p_geographicMapInterface l_p_topRightGeographicMapCellPosition l_p_columns l_p_rows l_p_reusableList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_topRightGeographicMapCellPosition!
     0 :> l_l_columns!
@@ -160,7 +160,7 @@ SYMBOL: CellPositionsUtil__sv_instance 0 CellPositionsUtil__sv_instance set-glob
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_reusableList l_l_geographicMapCellPosition jm_add_1__hO drop
+                        l_l_reusableList l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -184,7 +184,7 @@ SYMBOL: CellPositionsUtil__sv_instance 0 CellPositionsUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: CellPositionsUtil__m_getAllSurrounding_3__pOOO ( l_this l_p_geographicMapInterface l_p_occupyList l_p_reusableList -- jres )
+:: CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList ( l_this l_p_geographicMapInterface l_p_occupyList l_p_reusableList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_occupyList!
     0 :> l_l_reusableList!
@@ -244,8 +244,8 @@ SYMBOL: CellPositionsUtil__sv_instance 0 CellPositionsUtil__sv_instance set-glob
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_reusableList l_l_geographicMapCellPosition jm_contains_1__hO 0 number= not not [ l_l_occupyList l_l_geographicMapCellPosition jm_contains_1__hO 0 number= not not ] [ f ] if [
-                            l_l_reusableList l_l_geographicMapCellPosition jm_add_1__hO drop
+                        l_l_reusableList l_l_geographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not [ l_l_occupyList l_l_geographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not ] [ f ] if [
+                            l_l_reusableList l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -270,7 +270,7 @@ SYMBOL: CellPositionsUtil__sv_instance 0 CellPositionsUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: CellPositionsUtil__m_getAllSurroundingAt_3__pOOO ( l_this l_p_geographicMapInterface l_p_layerGeographicMapCellPosition l_p_reusableSurroundingList -- jres )
+:: CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList ( l_this l_p_geographicMapInterface l_p_layerGeographicMapCellPosition l_p_reusableSurroundingList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_layerGeographicMapCellPosition!
     0 :> l_l_reusableSurroundingList!
@@ -333,7 +333,7 @@ SYMBOL: CellPositionsUtil__sv_instance 0 CellPositionsUtil__sv_instance set-glob
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_reusableSurroundingList l_l_geographicMapCellPosition jm_add_1__hO drop
+                        l_l_reusableSurroundingList l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

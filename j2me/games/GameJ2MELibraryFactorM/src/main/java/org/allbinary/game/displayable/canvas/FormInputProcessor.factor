@@ -128,7 +128,7 @@ SYMBOL: FormInputProcessor__sinit 0 FormInputProcessor__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_this FormInputProcessor__uget_downKeyEventHandler l_l_gameKeyEvent jm_fireEventForGameKeyEvent_1__hO drop
+            l_this FormInputProcessor__uget_downKeyEventHandler l_l_gameKeyEvent jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -155,7 +155,7 @@ SYMBOL: FormInputProcessor__sinit 0 FormInputProcessor__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FormInputProcessor__m_keyReleasedByDevice_3__pOII ( l_this l_p_canvas l_p_keyCode l_p_deviceId -- jres )
+:: FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int ( l_this l_p_canvas l_p_keyCode l_p_deviceId -- jres )
     0 :> l_l_canvas!
     0 :> l_l_keyCode!
     0 :> l_l_deviceId!
@@ -174,7 +174,7 @@ SYMBOL: FormInputProcessor__sinit 0 FormInputProcessor__sinit set-global
             2 jx!
         ] when
         jx 0 = [
-            l_this FormInputProcessor__uget_platformKeyFactory l_l_input jm_isEnter_1__hO 0 number= not [
+            l_this FormInputProcessor__uget_platformKeyFactory l_l_input jm_isEnter_1__hO__xInput 0 number= not [
                 StringMaker__new_0 l_this FormInputProcessor__uget_inputFactory jgetf_KEY_CODE_LABEL jm_append_1__hS l_l_keyCode jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_this FormInputProcessor__uget_inputFactory jgetf_DEVICE_ID_LABEL jm_append_1__hS l_l_deviceId jm_appendint_1__hI jm_toString_0 l_this l_this FormInputProcessor__uget_gameInputStrings jgetf_KEY_RELEASED PreLogUtil__s_put_3__hSOU drop
                 jexc get-global 0 number= not [
                     2 jx!
@@ -187,19 +187,19 @@ SYMBOL: FormInputProcessor__sinit 0 FormInputProcessor__sinit set-global
                 ] when
                 jx 0 = [
                     l_l_canvas l_l_gameKeyEventSourceInterface!
-                    l_this FormInputProcessor__uget_gameKeyEventFactory l_l_gameKeyEventSourceInterface l_l_gameKey jm_getInstanceForInput_2__hOO l_l_gameKeyEvent!
+                    l_this FormInputProcessor__uget_gameKeyEventFactory l_l_gameKeyEventSourceInterface l_l_gameKey jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey l_l_gameKeyEvent!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this FormInputProcessor__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this FormInputProcessor__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this FormInputProcessor__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this FormInputProcessor__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

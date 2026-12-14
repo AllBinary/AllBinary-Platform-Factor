@@ -167,7 +167,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameNotificationHud__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_e!
@@ -176,7 +176,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     [
-        l_this l_l_graphics GameNotificationHud__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics GameNotificationHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -267,7 +267,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameNotificationHud__m_add_4__pSOOO ( l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent -- jres )
+:: PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean ( l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent -- jres )
     0 :> l_l_string!
     0 :> l_l_seconds!
     0 :> l_l_basicColor!
@@ -286,7 +286,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
             ] when
         ] when
         jx 0 = [
-            l_this PlayerGameNotificationHud__uget_permanentGameNotification l_l_string l_l_seconds l_l_basicColor jm_add_3__hSOO drop
+            l_this PlayerGameNotificationHud__uget_permanentGameNotification l_l_string l_l_seconds l_l_basicColor jm_add_3__hSOO__xString_Integer_BasicColor drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -298,7 +298,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
             ] when
         ] when
     ] [
-        l_this PlayerGameNotificationHud__uget_gameNotification l_l_string l_l_seconds l_l_basicColor jm_add_3__hSOO drop
+        l_this PlayerGameNotificationHud__uget_gameNotification l_l_string l_l_seconds l_l_basicColor jm_add_3__hSOO__xString_Integer_BasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -390,7 +390,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
             500 l_l_iTime!
         ] when
         l_this PlayerGameNotificationHud__uget_timeDelayHelper l_l_iTime jsetf_delay drop
-        l_this l_this PlayerGameNotificationHud__uget_gameNotification jgetf_colorList 0 jm_removeAt_1__hI jm_setBasicColorP_1__hO drop
+        l_this l_this PlayerGameNotificationHud__uget_gameNotification jgetf_colorList 0 jm_removeAt_1__hI jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -456,7 +456,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
         ] when
     ] when
     jx 0 = [
-        l_this l_this PlayerGameNotificationHud__uget_permanentGameNotification jgetf_colorList jgetf_objectArray l_l_index jr_aget jm_setBasicColorP_1__hO drop
+        l_this l_this PlayerGameNotificationHud__uget_permanentGameNotification jgetf_colorList jgetf_objectArray l_l_index jr_aget jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -487,16 +487,16 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameNotificationHud__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PlayerGameNotificationHud__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this PlayerGameNotificationHud__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this PlayerGameNotificationHud__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_this PlayerGameNotificationHud__uget_string GameNotificationHud__m_paintString_2__hOS drop
+        l_this l_l_graphics l_this PlayerGameNotificationHud__uget_string GameNotificationHud__m_paintString_2__hOS__xGraphics_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

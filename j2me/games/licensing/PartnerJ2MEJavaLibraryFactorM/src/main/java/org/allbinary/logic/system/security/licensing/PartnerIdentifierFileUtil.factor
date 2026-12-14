@@ -118,7 +118,7 @@ SYMBOL: PartnerIdentifierFileUtil__sv_instance 0 PartnerIdentifierFileUtil__sv_i
             ] when
         ] when
         jx 0 = [
-            l_l_inputStreamReader l_l_chars jm_read_1__hA l_l_size!
+            l_l_inputStreamReader l_l_chars jm_read_1__hA__xcharA l_l_size!
             jexc get-global 0 number= not [
                 2 jx!
             ] when

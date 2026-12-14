@@ -66,7 +66,7 @@ SYMBOL: SingletonAnimationInterfaceFactory__sinit 0 SingletonAnimationInterfaceF
         0 jret! 1 jx!
     ] when
     jret ;
-:: SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!
@@ -75,7 +75,7 @@ SYMBOL: SingletonAnimationInterfaceFactory__sinit 0 SingletonAnimationInterfaceF
         0 jret! 1 jx!
     ] when
     jret ;
-:: SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

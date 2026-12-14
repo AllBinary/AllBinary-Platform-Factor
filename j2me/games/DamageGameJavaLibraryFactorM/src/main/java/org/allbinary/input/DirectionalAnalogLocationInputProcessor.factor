@@ -170,7 +170,7 @@ SYMBOL: DirectionalAnalogLocationInputProcessor__sinit 0 DirectionalAnalogLocati
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DirectionalAnalogLocationInputProcessor__m_process_2__pOO ( l_this l_p_allbinaryLayerManager l_p_analogLocationInput -- jres )
+:: DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput ( l_this l_p_allbinaryLayerManager l_p_analogLocationInput -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_analogLocationInput!
     0 :> l_l_customGPoint!

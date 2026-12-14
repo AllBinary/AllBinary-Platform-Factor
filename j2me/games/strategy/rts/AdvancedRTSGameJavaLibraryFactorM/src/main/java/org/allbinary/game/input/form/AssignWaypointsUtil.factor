@@ -84,13 +84,13 @@ SYMBOL: AssignWaypointsUtil__sv_instance 0 AssignWaypointsUtil__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: AssignWaypointsUtil__m_set_2__pOO ( l_this l_p_unitLayer l_p_ownerAdvancedRTSGameLayer -- jres )
+:: AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer ( l_this l_p_unitLayer l_p_ownerAdvancedRTSGameLayer -- jres )
     0 :> l_l_unitLayer!
     0 :> l_l_ownerAdvancedRTSGameLayer!
     0 :> l_l_list!
     0 :> l_l_unitWaypointBehavior!
     0 :> l_l_index!
-    f :> l_jfirst_N79143!
+    f :> l_jfirst_N79158!
     0 :> l_l_ownedWaypointLayer!
     0 :> l_l_waypointLayer!
     0 :> l_l_e!
@@ -111,12 +111,12 @@ SYMBOL: AssignWaypointsUtil__sv_instance 0 AssignWaypointsUtil__sv_instance set-
         ] when
         jx 0 = [
             l_l_list jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N79143!
+            t l_jfirst_N79158!
             [
-                l_jfirst_N79143 not [
+                l_jfirst_N79158 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N79143!
+                f l_jfirst_N79158!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -127,7 +127,7 @@ SYMBOL: AssignWaypointsUtil__sv_instance 0 AssignWaypointsUtil__sv_instance set-
                     ] when
                 ] when
                 jx 0 = [
-                    l_this AssignWaypointsUtil__uget_WAYPOINT_EVENT l_l_ownedWaypointLayer jm_setRtsLayer_1__hO drop
+                    l_this AssignWaypointsUtil__uget_WAYPOINT_EVENT l_l_ownedWaypointLayer jm_setRtsLayer_1__hO__xRTSLayer drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -152,7 +152,7 @@ SYMBOL: AssignWaypointsUtil__sv_instance 0 AssignWaypointsUtil__sv_instance set-
         ] when
         jx 0 = [
             l_l_waypointLayer NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER number= not [
-                l_this AssignWaypointsUtil__uget_WAYPOINT_EVENT l_l_waypointLayer jm_setRtsLayer_1__hO drop
+                l_this AssignWaypointsUtil__uget_WAYPOINT_EVENT l_l_waypointLayer jm_setRtsLayer_1__hO__xPathFindingLayerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

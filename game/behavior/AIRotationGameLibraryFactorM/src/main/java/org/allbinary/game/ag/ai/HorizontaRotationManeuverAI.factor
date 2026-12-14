@@ -153,7 +153,7 @@ SYMBOL: HorizontaRotationManeuverAI__sinit 0 HorizontaRotationManeuverAI__sinit 
         0 jret! 1 jx!
     ] when
     jret ;
-:: HorizontaRotationManeuverAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_rotationAnimationInterface!
     0 :> l_l_angleIncrementInfo!

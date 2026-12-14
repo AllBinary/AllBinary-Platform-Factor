@@ -42,7 +42,7 @@ SYMBOL: BasicPlatormGeographicMapCellType__sinit 0 BasicPlatormGeographicMapCell
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_types SmallIntegerSingletonFactory__s_getInstance_0 l_l_type jm_getAt_1__hI jm_add_1__hU drop
+        l_l_types SmallIntegerSingletonFactory__s_getInstance_0 l_l_type jm_getAt_1__hI jm_add_1__hU__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -148,7 +148,7 @@ SYMBOL: BasicPlatormGeographicMapCellType__sinit 0 BasicPlatormGeographicMapCell
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicPlatormGeographicMapCellType__m_isType_1__pO ( l_this l_p_type -- jres )
+:: BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType ( l_this l_p_type -- jres )
     0 :> l_l_type!
     0 :> jret! 0 :> jx!
     l_p_type l_l_type!

@@ -318,16 +318,16 @@ SYMBOL: FeaturedResourceFactory__sinit 0 FeaturedResourceFactory__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: FeaturedResourceFactory__m_add_1__pO ( l_this l_p_featureInterface -- jres )
+:: FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface ( l_this l_p_featureInterface -- jres )
     0 :> l_l_featureInterface!
     0 :> jret! 0 :> jx!
     l_p_featureInterface l_l_featureInterface!
-    l_this FeaturedResourceFactory__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_featureInterface jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this FeaturedResourceFactory__uget_commonStrings jgetf_ADD jm_putF_3__hSOS drop
+    l_this FeaturedResourceFactory__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_featureInterface jm_toString_1__hO__xGameFeatureControlledInterface jm_append_1__hS jm_toString_0 l_this l_this FeaturedResourceFactory__uget_commonStrings jgetf_ADD jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this FeaturedResourceFactory__uget_list l_l_featureInterface jm_add_1__hO drop
+        l_this FeaturedResourceFactory__uget_list l_l_featureInterface jm_add_1__hO__xGameFeatureControlledInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

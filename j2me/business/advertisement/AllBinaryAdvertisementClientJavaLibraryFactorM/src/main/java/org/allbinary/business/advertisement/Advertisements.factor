@@ -73,12 +73,12 @@ SYMBOL: Advertisements__sinit 0 Advertisements__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Advertisements__m_addPage_1__pO ( l_this l_p_advertisementProcessorInterface -- jres )
+:: Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface ( l_this l_p_advertisementProcessorInterface -- jres )
     0 :> l_l_advertisementProcessorInterface!
     0 :> jret! 0 :> jx!
     l_p_advertisementProcessorInterface l_l_advertisementProcessorInterface!
-    l_this Advertisements__uget_pageList l_l_advertisementProcessorInterface jm_contains_1__hO 0 number= not not [
-        l_this Advertisements__uget_pageList l_l_advertisementProcessorInterface jm_add_1__hO drop
+    l_this Advertisements__uget_pageList l_l_advertisementProcessorInterface jm_contains_1__hO__xAdvertisementProcessorInterface 0 number= not not [
+        l_this Advertisements__uget_pageList l_l_advertisementProcessorInterface jm_add_1__hO__xAdvertisementProcessorInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -188,12 +188,12 @@ SYMBOL: Advertisements__sinit 0 Advertisements__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Advertisements__m_addBanner_1__pO ( l_this l_p_advertisementProcessorInterface -- jres )
+:: Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface ( l_this l_p_advertisementProcessorInterface -- jres )
     0 :> l_l_advertisementProcessorInterface!
     0 :> jret! 0 :> jx!
     l_p_advertisementProcessorInterface l_l_advertisementProcessorInterface!
-    l_this Advertisements__uget_bannerList l_l_advertisementProcessorInterface jm_contains_1__hO 0 number= not not [
-        l_this Advertisements__uget_bannerList l_l_advertisementProcessorInterface jm_add_1__hO drop
+    l_this Advertisements__uget_bannerList l_l_advertisementProcessorInterface jm_contains_1__hO__xAdvertisementProcessorInterface 0 number= not not [
+        l_this Advertisements__uget_bannerList l_l_advertisementProcessorInterface jm_add_1__hO__xAdvertisementProcessorInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

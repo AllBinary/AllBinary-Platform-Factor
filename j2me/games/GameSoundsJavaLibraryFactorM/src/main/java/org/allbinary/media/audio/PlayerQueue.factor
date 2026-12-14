@@ -80,14 +80,14 @@ SYMBOL: PlayerQueue__sv_TOTAL 0 PlayerQueue__sv_TOTAL set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlayerQueue__m_add_1__pO ( l_this l_p_sound -- jres )
+:: PlayerQueue__m_add_1__pO__xSound ( l_this l_p_sound -- jres )
     0 :> l_l_sound!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_sound l_l_sound!
     [
-        l_this PlayerQueue__uget_list l_l_sound jm_contains_1__hO 0 number= not not [
-            l_this PlayerQueue__uget_list l_l_sound jm_add_1__hO drop
+        l_this PlayerQueue__uget_list l_l_sound jm_contains_1__hO__xSound 0 number= not not [
+            l_this PlayerQueue__uget_list l_l_sound jm_add_1__hO__xSound drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

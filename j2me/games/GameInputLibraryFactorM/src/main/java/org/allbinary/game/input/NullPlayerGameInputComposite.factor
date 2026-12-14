@@ -68,7 +68,7 @@ SYMBOL: NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE 0 Null
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPlayerGameInputComposite__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     0 ;

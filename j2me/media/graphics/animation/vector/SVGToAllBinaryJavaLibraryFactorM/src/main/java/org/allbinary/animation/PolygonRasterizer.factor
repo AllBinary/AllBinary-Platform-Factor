@@ -55,7 +55,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PolygonRasterizer__m_getPixelBuffer_6__pSAAAII ( l_this l_p_svgPath l_p_pathX l_p_pathY l_p_pixelBuffer l_p_width l_p_height -- jres )
+:: PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int ( l_this l_p_svgPath l_p_pathX l_p_pathY l_p_pixelBuffer l_p_width l_p_height -- jres )
     0 :> l_l_svgPath!
     0 :> l_l_pathX!
     0 :> l_l_pathY!
@@ -72,7 +72,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
     l_p_pixelBuffer l_l_pixelBuffer!
     l_p_width l_l_width!
     l_p_height l_l_height!
-    l_l_svgPath l_l_pathX l_l_pathY l_l_pathX jr_alen PathParser__s_parsePath_4__hSAAI l_l_pointCount!
+    l_l_svgPath l_l_pathX l_l_pathY l_l_pathX jr_alen PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int l_l_pointCount!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -100,7 +100,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
         ] when
     ] when
     jx 0 = [
-        PolygonRasterizer__s_getInstance_0 l_l_pathX l_l_pathY l_l_pointCount l_l_pixelBuffer l_l_width l_l_height 4294902015 ji jm_fillPolygon_7__hAAIAIII drop
+        PolygonRasterizer__s_getInstance_0 l_l_pathX l_l_pathY l_l_pointCount l_l_pixelBuffer l_l_width l_l_height 4294902015 ji jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -112,7 +112,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PolygonRasterizer__m_fillPolygon_7__pAAIAIII ( l_this l_p_polyX l_p_polyY l_p_numPoints l_p_buffer l_p_width l_p_height l_p_colorRGB -- jres )
+:: PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int ( l_this l_p_polyX l_p_polyY l_p_numPoints l_p_buffer l_p_width l_p_height l_p_colorRGB -- jres )
     0 :> l_l_polyX!
     0 :> l_l_polyY!
     0 :> l_l_numPoints!
@@ -419,7 +419,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PolygonRasterizer__m_main_1__pA ( l_this l_p_args -- jres )
+:: PolygonRasterizer__m_main_1__pA__xStringA ( l_this l_p_args -- jres )
     0 :> l_l_args!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -449,7 +449,7 @@ SYMBOL: PolygonRasterizer__sv_instance 0 PolygonRasterizer__sv_instance set-glob
     ] when
     jx 0 = [
         "M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z" jr_str l_l_svgPath!
-        PolygonRasterizer__s_getInstance_0 l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height jm_getPixelBuffer_6__hSAAAII drop
+        PolygonRasterizer__s_getInstance_0 l_l_svgPath l_l_pathX l_l_pathY l_l_pixelBuffer l_l_width l_l_height jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

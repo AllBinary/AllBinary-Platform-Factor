@@ -57,7 +57,7 @@ SYMBOL: SelectAdvancedRTSLayerVisitor__sinit 0 SelectAdvancedRTSLayerVisitor__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SelectAdvancedRTSLayerVisitor__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_selectedLayer!
     0 :> l_l_rtsGameLayer!
@@ -66,7 +66,7 @@ SYMBOL: SelectAdvancedRTSLayerVisitor__sinit 0 SelectAdvancedRTSLayerVisitor__si
     0 :> l_l_currentRTSLayer!
     0 :> l_l_unitLayer!
     0 :> l_l_index!
-    f :> l_jfirst_N78922!
+    f :> l_jfirst_N78937!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
     l_l_anyType l_l_selectedLayer!
@@ -86,12 +86,12 @@ SYMBOL: SelectAdvancedRTSLayerVisitor__sinit 0 SelectAdvancedRTSLayerVisitor__si
             0 l_l_currentRTSLayer!
             0 l_l_unitLayer!
             l_l_list jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N78922!
+            t l_jfirst_N78937!
             [
-                l_jfirst_N78922 not [
+                l_jfirst_N78937 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N78922!
+                f l_jfirst_N78937!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -104,12 +104,12 @@ SYMBOL: SelectAdvancedRTSLayerVisitor__sinit 0 SelectAdvancedRTSLayerVisitor__si
                 jx 0 = [
                     l_l_currentRTSLayer jm_getType_0 UnitLayer__s_getStaticType_0 number= [
                         l_l_currentRTSLayer l_l_unitLayer!
-                        l_l_unitLayer l_l_rtsGameLayer jm_setParentLayer_1__hO drop
+                        l_l_unitLayer l_l_rtsGameLayer jm_setParentLayer_1__hO__xAdvancedRTSGameLayer drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                         jx 0 = [
-                            l_l_assignWaypointsUtil l_l_unitLayer l_l_rtsGameLayer jm_set_2__hOO drop
+                            l_l_assignWaypointsUtil l_l_unitLayer l_l_rtsGameLayer jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when

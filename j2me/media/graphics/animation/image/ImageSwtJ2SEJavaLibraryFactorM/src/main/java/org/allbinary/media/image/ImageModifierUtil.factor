@@ -90,11 +90,11 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     0 ;
-:: ImageModifierUtil__m_setColor_4__pOOIO ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
+:: ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
     0 :> l_l_unusedOriginalImage!
     0 :> l_l_image!
     0 :> l_l_imageIndex!
@@ -112,9 +112,9 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     0 :> l_l_bx!
     0 :> l_l_index3!
     0 :> l_l_index!
-    f :> l_jfirst_N74799!
+    f :> l_jfirst_N75051!
     0 :> l_l_index2!
-    f :> l_jfirst_N74807!
+    f :> l_jfirst_N75059!
     0 :> jret! 0 :> jx!
     l_p_unusedOriginalImage l_l_unusedOriginalImage!
     l_p_image l_l_image!
@@ -162,23 +162,23 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
             0 l_l_bx!
             0 l_l_index3!
             0 l_l_index!
-            t l_jfirst_N74799!
+            t l_jfirst_N75051!
             [
-                l_jfirst_N74799 not [
+                l_jfirst_N75051 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N74799!
+                f l_jfirst_N75051!
                 l_l_index l_l_width < not [
                     2 jx!
                 ] when
                 jx 0 = [
                     0 l_l_index2!
-                    t l_jfirst_N74807!
+                    t l_jfirst_N75059!
                     [
-                        l_jfirst_N74807 not [
+                        l_jfirst_N75059 not [
                             l_l_index2 1 + ji l_l_index2!
                         ] when
-                        f l_jfirst_N74807!
+                        f l_jfirst_N75059!
                         l_l_index2 l_l_height < not [
                             2 jx!
                         ] when
@@ -238,7 +238,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_changeColor_4__pOOIO ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
+:: ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_basicColor -- jres )
     0 :> l_l_unusedOriginalImage!
     0 :> l_l_image!
     0 :> l_l_imageIndex!
@@ -256,7 +256,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     0 :> l_l_imageData!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N76794!
+    f :> l_jfirst_N77046!
     0 :> jret! 0 :> jx!
     l_p_unusedOriginalImage l_l_unusedOriginalImage!
     l_p_image l_l_image!
@@ -264,7 +264,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     l_p_basicColor l_l_basicColor!
     l_this ImageModifierUtil__uget_features OpenGLFeatureFactory__s_getInstance_0 jgetf_OPENGL jm_isFeature_1__hU 0 number= not [
         l_l_image jm_getType_0 OpenGLESImage__sget_TYPE >= [
-            l_l_image SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_openGLESImage!
+            l_l_image SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_openGLESImage!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -330,12 +330,12 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         l_l_imageData jgetf_depth 24 number= [
             l_l_imageData jgetf_data jr_alen l_l_size!
             0 l_l_index!
-            t l_jfirst_N76794!
+            t l_jfirst_N77046!
             [
-                l_jfirst_N76794 not [
+                l_jfirst_N77046 not [
                     l_l_index 4 + ji l_l_index!
                 ] when
-                f l_jfirst_N76794!
+                f l_jfirst_N77046!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -389,7 +389,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_setAlpha_4__pOOII ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_alphaInt -- jres )
+:: ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int ( l_this l_p_unusedOriginalImage l_p_image l_p_imageIndex l_p_alphaInt -- jres )
     0 :> l_l_unusedOriginalImage!
     0 :> l_l_image!
     0 :> l_l_imageIndex!
@@ -402,7 +402,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     l_p_alphaInt l_l_alphaInt!
     l_this ImageModifierUtil__uget_features OpenGLFeatureFactory__s_getInstance_0 jgetf_OPENGL jm_isFeature_1__hU 0 number= not [
         l_l_image jm_getType_0 OpenGLESImage__sget_TYPE >= [
-            l_l_image SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_openGLESImage!
+            l_l_image SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_openGLESImage!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -419,7 +419,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         ] when
     ] when
     jx 0 = [
-        l_this l_l_image l_l_alphaInt jm_setAlphaSWT_2__hOI drop
+        l_this l_l_image l_l_alphaInt jm_setAlphaSWT_2__hOI__xImage_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -428,7 +428,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_setAlphaSWT_2__pOI ( l_this l_p_image l_p_alphaInt -- jres )
+:: ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int ( l_this l_p_image l_p_alphaInt -- jres )
     0 :> l_l_image!
     0 :> l_l_alphaInt!
     0 :> l_l_alpha!
@@ -462,13 +462,13 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_getImageArray_1__pA ( l_this l_p_originalImageArray -- jres )
+:: ImageModifierUtil__m_getImageArray_1__pA__xImageA ( l_this l_p_originalImageArray -- jres )
     0 :> l_l_originalImageArray!
     0 :> l_l_newImageArray!
     0 :> l_l_size!
     0 :> l_l_originalImage!
     0 :> l_l_index!
-    f :> l_jfirst_N78557!
+    f :> l_jfirst_N78809!
     0 :> l_l_image!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
@@ -483,12 +483,12 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
             l_l_newImageArray jr_alen l_l_size!
             0 l_l_originalImage!
             0 l_l_index!
-            t l_jfirst_N78557!
+            t l_jfirst_N78809!
             [
-                l_jfirst_N78557 not [
+                l_jfirst_N78809 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N78557!
+                f l_jfirst_N78809!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -499,7 +499,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
                     ] when
                 ] when
                 jx 0 = [
-                    l_this ImageModifierUtil__uget_imageCopyUtil l_l_originalImage jm_createImage_1__hO l_l_image!
+                    l_this ImageModifierUtil__uget_imageCopyUtil l_l_originalImage jm_createImage_1__hO__xImage l_l_image!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -552,7 +552,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageModifierUtil__m_handleImage_3__pAIO ( l_this l_p_imageArray l_p_index l_p_image -- jres )
+:: ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image ( l_this l_p_imageArray l_p_index l_p_image -- jres )
     0 :> l_l_imageArray!
     0 :> l_l_index!
     0 :> l_l_image!

@@ -70,7 +70,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_commandListener jm_initCommands_1__hO drop
+        l_this l_l_commandListener jm_initCommands_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -147,7 +147,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameDifficultyOptions__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: GameDifficultyOptions__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> l_l_gameCommandsFactory!
     0 :> jret! 0 :> jx!
@@ -169,7 +169,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -200,7 +200,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameDifficultyOptions__m_add_3__pOSI ( l_this l_p_list l_p_name l_p_option -- jres )
+:: GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int ( l_this l_p_list l_p_name l_p_option -- jres )
     0 :> l_l_list!
     0 :> l_l_name!
     0 :> l_l_option!
@@ -209,7 +209,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
     l_p_list l_l_list!
     l_p_name l_l_name!
     l_p_option l_l_option!
-    l_this l_l_list l_l_name l_l_option jm_getChoiceGroup_3__hOSI l_l_choiceGroup!
+    l_this l_l_list l_l_name l_l_option jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int l_l_choiceGroup!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -231,7 +231,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameDifficultyOptions__m_getChoiceGroup_3__pOSI ( l_this l_p_list l_p_name l_p_option -- jres )
+:: GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int ( l_this l_p_list l_p_name l_p_option -- jres )
     0 :> l_l_list!
     0 :> l_l_name!
     0 :> l_l_option!
@@ -241,7 +241,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
     0 :> l_l_size!
     0 :> l_l_anyType!
     0 :> l_l_index!
-    f :> l_jfirst_N80069!
+    f :> l_jfirst_N80178!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_p_name l_l_name!
@@ -261,12 +261,12 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
     jx 0 = [
         0 l_l_anyType!
         0 l_l_index!
-        t l_jfirst_N80069!
+        t l_jfirst_N80178!
         [
-            l_jfirst_N80069 not [
+            l_jfirst_N80178 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80069!
+            f l_jfirst_N80178!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

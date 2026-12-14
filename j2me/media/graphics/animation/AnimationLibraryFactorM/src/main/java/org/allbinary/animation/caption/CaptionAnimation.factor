@@ -74,7 +74,7 @@ SYMBOL: CaptionAnimation__sinit 0 CaptionAnimation__sinit set-global
     jret ;
 :: CaptionAnimation__m_nextFrame_0 ( l_this -- jres )
     0 ;
-:: CaptionAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -82,12 +82,12 @@ SYMBOL: CaptionAnimation__sinit 0 CaptionAnimation__sinit set-global
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this CaptionAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji jm_paintXY_3__hOII drop
+    l_this CaptionAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CaptionAnimation__uget_overlayAnimationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_this CaptionAnimation__uget_dx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji l_this CaptionAnimation__uget_dy + ji jm_paintXY_3__hOII drop
+        l_this CaptionAnimation__uget_overlayAnimationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_this CaptionAnimation__uget_dx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji l_this CaptionAnimation__uget_dy + ji jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -96,7 +96,7 @@ SYMBOL: CaptionAnimation__sinit 0 CaptionAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CaptionAnimation__m_paintThreedXYZ_4__pOIII ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
+:: CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -106,12 +106,12 @@ SYMBOL: CaptionAnimation__sinit 0 CaptionAnimation__sinit set-global
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
-    l_this CaptionAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji l_l_z jm_paintThreedXYZ_4__hOIII drop
+    l_this CaptionAnimation__uget_animationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji l_l_z jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CaptionAnimation__uget_overlayAnimationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_this CaptionAnimation__uget_dx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji l_this CaptionAnimation__uget_dy + ji l_l_z jm_paintThreedXYZ_4__hOIII drop
+        l_this CaptionAnimation__uget_overlayAnimationInterface l_l_graphics l_l_x l_this CaptionAnimation__uget_captionDx + ji l_this CaptionAnimation__uget_dx + ji l_l_y l_this CaptionAnimation__uget_captionDy + ji l_this CaptionAnimation__uget_dy + ji l_l_z jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

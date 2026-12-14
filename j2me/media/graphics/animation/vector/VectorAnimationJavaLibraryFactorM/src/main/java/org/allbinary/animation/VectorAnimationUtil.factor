@@ -70,7 +70,7 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI ( l_this l_p_vector l_p_pointsPerFrame -- jres )
+:: VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int ( l_this l_p_vector l_p_pointsPerFrame -- jres )
     0 :> l_l_vector!
     0 :> l_l_pointsPerFrame!
     0 :> l_l_size!
@@ -114,7 +114,7 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_nextBasicArrayList jm_toFrameArrayFromPointBasicArrayList_1__hO l_l_framePoints!
+                l_this l_l_nextBasicArrayList jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList l_l_framePoints!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -161,7 +161,7 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO ( l_this l_p_vector -- jres )
+:: VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList ( l_this l_p_vector -- jres )
     0 :> l_l_vector!
     0 :> l_l_size!
     0 :> l_l_points!
@@ -203,7 +203,7 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_nextBasicArrayList jm_toFrameArrayFromPointBasicArrayList_1__hO l_l_framePoints!
+                l_this l_l_nextBasicArrayList jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList l_l_framePoints!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -256,7 +256,7 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO ( l_this l_p_list -- jres )
+:: VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_points!
     0 :> l_l_size!

@@ -64,7 +64,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOf_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOf_2__pAI__xAnyA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> jret! 0 :> jx!
@@ -75,7 +75,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfType_3__pAIO ( l_this l_p_original l_p_newLength l_p_newType -- jres )
+:: ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class ( l_this l_p_original l_p_newLength l_p_newType -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_newType!
@@ -101,7 +101,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfbyte_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -125,7 +125,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfshort_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOfshort_2__pAI__xshortA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -149,7 +149,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfint_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOfint_2__pAI__xintA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -173,7 +173,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOflong_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOflong_2__pAI__xlongA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -197,7 +197,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfchar_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOfchar_2__pAI__xcharA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -221,7 +221,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOffloat_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -245,7 +245,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfdouble_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -269,7 +269,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_copyOfboolean_2__pAI ( l_this l_p_original l_p_newLength -- jres )
+:: ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int ( l_this l_p_original l_p_newLength -- jres )
     0 :> l_l_original!
     0 :> l_l_newLength!
     0 :> l_l_copy!
@@ -293,7 +293,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_reverse_1__pA ( l_this l_p_intArray -- jres )
+:: ArrayUtil__m_reverse_1__pA__xintA ( l_this l_p_intArray -- jres )
     0 :> l_l_intArray!
     0 :> l_l_length!
     0 :> l_l_temp!
@@ -342,7 +342,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_flip_3__pAII ( l_this l_p_intArray l_p_width l_p_height -- jres )
+:: ArrayUtil__m_flip_3__pAII__xintA_int_int ( l_this l_p_intArray l_p_width l_p_height -- jres )
     0 :> l_l_intArray!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -418,7 +418,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA ( l_this l_p_twoDimensionalIntArray -- jres )
+:: ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA ( l_this l_p_twoDimensionalIntArray -- jres )
     0 :> l_l_twoDimensionalIntArray!
     0 :> l_l_stringBuffer!
     0 :> l_l_commonSeps!
@@ -518,7 +518,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_toStringFromObjectArray_1__pA ( l_this l_p_objectArray -- jres )
+:: ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA ( l_this l_p_objectArray -- jres )
     0 :> l_l_objectArray!
     0 :> l_l_stringBuffer!
     0 :> l_l_commonSeps!
@@ -572,7 +572,7 @@ SYMBOL: ArrayUtil__sv_instance 0 ArrayUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ArrayUtil__m_toStringFromByteArray_1__pA ( l_this l_p_byteArray -- jres )
+:: ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA ( l_this l_p_byteArray -- jres )
     0 :> l_l_byteArray!
     0 :> l_l_stringBuffer!
     0 :> l_l_commonSeps!

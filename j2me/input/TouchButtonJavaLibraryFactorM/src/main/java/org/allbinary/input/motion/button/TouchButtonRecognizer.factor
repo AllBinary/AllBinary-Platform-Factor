@@ -105,14 +105,14 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonRecognizer__m_processRelease_2__pOI ( l_this l_p_touchButtonInput l_p_deviceId -- jres )
+:: TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int ( l_this l_p_touchButtonInput l_p_deviceId -- jres )
     0 :> l_l_touchButtonInput!
     0 :> l_l_deviceId!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
     l_p_deviceId l_l_deviceId!
-    l_this TouchButtonRecognizer__uget_releaseHelper l_l_touchButtonInput l_l_deviceId jm_release_2__hOI drop
+    l_this TouchButtonRecognizer__uget_releaseHelper l_l_touchButtonInput l_l_deviceId jm_release_2__hOI__xTouchButtonInput_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -123,19 +123,19 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this TouchButtonRecognizer__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+        l_this TouchButtonRecognizer__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this TouchButtonRecognizer__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+        l_this TouchButtonRecognizer__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_remove_1__hO drop
+        l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_remove_1__hO__xTouchButtonInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -154,19 +154,19 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
     0 :> l_l_point!
     0 :> l_l_touchButton!
     0 :> l_l_index!
-    f :> l_jfirst_N70813!
+    f :> l_jfirst_N70825!
     0 :> jret! 0 :> jx!
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_deviceId l_l_deviceId!
     l_this TouchButtonRecognizer__uget_lastPressedTouchButtonInput l_l_touchButtonInput!
-    l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_contains_1__hO 0 number= not [
+    l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_contains_1__hO__xTouchButtonInput 0 number= not [
         l_this BasicTouchInputFactory__s_getInstance_0 jgetf_NONE TouchButtonRecognizer__uset_lastPressedTouchButtonInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this l_l_touchButtonInput l_l_deviceId jm_processRelease_2__hOI drop
+            l_this l_l_touchButtonInput l_l_deviceId jm_processRelease_2__hOI__xTouchButtonInput_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -184,12 +184,12 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
             0 l_l_point!
             0 l_l_touchButton!
             l_l_list jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N70813!
+            t l_jfirst_N70825!
             [
-                l_jfirst_N70813 not [
+                l_jfirst_N70825 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N70813!
+                f l_jfirst_N70825!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -218,7 +218,7 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
                             2 jx!
                         ] when
                         jx 0 = [
-                            l_this l_l_touchButtonInput l_l_deviceId jm_processRelease_2__hOI drop
+                            l_this l_l_touchButtonInput l_l_deviceId jm_processRelease_2__hOI__xTouchButtonInput_int drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -255,7 +255,7 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
     0 :> l_l_touchButtonInput!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N71611!
+    f :> l_jfirst_N71623!
     0 :> jret! 0 :> jx!
     l_p_x l_l_x!
     l_p_y l_l_y!
@@ -271,12 +271,12 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
         0 l_l_touchButtonInput!
         0 l_l_gameKeyEvent!
         l_l_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N71611!
+        t l_jfirst_N71623!
         [
-            l_jfirst_N71611 not [
+            l_jfirst_N71623 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N71611!
+            f l_jfirst_N71623!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -305,14 +305,14 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_contains_1__hO 0 number= not not [
-                            l_this TouchButtonRecognizer__uget_releaseHelper l_l_touchButtonInput l_l_deviceId jm_release_2__hOI drop
+                        l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_contains_1__hO__xTouchButtonInput 0 number= not not [
+                            l_this TouchButtonRecognizer__uget_releaseHelper l_l_touchButtonInput l_l_deviceId jm_release_2__hOI__xTouchButtonInput_int drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                             jx 0 = [
                                 l_this l_l_touchButtonInput TouchButtonRecognizer__uset_lastPressedTouchButtonInput drop
-                                l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_add_1__hO drop
+                                l_this TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton l_l_touchButtonInput jm_add_1__hO__xTouchButtonInput drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
@@ -324,13 +324,13 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
                                 ] when
                             ] when
                             jx 0 = [
-                                l_this TouchButtonRecognizer__uget_downGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                                l_this TouchButtonRecognizer__uget_downGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
                             ] when
                             jx 0 = [
-                                l_this TouchButtonRecognizer__uget_downGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                                l_this TouchButtonRecognizer__uget_downGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when

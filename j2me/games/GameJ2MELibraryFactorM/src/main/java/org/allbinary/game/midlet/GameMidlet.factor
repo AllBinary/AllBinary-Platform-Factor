@@ -211,7 +211,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
         ] when
     ] when
     jx 0 = [
-        GameFeatureEventHandler__s_getInstance_0 ChangedGameFeatureListener__s_getInstance_0 jm_addListenerInterface_1__hU drop
+        GameFeatureEventHandler__s_getInstance_0 ChangedGameFeatureListener__s_getInstance_0 jm_addListenerInterface_1__hU__xChangedGameFeatureListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -619,7 +619,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMidlet__m_commandAction_2__pOO ( l_this l_p_command l_p_displayable -- jres )
+:: GameMidlet__m_commandAction_2__pOO__xCommand_Displayable ( l_this l_p_command l_p_displayable -- jres )
     0 :> l_l_command!
     0 :> l_l_displayable!
     0 :> l_l_displayableAsString!
@@ -685,7 +685,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
             l_l_allbinaryGameCanvasRunnableInterface l_l_gameCanvasRunnableInterface!
             l_l_command l_l_gameCommandsFactory jgetf_SHOW_GAME_CANVAS number= [
                 l_this jm_getDisplay_0 jm_getCurrent_0 l_l_gameCanvasRunnableInterface number= not [ l_l_allbinaryGameCanvasRunnableInterface jm_getType_0 NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE jm_getType_0 number= not ] [ f ] if [
-                    l_this l_l_gameCanvasRunnableInterface jm_setDisplay_1__hO drop
+                    l_this l_l_gameCanvasRunnableInterface jm_setDisplay_1__hO__xDisplayable drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -704,7 +704,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this l_l_gameCanvasRunnableInterface jm_setDisplay_1__hO drop
+                        l_this l_l_gameCanvasRunnableInterface jm_setDisplay_1__hO__xDisplayable drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -724,7 +724,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                             ] when
                         ] when
                         jx 0 = [
-                            GameMidletEventHandler__s_getInstance_0 l_this DemoGameMidletStateFactory__s_getInstance_0 jgetf_NONE DemoGameMidletEvent__new_2 jm_fireEvent_1__hO drop
+                            GameMidletEventHandler__s_getInstance_0 l_this DemoGameMidletStateFactory__s_getInstance_0 jgetf_NONE DemoGameMidletEvent__new_2 jm_fireEvent_1__hO__xDemoGameMidletEvent drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -788,8 +788,8 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                         ] when
                                     ] when
                                     jx 0 = [
-                                        l_l_list jm_size_0 0 > [ l_l_inApplicationPurchaseFactory l_l_lockableFeature jm_isPurchased_1__hO 0 number= not not ] [ f ] if [
-                                            l_l_inApplicationPurchaseFactory l_l_lockableFeature jm_purchase_1__hO drop
+                                        l_l_list jm_size_0 0 > [ l_l_inApplicationPurchaseFactory l_l_lockableFeature jm_isPurchased_1__hO__xLockableFeature 0 number= not not ] [ f ] if [
+                                            l_l_inApplicationPurchaseFactory l_l_lockableFeature jm_purchase_1__hO__xLockableFeature drop
                                             jexc get-global 0 number= not [
                                                 2 jx!
                                             ] when
@@ -848,7 +848,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                         2 jx!
                                                     ] when
                                                     jx 0 = [
-                                                        l_this l_l_displayable jm_setDisplay_1__hO drop
+                                                        l_this l_l_displayable jm_setDisplay_1__hO__xDisplayable drop
                                                         jexc get-global 0 number= not [
                                                             2 jx!
                                                         ] when
@@ -867,7 +867,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                             ] when
                                                         ] when
                                                         jx 0 = [
-                                                            l_this l_l_displayable jm_setDisplay_1__hO drop
+                                                            l_this l_l_displayable jm_setDisplay_1__hO__xDisplayable drop
                                                             jexc get-global 0 number= not [
                                                                 2 jx!
                                                             ] when
@@ -926,7 +926,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                                 l_l_command l_l_gameCommandsFactory jgetf_DEFAULT_OPTIONS number= [
                                                                     l_l_displayable l_l_tempDisplayable!
                                                                     l_l_tempDisplayable jclass jcid_GameOptionsForm jisa [
-                                                                        GameFeatureFormUtil__s_getInstance_0 l_l_tempDisplayable jm_setDefault_1__hO drop
+                                                                        GameFeatureFormUtil__s_getInstance_0 l_l_tempDisplayable jm_setDefault_1__hO__xCommandForm drop
                                                                         jexc get-global 0 number= not [
                                                                             2 jx!
                                                                         ] when
@@ -948,11 +948,11 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                                             ] when
                                                                         ] when
                                                                     ] [
-                                                                        HighScoreCommandsFactory__s_getInstance_0 l_l_command jm_isHighScoreCommand_1__hO 0 number= not [
+                                                                        HighScoreCommandsFactory__s_getInstance_0 l_l_command jm_isHighScoreCommand_1__hO__xCommand 0 number= not [
                                                                             l_l_displayable l_l_tempDisplayable!
                                                                             l_l_tempDisplayable jclass jcid_HighScoresCanvas jisa [
                                                                                 l_l_tempDisplayable l_l_highScoresCanvas!
-                                                                                l_l_highScoresCanvas l_l_command jm_updateCommand_1__hO drop
+                                                                                l_l_highScoresCanvas l_l_command jm_updateCommand_1__hO__xCommand drop
                                                                                 jexc get-global 0 number= not [
                                                                                     2 jx!
                                                                                 ] when
@@ -1043,7 +1043,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                                                                     ] when
                                                                                                 ] when
                                                                                                 jx 0 = [
-                                                                                                    l_l_inGameOptionsForm l_l_allbinaryGameCanvasRunnableInterface jm_setItemStateListener_1__hO drop
+                                                                                                    l_l_inGameOptionsForm l_l_allbinaryGameCanvasRunnableInterface jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface drop
                                                                                                     jexc get-global 0 number= not [
                                                                                                         2 jx!
                                                                                                     ] when
@@ -1061,7 +1061,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                                                                         2 jx!
                                                                                                     ] when
                                                                                                     jx 0 = [
-                                                                                                        GameFeatureFormUtil__s_getInstance_0 l_l_inGameOptionsForm jm_setDefault_1__hO drop
+                                                                                                        GameFeatureFormUtil__s_getInstance_0 l_l_inGameOptionsForm jm_setDefault_1__hO__xInGameOptionsForm drop
                                                                                                         jexc get-global 0 number= not [
                                                                                                             2 jx!
                                                                                                         ] when
@@ -1207,7 +1207,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                                                                                             2 jx!
                                                                                                                         ] when
                                                                                                                         jx 0 = [
-                                                                                                                            l_this l_this "Load Game" jr_str l_l_layerManager jm_getBackgroundBasicColor_0 l_l_layerManager jm_getForegroundBasicColor_0 LoadGameForm__new_4 jm_setLoadGameForm_1__hO drop
+                                                                                                                            l_this l_this "Load Game" jr_str l_l_layerManager jm_getBackgroundBasicColor_0 l_l_layerManager jm_getForegroundBasicColor_0 LoadGameForm__new_4 jm_setLoadGameForm_1__hO__xLoadGameForm drop
                                                                                                                             jexc get-global 0 number= not [
                                                                                                                                 2 jx!
                                                                                                                             ] when
@@ -1244,7 +1244,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                                                                                                                                 2 jx!
                                                                                                                             ] when
                                                                                                                             jx 0 = [
-                                                                                                                                l_this l_l_keyValuePersistance l_l_index jm_get_1__hI jm_setStartStateHashtable_1__hU drop
+                                                                                                                                l_this l_l_keyValuePersistance l_l_index jm_get_1__hI jm_setStartStateHashtable_1__hU__xABHashtable drop
                                                                                                                                 jexc get-global 0 number= not [
                                                                                                                                     2 jx!
                                                                                                                                 ] when
@@ -1525,7 +1525,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMidlet__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -1701,7 +1701,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMidlet__m_setGameCanvasRunnableInterface_1__pO ( l_this l_p_gameCanvasRunnableInterface -- jres )
+:: GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface ( l_this l_p_gameCanvasRunnableInterface -- jres )
     0 :> l_l_gameCanvasRunnableInterface!
     l_p_gameCanvasRunnableInterface l_l_gameCanvasRunnableInterface!
     l_this l_l_gameCanvasRunnableInterface GameMidlet__uset_allbinaryGameCanvasRunnableInterface drop
@@ -1787,13 +1787,13 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
             ] when
             jx 0 = [
                 0 l_l_key!
-                [ jx 0 = [ l_this GameMidlet__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-                    l_this GameMidlet__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO l_l_key!
+                [ jx 0 = [ l_this GameMidlet__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+                    l_this GameMidlet__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration l_l_key!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_hashtable l_l_key l_l_currentHashtable l_l_key jm_get_1__hO jm_put_2__hOU drop
+                        l_l_hashtable l_l_key l_l_currentHashtable l_l_key jm_get_1__hO__xAny jm_put_2__hOU__xAny_V drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -1812,7 +1812,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMidlet__m_setLoadGameForm_1__pO ( l_this l_p_loadGameForm -- jres )
+:: GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm ( l_this l_p_loadGameForm -- jres )
     0 :> l_l_loadGameForm!
     l_p_loadGameForm l_l_loadGameForm!
     l_this l_l_loadGameForm GameMidlet__uset_loadGameForm drop

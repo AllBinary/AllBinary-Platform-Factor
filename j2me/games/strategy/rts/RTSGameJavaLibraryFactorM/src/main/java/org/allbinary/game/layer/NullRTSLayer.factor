@@ -71,7 +71,7 @@ SYMBOL: NullRTSLayer__sv_NULL_RTS_LAYER 0 NullRTSLayer__sv_NULL_RTS_LAYER set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRTSLayer__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
@@ -113,7 +113,7 @@ SYMBOL: NullRTSLayer__sv_NULL_RTS_LAYER 0 NullRTSLayer__sv_NULL_RTS_LAYER set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO ( l_this l_p_currentScrollSelectionForm -- jres )
+:: NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm ( l_this l_p_currentScrollSelectionForm -- jres )
     0 :> l_l_currentScrollSelectionForm!
     0 :> jret! 0 :> jx!
     l_p_currentScrollSelectionForm l_l_currentScrollSelectionForm!
@@ -145,7 +145,7 @@ SYMBOL: NullRTSLayer__sv_NULL_RTS_LAYER 0 NullRTSLayer__sv_NULL_RTS_LAYER set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRTSLayer__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -157,7 +157,7 @@ SYMBOL: NullRTSLayer__sv_NULL_RTS_LAYER 0 NullRTSLayer__sv_NULL_RTS_LAYER set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRTSLayer__m_onDestroyed_1__pO ( l_this l_p_destroyedEvent -- jres )
+:: NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent ( l_this l_p_destroyedEvent -- jres )
     0 :> l_l_destroyedEvent!
     0 :> jret! 0 :> jx!
     l_p_destroyedEvent l_l_destroyedEvent!
@@ -169,7 +169,7 @@ SYMBOL: NullRTSLayer__sv_NULL_RTS_LAYER 0 NullRTSLayer__sv_NULL_RTS_LAYER set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRTSLayer__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -198,7 +198,7 @@ SYMBOL: NullRTSLayer__sv_NULL_RTS_LAYER 0 NullRTSLayer__sv_NULL_RTS_LAYER set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullRTSLayer__m_add_1__pO ( l_this l_p_sound -- jres )
+:: NullRTSLayer__m_add_1__pO__xSound ( l_this l_p_sound -- jres )
     0 :> l_l_sound!
     0 :> jret! 0 :> jx!
     l_p_sound l_l_sound!

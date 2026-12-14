@@ -79,12 +79,12 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PressGameKeyEventHandler__m_addListener_1__pO ( l_this l_p_playerGameInput -- jres )
+:: PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput ( l_this l_p_playerGameInput -- jres )
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_p_playerGameInput l_l_playerGameInput!
-    l_this PressGameKeyEventHandler__uget_list l_l_playerGameInput jm_contains_1__hO 0 number= not not [
-        l_this PressGameKeyEventHandler__uget_list l_l_playerGameInput jm_add_1__hO drop
+    l_this PressGameKeyEventHandler__uget_list l_l_playerGameInput jm_contains_1__hO__xPlayerGameInput 0 number= not not [
+        l_this PressGameKeyEventHandler__uget_list l_l_playerGameInput jm_add_1__hO__xPlayerGameInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -109,16 +109,16 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: PressGameKeyEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this PressGameKeyEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this PressGameKeyEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -127,7 +127,7 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: PressGameKeyEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     f :> l_jfirst_N68945!
@@ -149,7 +149,7 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_playerGameInput l_l_eventObject jm_onPressGameKeyEvent_1__hO drop
+                    l_l_playerGameInput l_l_eventObject jm_onPressGameKeyEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -179,7 +179,7 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO drop
+        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -188,7 +188,7 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: PressGameKeyEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: PressGameKeyEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_pressGameKeyEventListenerInterface!
@@ -196,7 +196,7 @@ SYMBOL: PressGameKeyEventHandler__sv_instance 0 PressGameKeyEventHandler__sv_ins
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_pressGameKeyEventListenerInterface!
-    l_l_pressGameKeyEventListenerInterface l_l_eventObject jm_onPressGameKeyEvent_1__hO drop
+    l_l_pressGameKeyEventListenerInterface l_l_eventObject jm_onPressGameKeyEvent_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

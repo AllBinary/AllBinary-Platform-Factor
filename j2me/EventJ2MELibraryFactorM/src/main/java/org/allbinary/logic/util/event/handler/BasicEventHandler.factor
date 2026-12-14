@@ -90,7 +90,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_addListeners_1__pO ( l_this l_p_vector -- jres )
+:: BasicEventHandler__m_addListeners_1__pO__xBasicArrayList ( l_this l_p_vector -- jres )
     0 :> l_l_vector!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_size!
@@ -121,7 +121,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_eventListenerInterface jm_addListenerInterface_1__hO drop
+                l_this l_l_eventListenerInterface jm_addListenerInterface_1__hO__xEventListenerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -136,7 +136,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_removeListeners_1__pO ( l_this l_p_vector -- jres )
+:: BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList ( l_this l_p_vector -- jres )
     0 :> l_l_vector!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_size!
@@ -167,7 +167,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_eventListenerInterface jm_removeListener_1__hO drop
+                l_this l_l_eventListenerInterface jm_removeListener_1__hO__xEventListenerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -182,12 +182,12 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_addListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO 0 number= not not [
-        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO__xEventListenerInterface 0 number= not not [
+        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -196,12 +196,12 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_addListenerInterface_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO 0 number= not not [
-        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO__xEventListenerInterface 0 number= not not [
+        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -210,11 +210,11 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_removeListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -222,11 +222,11 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -234,7 +234,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
@@ -250,7 +250,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_eventObject l_l_eventListenerInterface jm_process_2__hOO drop
+                l_this l_l_eventObject l_l_eventListenerInterface jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -284,13 +284,13 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_l_eventListenerInterface l_l_eventObject jm_onEvent_1__hO drop
+    l_l_eventListenerInterface l_l_eventObject jm_onEvent_1__hO__xAllBinaryEventObject drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

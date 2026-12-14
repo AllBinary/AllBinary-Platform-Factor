@@ -91,7 +91,7 @@ SYMBOL: KeySpecFactory__sv_instance 0 KeySpecFactory__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: KeySpecFactory__m_getInstance_2__pSA ( l_this l_p_algorithm l_p_keyData -- jres )
+:: KeySpecFactory__m_getInstance_2__pSA__xString_byteA ( l_this l_p_algorithm l_p_keyData -- jres )
     0 :> l_l_algorithm!
     0 :> l_l_keyData!
     0 :> l_l_tsUtil!

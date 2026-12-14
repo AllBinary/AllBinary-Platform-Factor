@@ -83,7 +83,7 @@ SYMBOL: TileLayerPositionIntoViewPosition__sinit 0 TileLayerPositionIntoViewPosi
         0 jret! 1 jx!
     ] when
     jret ;
-:: TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO ( l_this l_p_tiledLayer -- jres )
+:: TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer ( l_this l_p_tiledLayer -- jres )
     0 :> l_l_tiledLayer!
     l_p_tiledLayer l_l_tiledLayer!
     l_this l_l_tiledLayer TileLayerPositionIntoViewPosition__uset_tiledLayer drop

@@ -69,7 +69,7 @@ SYMBOL: ImageCompleteUtil__sv_instance 0 ImageCompleteUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCompleteUtil__m_waitForImage_2__pOS ( l_this l_p_image l_p_name -- jres )
+:: ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String ( l_this l_p_image l_p_name -- jres )
     0 :> l_l_image!
     0 :> l_l_name!
     l_p_image l_l_image!

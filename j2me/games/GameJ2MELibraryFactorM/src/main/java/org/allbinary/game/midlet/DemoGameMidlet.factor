@@ -93,7 +93,7 @@ SYMBOL: DemoGameMidlet__sinit 0 DemoGameMidlet__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoGameMidlet__m_createGameCanvasRunnable_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
@@ -136,7 +136,7 @@ SYMBOL: DemoGameMidlet__sinit 0 DemoGameMidlet__sinit set-global
         ] when
     ] when
     jx 0 = [
-        PrimaryThreadPool__s_getInstance_0 l_this DemoRunnable__new_1 jm_runTask_1__hO drop
+        PrimaryThreadPool__s_getInstance_0 l_this DemoRunnable__new_1 jm_runTask_1__hO__xDemoRunnable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -180,7 +180,7 @@ SYMBOL: DemoGameMidlet__sinit 0 DemoGameMidlet__sinit set-global
         ] when
     ] when
     jx 0 = [
-        PrimaryThreadPool__s_getInstance_0 l_this l_l_hashtable CreateGameRunnable__new_2 jm_runTask_1__hO drop
+        PrimaryThreadPool__s_getInstance_0 l_this l_l_hashtable CreateGameRunnable__new_2 jm_runTask_1__hO__xCreateGameRunnable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

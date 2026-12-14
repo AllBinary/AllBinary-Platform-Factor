@@ -91,7 +91,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
+:: GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
     0 :> l_l_fromGeographicMapCellPosition!
     0 :> l_l_toGeographicMapCellPosition!
     0 :> l_l_fromColumn!
@@ -165,7 +165,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
+:: GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
     0 :> l_l_fromGeographicMapCellPosition!
     0 :> l_l_toGeographicMapCellPosition!
     0 :> l_l_fromColumn!
@@ -263,7 +263,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
+:: GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
     0 :> l_l_fromGeographicMapCellPosition!
     0 :> l_l_toGeographicMapCellPosition!
     0 :> l_l_fromColumn!
@@ -328,7 +328,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         ] when
     ] when
     jx 0 = [
-        l_l_stringMaker l_l_fromGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO jm_append_1__hS " == " jr_str jm_append_1__hS l_l_toGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO jm_append_1__hS jm_toString_0 l_l_string!
+        l_l_stringMaker l_l_fromGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition jm_append_1__hS " == " jr_str jm_append_1__hS l_l_toGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition jm_append_1__hS jm_toString_0 l_l_string!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -349,7 +349,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
+:: GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_fromGeographicMapCellPosition l_p_toGeographicMapCellPosition -- jres )
     0 :> l_l_fromGeographicMapCellPosition!
     0 :> l_l_toGeographicMapCellPosition!
     0 :> l_l_fromColumn!
@@ -445,7 +445,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_l_fromGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_l_fromGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -457,7 +457,7 @@ SYMBOL: GeographicMapDirectionUtil__sv_instance 0 GeographicMapDirectionUtil__sv
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_l_toGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_l_toGeographicMapCellPosition CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

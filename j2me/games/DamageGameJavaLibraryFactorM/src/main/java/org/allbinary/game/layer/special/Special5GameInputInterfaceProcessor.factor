@@ -55,13 +55,13 @@ SYMBOL: Special5GameInputInterfaceProcessor__sinit 0 Special5GameInputInterfaceP
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Special5GameInputInterfaceProcessor__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: Special5GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this Special5GameInputInterfaceProcessor__uget_specialGameInputInterface l_l_allbinaryLayerManager l_l_gameKeyEvent jm_special5_2__hOO drop
+    l_this Special5GameInputInterfaceProcessor__uget_specialGameInputInterface l_l_allbinaryLayerManager l_l_gameKeyEvent jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

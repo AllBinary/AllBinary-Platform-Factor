@@ -63,7 +63,7 @@ SYMBOL: CustomGameMenuUtil__sinit 0 CustomGameMenuUtil__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_canvas AppletUtil__s_isAppletLoader_1__hO 0 number= not [
+        l_l_canvas AppletUtil__s_isAppletLoader_1__hO__xMyCanvas 0 number= not [
         ] [
             J2MEUtil__s_isHTML_0 0 number= not [
             ] [

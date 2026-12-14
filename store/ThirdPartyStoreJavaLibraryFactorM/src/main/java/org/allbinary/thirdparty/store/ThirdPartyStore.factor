@@ -57,7 +57,7 @@ SYMBOL: ThirdPartyStore__sinit 0 ThirdPartyStore__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ThirdPartyStore__m_authorize_1__pO ( l_this l_p_clientInformationInterface -- jres )
+:: ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface ( l_this l_p_clientInformationInterface -- jres )
     0 :> l_l_clientInformationInterface!
     l_p_clientInformationInterface l_l_clientInformationInterface!
     0 ;

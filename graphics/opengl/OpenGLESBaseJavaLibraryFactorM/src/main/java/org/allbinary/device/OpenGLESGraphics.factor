@@ -54,11 +54,11 @@ SYMBOL: OpenGLESGraphics__sinit 0 OpenGLESGraphics__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGraphics__m_updateGL_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESGraphics__m_updateGL_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;
-:: OpenGLESGraphics__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESGraphics__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;
@@ -77,7 +77,7 @@ SYMBOL: OpenGLESGraphics__sinit 0 OpenGLESGraphics__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGraphics__m_setFontDebug_2__pOO ( l_this l_p_font l_p_fontDebug -- jres )
+:: OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase ( l_this l_p_font l_p_fontDebug -- jres )
     0 :> l_l_font!
     0 :> l_l_fontDebug!
     0 :> jret! 0 :> jx!

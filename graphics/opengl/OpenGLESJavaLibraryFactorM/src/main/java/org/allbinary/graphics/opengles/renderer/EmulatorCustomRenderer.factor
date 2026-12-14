@@ -73,7 +73,7 @@ SYMBOL: EmulatorCustomRenderer__sinit 0 EmulatorCustomRenderer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO ( l_this l_p_gl l_p_eglConfig -- jres )
+:: EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig ( l_this l_p_gl l_p_eglConfig -- jres )
     0 :> l_l_gl!
     0 :> l_l_eglConfig!
     0 :> l_l_initEmulatorFactory!

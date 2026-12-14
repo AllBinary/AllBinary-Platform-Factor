@@ -126,7 +126,7 @@ SYMBOL: HighScoreTextBox__sinit 0 HighScoreTextBox__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoreTextBox__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: HighScoreTextBox__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -147,7 +147,7 @@ SYMBOL: HighScoreTextBox__sinit 0 HighScoreTextBox__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -257,16 +257,16 @@ SYMBOL: HighScoreTextBox__sinit 0 HighScoreTextBox__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreTextBox__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoreTextBox__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics CustomTextBox__m_paint_1__hO drop
+    l_this l_l_graphics CustomTextBox__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this HighScoreTextBox__uget_paintable l_l_graphics jm_paint_1__hO drop
+        l_this HighScoreTextBox__uget_paintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

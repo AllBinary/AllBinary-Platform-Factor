@@ -78,7 +78,7 @@ SYMBOL: CommandCurrentSelectionFormFactory__sinit 0 CommandCurrentSelectionFormF
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO drop
+            l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO__xRectangle_FormType drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

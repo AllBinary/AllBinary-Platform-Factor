@@ -69,13 +69,13 @@ SYMBOL: InGameMenuBehavior__sv_instanceC 0 InGameMenuBehavior__sv_instanceC set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO ( l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent -- jres )
+:: InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent ( l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> l_l_displayChangeEvent!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     l_p_displayChangeEvent l_l_displayChangeEvent!
-    l_l_allBinaryGameCanvas l_l_displayChangeEvent jm_updateMenuFromEvent_1__hO drop
+    l_l_allBinaryGameCanvas l_l_displayChangeEvent jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -83,11 +83,11 @@ SYMBOL: InGameMenuBehavior__sv_instanceC 0 InGameMenuBehavior__sv_instanceC set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameMenuBehavior__m_initSpecialPaint_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
-    l_l_allBinaryGameCanvas l_l_allBinaryGameCanvas GameCanvasNonBotPaintable__new_1 jm_setNonBotPaintableP_1__hO drop
+    l_l_allBinaryGameCanvas l_l_allBinaryGameCanvas GameCanvasNonBotPaintable__new_1 jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -95,19 +95,7 @@ SYMBOL: InGameMenuBehavior__sv_instanceC 0 InGameMenuBehavior__sv_instanceC set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameMenuBehavior__m_initMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
-    0 :> l_l_allBinaryGameCanvas!
-    0 :> jret! 0 :> jx!
-    l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
-    l_l_allBinaryGameCanvas jm_initMenu2_0 drop
-    jexc get-global 0 number= not [
-        0 jret! 1 jx!
-    ] when
-    jx 0 = [
-        0 jret! 1 jx!
-    ] when
-    jret ;
-:: InGameMenuBehavior__m_updateMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -119,7 +107,19 @@ SYMBOL: InGameMenuBehavior__sv_instanceC 0 InGameMenuBehavior__sv_instanceC set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameMenuBehavior__m_popupMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
+    0 :> l_l_allBinaryGameCanvas!
+    0 :> jret! 0 :> jx!
+    l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
+    l_l_allBinaryGameCanvas jm_initMenu2_0 drop
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
@@ -131,7 +131,7 @@ SYMBOL: InGameMenuBehavior__sv_instanceC 0 InGameMenuBehavior__sv_instanceC set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameMenuBehavior__m_closeMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!

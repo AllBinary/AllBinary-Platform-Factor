@@ -94,11 +94,11 @@ SYMBOL: ABTextFieldItem__sinit 0 ABTextFieldItem__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ABTextFieldItem__m_setBackgroundBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     0 ;
-:: ABTextFieldItem__m_setForegroundBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     0 ;

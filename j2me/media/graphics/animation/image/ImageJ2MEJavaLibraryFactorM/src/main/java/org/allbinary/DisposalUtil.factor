@@ -69,11 +69,11 @@ SYMBOL: DisposalUtil__sv_instance 0 DisposalUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DisposalUtil__m_disposeImage_1__pO ( l_this l_p_image -- jres )
+:: DisposalUtil__m_disposeImage_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     l_p_image l_l_image!
     0 ;
-:: DisposalUtil__m_disposeResource_1__pO ( l_this l_p_resource -- jres )
+:: DisposalUtil__m_disposeResource_1__pO__xResource ( l_this l_p_resource -- jres )
     0 :> l_l_resource!
     0 :> jret! 0 :> jx!
     l_p_resource l_l_resource!

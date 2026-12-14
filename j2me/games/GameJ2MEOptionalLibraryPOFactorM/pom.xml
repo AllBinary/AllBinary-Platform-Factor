@@ -63,7 +63,7 @@
         <module>../../../../workfactor/j2me/media/graphics/FormJSEJavaLibraryFactorM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryFactorM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryFactorM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryFactorM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryFactorM</module>-->
 

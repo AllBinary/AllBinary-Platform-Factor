@@ -393,12 +393,12 @@ SYMBOL: ScrollMapPlayerGameInput__sinit 0 ScrollMapPlayerGameInput__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollMapPlayerGameInput__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_size!
     0 :> l_l_key!
     0 :> l_l_index!
-    f :> l_jfirst_N81940!
+    f :> l_jfirst_N82018!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -411,12 +411,12 @@ SYMBOL: ScrollMapPlayerGameInput__sinit 0 ScrollMapPlayerGameInput__sinit set-gl
         jx 0 = [
             0 l_l_key!
             0 l_l_index!
-            t l_jfirst_N81940!
+            t l_jfirst_N82018!
             [
-                l_jfirst_N81940 not [
+                l_jfirst_N82018 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N81940!
+                f l_jfirst_N82018!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

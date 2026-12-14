@@ -80,7 +80,7 @@ SYMBOL: TerrainEventCircularStaticPool__sv_instance 0 TerrainEventCircularStatic
     jret ;
 :: TerrainEventCircularStaticPool__m_init_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this TerrainEventCircularStaticPool__uget_EVENT_POOL TerrainEventFactory__new_0 jm_initAllBinaryEventCircularPool_1__hO drop
+    l_this TerrainEventCircularStaticPool__uget_EVENT_POOL TerrainEventFactory__new_0 jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -88,7 +88,7 @@ SYMBOL: TerrainEventCircularStaticPool__sv_instance 0 TerrainEventCircularStatic
         0 jret! 1 jx!
     ] when
     jret ;
-:: TerrainEventCircularStaticPool__m_getNext_1__pO ( l_this l_p_basicTerrainInfo -- jres )
+:: TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo ( l_this l_p_basicTerrainInfo -- jres )
     0 :> l_l_basicTerrainInfo!
     0 :> l_l_trackingEvent!
     0 :> jret! 0 :> jx!
@@ -98,7 +98,7 @@ SYMBOL: TerrainEventCircularStaticPool__sv_instance 0 TerrainEventCircularStatic
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_trackingEvent l_l_basicTerrainInfo jm_setBasicTerrainInfoForCircularStaticPool_1__hO drop
+        l_l_trackingEvent l_l_basicTerrainInfo jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

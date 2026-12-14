@@ -64,14 +64,14 @@ SYMBOL: CollidableDestroyableDamageableBehavior__sinit 0 CollidableDestroyableDa
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+:: CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collisionLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collisionLayer l_l_collisionLayer!
     l_l_ownerLayer jm_getGroupInterface_0 0 jr_aget l_l_collisionLayer jm_getGroupInterface_0 0 jr_aget number= not [
-        l_this l_l_ownerLayer l_l_collisionLayer CollidableBaseBehavior__m_isCollision_2__hOO jret! 1 jx!
+        l_this l_l_ownerLayer l_l_collisionLayer CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
@@ -80,7 +80,7 @@ SYMBOL: CollidableDestroyableDamageableBehavior__sinit 0 CollidableDestroyableDa
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_ownerCollidableDestroyableDamageableLayer!
@@ -98,7 +98,7 @@ SYMBOL: CollidableDestroyableDamageableBehavior__sinit 0 CollidableDestroyableDa
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!
@@ -115,7 +115,7 @@ SYMBOL: CollidableDestroyableDamageableBehavior__sinit 0 CollidableDestroyableDa
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!

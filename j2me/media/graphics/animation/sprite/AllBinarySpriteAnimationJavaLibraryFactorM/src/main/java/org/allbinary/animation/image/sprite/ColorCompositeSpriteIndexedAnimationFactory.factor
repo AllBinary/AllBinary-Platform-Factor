@@ -89,7 +89,7 @@ SYMBOL: ColorCompositeSpriteIndexedAnimationFactory__sinit 0 ColorCompositeSprit
         0 jret! 1 jx!
     ] when
     jret ;
-:: ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!

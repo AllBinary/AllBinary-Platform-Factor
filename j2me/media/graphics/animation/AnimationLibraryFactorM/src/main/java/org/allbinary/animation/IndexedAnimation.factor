@@ -135,7 +135,7 @@ SYMBOL: IndexedAnimation__sinit 0 IndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: IndexedAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: IndexedAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -146,7 +146,7 @@ SYMBOL: IndexedAnimation__sinit 0 IndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: IndexedAnimation__m_setState_1__pO ( l_this l_p_indexedAnimation -- jres )
+:: IndexedAnimation__m_setState_1__pO__xIndexedAnimation ( l_this l_p_indexedAnimation -- jres )
     0 :> l_l_indexedAnimation!
     0 :> jret! 0 :> jx!
     l_p_indexedAnimation l_l_indexedAnimation!

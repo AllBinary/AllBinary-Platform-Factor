@@ -88,7 +88,7 @@ SYMBOL: ExceptionUtil__sv_PRETEND_EXCEPTION 0 ExceptionUtil__sv_PRETEND_EXCEPTIO
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ExceptionUtil__m_getStackTrace_1__pO ( l_this l_p_e -- jres )
+:: ExceptionUtil__m_getStackTrace_1__pO__xThrowable ( l_this l_p_e -- jres )
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_e l_l_e!

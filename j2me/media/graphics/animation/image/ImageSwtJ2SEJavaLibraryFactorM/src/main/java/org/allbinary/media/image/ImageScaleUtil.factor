@@ -109,7 +109,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageScaleUtil__m_createImage2_7__pOODDDDZ ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached -- jres )
+:: ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_originalImage!
     0 :> l_l_scaleNominatorX!
@@ -125,12 +125,12 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
     l_p_scaleNominatorY l_l_scaleNominatorY!
     l_p_scaleDenominatorY l_l_scaleDenominatorY!
     l_p_cached l_l_cached!
-    l_this l_l_imageCache l_l_originalImage l_l_scaleNominatorX l_l_scaleDenominatorX l_l_scaleNominatorY l_l_scaleDenominatorY l_l_cached 1 jm_createImage3_8__hOODDDDZZ jret! 1 jx!
+    l_this l_l_imageCache l_l_originalImage l_l_scaleNominatorX l_l_scaleDenominatorX l_l_scaleNominatorY l_l_scaleDenominatorY l_l_cached 1 jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageScaleUtil__m_createImage3_8__pOODDDDZZ ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached l_p_mutable -- jres )
+:: ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ( l_this l_p_imageCache l_p_originalImage l_p_scaleNominatorX l_p_scaleDenominatorX l_p_scaleNominatorY l_p_scaleDenominatorY l_p_cached l_p_mutable -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_originalImage!
     0 :> l_l_scaleNominatorX!
@@ -177,7 +177,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
     jx 0 = [
         l_l_scaleNominatorX l_l_scaleDenominatorX /f jd2f l_l_scaleX!
         l_l_scaleNominatorY l_l_scaleDenominatorY /f jd2f l_l_scaleY!
-        l_this ImageScaleUtil__uget_imageCopyUtil l_l_originalImage l_l_scaleX l_l_width >float jd2f * jd2f jr_d2i l_l_scaleY l_l_height >float jd2f * jd2f jr_d2i l_l_mutable jm_createImageWH_4__hOIIZ l_l_scaledImage!
+        l_this ImageScaleUtil__uget_imageCopyUtil l_l_originalImage l_l_scaleX l_l_width >float jd2f * jd2f jr_d2i l_l_scaleY l_l_height >float jd2f * jd2f jr_d2i l_l_mutable jm_createImageWH_4__hOIIZ__xImage_int_int_boolean l_l_scaledImage!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -189,7 +189,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageScaleUtil__m_scale2_8__pOAAIDDDD ( l_this l_p_originalImage l_p_originalImageArray l_p_ximageToShowArray l_p_unused l_p_scaleX l_p_scaleY l_p_maxScaleX l_p_maxScaleY -- jres )
+:: ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ( l_this l_p_originalImage l_p_originalImageArray l_p_ximageToShowArray l_p_unused l_p_scaleX l_p_scaleY l_p_maxScaleX l_p_maxScaleY -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_originalImageArray!
     0 :> l_l_ximageToShowArray!
@@ -207,7 +207,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
     l_p_scaleY l_l_scaleY!
     l_p_maxScaleX l_l_maxScaleX!
     l_p_maxScaleY l_l_maxScaleY!
-    l_this l_l_originalImage l_l_originalImageArray l_l_ximageToShowArray l_l_unused l_l_scaleX l_l_scaleY l_l_maxScaleX l_l_maxScaleY 1 jm_scale_9__hOAAIDDDDZ drop
+    l_this l_l_originalImage l_l_originalImageArray l_l_ximageToShowArray l_l_unused l_l_scaleX l_l_scaleY l_l_maxScaleX l_l_maxScaleY 1 jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -215,7 +215,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageScaleUtil__m_scale_9__pOAAIDDDDZ ( l_this l_p_originalImage l_p_originalImageArray l_p_ximageToShowArray l_p_unused l_p_scaleX l_p_scaleY l_p_maxScaleX l_p_maxScaleY l_p_mutable -- jres )
+:: ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean ( l_this l_p_originalImage l_p_originalImageArray l_p_ximageToShowArray l_p_unused l_p_scaleX l_p_scaleY l_p_maxScaleX l_p_maxScaleY l_p_mutable -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_originalImageArray!
     0 :> l_l_ximageToShowArray!
@@ -249,7 +249,7 @@ SYMBOL: ImageScaleUtil__sv_instance 0 ImageScaleUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this ImageScaleUtil__uget_imageCopyUtil l_l_originalImage l_l_scaleX l_l_width >float jd2f * jd2f jr_d2i l_l_scaleY l_l_height >float jd2f * jd2f jr_d2i l_l_mutable jm_createImageWH_4__hOIIZ l_l_scaledImage!
+        l_this ImageScaleUtil__uget_imageCopyUtil l_l_originalImage l_l_scaleX l_l_width >float jd2f * jd2f jr_d2i l_l_scaleY l_l_height >float jd2f * jd2f jr_d2i l_l_mutable jm_createImageWH_4__hOIIZ__xImage_int_int_boolean l_l_scaledImage!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

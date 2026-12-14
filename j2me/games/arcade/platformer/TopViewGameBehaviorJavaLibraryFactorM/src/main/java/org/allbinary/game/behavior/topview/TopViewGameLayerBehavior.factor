@@ -89,7 +89,7 @@ SYMBOL: TopViewGameLayerBehavior__sinit 0 TopViewGameLayerBehavior__sinit set-gl
         l_this 1 TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt drop
     ] when
     0 ;
-:: TopViewGameLayerBehavior__m_land_1__pO ( l_this l_p_velocityProperties -- jres )
+:: TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties ( l_this l_p_velocityProperties -- jres )
     0 :> l_l_velocityProperties!
     0 :> jret! 0 :> jx!
     l_p_velocityProperties l_l_velocityProperties!
@@ -113,7 +113,7 @@ SYMBOL: TopViewGameLayerBehavior__sinit 0 TopViewGameLayerBehavior__sinit set-gl
     l_this 1 TopViewGameLayerBehavior__uset_isJumpAction drop
     l_this 0 TopViewGameLayerBehavior__uset_isJumpOver drop
     0 ;
-:: TopViewGameLayerBehavior__m_up_4__pOOOI ( l_this l_p_velocityProperties l_p_acceleration l_p_jumpBehavior l_p_accelerationMultiplier -- jres )
+:: TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int ( l_this l_p_velocityProperties l_p_acceleration l_p_jumpBehavior l_p_accelerationMultiplier -- jres )
     0 :> l_l_velocityProperties!
     0 :> l_l_acceleration!
     0 :> l_l_jumpBehavior!
@@ -164,7 +164,7 @@ SYMBOL: TopViewGameLayerBehavior__sinit 0 TopViewGameLayerBehavior__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: TopViewGameLayerBehavior__m_inputFrames_1__pO ( l_this l_p_velocityProperties -- jres )
+:: TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties ( l_this l_p_velocityProperties -- jres )
     0 :> l_l_velocityProperties!
     l_p_velocityProperties l_l_velocityProperties!
     l_this TopViewGameLayerBehavior__uget_gravityActionIndex 0 > [ l_l_velocityProperties jm_getVelocityYBasicDecimalP_0 jm_getUnscaled_0 0 > ] [ f ] if [

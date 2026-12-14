@@ -69,7 +69,7 @@ SYMBOL: OpenGLESImageTranslate__sv_instance 0 OpenGLESImageTranslate__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImageTranslate__m_translate_4__pOODD ( l_this l_p_gl l_p_openGLESImage l_p_x l_p_y -- jres )
+:: OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float ( l_this l_p_gl l_p_openGLESImage l_p_x l_p_y -- jres )
     0 :> l_l_gl!
     0 :> l_l_openGLESImage!
     0 :> l_l_x!
@@ -79,7 +79,7 @@ SYMBOL: OpenGLESImageTranslate__sv_instance 0 OpenGLESImageTranslate__sv_instanc
     l_p_openGLESImage l_l_openGLESImage!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_l_openGLESImage jgetf_imageProcessor l_l_gl l_l_x l_l_y jm_translate_3__hODD drop
+    l_l_openGLESImage jgetf_imageProcessor l_l_gl l_l_x l_l_y jm_translate_3__hODD__xGL10_float_float drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -87,7 +87,7 @@ SYMBOL: OpenGLESImageTranslate__sv_instance 0 OpenGLESImageTranslate__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImageTranslate__m_translate2_2__pOO ( l_this l_p_gl l_p_openGLESImage -- jres )
+:: OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage ( l_this l_p_gl l_p_openGLESImage -- jres )
     0 :> l_l_gl!
     0 :> l_l_openGLESImage!
     l_p_gl l_l_gl!

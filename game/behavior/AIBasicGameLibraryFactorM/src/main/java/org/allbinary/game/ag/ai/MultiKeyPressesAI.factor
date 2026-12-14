@@ -80,7 +80,7 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultiKeyPressesAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     0 ;
@@ -89,9 +89,9 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
     0 :> l_l_keys!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71785!
+    f :> l_jfirst_N71843!
     0 :> l_l_key!
-    f :> l_jfirst_N71564!
+    f :> l_jfirst_N71622!
     0 :> jret! 0 :> jx!
     l_this jm_getGameInput_0 l_l_gameInput!
     jexc get-global 0 number= not [
@@ -102,12 +102,12 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
         l_l_keys jr_alen l_l_size!
         l_this jm_isOn_0 0 number= not [
             0 l_l_index!
-            t l_jfirst_N71785!
+            t l_jfirst_N71843!
             [
-                l_jfirst_N71785 not [
+                l_jfirst_N71843 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N71785!
+                f l_jfirst_N71843!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -132,12 +132,12 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
             ] when
         ] [
             0 l_l_index!
-            t l_jfirst_N71564!
+            t l_jfirst_N71622!
             [
-                l_jfirst_N71564 not [
+                l_jfirst_N71622 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N71564!
+                f l_jfirst_N71622!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

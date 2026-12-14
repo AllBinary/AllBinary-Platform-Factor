@@ -80,7 +80,7 @@ SYMBOL: UnitItemArrayFactory__sv_ITEMS 0 UnitItemArrayFactory__sv_ITEMS set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UnitItemArrayFactory__m_createFlagItem_2__pOO ( l_this l_p_flagResources l_p_layerInterfaceFactoryInterface -- jres )
+:: UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface ( l_this l_p_flagResources l_p_layerInterfaceFactoryInterface -- jres )
     0 :> l_l_flagResources!
     0 :> l_l_layerInterfaceFactoryInterface!
     0 :> l_l_name!
@@ -102,13 +102,13 @@ SYMBOL: UnitItemArrayFactory__sv_ITEMS 0 UnitItemArrayFactory__sv_ITEMS set-glob
         ] when
     ] when
     jx 0 = [
-        l_this l_l_flagResources l_l_name l_l_layerInterfaceFactoryInterface jm_createNamedFlagItem_3__hOSO jret! 1 jx!
+        l_this l_l_flagResources l_l_name l_l_layerInterfaceFactoryInterface jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO ( l_this l_p_flagResources l_p_name l_p_layerInterfaceFactoryInterface -- jres )
+:: UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface ( l_this l_p_flagResources l_p_name l_p_layerInterfaceFactoryInterface -- jres )
     0 :> l_l_flagResources!
     0 :> l_l_name!
     0 :> l_l_layerInterfaceFactoryInterface!
@@ -156,19 +156,19 @@ SYMBOL: UnitItemArrayFactory__sv_ITEMS 0 UnitItemArrayFactory__sv_ITEMS set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitItemArrayFactory__m_indexOf_1__pO ( l_this l_p_basicGameResources -- jres )
+:: UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources ( l_this l_p_basicGameResources -- jres )
     0 :> l_l_basicGameResources!
     0 :> l_l_index!
-    f :> l_jfirst_N78789!
+    f :> l_jfirst_N79033!
     0 :> jret! 0 :> jx!
     l_p_basicGameResources l_l_basicGameResources!
     l_this UnitItemArrayFactory__uget_resources jr_alen 1 - ji l_l_index!
-    t l_jfirst_N78789!
+    t l_jfirst_N79033!
     [
-        l_jfirst_N78789 not [
+        l_jfirst_N79033 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N78789!
+        f l_jfirst_N79033!
         l_l_index 0 >= not [
             2 jx!
         ] when

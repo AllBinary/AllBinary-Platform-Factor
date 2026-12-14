@@ -69,7 +69,7 @@ SYMBOL: LocationPaintable__sv_instance 0 LocationPaintable__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: LocationPaintable__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

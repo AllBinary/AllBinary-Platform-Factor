@@ -69,7 +69,7 @@ SYMBOL: GameNotificationEvent__sinit 0 GameNotificationEvent__sinit set-global
     ] when
     jx 0 = [
         l_this l_l_seconds GameNotificationEvent__uset_seconds drop
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -125,7 +125,7 @@ SYMBOL: GameNotificationEvent__sinit 0 GameNotificationEvent__sinit set-global
     l_p_string l_l_string!
     l_this l_l_string GameNotificationEvent__uset_string drop
     0 ;
-:: GameNotificationEvent__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor GameNotificationEvent__uset_basicColor drop

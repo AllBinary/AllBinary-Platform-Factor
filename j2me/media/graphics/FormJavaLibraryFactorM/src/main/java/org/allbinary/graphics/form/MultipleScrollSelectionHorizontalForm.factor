@@ -77,7 +77,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO drop
+        l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO__xRectangle_FormType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -134,7 +134,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO ( l_this l_p_graphics -- jres )
+:: MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -152,14 +152,14 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionHorizontalForm__m_init_2__pOO ( l_this l_p_rectangle l_p_formType -- jres )
+:: MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType ( l_this l_p_rectangle l_p_formType -- jres )
     0 :> l_l_rectangle!
     0 :> l_l_formType!
     0 :> l_l_formTypeFactory!
     0 :> jret! 0 :> jx!
     l_p_rectangle l_l_rectangle!
     l_p_formType l_l_formType!
-    l_this l_l_rectangle l_l_formType ScrollSelectionForm__m_init_2__hOO drop
+    l_this l_l_rectangle l_l_formType ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -196,7 +196,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -221,7 +221,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!
@@ -234,12 +234,12 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintItem_5__hOIOII l_this MultipleScrollSelectionHorizontalForm__uget_border + ji l_l_dx2!
+    l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_this MultipleScrollSelectionHorizontalForm__uget_border + ji l_l_dx2!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MultipleScrollSelectionHorizontalForm__uget_paintable l_l_graphics l_l_index l_l_dx l_l_dy jm_paint_4__hOIII drop
+        l_this MultipleScrollSelectionHorizontalForm__uget_paintable l_l_graphics l_l_index l_l_dx l_l_dy jm_paint_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -252,7 +252,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int ( l_this l_p_graphics l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     0 :> l_l_item!
@@ -264,12 +264,12 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintItem_5__hOIOII drop
+    l_this l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MultipleScrollSelectionHorizontalForm__uget_paintable l_l_graphics l_l_index l_l_dx l_l_dy jm_paint_4__hOIII drop
+        l_this MultipleScrollSelectionHorizontalForm__uget_paintable l_l_graphics l_l_index l_l_dx l_l_dy jm_paint_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -288,7 +288,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MultipleScrollSelectionHorizontalForm__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_start!
     0 :> l_l_size!
@@ -296,12 +296,12 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
     0 :> l_l_dy!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N77537!
+    f :> l_jfirst_N77557!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     [
-        l_this MultipleScrollSelectionHorizontalForm__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+        l_this MultipleScrollSelectionHorizontalForm__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -320,7 +320,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         jx 0 = [
             l_this MultipleScrollSelectionHorizontalForm__uget_x l_l_dx!
             l_this MultipleScrollSelectionHorizontalForm__uget_y l_l_dy!
-            l_this MultipleScrollSelectionHorizontalForm__uget_rectPaintable l_l_graphics jm_paint_1__hO drop
+            l_this MultipleScrollSelectionHorizontalForm__uget_rectPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -334,12 +334,12 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         jx 0 = [
             0 l_l_item!
             l_l_start l_l_index!
-            t l_jfirst_N77537!
+            t l_jfirst_N77557!
             [
-                l_jfirst_N77537 not [
+                l_jfirst_N77557 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N77537!
+                f l_jfirst_N77557!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -362,7 +362,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
                     ] when
                 ] when
                 jx 0 = [
-                    l_this MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paint_5__hOIOII l_l_dx!
+                    l_this MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable l_l_graphics l_l_index l_l_item l_l_dx l_l_dy jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int l_l_dx!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

@@ -103,9 +103,9 @@ SYMBOL: CustomMapGenerator__sinit 0 CustomMapGenerator__sinit set-global
     0 :> l_l_mapArray!
     0 :> l_l_startIndex2!
     0 :> l_l_index!
-    f :> l_jfirst_N77438!
+    f :> l_jfirst_N77453!
     0 :> l_l_index2!
-    f :> l_jfirst_N77446!
+    f :> l_jfirst_N77461!
     0 :> jret! 0 :> jx!
     l_this CustomMapGenerator__uget_raceTrackGeographicMap jm_getRaceTrackData_0 jm_getMapArray_0 l_l_mapArray!
     jexc get-global 0 number= not [
@@ -119,23 +119,23 @@ SYMBOL: CustomMapGenerator__sinit 0 CustomMapGenerator__sinit set-global
     ] when
     jx 0 = [
         l_l_mapArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N77438!
+        t l_jfirst_N77453!
         [
-            l_jfirst_N77438 not [
+            l_jfirst_N77453 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N77438!
+            f l_jfirst_N77453!
             l_l_index 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
                 l_l_startIndex2 l_l_index2!
-                t l_jfirst_N77446!
+                t l_jfirst_N77461!
                 [
-                    l_jfirst_N77446 not [
+                    l_jfirst_N77461 not [
                         l_l_index2 1 - ji l_l_index2!
                     ] when
-                    f l_jfirst_N77446!
+                    f l_jfirst_N77461!
                     l_l_index2 0 >= not [
                         2 jx!
                     ] when
@@ -191,8 +191,8 @@ SYMBOL: CustomMapGenerator__sinit 0 CustomMapGenerator__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this CustomMapGenerator__uget_dropCellPositionHistory l_l_cellPosition jm_isCellPositionWithDrop_1__hO 0 number= not [
-            l_this CustomMapGenerator__uget_dropCellPositionHistory l_l_cellPosition jm_getLayerInterface_1__hO l_l_layer!
+        l_this CustomMapGenerator__uget_dropCellPositionHistory l_l_cellPosition jm_isCellPositionWithDrop_1__hO__xCellPosition 0 number= not [
+            l_this CustomMapGenerator__uget_dropCellPositionHistory l_l_cellPosition jm_getLayerInterface_1__hO__xCellPosition l_l_layer!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

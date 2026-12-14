@@ -66,7 +66,7 @@ SYMBOL: ABStringComponent__sv_NULL_STRING_COMPONENT 0 ABStringComponent__sv_NULL
         0 jret! 1 jx!
     ] when
     jret ;
-:: ABStringComponent__m_setForegroundBasicColor_1__pO ( l_this l_p_foregroundBasicColor -- jres )
+:: ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor ( l_this l_p_foregroundBasicColor -- jres )
     0 :> l_l_foregroundBasicColor!
     l_p_foregroundBasicColor l_l_foregroundBasicColor!
     0 ;

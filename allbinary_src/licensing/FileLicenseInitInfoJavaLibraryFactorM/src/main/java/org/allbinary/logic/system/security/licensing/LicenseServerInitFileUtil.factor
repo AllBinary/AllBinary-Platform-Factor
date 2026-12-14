@@ -132,7 +132,7 @@ SYMBOL: LicenseServerInitFileUtil__sinit 0 LicenseServerInitFileUtil__sinit set-
     0 :> l_l_b!
     0 :> l_l_index!
     0 :> l_l_e!
-    0 :> l_jsave_N71670!
+    0 :> l_jsave_N72461!
     0 :> jret! 0 :> jx!
     l_this LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM l_l_fileOutputStream!
     [
@@ -223,15 +223,15 @@ SYMBOL: LicenseServerInitFileUtil__sinit 0 LicenseServerInitFileUtil__sinit set-
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N71670!
+        jexc get-global l_jsave_N72461!
         0 jexc set-global
-        StreamUtil__s_getInstance_0 l_l_fileOutputStream jm_close_1__hO drop
+        StreamUtil__s_getInstance_0 l_l_fileOutputStream jm_close_1__hO__xOutputStream drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N71670 jexc set-global
+                l_jsave_N72461 jexc set-global
             ] when
         ] when
     ] when

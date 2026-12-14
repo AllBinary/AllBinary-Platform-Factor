@@ -59,7 +59,7 @@ SYMBOL: IndexedAnimationToImageArrayUtil__sinit 0 IndexedAnimationToImageArrayUt
     0 :> l_l_size!
     0 :> l_l_imageArray!
     0 :> l_l_index!
-    f :> l_jfirst_N71234!
+    f :> l_jfirst_N71261!
     0 :> jret! 0 :> jx!
     IndexedAnimationToImageArrayUtil__clinit drop
     l_p_width l_l_width!
@@ -77,12 +77,12 @@ SYMBOL: IndexedAnimationToImageArrayUtil__sinit 0 IndexedAnimationToImageArrayUt
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N71234!
+        t l_jfirst_N71261!
         [
-            l_jfirst_N71234 not [
+            l_jfirst_N71261 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71234!
+            f l_jfirst_N71261!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -93,7 +93,7 @@ SYMBOL: IndexedAnimationToImageArrayUtil__sinit 0 IndexedAnimationToImageArrayUt
                 ] when
             ] when
             jx 0 = [
-                l_l_imageArray l_l_index AnimationFrameToImageUtil__s_getInstance_0 l_l_width l_l_height l_l_sequentialAnimationInterface jm_getInstanceWH_3__hIIO jr_aset drop
+                l_l_imageArray l_l_index AnimationFrameToImageUtil__s_getInstance_0 l_l_width l_l_height l_l_sequentialAnimationInterface jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

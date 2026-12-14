@@ -69,7 +69,7 @@ SYMBOL: PrimitiveLongUtil__sinit 0 PrimitiveLongUtil__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_logUtil l_l_commonStrings jgetf_EXCEPTION l_l_primitiveLongUtil l_l_commonStrings jgetf_CONSTRUCTOR "Max must be power of 10" jr_str Exception__new_1 jm_put_4__hSOSO drop
+                l_l_logUtil l_l_commonStrings jgetf_EXCEPTION l_l_primitiveLongUtil l_l_commonStrings jgetf_CONSTRUCTOR "Max must be power of 10" jr_str Exception__new_1 jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

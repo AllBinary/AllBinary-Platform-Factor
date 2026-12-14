@@ -78,7 +78,7 @@ SYMBOL: SpriteFactory__sv_instance 0 SpriteFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SpriteFactory__m_createSprite_3__pOII ( l_this l_p_image l_p_frameWidth l_p_frameHeight -- jres )
+:: SpriteFactory__m_createSprite_3__pOII__xImage_int_int ( l_this l_p_image l_p_frameWidth l_p_frameHeight -- jres )
     0 :> l_l_image!
     0 :> l_l_frameWidth!
     0 :> l_l_frameHeight!

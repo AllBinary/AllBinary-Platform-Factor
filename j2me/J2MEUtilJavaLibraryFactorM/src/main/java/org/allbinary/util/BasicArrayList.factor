@@ -66,7 +66,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_addAt_2__pIO ( l_this l_p_index l_p_element -- jres )
+:: BasicArrayList__m_addAt_2__pIO__xint_Any ( l_this l_p_index l_p_element -- jres )
     0 :> l_l_index!
     0 :> l_l_element!
     0 :> l_l_stringBuffer!
@@ -132,7 +132,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_add_1__pO ( l_this l_p_anyType -- jres )
+:: BasicArrayList__m_add_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -224,7 +224,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_remove_1__pO ( l_this l_p_anyType -- jres )
+:: BasicArrayList__m_remove_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_index!
     f :> l_jfirst_N69308!
@@ -316,7 +316,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_removeAll2_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayList__m_removeAll2_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_result!
     0 :> l_l_size!
@@ -341,7 +341,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_list l_l_index jm_get_1__hI jm_remove_1__hO 0 number= not [
+                l_this l_l_list l_l_index jm_get_1__hI jm_remove_1__hO__xAny 0 number= not [
                 ] [
                     0 l_l_result!
                 ] if
@@ -359,7 +359,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_addAll2_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayList__m_addAll2_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_listSize!
     0 :> l_l_index!
@@ -401,7 +401,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_addAllList_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayList__m_addAllList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_newObjectArray!
     0 :> jret! 0 :> jx!
@@ -411,13 +411,13 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_newObjectArray jm_addAll_1__hA jret! 1 jx!
+        l_this l_l_newObjectArray jm_addAll_1__hA__xAnyA jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_addAll_1__pA ( l_this l_p_newObjectArray -- jres )
+:: BasicArrayList__m_addAll_1__pA__xAnyA ( l_this l_p_newObjectArray -- jres )
     0 :> l_l_newObjectArray!
     0 :> l_l_numSize!
     0 :> jret! 0 :> jx!
@@ -476,7 +476,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_indexOf_1__pO ( l_this l_p_anyType -- jres )
+:: BasicArrayList__m_indexOf_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_i!
     f :> l_jfirst_N71421!
@@ -537,7 +537,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_lastIndexOf_1__pO ( l_this l_p_anyType -- jres )
+:: BasicArrayList__m_lastIndexOf_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_i!
     f :> l_jfirst_N71814!
@@ -646,7 +646,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_set_2__pIO ( l_this l_p_index l_p_element -- jres )
+:: BasicArrayList__m_set_2__pIO__xint_Any ( l_this l_p_index l_p_element -- jres )
     0 :> l_l_index!
     0 :> l_l_element!
     0 :> l_l_stringBuffer!
@@ -753,11 +753,11 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_contains_1__pO ( l_this l_p_anyType -- jres )
+:: BasicArrayList__m_contains_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
-    l_this l_l_anyType jm_indexOf_1__hO 0 >= 1 0 ? jret! 1 jx!
+    l_this l_l_anyType jm_indexOf_1__hO__xAny 0 >= 1 0 ? jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -769,7 +769,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayList__m_toArrayType_1__pA ( l_this l_p_objectArray -- jres )
+:: BasicArrayList__m_toArrayType_1__pA__xAnyA ( l_this l_p_objectArray -- jres )
     0 :> l_l_objectArray!
     0 :> jret! 0 :> jx!
     l_p_objectArray l_l_objectArray!
@@ -833,7 +833,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_list l_l_anyType jm_add_1__hO drop
+                l_l_list l_l_anyType jm_add_1__hO__xAny drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

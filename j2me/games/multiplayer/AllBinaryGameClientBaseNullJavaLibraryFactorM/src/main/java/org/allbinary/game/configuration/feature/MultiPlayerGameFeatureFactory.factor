@@ -56,7 +56,7 @@ SYMBOL: MultiPlayerGameFeatureFactory__sv_instance 0 MultiPlayerGameFeatureFacto
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultiPlayerGameFeatureFactory__m_addCommands_1__pO ( l_this l_p_anyType -- jres )
+:: MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_gameCommandsFactory!
     0 :> l_l_canvas!

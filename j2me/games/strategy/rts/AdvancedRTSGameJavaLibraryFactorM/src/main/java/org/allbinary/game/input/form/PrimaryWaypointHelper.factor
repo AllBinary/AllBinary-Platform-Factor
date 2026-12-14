@@ -86,7 +86,7 @@ SYMBOL: PrimaryWaypointHelper__sv_instance 0 PrimaryWaypointHelper__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: PrimaryWaypointHelper__m_setWaypointLayer_1__pO ( l_this l_p_waypointLayer -- jres )
+:: PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer ( l_this l_p_waypointLayer -- jres )
     0 :> l_l_waypointLayer!
     l_p_waypointLayer l_l_waypointLayer!
     l_this l_l_waypointLayer PrimaryWaypointHelper__uset_waypointLayer drop

@@ -100,7 +100,7 @@ SYMBOL: ResourceRelativeRelationshipFactory__sinit 0 ResourceRelativeRelationshi
         0 jret! 1 jx!
     ] when
     jret ;
-:: ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO ( l_this l_p_resource l_p_hardPoint -- jres )
+:: ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship ( l_this l_p_resource l_p_hardPoint -- jres )
     0 :> l_l_resource!
     0 :> l_l_hardPoint!
     0 :> l_l_list!
@@ -120,13 +120,13 @@ SYMBOL: ResourceRelativeRelationshipFactory__sinit 0 ResourceRelativeRelationshi
         ] when
     ] when
     jx 0 = [
-        l_l_list l_l_hardPoint jm_add_1__hO drop
+        l_l_list l_l_hardPoint jm_add_1__hO__xRelativeRelationship drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this ResourceRelativeRelationshipFactory__uget_hashtable l_l_resource l_l_list jm_put_2__hSO drop
+        l_this ResourceRelativeRelationshipFactory__uget_hashtable l_l_resource l_l_list jm_put_2__hSO__xString_BasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

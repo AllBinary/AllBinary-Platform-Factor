@@ -67,7 +67,7 @@ SYMBOL: HighScoresHelper2__sinit 0 HighScoresHelper2__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresHelper2__m_setSelectedHighScores_1__pO ( l_this l_p_selectedHighScores -- jres )
+:: HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores ( l_this l_p_selectedHighScores -- jres )
     0 :> l_l_selectedHighScores!
     l_p_selectedHighScores l_l_selectedHighScores!
     l_this l_l_selectedHighScores HighScoresHelper2__uset_selectedHighScores drop
@@ -79,11 +79,11 @@ SYMBOL: HighScoresHelper2__sinit 0 HighScoresHelper2__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresHelper2__m_setHighScoresArray_1__pA ( l_this l_p_highScoresArrayP -- jres )
+:: HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA ( l_this l_p_highScoresArrayP -- jres )
     0 :> l_l_highScoresArrayP!
     0 :> jret! 0 :> jx!
     l_p_highScoresArrayP l_l_highScoresArrayP!
-    l_this l_l_highScoresArrayP HighScoresHelperBase__m_setHighScoresArray_1__hA drop
+    l_this l_l_highScoresArrayP HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -108,7 +108,7 @@ SYMBOL: HighScoresHelper2__sinit 0 HighScoresHelper2__sinit set-global
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
     l_this HighScoresHelper2__uget_highScoresArrayP jr_alen 0 number= [
-        l_this NullHighScoresSingletonFactory__s_getInstance_0 jm_setSelectedHighScores_1__hU drop
+        l_this NullHighScoresSingletonFactory__s_getInstance_0 jm_setSelectedHighScores_1__hU__xHighScores drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -144,7 +144,7 @@ SYMBOL: HighScoresHelper2__sinit 0 HighScoresHelper2__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_highScores jm_setSelectedHighScores_1__hO drop
+        l_this l_l_highScores jm_setSelectedHighScores_1__hO__xHighScores drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

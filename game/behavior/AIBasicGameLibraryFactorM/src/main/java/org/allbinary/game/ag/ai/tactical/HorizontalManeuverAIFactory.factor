@@ -52,7 +52,7 @@ SYMBOL: HorizontalManeuverAIFactory__sinit 0 HorizontalManeuverAIFactory__sinit 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HorizontalManeuverAIFactory__m_getInstance_3__pOOO ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
+:: HorizontalManeuverAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_gameInput!

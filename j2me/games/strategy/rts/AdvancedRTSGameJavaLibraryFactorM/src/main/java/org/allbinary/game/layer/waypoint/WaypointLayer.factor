@@ -57,13 +57,13 @@ SYMBOL: WaypointLayer__sinit 0 WaypointLayer__sinit set-global
     ] when
     jx 0 = [
         l_this WaypointLayer__initFields drop
-        l_this 1 CollidableWaypointBehavior__new_1 jm_setCollidableInferface_1__hO drop
+        l_this 1 CollidableWaypointBehavior__new_1 jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this jm_getWaypointBehavior_0 l_this AttackSound__s_getInstance_0 Waypoint__new_2 jm_setWaypoint_1__hO drop
+        l_this jm_getWaypointBehavior_0 l_this AttackSound__s_getInstance_0 Waypoint__new_2 jm_setWaypoint_1__hO__xWaypoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -91,12 +91,12 @@ SYMBOL: WaypointLayer__sinit 0 WaypointLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WaypointLayer__m_construct_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
     l_this 100 WaypointLayer__uset_percentCompleteP drop
-    l_this l_l_rtsPlayerLayerInterface jm_initVisibility_1__hO drop
+    l_this l_l_rtsPlayerLayerInterface jm_initVisibility_1__hO__xRTSPlayerLayerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -104,12 +104,12 @@ SYMBOL: WaypointLayer__sinit 0 WaypointLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: WaypointLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this jm_isVisible_0 0 number= not [
-        l_this l_l_graphics AdvancedRTSGameLayer__m_paint_1__hO drop
+        l_this l_l_graphics AdvancedRTSGameLayer__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -118,7 +118,7 @@ SYMBOL: WaypointLayer__sinit 0 WaypointLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointLayer__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!

@@ -87,7 +87,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_hashCode_1__pO ( l_this l_p_anyType -- jres )
+:: TsUtil__m_hashCode_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -96,7 +96,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_waitFor_2__pOL ( l_this l_p_any l_p_timeoutMillis -- jres )
+:: TsUtil__m_waitFor_2__pOL__xAny_long ( l_this l_p_any l_p_timeoutMillis -- jres )
     0 :> l_l_any!
     0 :> l_l_timeoutMillis!
     0 :> l_l_anyType!
@@ -112,7 +112,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_getRecord_2__pOI ( l_this l_p_anyType l_p_recordId -- jres )
+:: TsUtil__m_getRecord_2__pOI__xAny_int ( l_this l_p_anyType l_p_recordId -- jres )
     0 :> l_l_anyType!
     0 :> l_l_recordId!
     0 :> l_l_recordStore!
@@ -127,7 +127,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_recordStore l_l_recordId l_l_data 0 jm_getRecord_3__hIAI drop
+        l_l_recordStore l_l_recordId l_l_data 0 jm_getRecord_3__hIAI__xint_byteA_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -161,18 +161,18 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_equalsNotstring_2__pOO ( l_this l_p_anyType l_p_object2 -- jres )
+:: TsUtil__m_equalsNotstring_2__pOO__xAny_Any ( l_this l_p_anyType l_p_object2 -- jres )
     0 :> l_l_anyType!
     0 :> l_l_object2!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
     l_p_object2 l_l_object2!
-    l_l_anyType l_l_object2 jm_equals_1__hO jret! 1 jx!
+    l_l_anyType l_l_object2 jm_equals_1__hO__xAny jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_getClassClassLoader_1__pO ( l_this l_p_anyType -- jres )
+:: TsUtil__m_getClassClassLoader_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -208,7 +208,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_isItemListener_1__pO ( l_this l_p_owner -- jres )
+:: TsUtil__m_isItemListener_1__pO__xDisplayable ( l_this l_p_owner -- jres )
     0 :> l_l_owner!
     0 :> jret! 0 :> jx!
     l_p_owner l_l_owner!

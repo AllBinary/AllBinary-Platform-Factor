@@ -69,7 +69,7 @@ SYMBOL: AboutCommandProcessor__sv_instance 0 AboutCommandProcessor__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: AboutCommandProcessor__m_process_3__pOOO ( l_this l_p_midletCommandListener l_p_command l_p_canvas -- jres )
+:: AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ( l_this l_p_midletCommandListener l_p_command l_p_canvas -- jres )
     0 :> l_l_midletCommandListener!
     0 :> l_l_command!
     0 :> l_l_canvas!
@@ -77,7 +77,7 @@ SYMBOL: AboutCommandProcessor__sv_instance 0 AboutCommandProcessor__sv_instance 
     l_p_midletCommandListener l_l_midletCommandListener!
     l_p_command l_l_command!
     l_p_canvas l_l_canvas!
-    l_l_midletCommandListener l_l_command l_l_canvas jm_commandAction_2__hOO drop
+    l_l_midletCommandListener l_l_command l_l_canvas jm_commandAction_2__hOO__xCommand_Canvas drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

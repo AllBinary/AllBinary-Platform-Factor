@@ -184,7 +184,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicTouchInputFactory__m_init_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> jret! 0 :> jx!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
@@ -277,7 +277,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTouchInputFactory__m_updateAll_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> jret! 0 :> jx!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
@@ -289,7 +289,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTouchInputFactory__m_updateAllFromList_2__pOO ( l_this l_p_list l_p_inputToGameKeyMapping -- jres )
+:: BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping ( l_this l_p_list l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_list!
     0 :> l_l_inputToGameKeyMapping!
     0 :> l_l_touchButtonInput!
@@ -321,7 +321,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
                 ] when
             ] when
             jx 0 = [
-                l_l_touchButtonInput l_l_inputToGameKeyMapping jm_update_1__hO drop
+                l_l_touchButtonInput l_l_inputToGameKeyMapping jm_update_1__hO__xInputToGameKeyMapping drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

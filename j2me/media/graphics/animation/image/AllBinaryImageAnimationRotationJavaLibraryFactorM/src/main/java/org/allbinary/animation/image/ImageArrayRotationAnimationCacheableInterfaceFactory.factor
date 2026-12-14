@@ -52,7 +52,7 @@ SYMBOL: ImageArrayRotationAnimationCacheableInterfaceFactory__sinit 0 ImageArray
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO ( l_this l_p_key -- jres )
+:: ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!

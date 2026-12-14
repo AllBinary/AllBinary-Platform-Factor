@@ -67,7 +67,7 @@ SYMBOL: AllBinaryEventCircularPool__sinit 0 AllBinaryEventCircularPool__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO ( l_this l_p_allBinaryEventObjectFactoryInterface -- jres )
+:: AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface ( l_this l_p_allBinaryEventObjectFactoryInterface -- jres )
     0 :> l_l_allBinaryEventObjectFactoryInterface!
     0 :> l_l_size!
     0 :> l_l_index!

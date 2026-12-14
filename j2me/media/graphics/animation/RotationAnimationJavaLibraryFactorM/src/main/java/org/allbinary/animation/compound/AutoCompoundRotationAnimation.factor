@@ -150,7 +150,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -161,7 +161,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -169,7 +169,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -177,7 +177,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
+:: AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -187,7 +187,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
-    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_graphics l_l_x l_l_y l_l_z jm_paintThreedXYZ_4__hOIII drop
+    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_graphics l_l_x l_l_y l_l_z jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -273,11 +273,11 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO ( l_this l_p_direction -- jres )
+:: AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection ( l_this l_p_direction -- jres )
     0 :> l_l_direction!
     0 :> jret! 0 :> jx!
     l_p_direction l_l_direction!
-    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_direction jm_setFrameByDirection_1__hO drop
+    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_direction jm_setFrameByDirection_1__hO__xDirection drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -285,11 +285,11 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO ( l_this l_p_angle -- jres )
+:: AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle ( l_this l_p_angle -- jres )
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
     l_p_angle l_l_angle!
-    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_angle jm_setFrameToAngle_1__hO drop
+    l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_this AutoCompoundRotationAnimation__uget_circularIndexUtil jm_getIndex_0 jr_aget l_l_angle jm_setFrameToAngle_1__hO__xAngle drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -297,7 +297,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO ( l_this l_p_newAngle -- jres )
+:: AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle ( l_this l_p_newAngle -- jres )
     0 :> l_l_newAngle!
     0 :> jret! 0 :> jx!
     l_p_newAngle l_l_newAngle!
@@ -335,12 +335,12 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA ( l_this l_p_animationInterfaceArray -- jres )
+:: AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA ( l_this l_p_animationInterfaceArray -- jres )
     0 :> l_l_animationInterfaceArray!
     l_p_animationInterfaceArray l_l_animationInterfaceArray!
     l_this l_l_animationInterfaceArray AutoCompoundRotationAnimation__uset_animationInterfaceArray drop
     0 ;
-:: AutoCompoundRotationAnimation__m_set_1__pO ( l_this l_p_gl -- jres )
+:: AutoCompoundRotationAnimation__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_index!
     f :> l_jfirst_N71643!
@@ -354,7 +354,7 @@ SYMBOL: AutoCompoundRotationAnimation__sinit 0 AutoCompoundRotationAnimation__si
             2 jx!
         ] when
         jx 0 = [
-            l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_gl jm_set_1__hO drop
+            l_this AutoCompoundRotationAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_gl jm_set_1__hO__xGL drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

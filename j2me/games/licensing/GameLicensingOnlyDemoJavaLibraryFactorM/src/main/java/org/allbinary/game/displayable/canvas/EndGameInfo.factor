@@ -85,7 +85,7 @@ SYMBOL: EndGameInfo__sinit 0 EndGameInfo__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: EndGameInfo__m_update_2__pOO ( l_this l_p_gameInfo l_p_myCanvas -- jres )
+:: EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas ( l_this l_p_gameInfo l_p_myCanvas -- jres )
     0 :> l_l_gameInfo!
     0 :> l_l_myCanvas!
     0 :> jret! 0 :> jx!

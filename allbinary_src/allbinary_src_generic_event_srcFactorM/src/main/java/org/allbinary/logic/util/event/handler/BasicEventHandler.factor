@@ -118,7 +118,7 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_stringBuffer StringUtil__s_getInstance_0 l_l_eventListenerInterface jm_toString_1__hO jm_append_1__hS drop
+                    l_l_stringBuffer StringUtil__s_getInstance_0 l_l_eventListenerInterface jm_toString_1__hO__xEventListenerInterface jm_append_1__hS drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -172,12 +172,12 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_addListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO 0 number= not not [
-        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO__xEventListenerInterface 0 number= not not [
+        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -186,12 +186,12 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_addListenerInterface_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO 0 number= not not [
-        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_contains_1__hO__xEventListenerInterface 0 number= not not [
+        l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_add_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -200,11 +200,11 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_removeListenerSingleThreaded_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -212,11 +212,11 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this BasicEventHandler__uget_eventListenerInterfaceList l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -224,7 +224,7 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     0 :> l_l_eventListenerInterface!
@@ -241,7 +241,7 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_eventObject l_l_eventListenerInterface jm_process_2__hOO drop
+                l_this l_l_eventObject l_l_eventListenerInterface jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -281,13 +281,13 @@ SYMBOL: BasicEventHandler__sv_PERFORMANCE_MESSAGE 0 BasicEventHandler__sv_PERFOR
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_l_eventListenerInterface l_l_eventObject jm_onEvent_1__hO drop
+    l_l_eventListenerInterface l_l_eventObject jm_onEvent_1__hO__xAllBinaryEventObject drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -61,7 +61,7 @@ SYMBOL: LayerPartialCellPositionsUtil__sv_instance 0 LayerPartialCellPositionsUt
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerPartialCellPositionsUtil__m_getAll_3__pOOO ( l_this l_p_geographicMapInterface l_p_layerInterface l_p_reusableList -- jres )
+:: LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList ( l_this l_p_geographicMapInterface l_p_layerInterface l_p_reusableList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_layerInterface!
     0 :> l_l_reusableList!
@@ -103,7 +103,7 @@ SYMBOL: LayerPartialCellPositionsUtil__sv_instance 0 LayerPartialCellPositionsUt
     ] when
     jx 0 = [
         l_l_topLeftGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [
-            l_l_reusableList l_l_topLeftGeographicMapCellPosition jm_add_1__hO drop
+            l_l_reusableList l_l_topLeftGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -111,23 +111,23 @@ SYMBOL: LayerPartialCellPositionsUtil__sv_instance 0 LayerPartialCellPositionsUt
     ] when
     jx 0 = [
         l_l_topRightGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_topLeftGeographicMapCellPosition l_l_topRightGeographicMapCellPosition number= not ] [ f ] if [
-            l_l_reusableList l_l_topRightGeographicMapCellPosition jm_add_1__hO drop
+            l_l_reusableList l_l_topRightGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
     ] when
     jx 0 = [
-        l_l_bottomLeftGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_contains_1__hO 0 number= not not ] [ f ] if [
-            l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_add_1__hO drop
+        l_l_bottomLeftGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not ] [ f ] if [
+            l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
     ] when
     jx 0 = [
-        l_l_bottomRightGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_contains_1__hO 0 number= not not ] [ f ] if [
-            l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_add_1__hO drop
+        l_l_bottomRightGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not ] [ f ] if [
+            l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -140,7 +140,7 @@ SYMBOL: LayerPartialCellPositionsUtil__sv_instance 0 LayerPartialCellPositionsUt
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO ( l_this l_p_geographicMapInterface l_p_layerInterface l_p_dx l_p_dy l_p_reusableList -- jres )
+:: LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList ( l_this l_p_geographicMapInterface l_p_layerInterface l_p_dx l_p_dy l_p_reusableList -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_layerInterface!
     0 :> l_l_dx!
@@ -186,7 +186,7 @@ SYMBOL: LayerPartialCellPositionsUtil__sv_instance 0 LayerPartialCellPositionsUt
     ] when
     jx 0 = [
         l_l_topLeftGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [
-            l_l_reusableList l_l_topLeftGeographicMapCellPosition jm_add_1__hO drop
+            l_l_reusableList l_l_topLeftGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -194,23 +194,23 @@ SYMBOL: LayerPartialCellPositionsUtil__sv_instance 0 LayerPartialCellPositionsUt
     ] when
     jx 0 = [
         l_l_topRightGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_topLeftGeographicMapCellPosition l_l_topRightGeographicMapCellPosition number= not ] [ f ] if [
-            l_l_reusableList l_l_topRightGeographicMapCellPosition jm_add_1__hO drop
+            l_l_reusableList l_l_topRightGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
     ] when
     jx 0 = [
-        l_l_bottomLeftGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_contains_1__hO 0 number= not not ] [ f ] if [
-            l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_add_1__hO drop
+        l_l_bottomLeftGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not ] [ f ] if [
+            l_l_reusableList l_l_bottomLeftGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
     ] when
     jx 0 = [
-        l_l_bottomRightGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_contains_1__hO 0 number= not not ] [ f ] if [
-            l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_add_1__hO drop
+        l_l_bottomRightGeographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [ l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_contains_1__hO__xGeographicMapCellPosition 0 number= not not ] [ f ] if [
+            l_l_reusableList l_l_bottomRightGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

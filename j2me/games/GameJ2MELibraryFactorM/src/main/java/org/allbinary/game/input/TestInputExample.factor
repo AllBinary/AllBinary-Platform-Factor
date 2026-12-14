@@ -67,11 +67,11 @@ SYMBOL: TestInputExample__sinit 0 TestInputExample__sinit set-global
     0 ;
 :: TestInputExample__m_strafeRight_0 ( l_this -- jres )
     0 ;
-:: TestInputExample__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: TestInputExample__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: TestInputExample__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: TestInputExample__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

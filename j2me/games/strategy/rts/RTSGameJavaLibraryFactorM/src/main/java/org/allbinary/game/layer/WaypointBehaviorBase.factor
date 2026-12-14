@@ -94,7 +94,7 @@ SYMBOL: WaypointBehaviorBase__sinit 0 WaypointBehaviorBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBehaviorBase__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     0 ;
@@ -112,7 +112,7 @@ SYMBOL: WaypointBehaviorBase__sinit 0 WaypointBehaviorBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBehaviorBase__m_setWaypoint_1__pO ( l_this l_p_waypoint -- jres )
+:: WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase ( l_this l_p_waypoint -- jres )
     0 :> l_l_waypoint!
     l_p_waypoint l_l_waypoint!
     l_this l_l_waypoint WaypointBehaviorBase__uset_waypoint drop
@@ -144,7 +144,7 @@ SYMBOL: WaypointBehaviorBase__sinit 0 WaypointBehaviorBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBehaviorBase__m_isInSensorRange_2__pOI ( l_this l_p_layerInterface l_p_targetDistance -- jres )
+:: WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int ( l_this l_p_layerInterface l_p_targetDistance -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_targetDistance!
     0 :> jret! 0 :> jx!
@@ -235,7 +235,7 @@ SYMBOL: WaypointBehaviorBase__sinit 0 WaypointBehaviorBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBehaviorBase__m_setWaypointPathsList_1__pO ( l_this l_p_waypointPathsList -- jres )
+:: WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList ( l_this l_p_waypointPathsList -- jres )
     0 :> l_l_waypointPathsList!
     0 :> jret! 0 :> jx!
     l_p_waypointPathsList l_l_waypointPathsList!
@@ -257,7 +257,7 @@ SYMBOL: WaypointBehaviorBase__sinit 0 WaypointBehaviorBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBehaviorBase__m_setTarget_1__pO ( l_this l_p_layerInterface -- jres )
+:: WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
@@ -269,7 +269,7 @@ SYMBOL: WaypointBehaviorBase__sinit 0 WaypointBehaviorBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBehaviorBase__m_setTargetWithDistance_2__pOI ( l_this l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int ( l_this l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_anotherTargetDistance!
     0 :> jret! 0 :> jx!

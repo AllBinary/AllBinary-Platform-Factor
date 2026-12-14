@@ -82,11 +82,11 @@ SYMBOL: KeyValueFactory__sv_instance 0 KeyValueFactory__sv_instance set-global
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
-    l_this KeyValueFactory__uget_MAP l_l_key jm_containsKey_1__hO 0 number= not not [
+    l_this KeyValueFactory__uget_MAP l_l_key jm_containsKey_1__hO__xAny 0 number= not not [
         l_l_key jret! 1 jx!
     ] when
     jx 0 = [
-        l_this KeyValueFactory__uget_MAP l_l_key jm_get_1__hO jret! 1 jx!
+        l_this KeyValueFactory__uget_MAP l_l_key jm_get_1__hO__xAny jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

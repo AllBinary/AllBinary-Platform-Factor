@@ -64,7 +64,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: InputPersistance__m_loadAll_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_recordStore!
     0 :> l_l_recordEnum!
@@ -74,7 +74,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
     0 :> l_l_id!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this l_l_abeClientInformation jm_getRecordId_1__hO 1 RecordStore__s_openRecordStore_2__hUZ l_l_recordStore!
+    l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface 1 RecordStore__s_openRecordStore_2__hUZ l_l_recordStore!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -123,13 +123,13 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this InputPersistance__uget_valueList l_l_hashtable jm_add_1__hO drop
+                l_this InputPersistance__uget_valueList l_l_hashtable jm_add_1__hO__xABHashtable drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this InputPersistance__uget_idList l_l_smallIntegerSingletonFactory l_l_id jm_getAt_1__hI jm_add_1__hU drop
+                l_this InputPersistance__uget_idList l_l_smallIntegerSingletonFactory l_l_id jm_getAt_1__hI jm_add_1__hU__xInteger drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -149,7 +149,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputPersistance__m_save_2__pOO ( l_this l_p_abeClientInformation l_p_hashtable -- jres )
+:: InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable ( l_this l_p_abeClientInformation l_p_hashtable -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_hashtable!
     0 :> l_l_recordStore!
@@ -159,18 +159,18 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
     0 :> l_l_inputObjectArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71295!
+    f :> l_jfirst_N71338!
     0 :> l_l_index2!
-    f :> l_jfirst_N71420!
+    f :> l_jfirst_N71463!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_hashtable l_l_hashtable!
-    StringMaker__new_0 l_this InputPersistance__uget_persistanceStrings jgetf_NOT_SAVING jm_append_1__hS StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this InputPersistance__uget_commonStrings jgetf_SAVE PreLogUtil__s_put_3__hSOS drop
+    StringMaker__new_0 l_this InputPersistance__uget_persistanceStrings jgetf_NOT_SAVING jm_append_1__hS StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO__xABHashtable jm_append_1__hS jm_toString_0 l_this l_this InputPersistance__uget_commonStrings jgetf_SAVE PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_abeClientInformation jm_getRecordId_1__hO 1 RecordStore__s_openRecordStore_2__hUZ l_l_recordStore!
+        l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface 1 RecordStore__s_openRecordStore_2__hUZ l_l_recordStore!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -179,7 +179,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         0 l_l_gameActionInput!
         0 l_l_list!
         0 l_l_input!
-        l_this InputPersistance__uget_hashtableUtil l_l_hashtable jm_getKeysAsArray_1__hO l_l_inputObjectArray!
+        l_this InputPersistance__uget_hashtableUtil l_l_hashtable jm_getKeysAsArray_1__hO__xABHashtable l_l_inputObjectArray!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -187,12 +187,12 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
     jx 0 = [
         l_l_inputObjectArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N71295!
+        t l_jfirst_N71338!
         [
-            l_jfirst_N71295 not [
+            l_jfirst_N71338 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71295!
+            f l_jfirst_N71338!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -210,12 +210,12 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N71420!
+                t l_jfirst_N71463!
                 [
-                    l_jfirst_N71420 not [
+                    l_jfirst_N71463 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N71420!
+                    f l_jfirst_N71463!
                     l_l_index2 l_l_list jm_size_0 < not [
                         2 jx!
                     ] when

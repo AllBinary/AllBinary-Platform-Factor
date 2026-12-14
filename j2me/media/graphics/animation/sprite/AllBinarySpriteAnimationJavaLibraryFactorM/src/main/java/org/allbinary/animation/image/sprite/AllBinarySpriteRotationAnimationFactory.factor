@@ -74,7 +74,7 @@ SYMBOL: AllBinarySpriteRotationAnimationFactory__sinit 0 AllBinarySpriteRotation
     AllBinarySpriteRotationAnimationFactory__clinit drop
     l_p_image l_l_image!
     l_p_animationBehaviorFactory l_l_animationBehaviorFactory!
-    l_l_image 0 0 l_l_animationBehaviorFactory AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO jret! 1 jx!
+    l_l_image 0 0 l_l_animationBehaviorFactory AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -251,7 +251,7 @@ SYMBOL: AllBinarySpriteRotationAnimationFactory__sinit 0 AllBinarySpriteRotation
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> jret! 0 :> jx!
     l_p_animationInterface l_l_animationInterface!

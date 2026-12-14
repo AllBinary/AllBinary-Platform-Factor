@@ -75,7 +75,7 @@ SYMBOL: NullCompleteMotionGestureReceiver__sinit 0 NullCompleteMotionGestureRece
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO ( l_this l_p_list -- jres )
+:: NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     l_p_list l_l_list!
     0 ;

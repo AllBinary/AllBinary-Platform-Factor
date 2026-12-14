@@ -122,7 +122,7 @@ SYMBOL: BasicDecimal__sv_ZERO_BIGDECIMAL 0 BasicDecimal__sv_ZERO_BIGDECIMAL set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicDecimal__m_set_1__pO ( l_this l_p_bigDecimal -- jres )
+:: BasicDecimal__m_set_1__pO__xBasicDecimal ( l_this l_p_bigDecimal -- jres )
     0 :> l_l_bigDecimal!
     0 :> jret! 0 :> jx!
     l_p_bigDecimal l_l_bigDecimal!
@@ -166,7 +166,7 @@ SYMBOL: BasicDecimal__sv_ZERO_BIGDECIMAL 0 BasicDecimal__sv_ZERO_BIGDECIMAL set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicDecimal__m_add_1__pO ( l_this l_p_bigDecimal -- jres )
+:: BasicDecimal__m_add_1__pO__xBasicDecimal ( l_this l_p_bigDecimal -- jres )
     0 :> l_l_bigDecimal!
     0 :> jret! 0 :> jx!
     l_p_bigDecimal l_l_bigDecimal!
@@ -210,7 +210,7 @@ SYMBOL: BasicDecimal__sv_ZERO_BIGDECIMAL 0 BasicDecimal__sv_ZERO_BIGDECIMAL set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicDecimal__m_subtract_1__pO ( l_this l_p_bigDecimal -- jres )
+:: BasicDecimal__m_subtract_1__pO__xBasicDecimal ( l_this l_p_bigDecimal -- jres )
     0 :> l_l_bigDecimal!
     0 :> jret! 0 :> jx!
     l_p_bigDecimal l_l_bigDecimal!
@@ -254,7 +254,7 @@ SYMBOL: BasicDecimal__sv_ZERO_BIGDECIMAL 0 BasicDecimal__sv_ZERO_BIGDECIMAL set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicDecimal__m_multiply_1__pO ( l_this l_p_bigDecimal -- jres )
+:: BasicDecimal__m_multiply_1__pO__xBasicDecimal ( l_this l_p_bigDecimal -- jres )
     0 :> l_l_bigDecimal!
     0 :> jret! 0 :> jx!
     l_p_bigDecimal l_l_bigDecimal!
@@ -298,7 +298,7 @@ SYMBOL: BasicDecimal__sv_ZERO_BIGDECIMAL 0 BasicDecimal__sv_ZERO_BIGDECIMAL set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicDecimal__m_divide_1__pO ( l_this l_p_bigDecimal -- jres )
+:: BasicDecimal__m_divide_1__pO__xBasicDecimal ( l_this l_p_bigDecimal -- jres )
     0 :> l_l_bigDecimal!
     0 :> jret! 0 :> jx!
     l_p_bigDecimal l_l_bigDecimal!

@@ -97,7 +97,7 @@ SYMBOL: CollidableBaseBehavior__sinit 0 CollidableBaseBehavior__sinit set-global
     l_p_collidable l_l_collidable!
     l_this l_l_collidable CollidableBaseBehavior__uset_collidable drop
     0 ;
-:: CollidableBaseBehavior__m_isCollidable_1__pO ( l_this l_p_ownerLayer -- jres )
+:: CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer ( l_this l_p_ownerLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
@@ -106,7 +106,7 @@ SYMBOL: CollidableBaseBehavior__sinit 0 CollidableBaseBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableBaseBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_allbinaryCollidableLayer -- jres )
+:: CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_allbinaryCollidableLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_allbinaryCollidableLayer!
     0 :> jret! 0 :> jx!
@@ -120,29 +120,29 @@ SYMBOL: CollidableBaseBehavior__sinit 0 CollidableBaseBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableBaseBehavior__m_isCollision_2__pOO ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
+:: CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collisionLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collisionLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collisionLayer l_l_collisionLayer!
-    l_this CollidableBaseBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_collisionLayer jm_isCollision_2__hOO jret! 1 jx!
+    l_this CollidableBaseBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_collisionLayer jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableBaseBehavior__m_isCollisionInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface!
-    l_this CollidableBaseBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_isCollision_2__hOO jret! 1 jx!
+    l_this CollidableBaseBehavior__uget_layerCollisionUtil l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableBaseBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!
@@ -156,13 +156,13 @@ SYMBOL: CollidableBaseBehavior__sinit 0 CollidableBaseBehavior__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableBaseBehavior__m_paint_2__pOO ( l_this l_p_ownerLayer l_p_graphics -- jres )
+:: CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics ( l_this l_p_ownerLayer l_p_graphics -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_graphics!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_graphics l_l_graphics!
     0 ;
-:: CollidableBaseBehavior__m_getCollisionTypeWith_1__pO ( l_this l_p_layerInterface -- jres )
+:: CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

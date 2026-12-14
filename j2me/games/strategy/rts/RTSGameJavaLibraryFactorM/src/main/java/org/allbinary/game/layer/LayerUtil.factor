@@ -98,7 +98,7 @@ SYMBOL: LayerUtil__sv_HASHTABLE 0 LayerUtil__sv_HASHTABLE set-global
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO__xABHashtable jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

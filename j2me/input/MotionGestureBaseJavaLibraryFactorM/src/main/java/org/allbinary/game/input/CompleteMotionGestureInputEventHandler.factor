@@ -79,12 +79,12 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CompleteMotionGestureInputEventHandler__m_addListener_1__pO ( l_this l_p_completeMotionGestureInputEventListener -- jres )
+:: CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener ( l_this l_p_completeMotionGestureInputEventListener -- jres )
     0 :> l_l_completeMotionGestureInputEventListener!
     0 :> jret! 0 :> jx!
     l_p_completeMotionGestureInputEventListener l_l_completeMotionGestureInputEventListener!
-    l_this CompleteMotionGestureInputEventHandler__uget_list l_l_completeMotionGestureInputEventListener jm_contains_1__hO 0 number= not not [
-        l_this CompleteMotionGestureInputEventHandler__uget_list l_l_completeMotionGestureInputEventListener jm_add_1__hO drop
+    l_this CompleteMotionGestureInputEventHandler__uget_list l_l_completeMotionGestureInputEventListener jm_contains_1__hO__xCompleteMotionGestureInputEventListener 0 number= not not [
+        l_this CompleteMotionGestureInputEventHandler__uget_list l_l_completeMotionGestureInputEventListener jm_add_1__hO__xCompleteMotionGestureInputEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -109,16 +109,16 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompleteMotionGestureInputEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this CompleteMotionGestureInputEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this CompleteMotionGestureInputEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -127,7 +127,7 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     f :> l_jfirst_N67801!
@@ -149,7 +149,7 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_completeMotionGestureInputEventListener l_l_eventObject jm_onCompleteMotionGestureInputEvent_1__hO drop
+                    l_l_completeMotionGestureInputEventListener l_l_eventObject jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -179,7 +179,7 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO drop
+        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -188,7 +188,7 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
         0 jret! 1 jx!
     ] when
     jret ;
-:: CompleteMotionGestureInputEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_completeMotionGestureInputEventListenerInterface!
@@ -196,7 +196,7 @@ SYMBOL: CompleteMotionGestureInputEventHandler__sv_SINGLETON 0 CompleteMotionGes
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_completeMotionGestureInputEventListenerInterface!
-    l_l_completeMotionGestureInputEventListenerInterface l_l_eventObject jm_onCompleteMotionGestureInputEvent_1__hO drop
+    l_l_completeMotionGestureInputEventListenerInterface l_l_eventObject jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

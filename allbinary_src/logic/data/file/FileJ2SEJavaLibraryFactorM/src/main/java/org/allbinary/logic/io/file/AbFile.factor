@@ -284,11 +284,11 @@ SYMBOL: AbFile__sv_NULL_FILE 0 AbFile__sv_NULL_FILE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFile__m_listWithFilter_1__pO ( l_this l_p_filter -- jres )
+:: AbFile__m_listWithFilter_1__pO__xFilenameFilter ( l_this l_p_filter -- jres )
     0 :> l_l_filter!
     0 :> jret! 0 :> jx!
     l_p_filter l_l_filter!
-    l_this AbFile__uget_file l_l_filter jm_list_1__hO jret! 1 jx!
+    l_this AbFile__uget_file l_l_filter jm_list_1__hO__xFilenameFilter jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -300,20 +300,20 @@ SYMBOL: AbFile__sv_NULL_FILE 0 AbFile__sv_NULL_FILE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFile__m_listFilesFileNameFilter_1__pO ( l_this l_p_filter -- jres )
+:: AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter ( l_this l_p_filter -- jres )
     0 :> l_l_filter!
     0 :> jret! 0 :> jx!
     l_p_filter l_l_filter!
-    l_this AbFile__uget_file l_l_filter jm_listFiles_1__hO jret! 1 jx!
+    l_this AbFile__uget_file l_l_filter jm_listFiles_1__hO__xFilenameFilter jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFile__m_listFilesFileFilter_1__pO ( l_this l_p_filter -- jres )
+:: AbFile__m_listFilesFileFilter_1__pO__xFileFilter ( l_this l_p_filter -- jres )
     0 :> l_l_filter!
     0 :> jret! 0 :> jx!
     l_p_filter l_l_filter!
-    l_this AbFile__uget_file l_l_filter jm_listFiles_1__hO jret! 1 jx!
+    l_this AbFile__uget_file l_l_filter jm_listFiles_1__hO__xFileFilter jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -332,11 +332,11 @@ SYMBOL: AbFile__sv_NULL_FILE 0 AbFile__sv_NULL_FILE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFile__m_renameTo_1__pO ( l_this l_p_dest -- jres )
+:: AbFile__m_renameTo_1__pO__xAbFile ( l_this l_p_dest -- jres )
     0 :> l_l_dest!
     0 :> jret! 0 :> jx!
     l_p_dest l_l_dest!
-    l_this AbFile__uget_file l_l_dest jm_getFile_0 jm_renameTo_1__hO jret! 1 jx!
+    l_this AbFile__uget_file l_l_dest jm_getFile_0 jm_renameTo_1__hO__xFile jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -445,16 +445,16 @@ SYMBOL: AbFile__sv_NULL_FILE 0 AbFile__sv_NULL_FILE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFile__m_compareTo_1__pO ( l_this l_p_pathname -- jres )
+:: AbFile__m_compareTo_1__pO__xFile ( l_this l_p_pathname -- jres )
     0 :> l_l_pathname!
     0 :> jret! 0 :> jx!
     l_p_pathname l_l_pathname!
-    l_this AbFile__uget_file l_l_pathname jm_compareTo_1__hO jret! 1 jx!
+    l_this AbFile__uget_file l_l_pathname jm_compareTo_1__hO__xFile jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFile__m_equals_1__pO ( l_this l_p_obj -- jres )
+:: AbFile__m_equals_1__pO__xAny ( l_this l_p_obj -- jres )
     0 :> l_l_obj!
     0 :> jret! 0 :> jx!
     l_p_obj l_l_obj!

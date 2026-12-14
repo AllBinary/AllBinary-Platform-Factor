@@ -84,7 +84,7 @@ SYMBOL: OpenGLImageSpecificFactory__sv_instance 0 OpenGLImageSpecificFactory__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLImageSpecificFactory__m_setImageFactory_1__pO ( l_this l_p_imageFactory -- jres )
+:: OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory ( l_this l_p_imageFactory -- jres )
     0 :> l_l_imageFactory!
     0 :> jret! 0 :> jx!
     l_p_imageFactory l_l_imageFactory!

@@ -52,7 +52,7 @@ SYMBOL: ThirdPartyInApplicationPurchase__sinit 0 ThirdPartyInApplicationPurchase
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ThirdPartyInApplicationPurchase__m_isPurchased_1__pO ( l_this l_p_lockableFeature -- jres )
+:: ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature ( l_this l_p_lockableFeature -- jres )
     0 :> l_l_lockableFeature!
     0 :> jret! 0 :> jx!
     l_p_lockableFeature l_l_lockableFeature!
@@ -61,7 +61,7 @@ SYMBOL: ThirdPartyInApplicationPurchase__sinit 0 ThirdPartyInApplicationPurchase
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThirdPartyInApplicationPurchase__m_onCreate_2__pOO ( l_this l_p_anyType l_p_stateObject -- jres )
+:: ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any ( l_this l_p_anyType l_p_stateObject -- jres )
     0 :> l_l_anyType!
     0 :> l_l_stateObject!
     l_p_anyType l_l_anyType!
@@ -71,7 +71,7 @@ SYMBOL: ThirdPartyInApplicationPurchase__sinit 0 ThirdPartyInApplicationPurchase
     0 ;
 :: ThirdPartyInApplicationPurchase__m_onStart_0 ( l_this -- jres )
     0 ;
-:: ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO ( l_this l_p_requestCode l_p_resultCode l_p_dataObject -- jres )
+:: ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any ( l_this l_p_requestCode l_p_resultCode l_p_dataObject -- jres )
     0 :> l_l_requestCode!
     0 :> l_l_resultCode!
     0 :> l_l_dataObject!
@@ -79,19 +79,19 @@ SYMBOL: ThirdPartyInApplicationPurchase__sinit 0 ThirdPartyInApplicationPurchase
     l_p_resultCode l_l_resultCode!
     l_p_dataObject l_l_dataObject!
     0 ;
-:: ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO ( l_this l_p_anyType -- jres )
+:: ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     l_p_anyType l_l_anyType!
     0 ;
 :: ThirdPartyInApplicationPurchase__m_onStop_0 ( l_this -- jres )
     0 ;
-:: ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO ( l_this l_p_lockableFeature -- jres )
+:: ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature ( l_this l_p_lockableFeature -- jres )
     0 :> l_l_lockableFeature!
     l_p_lockableFeature l_l_lockableFeature!
     0 ;
 :: ThirdPartyInApplicationPurchase__m_requestReceipts_0 ( l_this -- jres )
     0 ;
-:: ThirdPartyInApplicationPurchase__m_add_1__pO ( l_this l_p_lockableFeature -- jres )
+:: ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature ( l_this l_p_lockableFeature -- jres )
     0 :> l_l_lockableFeature!
     l_p_lockableFeature l_l_lockableFeature!
     0 ;

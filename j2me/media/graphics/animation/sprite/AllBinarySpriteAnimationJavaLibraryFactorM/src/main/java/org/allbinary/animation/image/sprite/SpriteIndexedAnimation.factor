@@ -80,19 +80,19 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SpriteIndexedAnimation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_index!
-    f :> l_jfirst_N73762!
+    f :> l_jfirst_N73789!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
     0 l_l_index!
-    t l_jfirst_N73762!
+    t l_jfirst_N73789!
     [
-        l_jfirst_N73762 not [
+        l_jfirst_N73789 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N73762!
+        f l_jfirst_N73789!
         l_l_index l_this SpriteIndexedAnimation__uget_basicColorArray jr_alen < not [
             2 jx!
         ] when
@@ -127,7 +127,7 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SpriteIndexedAnimation__m_paintFrame_4__pOIII ( l_this l_p_graphics l_p_frame l_p_x l_p_y -- jres )
+:: SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_frame l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_frame!
     0 :> l_l_x!
@@ -148,7 +148,7 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this SpriteIndexedAnimation__uget_sprite l_l_graphics jm_paint_1__hO drop
+        l_this SpriteIndexedAnimation__uget_sprite l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -157,7 +157,7 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SpriteIndexedAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -170,7 +170,7 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this SpriteIndexedAnimation__uget_sprite l_l_graphics jm_paint_1__hO drop
+        l_this SpriteIndexedAnimation__uget_sprite l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -179,11 +179,11 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SpriteIndexedAnimation__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: SpriteIndexedAnimation__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this SpriteIndexedAnimation__uget_sprite l_l_graphics jm_paint_1__hO drop
+    l_this SpriteIndexedAnimation__uget_sprite l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -255,7 +255,7 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SpriteIndexedAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: SpriteIndexedAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;

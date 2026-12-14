@@ -57,11 +57,11 @@ SYMBOL: EndGamePaintable__sinit 0 EndGamePaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: EndGamePaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: EndGamePaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this EndGamePaintable__uget_gameCanvas l_l_graphics jm_paintGameOver_1__hO drop
+    l_this EndGamePaintable__uget_gameCanvas l_l_graphics jm_paintGameOver_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

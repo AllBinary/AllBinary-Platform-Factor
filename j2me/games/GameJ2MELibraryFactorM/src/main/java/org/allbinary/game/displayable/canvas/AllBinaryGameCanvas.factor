@@ -483,7 +483,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_this l_l_gameInitializationInterfaceFactoryInterface AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface drop
-        l_this l_l_gameLayerManager l_l_buffered jm_init_2__hOZ drop
+        l_this l_l_gameLayerManager l_l_buffered jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -555,7 +555,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_popupMenuRectangle!
@@ -570,7 +570,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             2 jx!
         ] when
         jx 0 = [
-            l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 l_this AllBinaryGameCanvas__uget_commonStrings jgetf_START jm_append_1__hS l_this AllBinaryGameCanvas__uget_canvasStrings jgetf_FD_WIDTH jm_append_1__hS l_l_font MyFontProcessor__s_defaultCharWidth_1__hO jm_appendint_1__hI l_this AllBinaryGameCanvas__uget_canvasStrings jgetf_FD_HEIGHT jm_append_1__hS l_l_font jm_getHeight_0 jm_appendint_1__hI jm_toString_0 l_this l_this AllBinaryGameCanvas__uget_canvasStrings jgetf_UPDATE_MEASUREMENT jm_putF_3__hSOS drop
+            l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 l_this AllBinaryGameCanvas__uget_commonStrings jgetf_START jm_append_1__hS l_this AllBinaryGameCanvas__uget_canvasStrings jgetf_FD_WIDTH jm_append_1__hS l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont jm_appendint_1__hI l_this AllBinaryGameCanvas__uget_canvasStrings jgetf_FD_HEIGHT jm_append_1__hS l_l_font jm_getHeight_0 jm_appendint_1__hI jm_toString_0 l_this l_this AllBinaryGameCanvas__uget_canvasStrings jgetf_UPDATE_MEASUREMENT jm_putF_3__hSOS drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -582,7 +582,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             ] when
         ] when
         jx 0 = [
-            l_this AllBinaryGameCanvas__uget_myFormUtil l_l_graphics jm_updateMeasurement_1__hO drop
+            l_this AllBinaryGameCanvas__uget_myFormUtil l_l_graphics jm_updateMeasurement_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -600,7 +600,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             ] when
         ] when
         jx 0 = [
-            l_l_basicPopupMenuPaintable l_l_popupMenuRectangle jm_init_1__hO drop
+            l_l_basicPopupMenuPaintable l_l_popupMenuRectangle jm_init_1__hO__xRectangle drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -612,7 +612,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_popupMenuInputProcessor l_l_popupMenuRectangle jm_init_1__hO drop
+                    l_l_popupMenuInputProcessor l_l_popupMenuRectangle jm_init_1__hO__xRectangle drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -671,7 +671,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -683,7 +683,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -722,7 +722,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> l_l_formType!
     0 :> l_l_rectangle!
@@ -739,14 +739,14 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_menuForm l_l_rectangle l_l_formType jm_init_2__hOO drop
+        l_this AllBinaryGameCanvas__uget_menuForm l_l_rectangle l_l_formType jm_init_2__hOO__xRectangle_FormType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_this AllBinaryGameCanvas__uget_currentTouchInputFactory NoButtonsTouchInputFactory__s_getInstance_0 number= not [
-            l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 l_this AllBinaryGameCanvas__uget_currentTouchInputFactory jm_getList_0 jm_toggle_2__hZU drop
+            l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 l_this AllBinaryGameCanvas__uget_currentTouchInputFactory jm_getList_0 jm_toggle_2__hZU__xboolean_BasicArrayList drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -802,12 +802,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
         jx 0 = [
             l_l_features l_this AllBinaryGameCanvas__uget_touchFeatureFactory jgetf_TOUCH_ENABLED jm_isFeature_1__hU 0 number= not [
-                l_this l_l_popupMenuRectangle l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getBackgroundBasicColor_0 l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 BasicPopupMenuPaintable__new_3 jm_setOpenMenuPaintable_1__hO drop
+                l_this l_l_popupMenuRectangle l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getBackgroundBasicColor_0 l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 BasicPopupMenuPaintable__new_3 jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this BasicArrayListD__new_0 -1 l_this l_l_popupMenuRectangle PopupMenuInputProcessor__new_4 jm_setPopupMenuInputProcessor_1__hO drop
+                    l_this BasicArrayListD__new_0 -1 l_this l_l_popupMenuRectangle PopupMenuInputProcessor__new_4 jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -894,7 +894,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this StringUtil__s_getInstance_0 jgetf_EMPTY_STRING l_l_items l_l_rectangle l_l_formType 25 0 l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getBackgroundBasicColor_0 l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU jm_setMenuForm_1__hU drop
+        l_this StringUtil__s_getInstance_0 jgetf_EMPTY_STRING l_l_items l_l_rectangle l_l_formType 25 0 l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getBackgroundBasicColor_0 l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor jm_setMenuForm_1__hU__xScrollSelectionForm drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -928,7 +928,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_l_scrollSelectionForm ScrollSelectionFormNoneFactory__s_getInstance_0 number= not [
-            l_this l_l_scrollSelectionForm FormPaintable__new_1 jm_setFormPaintable_1__hO drop
+            l_this l_l_scrollSelectionForm FormPaintable__new_1 jm_setFormPaintable_1__hO__xFormPaintable drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -982,7 +982,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     0 :> l_l_items!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N112075!
+    f :> l_jfirst_N112531!
     0 :> l_l_formType!
     0 :> l_l_rectangle!
     0 :> jret! 0 :> jx!
@@ -1017,12 +1017,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jx 0 = [
         l_l_items jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N112075!
+        t l_jfirst_N112531!
         [
-            l_jfirst_N112075 not [
+            l_jfirst_N112531 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N112075!
+            f l_jfirst_N112531!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -1051,7 +1051,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO drop
+        l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO__xRectangle_FormType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1079,7 +1079,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 BasicArrayListUtil__s_getInstance_0 jm_getImmutableInstance_0 jm_toggle_2__hZU drop
+        l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 BasicArrayListUtil__s_getInstance_0 jm_getImmutableInstance_0 jm_toggle_2__hZU__xboolean_BasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1119,7 +1119,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 BasicArrayListUtil__s_getInstance_0 jm_getImmutableInstance_0 jm_toggle_2__hZU drop
+        l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 BasicArrayListUtil__s_getInstance_0 jm_getImmutableInstance_0 jm_toggle_2__hZU__xboolean_BasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1157,7 +1157,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jret ;
 :: AllBinaryGameCanvas__m_popupMenu2_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this AllBinaryGameCanvas__uget_primaryPlayerQueue SelectSound__s_getInstance_0 jm_add_1__hU drop
+    l_this AllBinaryGameCanvas__uget_primaryPlayerQueue SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1215,7 +1215,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             ] when
         ] [
             l_this jm_getMenuPaintable_0 l_this jm_getFormPaintable_0 number= [
-                l_this AllBinaryGameCanvas__uget_primaryPlayerQueue SelectSound__s_getInstance_0 jm_add_1__hU drop
+                l_this AllBinaryGameCanvas__uget_primaryPlayerQueue SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -1316,7 +1316,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jret ;
 :: AllBinaryGameCanvas__m_processorInit_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this Processor__s_getInstance_0 jm_setMainStateProcessor_1__hU drop
+    l_this Processor__s_getInstance_0 jm_setMainStateProcessor_1__hU__xProcessor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1332,7 +1332,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jret ;
 :: AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this l_this GameProcessor__new_1 jm_setProcessGameProcessor_1__hO drop
+    l_this l_this GameProcessor__new_1 jm_setProcessGameProcessor_1__hO__xGameProcessor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1350,7 +1350,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_init_2__pOZ ( l_this l_p_gameLayerManager l_p_buffered -- jres )
+:: AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean ( l_this l_p_gameLayerManager l_p_buffered -- jres )
     0 :> l_l_gameLayerManager!
     0 :> l_l_buffered!
     0 :> l_l_BUFF_MESSAGE!
@@ -1369,7 +1369,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_gameLayerManager jm_setLayerManager_1__hO drop
+        l_this l_l_gameLayerManager jm_setLayerManager_1__hO__xAllBinaryGameLayerManager drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1389,7 +1389,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] if
     ] when
     jx 0 = [
-        l_this Processor__s_getInstance_0 jm_setGameInputProcessor_1__hU drop
+        l_this Processor__s_getInstance_0 jm_setGameInputProcessor_1__hU__xProcessor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1428,7 +1428,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this Processor__s_getInstance_0 jm_setEndGameProcessor_1__hU drop
+        l_this Processor__s_getInstance_0 jm_setEndGameProcessor_1__hU__xProcessor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1446,19 +1446,19 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_this EndGamePaintable__new_1 jm_setEndGameStatePaintable_1__hO drop
+        l_this l_this EndGamePaintable__new_1 jm_setEndGameStatePaintable_1__hO__xEndGamePaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this NullPaintable__s_getInstance_0 jm_setEndGamePaintable_1__hU drop
+        l_this NullPaintable__s_getInstance_0 jm_setEndGamePaintable_1__hU__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this NullPaintable__s_getInstance_0 jm_setIntermissionPaintable_1__hU drop
+        l_this NullPaintable__s_getInstance_0 jm_setIntermissionPaintable_1__hU__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1492,7 +1492,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
                 0 jret! 1 jx!
             ] when
         ] [
-            l_this NullPaintable__s_getInstance_0 jm_setIntermissionPaintable_1__hU drop
+            l_this NullPaintable__s_getInstance_0 jm_setIntermissionPaintable_1__hU__xPaintable drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -1512,7 +1512,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_initConfigurable_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_progressCanvas!
     0 :> l_l_gameFeatureFactory!
@@ -1618,11 +1618,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_initApp_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this l_l_abeClientInformation jm_initConfigurable_1__hO drop
+    l_this l_l_abeClientInformation jm_initConfigurable_1__hO__xAbeClientInformationInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1675,7 +1675,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        GameInitializedEventHandler__s_getInstance_0 l_l_gameInitializedEvent jm_fireEvent_1__hO drop
+        GameInitializedEventHandler__s_getInstance_0 l_l_gameInitializedEvent jm_fireEvent_1__hO__xGameInitializedEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1702,7 +1702,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO ( l_this l_p_nextTouchInput -- jres )
+:: AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput ( l_this l_p_nextTouchInput -- jres )
     0 :> l_l_nextTouchInput!
     0 :> jret! 0 :> jx!
     l_p_nextTouchInput l_l_nextTouchInput!
@@ -1713,7 +1713,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 l_this AllBinaryGameCanvas__uget_currentTouchInputFactory jm_getList_0 jm_toggle_2__hZU drop
+            l_this AllBinaryGameCanvas__uget_touchButtonFactory l_this jm_isPaused_0 l_this AllBinaryGameCanvas__uget_currentTouchInputFactory jm_getList_0 jm_toggle_2__hZU__xboolean_BasicArrayList drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -1743,7 +1743,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jx 0 = [
         l_l_features l_this AllBinaryGameCanvas__uget_touchFeatureFactory jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS jm_isFeature_1__hU 0 number= not [
             l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getGameInfo_0 jm_getCurrentLevel_0 l_this jm_getStartLevel_0 - ji 1 number= [
-                l_this NullPaintable__s_getInstance_0 jm_setTouchPaintableP_1__hU drop
+                l_this NullPaintable__s_getInstance_0 jm_setTouchPaintableP_1__hU__xPaintable drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -1756,7 +1756,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jret ;
 :: AllBinaryGameCanvas__m_postInitTouch_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 TouchButtonsPaintableFactory__s_getInstance_1__hU jm_setTouchButtonsPaintable_1__hU drop
+    l_this l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor jm_setTouchButtonsPaintable_1__hU__xPaintable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1770,7 +1770,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -1785,7 +1785,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1873,7 +1873,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_itemStateChanged_1__pO ( l_this l_p_item -- jres )
+:: AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> l_l_itemLabel!
     0 :> l_l_gameFeatureUtil!
@@ -1899,12 +1899,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
                 ] when
                 jx 0 = [
                     l_l_gameFeatureUtil l_l_itemLabel jm_isExclusive_1__hS 0 number= not [
-                        l_l_gameFeatureUtil l_l_item jm_updateExclusiveForChoiceGroup_1__hO drop
+                        l_l_gameFeatureUtil l_l_item jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] [
-                        l_l_gameFeatureUtil l_l_item jm_updateMultiple_1__hO drop
+                        l_l_gameFeatureUtil l_l_item jm_updateMultiple_1__hO__xChoiceGroup drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -1995,12 +1995,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
                 ] when
             ] [
                 l_l_features l_this AllBinaryGameCanvas__uget_touchFeatureFactory jgetf_HIDE_SCREEN_BUTTONS jm_isFeature_1__hU 0 number= not [
-                    l_this NullPaintable__s_getInstance_0 jm_setTouchPaintableP_1__hU drop
+                    l_this NullPaintable__s_getInstance_0 jm_setTouchPaintableP_1__hU__xPaintable drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] [
-                    l_this NullPaintable__s_getInstance_0 jm_setTouchPaintableP_1__hU drop
+                    l_this NullPaintable__s_getInstance_0 jm_setTouchPaintableP_1__hU__xPaintable drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -2019,7 +2019,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setLayerManager_1__pO ( l_this l_p_layerManager -- jres )
+:: AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     l_this l_l_layerManager AllBinaryGameCanvas__uset_gameLayerManager drop
@@ -2083,7 +2083,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     l_p_highScoreSubmitted l_l_highScoreSubmitted!
     l_this l_l_highScoreSubmitted AllBinaryGameCanvas__uset_highScoreSubmitted drop
     l_l_highScoreSubmitted 0 number= not [
-        l_this AllBinaryGameCanvas__uget_highScoresHelper NullHighScoresSingletonFactory__s_getInstance_0 jm_setSelectedHighScores_1__hU drop
+        l_this AllBinaryGameCanvas__uget_highScoresHelper NullHighScoresSingletonFactory__s_getInstance_0 jm_setSelectedHighScores_1__hU__xHighScores drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2105,11 +2105,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setGameState_1__pO ( l_this l_p_gameState -- jres )
+:: AllBinaryGameCanvas__m_setGameState_1__pO__xGameState ( l_this l_p_gameState -- jres )
     0 :> l_l_gameState!
     0 :> jret! 0 :> jx!
     l_p_gameState l_l_gameState!
-    l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 l_this AllBinaryGameCanvas__uget_gameStrings jgetf_GAME_STATE jm_append_1__hS l_this AllBinaryGameCanvas__uget_stringUtil l_l_gameState jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this AllBinaryGameCanvas__uget_gameStrings jgetf_SET_GAME_STATE jm_putF_3__hSOS drop
+    l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 l_this AllBinaryGameCanvas__uget_gameStrings jgetf_GAME_STATE jm_append_1__hS l_this AllBinaryGameCanvas__uget_stringUtil l_l_gameState jm_toString_1__hO__xGameState jm_append_1__hS jm_toString_0 l_this l_this AllBinaryGameCanvas__uget_gameStrings jgetf_SET_GAME_STATE jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -2194,7 +2194,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jret ;
 :: AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N120916!
+    f :> l_jfirst_N121372!
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_this AllBinaryGameCanvas__uget_logUtil "Remove PlayerInput Listeners" jr_str l_this "removeAllGameKeyInputListeners" jr_str jm_putF_3__hSOS drop
@@ -2203,12 +2203,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N120916!
+        t l_jfirst_N121372!
         [
-            l_jfirst_N120916 not [
+            l_jfirst_N121372 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N120916!
+            f l_jfirst_N121372!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -2219,7 +2219,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_playerGameInput jm_removeKeyInputListener_1__hO drop
+                l_this l_l_playerGameInput jm_removeKeyInputListener_1__hO__xPlayerGameInput drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -2240,11 +2240,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_removeKeyInputListener_1__pO ( l_this l_p_playerGameInput -- jres )
+:: AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput ( l_this l_p_playerGameInput -- jres )
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_p_playerGameInput l_l_playerGameInput!
-    l_this AllBinaryGameCanvas__uget_gameKeyEventHandler l_l_playerGameInput jm_removeListener_1__hO drop
+    l_this AllBinaryGameCanvas__uget_gameKeyEventHandler l_l_playerGameInput jm_removeListener_1__hO__xPlayerGameInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -2270,7 +2270,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             0 jret! 1 jx!
         ] when
     ] [
-        l_this Processor__s_getInstance_0 jm_setEndGameProcessor_1__hU drop
+        l_this Processor__s_getInstance_0 jm_setEndGameProcessor_1__hU__xProcessor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2324,7 +2324,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO ( l_this l_p_resourceLoadingLevel -- jres )
+:: AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel ( l_this l_p_resourceLoadingLevel -- jres )
     0 :> l_l_resourceLoadingLevel!
     0 :> l_l_gameInitializedEvent!
     0 :> jret! 0 :> jx!
@@ -2334,13 +2334,13 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_gameInitializedEvent l_l_resourceLoadingLevel jm_setResourceLoadingLevel_1__hO drop
+        l_l_gameInitializedEvent l_l_resourceLoadingLevel jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        GameInitializedEventHandler__s_getInstance_0 l_l_gameInitializedEvent jm_fireEvent_1__hO drop
+        GameInitializedEventHandler__s_getInstance_0 l_l_gameInitializedEvent jm_fireEvent_1__hO__xGameInitializedEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2365,7 +2365,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        GameInitializedEventHandler__s_getInstance_0 l_l_gameInitializedEvent jm_fireEvent_1__hO drop
+        GameInitializedEventHandler__s_getInstance_0 l_l_gameInitializedEvent jm_fireEvent_1__hO__xGameInitializedEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2435,7 +2435,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this NullPaintable__s_getInstance_0 jm_setHighScoresPaintable_1__hU drop
+        l_this NullPaintable__s_getInstance_0 jm_setHighScoresPaintable_1__hU__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2536,7 +2536,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] if
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_colorFillPaintable l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getBackgroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this AllBinaryGameCanvas__uget_colorFillPaintable l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getBackgroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2554,7 +2554,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
 :: AllBinaryGameCanvas__m_buildGame2_0 ( l_this -- jres )
     0 :> l_l_playerGameInput!
     0 :> l_l_index!
-    f :> l_jfirst_N123512!
+    f :> l_jfirst_N123968!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_this AllBinaryGameCanvas__uget_gameInputStrings jgetf_ENABLE_PLAYER_GAME_INPUTS jm_append_1__hS l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 jm_appendint_1__hI jm_toString_0 l_this l_this AllBinaryGameCanvas__uget_BUILD_GAME PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
@@ -2563,12 +2563,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jx 0 = [
         0 l_l_playerGameInput!
         l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N123512!
+        t l_jfirst_N123968!
         [
-            l_jfirst_N123512 not [
+            l_jfirst_N123968 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N123512!
+            f l_jfirst_N123968!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -2591,7 +2591,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_playerGameInput jm_addKeyInputListener_1__hO drop
+                l_this l_l_playerGameInput jm_addKeyInputListener_1__hO__xPlayerGameInput drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -2606,11 +2606,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_addKeyInputListener_1__pO ( l_this l_p_playerGameInput -- jres )
+:: AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput ( l_this l_p_playerGameInput -- jres )
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_p_playerGameInput l_l_playerGameInput!
-    GameKeyEventHandler__s_getInstance_0 l_l_playerGameInput l_l_playerGameInput jm_getPlayerInputId_0 jm_addListenerForPlayer_2__hOI drop
+    GameKeyEventHandler__s_getInstance_0 l_l_playerGameInput l_l_playerGameInput jm_getPlayerInputId_0 jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -2618,7 +2618,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO ( l_this l_p_gameCanvasStartListener -- jres )
+:: AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface ( l_this l_p_gameCanvasStartListener -- jres )
     0 :> l_l_gameCanvasStartListener!
     l_p_gameCanvasStartListener l_l_gameCanvasStartListener!
     l_this l_l_gameCanvasStartListener AllBinaryGameCanvas__uset_gameCanvasStartListener drop
@@ -2641,7 +2641,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_l_hashtable 0 number= not [ l_l_hashtable jm_size_0 0 > ] [ f ] if [
-            l_l_hashtable GameInfo__sget_LEVEL_NAME jm_get_1__hO l_l_levelAsString!
+            l_l_hashtable GameInfo__sget_LEVEL_NAME jm_get_1__hO__xAny l_l_levelAsString!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -2682,11 +2682,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO ( l_this l_p_hashtable -- jres )
+:: AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
-    l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 l_this AllBinaryGameCanvas__uget_commonLabels jgetf_START_LABEL jm_append_1__hS l_this AllBinaryGameCanvas__uget_stringUtil l_l_hashtable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setLoadStateHashtable" jr_str jm_putF_3__hSOS drop
+    l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 l_this AllBinaryGameCanvas__uget_commonLabels jgetf_START_LABEL jm_append_1__hS l_this AllBinaryGameCanvas__uget_stringUtil l_l_hashtable jm_toString_1__hO__xABHashtable jm_append_1__hS jm_toString_0 l_this "setLoadStateHashtable" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -2716,7 +2716,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 "End: " jr_str jm_append_1__hS l_this AllBinaryGameCanvas__uget_stringUtil l_l_hashtable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "getCurrentStateHashtable" jr_str jm_putF_3__hSOS drop
+        l_this AllBinaryGameCanvas__uget_logUtil StringMaker__new_0 "End: " jr_str jm_append_1__hS l_this AllBinaryGameCanvas__uget_stringUtil l_l_hashtable jm_toString_1__hO__xABHashtable jm_append_1__hS jm_toString_0 l_this "getCurrentStateHashtable" jr_str jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2728,7 +2728,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_paintGameOver_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -2740,22 +2740,22 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_draw_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_draw_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this AllBinaryGameCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO drop
+    l_this AllBinaryGameCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_basicSetColorUtil l_l_graphics l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 jm_setBasicColorP_2__hOU drop
+        l_this AllBinaryGameCanvas__uget_basicSetColorUtil l_l_graphics l_this AllBinaryGameCanvas__uget_gameLayerManager jm_getForegroundBasicColor_0 jm_setBasicColorP_2__hOU__xGraphics_BasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_gameSpecificPaintable l_l_graphics jm_paint_1__hO drop
+        l_this AllBinaryGameCanvas__uget_gameSpecificPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2764,11 +2764,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_clear_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_clear_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this AllBinaryGameCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO drop
+    l_this AllBinaryGameCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -2776,11 +2776,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this AllBinaryGameCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this AllBinaryGameCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -2791,19 +2791,19 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics jm_draw_1__hO drop
+        l_this l_l_graphics jm_draw_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_menuPaintable l_l_graphics jm_paint_1__hO drop
+        l_this AllBinaryGameCanvas__uget_menuPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_progressPaintable l_l_graphics jm_paint_1__hO drop
+        l_this AllBinaryGameCanvas__uget_progressPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2812,34 +2812,34 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
 :: AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0 ( l_this -- jres )
     0 ;
-:: AllBinaryGameCanvas__m_nonBotPaint_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this AllBinaryGameCanvas__uget_endGamePaintable l_l_graphics jm_paint_1__hO drop
+    l_this AllBinaryGameCanvas__uget_endGamePaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_intermissionPaintable l_l_graphics jm_paint_1__hO drop
+        l_this AllBinaryGameCanvas__uget_intermissionPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics jm_paintIntermission_1__hO drop
+        l_this l_l_graphics jm_paintIntermission_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this AllBinaryGameCanvas__uget_touchPaintable l_l_graphics jm_paint_1__hO drop
+        l_this AllBinaryGameCanvas__uget_touchPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2848,7 +2848,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_paintIntermission_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
@@ -3519,7 +3519,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ ( l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast -- jres )
+:: AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ( l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_name!
     0 :> l_l_score!
@@ -3539,7 +3539,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ ( l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast -- jres )
+:: AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ( l_this l_p_abeClientInformation l_p_name l_p_score l_p_autoSubmit l_p_isLast -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_name!
     0 :> l_l_score!
@@ -3573,7 +3573,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_l_autoSubmit 0 number= not [
-            SecondaryThreadPool__s_getInstance_0 l_l_isLast l_l_textBox SaveHighScoreRunnable__new_2 jm_runTask_1__hO drop
+            SecondaryThreadPool__s_getInstance_0 l_l_isLast l_l_textBox SaveHighScoreRunnable__new_2 jm_runTask_1__hO__xSaveHighScoreRunnable drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -3609,7 +3609,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setProgressPaintable_1__pO ( l_this l_p_paintable -- jres )
+:: AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface ( l_this l_p_paintable -- jres )
     0 :> l_l_paintable!
     l_p_paintable l_l_paintable!
     l_this l_l_paintable AllBinaryGameCanvas__uset_progressPaintable drop
@@ -3628,7 +3628,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setTouchPaintableP_1__pO ( l_this l_p_paintable -- jres )
+:: AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable ( l_this l_p_paintable -- jres )
     0 :> l_l_paintable!
     l_p_paintable l_l_paintable!
     l_this l_l_paintable AllBinaryGameCanvas__uset_touchPaintable drop
@@ -3640,7 +3640,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setEndGamePaintable_1__pO ( l_this l_p_endGamePaintable -- jres )
+:: AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable ( l_this l_p_endGamePaintable -- jres )
     0 :> l_l_endGamePaintable!
     l_p_endGamePaintable l_l_endGamePaintable!
     l_this l_l_endGamePaintable AllBinaryGameCanvas__uset_endGamePaintable drop
@@ -3652,7 +3652,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO ( l_this l_p_intermissionPaintable -- jres )
+:: AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable ( l_this l_p_intermissionPaintable -- jres )
     0 :> l_l_intermissionPaintable!
     l_p_intermissionPaintable l_l_intermissionPaintable!
     l_this l_l_intermissionPaintable AllBinaryGameCanvas__uset_intermissionPaintable drop
@@ -3671,7 +3671,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO ( l_this l_p_highScoresPaintable -- jres )
+:: AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable ( l_this l_p_highScoresPaintable -- jres )
     0 :> l_l_highScoresPaintable!
     l_p_highScoresPaintable l_l_highScoresPaintable!
     l_this l_l_highScoresPaintable AllBinaryGameCanvas__uset_highScoresPaintable drop
@@ -3693,16 +3693,16 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
 :: AllBinaryGameCanvas__m_clearPlayerGameInputList_0 ( l_this -- jres )
     0 :> l_l_playerGameInput!
     0 :> l_l_index!
-    f :> l_jfirst_N132911!
+    f :> l_jfirst_N133367!
     0 :> jret! 0 :> jx!
     0 l_l_playerGameInput!
     l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N132911!
+    t l_jfirst_N133367!
     [
-        l_jfirst_N132911 not [
+        l_jfirst_N133367 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N132911!
+        f l_jfirst_N133367!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -3713,7 +3713,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
             ] when
         ] when
         jx 0 = [
-            l_this AllBinaryGameCanvas__uget_gameKeyEventHandler l_l_playerGameInput jm_removeListener_1__hO drop
+            l_this AllBinaryGameCanvas__uget_gameKeyEventHandler l_l_playerGameInput jm_removeListener_1__hO__xPlayerGameInput drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -3733,11 +3733,11 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_addPlayerGameInput_1__pO ( l_this l_p_playerGameInput -- jres )
+:: AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput ( l_this l_p_playerGameInput -- jres )
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_p_playerGameInput l_l_playerGameInput!
-    l_this AllBinaryGameCanvas__uget_localPlayerGameInputList l_l_playerGameInput jm_add_1__hO drop
+    l_this AllBinaryGameCanvas__uget_localPlayerGameInputList l_l_playerGameInput jm_add_1__hO__xPlayerGameInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -3745,7 +3745,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO ( l_this l_p_menuInputProcessor -- jres )
+:: AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ( l_this l_p_menuInputProcessor -- jres )
     0 :> l_l_menuInputProcessor!
     l_p_menuInputProcessor l_l_menuInputProcessor!
     l_this l_l_menuInputProcessor AllBinaryGameCanvas__uset_menuInputProcessor drop
@@ -3764,7 +3764,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setMenuForm_1__pO ( l_this l_p_menuForm -- jres )
+:: AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm ( l_this l_p_menuForm -- jres )
     0 :> l_l_menuForm!
     l_p_menuForm l_l_menuForm!
     l_this l_l_menuForm AllBinaryGameCanvas__uset_menuForm drop
@@ -3781,7 +3781,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     l_p_startLevel l_l_startLevel!
     l_this l_l_startLevel AllBinaryGameCanvas__uset_startLevel drop
     0 ;
-:: AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO ( l_this l_p_touchButtonsPaintable -- jres )
+:: AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable ( l_this l_p_touchButtonsPaintable -- jres )
     0 :> l_l_touchButtonsPaintable!
     l_p_touchButtonsPaintable l_l_touchButtonsPaintable!
     l_this l_l_touchButtonsPaintable AllBinaryGameCanvas__uset_touchButtonsPaintable drop
@@ -3793,7 +3793,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setGameInputProcessor_1__pO ( l_this l_p_gameInputProcessor -- jres )
+:: AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor ( l_this l_p_gameInputProcessor -- jres )
     0 :> l_l_gameInputProcessor!
     l_p_gameInputProcessor l_l_gameInputProcessor!
     l_this l_l_gameInputProcessor AllBinaryGameCanvas__uset_gameInputProcessor drop
@@ -3805,7 +3805,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setEndGameProcessor_1__pO ( l_this l_p_endGameProcessor -- jres )
+:: AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor ( l_this l_p_endGameProcessor -- jres )
     0 :> l_l_endGameProcessor!
     l_p_endGameProcessor l_l_endGameProcessor!
     l_this l_l_endGameProcessor AllBinaryGameCanvas__uset_endGameProcessor drop
@@ -3817,7 +3817,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO ( l_this l_p_endGameStatePaintable -- jres )
+:: AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable ( l_this l_p_endGameStatePaintable -- jres )
     0 :> l_l_endGameStatePaintable!
     l_p_endGameStatePaintable l_l_endGameStatePaintable!
     l_this l_l_endGameStatePaintable AllBinaryGameCanvas__uset_endGameStatePaintable drop
@@ -3829,7 +3829,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO ( l_this l_p_nonBotPaintable -- jres )
+:: AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable ( l_this l_p_nonBotPaintable -- jres )
     0 :> l_l_nonBotPaintable!
     l_p_nonBotPaintable l_l_nonBotPaintable!
     l_this l_l_nonBotPaintable AllBinaryGameCanvas__uset_nonBotPaintable drop
@@ -3841,7 +3841,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO ( l_this l_p_startIntermissionPaintable -- jres )
+:: AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable ( l_this l_p_startIntermissionPaintable -- jres )
     0 :> l_l_startIntermissionPaintable!
     l_p_startIntermissionPaintable l_l_startIntermissionPaintable!
     l_this l_l_startIntermissionPaintable AllBinaryGameCanvas__uset_startIntermissionPaintable drop
@@ -3853,7 +3853,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setMainStateProcessor_1__pO ( l_this l_p_mainStateProcessor -- jres )
+:: AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor ( l_this l_p_mainStateProcessor -- jres )
     0 :> l_l_mainStateProcessor!
     l_p_mainStateProcessor l_l_mainStateProcessor!
     l_this l_l_mainStateProcessor AllBinaryGameCanvas__uset_mainStateProcessor drop
@@ -3865,7 +3865,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO ( l_this l_p_processGameProcessor -- jres )
+:: AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor ( l_this l_p_processGameProcessor -- jres )
     0 :> l_l_processGameProcessor!
     l_p_processGameProcessor l_l_processGameProcessor!
     l_this l_l_processGameProcessor AllBinaryGameCanvas__uset_processGameProcessor drop
@@ -3877,7 +3877,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO ( l_this l_p_openMenuPaintable -- jres )
+:: AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable ( l_this l_p_openMenuPaintable -- jres )
     0 :> l_l_openMenuPaintable!
     l_p_openMenuPaintable l_l_openMenuPaintable!
     l_this l_l_openMenuPaintable AllBinaryGameCanvas__uset_openMenuPaintable drop
@@ -3889,7 +3889,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO ( l_this l_p_popupMenuInputProcessor -- jres )
+:: AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor ( l_this l_p_popupMenuInputProcessor -- jres )
     0 :> l_l_popupMenuInputProcessor!
     l_p_popupMenuInputProcessor l_l_popupMenuInputProcessor!
     l_this l_l_popupMenuInputProcessor AllBinaryGameCanvas__uset_popupMenuInputProcessor drop
@@ -3922,7 +3922,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setInputProcessor_1__pO ( l_this l_p_inputProcessor -- jres )
+:: AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor ( l_this l_p_inputProcessor -- jres )
     0 :> l_l_inputProcessor!
     l_p_inputProcessor l_l_inputProcessor!
     l_this l_l_inputProcessor AllBinaryGameCanvas__uset_inputProcessor drop
@@ -3934,7 +3934,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setMenuPaintable_1__pO ( l_this l_p_menuPaintable -- jres )
+:: AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable ( l_this l_p_menuPaintable -- jres )
     0 :> l_l_menuPaintable!
     l_p_menuPaintable l_l_menuPaintable!
     l_this l_l_menuPaintable AllBinaryGameCanvas__uset_menuPaintable drop
@@ -3946,7 +3946,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setFormPaintable_1__pO ( l_this l_p_formPaintable -- jres )
+:: AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable ( l_this l_p_formPaintable -- jres )
     0 :> l_l_formPaintable!
     l_p_formPaintable l_l_formPaintable!
     l_this l_l_formPaintable AllBinaryGameCanvas__uset_formPaintable drop
@@ -3958,7 +3958,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO ( l_this l_p_gameSpecificPaintable -- jres )
+:: AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable ( l_this l_p_gameSpecificPaintable -- jres )
     0 :> l_l_gameSpecificPaintable!
     l_p_gameSpecificPaintable l_l_gameSpecificPaintable!
     l_this l_l_gameSpecificPaintable AllBinaryGameCanvas__uset_gameSpecificPaintable drop

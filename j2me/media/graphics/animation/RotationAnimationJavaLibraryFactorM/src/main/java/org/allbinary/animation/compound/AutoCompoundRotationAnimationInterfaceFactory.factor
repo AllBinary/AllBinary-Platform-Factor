@@ -66,7 +66,7 @@ SYMBOL: AutoCompoundRotationAnimationInterfaceFactory__sinit 0 AutoCompoundRotat
         0 jret! 1 jx!
     ] when
     jret ;
-:: AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA ( l_this l_p_animationInterfaceArray -- jres )
+:: AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA ( l_this l_p_animationInterfaceArray -- jres )
     0 :> l_l_animationInterfaceArray!
     0 :> jret! 0 :> jx!
     l_p_animationInterfaceArray l_l_animationInterfaceArray!

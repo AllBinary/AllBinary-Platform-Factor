@@ -100,7 +100,7 @@ SYMBOL: LayerInterfaceFactory__sv_SINGLETON 0 LayerInterfaceFactory__sv_SINGLETO
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerInterfaceFactory__m_getNexInstance_4__pOIII ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
+:: LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int ( l_this l_p_hashtable l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -118,13 +118,13 @@ SYMBOL: LayerInterfaceFactory__sv_SINGLETON 0 LayerInterfaceFactory__sv_SINGLETO
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this LayerInterfaceFactory__uget_logUtil StringMaker__new_0 l_this LayerInterfaceFactory__uget_HASHTABLE_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_l_commonStrings jgetf_GET_INSTANCE jm_putF_3__hSOS drop
+        l_this LayerInterfaceFactory__uget_logUtil StringMaker__new_0 l_this LayerInterfaceFactory__uget_HASHTABLE_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO__xABHashtable jm_append_1__hS jm_toString_0 l_this l_l_commonStrings jgetf_GET_INSTANCE jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_hashtable Layer__sget_ID jm_get_1__hO l_l_typeInteger!
+        l_l_hashtable Layer__sget_ID jm_get_1__hO__xAny l_l_typeInteger!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -136,17 +136,17 @@ SYMBOL: LayerInterfaceFactory__sv_SINGLETON 0 LayerInterfaceFactory__sv_SINGLETO
         ] when
     ] when
     jx 0 = [
-        l_l_layerInterfaceFactoryInterface l_l_hashtable l_l_x l_l_y l_l_z jm_getNextInstance_4__hOIII jret! 1 jx!
+        l_l_layerInterfaceFactoryInterface l_l_hashtable l_l_x l_l_y l_l_z jm_getNextInstance_4__hOIII__xABHashtable_int_int_int jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerInterfaceFactory__m_add_1__pO ( l_this l_p_layerInterfaceFactoryInterface -- jres )
+:: LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface ( l_this l_p_layerInterfaceFactoryInterface -- jres )
     0 :> l_l_layerInterfaceFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterfaceFactoryInterface l_l_layerInterfaceFactoryInterface!
-    l_this LayerInterfaceFactory__uget_list l_l_layerInterfaceFactoryInterface jm_add_1__hO drop
+    l_this LayerInterfaceFactory__uget_list l_l_layerInterfaceFactoryInterface jm_add_1__hO__xLayerInterfaceFactoryInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

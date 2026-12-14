@@ -57,7 +57,7 @@ SYMBOL: SingleAnalogControllerVisitor__sinit 0 SingleAnalogControllerVisitor__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SingleAnalogControllerVisitor__m_process_2__pOO ( l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor -- jres )
+:: SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor ( l_this l_p_allbinaryLayerManager l_p_analogLocationInputProcessor -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_analogLocationInputProcessor!
     0 :> l_l_analogLocationInput!
@@ -69,7 +69,7 @@ SYMBOL: SingleAnalogControllerVisitor__sinit 0 SingleAnalogControllerVisitor__si
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_analogLocationInputProcessor l_l_allbinaryLayerManager l_l_analogLocationInput jm_process_2__hOO drop
+        l_l_analogLocationInputProcessor l_l_allbinaryLayerManager l_l_analogLocationInput jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

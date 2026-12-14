@@ -144,7 +144,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_initRange_3__pOII ( l_this l_p_associatedAdvancedRTSGameLayer l_p_closeRange l_p_sensorRange -- jres )
+:: Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_closeRange l_p_sensorRange -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_closeRange!
     0 :> l_l_sensorRange!
@@ -197,7 +197,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance l_p_isShorterThanCurrentTargetDistance l_p_isCurrentTargetDestroyed -- jres )
+:: Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance l_p_isShorterThanCurrentTargetDistance l_p_isCurrentTargetDestroyed -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_layerInterface!
@@ -212,7 +212,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
     l_p_anotherTargetDistance l_l_anotherTargetDistance!
     l_p_isShorterThanCurrentTargetDistance l_l_isShorterThanCurrentTargetDistance!
     l_p_isCurrentTargetDestroyed l_l_isCurrentTargetDestroyed!
-    l_l_waypointBehaviorBase jm_isWaypointListEmptyOrOnlyTargets_0 0 number= not [ l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance jm_isInSensorRange_2__hOI 0 number= not ] [ f ] if [
+    l_l_waypointBehaviorBase jm_isWaypointListEmptyOrOnlyTargets_0 0 number= not [ l_l_waypointBehaviorBase l_l_layerInterface l_l_anotherTargetDistance jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int 0 number= not ] [ f ] if [
         StringMaker__new_0 l_l_stringBuffer!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
@@ -282,7 +282,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_layerInterface!
@@ -349,7 +349,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_layerInterface!
@@ -416,7 +416,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_layerInterface!
@@ -495,7 +495,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_setTargetPath_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -507,7 +507,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase -- jres )
+:: Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_stringBuffer!
@@ -543,7 +543,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getCurrentTargetLayerInterface_0 jm_toString_1__hU jm_append_1__hS drop
+        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getCurrentTargetLayerInterface_0 jm_toString_1__hU__xCollidableDestroyableDamageableLayer jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -558,7 +558,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_targetLayer l_p_size -- jres )
+:: Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase l_p_targetLayer l_p_size -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_targetLayer!
@@ -610,7 +610,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getCurrentTargetLayerInterface_0 jm_toString_1__hU jm_append_1__hS drop
+        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getCurrentTargetLayerInterface_0 jm_toString_1__hU__xCollidableDestroyableDamageableLayer jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -649,7 +649,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase -- jres )
+:: Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ( l_this l_p_associatedAdvancedRTSGameLayer l_p_waypointBehaviorBase -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_waypointBehaviorBase!
     0 :> l_l_stringBuffer!
@@ -673,7 +673,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getCurrentPathGeographicMapCellPosition_0 jm_toString_1__hU jm_append_1__hS drop
+        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getCurrentPathGeographicMapCellPosition_0 jm_toString_1__hU__xGeographicMapCellPosition jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -685,7 +685,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getNextUnvisitedPathGeographicMapCellPosition_0 jm_toString_1__hU jm_append_1__hS drop
+        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_waypointBehaviorBase jm_getNextUnvisitedPathGeographicMapCellPosition_0 jm_toString_1__hU__xGeographicMapCellPosition jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -712,7 +712,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellPosition -- jres )
+:: Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition ( l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellPosition -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_stringBuffer!
@@ -736,7 +736,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_geographicMapCellPosition jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_geographicMapCellPosition jm_toString_1__hO__xGeographicMapCellPosition jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -751,7 +751,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_reason -- jres )
+:: Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_reason -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_reason!
     0 :> jret! 0 :> jx!
@@ -765,7 +765,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_wander_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -777,7 +777,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -789,7 +789,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processTargeting_3__pOII ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
+:: Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_dx!
     0 :> l_l_dy!
@@ -854,7 +854,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
+:: Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_dx!
     0 :> l_l_dy!
@@ -919,7 +919,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_waypointLayer l_p_reason -- jres )
+:: Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_waypointLayer l_p_reason -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_waypointLayer!
@@ -986,7 +986,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_list -- jres )
+:: Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_list -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_list!
@@ -1024,7 +1024,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_list jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this Waypoint2SelectedLogHelper__uget_stringUtil l_l_list jm_toString_1__hO__xBasicArrayList jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1039,7 +1039,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -1051,7 +1051,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_clearTarget_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -1063,7 +1063,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     0 :> l_l_stringBuffer!
@@ -1116,7 +1116,7 @@ SYMBOL: Waypoint2SelectedLogHelper__sv_instanceC 0 Waypoint2SelectedLogHelper__s
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!

@@ -146,7 +146,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_setDefault_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -161,7 +161,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         ] when
     ] when
     jx 0 = [
-        l_this l_l_abeClientInformation jm_save_1__hO drop
+        l_this l_l_abeClientInformation jm_save_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -170,16 +170,16 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_update_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_deleteAll_1__hO drop
+    l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_deleteAll_1__hO__xAbeClientInformationInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_abeClientInformation jm_save_1__hO drop
+        l_this l_l_abeClientInformation jm_save_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -188,7 +188,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_save_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -214,7 +214,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_init_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_e!
     0 :> l_l_list!
@@ -225,7 +225,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
     0 :> l_l_mappedToInput!
     0 :> l_l_gameActionInput!
     0 :> l_l_index!
-    f :> l_jfirst_N72051!
+    f :> l_jfirst_N72094!
     0 :> l_l_stringBuffer!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -235,7 +235,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
     ] when
     jx 0 = [
         [
-            l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_loadAll_1__hO drop
+            l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_loadAll_1__hO__xAbeClientInformationInterface drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -252,19 +252,19 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_deleteRecoreStore_1__hO drop
+                l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation jm_setDefault_1__hO drop
+                l_this l_l_abeClientInformation jm_setDefault_1__hO__xAbeClientInformationInterface drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_loadAll_1__hO drop
+                l_this PersistentInputMapping__uget_inputPersistance l_l_abeClientInformation jm_loadAll_1__hO__xAbeClientInformationInterface drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -295,12 +295,12 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 l_l_mappedToInput!
         0 l_l_gameActionInput!
         0 l_l_index!
-        t l_jfirst_N72051!
+        t l_jfirst_N72094!
         [
-            l_jfirst_N72051 not [
+            l_jfirst_N72094 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72051!
+            f l_jfirst_N72094!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -317,20 +317,20 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
                 ] when
             ] when
             jx 0 = [
-                [ jx 0 = [ l_this PersistentInputMapping__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-                    l_this PersistentInputMapping__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO l_l_mappedToInput!
+                [ jx 0 = [ l_this PersistentInputMapping__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+                    l_this PersistentInputMapping__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration l_l_mappedToInput!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_hashtable l_l_mappedToInput jm_get_1__hO l_l_gameActionInput!
+                        l_l_hashtable l_l_mappedToInput jm_get_1__hO__xInput l_l_gameActionInput!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                     jx 0 = [
                         l_l_totalMappedTo 1 + ji l_l_totalMappedTo!
-                        l_this jm_getInputMapping_0 l_l_gameActionInput l_l_mappedToInput jm_add_2__hOO drop
+                        l_this jm_getInputMapping_0 l_l_gameActionInput l_l_mappedToInput jm_add_2__hOO__xInput_Input drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -386,7 +386,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO ( l_this l_p_inputMappingEventListenerInterface -- jres )
+:: PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface ( l_this l_p_inputMappingEventListenerInterface -- jres )
     0 :> l_l_inputMappingEventListenerInterface!
     l_p_inputMappingEventListenerInterface l_l_inputMappingEventListenerInterface!
     l_this l_l_inputMappingEventListenerInterface PersistentInputMapping__uset_inputMappingEventListenerInterface drop
@@ -405,7 +405,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_isDelete_1__pO ( l_this l_p_input -- jres )
+:: PersistentInputMapping__m_isDelete_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -417,7 +417,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PersistentInputMapping__m_isSystemInput_1__pO ( l_this l_p_input -- jres )
+:: PersistentInputMapping__m_isSystemInput_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!

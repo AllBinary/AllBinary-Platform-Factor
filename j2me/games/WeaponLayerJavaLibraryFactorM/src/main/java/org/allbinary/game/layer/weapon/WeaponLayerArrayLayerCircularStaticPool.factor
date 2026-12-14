@@ -104,15 +104,15 @@ SYMBOL: WeaponLayerArrayLayerCircularStaticPool__sv_instance 0 WeaponLayerArrayL
     jret ;
 :: WeaponLayerArrayLayerCircularStaticPool__m_init_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N72117!
+    f :> l_jfirst_N72132!
     0 :> jret! 0 :> jx!
     0 l_l_index!
-    t l_jfirst_N72117!
+    t l_jfirst_N72132!
     [
-        l_jfirst_N72117 not [
+        l_jfirst_N72132 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N72117!
+        f l_jfirst_N72132!
         l_l_index l_this WeaponLayerArrayLayerCircularStaticPool__uget_MAX < not [
             2 jx!
         ] when

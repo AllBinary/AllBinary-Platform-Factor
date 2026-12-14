@@ -65,7 +65,7 @@ SYMBOL: GameFeatureItemCommandListener__sinit 0 GameFeatureItemCommandListener__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureItemCommandListener__m_commandAction_2__pOO ( l_this l_p_command l_p_item -- jres )
+:: GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem ( l_this l_p_command l_p_item -- jres )
     0 :> l_l_command!
     0 :> l_l_item!
     0 :> l_l_itemLabel!

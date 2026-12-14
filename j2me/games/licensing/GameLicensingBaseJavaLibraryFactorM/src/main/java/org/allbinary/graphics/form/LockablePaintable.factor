@@ -65,7 +65,7 @@ SYMBOL: LockablePaintable__sinit 0 LockablePaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LockablePaintable__m_paint_4__pOIII ( l_this l_p_graphics l_p_currentIndex l_p_x l_p_y -- jres )
+:: LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_currentIndex l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_currentIndex!
     0 :> l_l_x!
@@ -76,7 +76,7 @@ SYMBOL: LockablePaintable__sinit 0 LockablePaintable__sinit set-global
     l_p_x l_l_x!
     l_p_y l_l_y!
     LockedUtil__s_getInstance_0 jm_isLocked_0 0 number= not [ l_l_currentIndex l_this jm_getLockedIndex_0 >= ] [ f ] if [
-        l_this jm_getAnimation_0 l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+        l_this jm_getAnimation_0 l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

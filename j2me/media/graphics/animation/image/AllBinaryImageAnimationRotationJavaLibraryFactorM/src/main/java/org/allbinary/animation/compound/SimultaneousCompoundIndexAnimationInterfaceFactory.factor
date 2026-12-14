@@ -97,13 +97,13 @@ SYMBOL: SimultaneousCompoundIndexAnimationInterfaceFactory__sinit 0 Simultaneous
         ] when
     ] when
     jx 0 = [
-        l_this l_l_animationInterfaceArray jm_getOrCreate_1__hA jret! 1 jx!
+        l_this l_l_animationInterfaceArray jm_getOrCreate_1__hA__xIndexedAnimationA jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA ( l_this l_p_animationInterfaceArray -- jres )
+:: SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA ( l_this l_p_animationInterfaceArray -- jres )
     0 :> l_l_animationInterfaceArray!
     0 :> jret! 0 :> jx!
     l_p_animationInterfaceArray l_l_animationInterfaceArray!
@@ -119,7 +119,7 @@ SYMBOL: SimultaneousCompoundIndexAnimationInterfaceFactory__sinit 0 Simultaneous
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

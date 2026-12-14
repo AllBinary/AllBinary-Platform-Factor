@@ -38,11 +38,11 @@ SYMBOL: CompleteMotionGestureInputEventListener__sinit 0 CompleteMotionGestureIn
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CompleteMotionGestureInputEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     l_p_eventObject l_l_eventObject!
     0 ;
-:: CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO ( l_this l_p_completeMotionGestureInputEvent -- jres )
+:: CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ( l_this l_p_completeMotionGestureInputEvent -- jres )
     0 :> l_l_completeMotionGestureInputEvent!
     l_p_completeMotionGestureInputEvent l_l_completeMotionGestureInputEvent!
     0 ;

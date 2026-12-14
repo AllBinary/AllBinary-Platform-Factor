@@ -124,7 +124,7 @@ SYMBOL: GameKeyEventHandler__sv_instance 0 GameKeyEventHandler__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyEventHandler__m_addListenerForPlayer_2__pOI ( l_this l_p_eventListenerInterface l_p_playerInputId -- jres )
+:: GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int ( l_this l_p_eventListenerInterface l_p_playerInputId -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_playerInputId!
     0 :> jret! 0 :> jx!
@@ -135,19 +135,19 @@ SYMBOL: GameKeyEventHandler__sv_instance 0 GameKeyEventHandler__sv_instance set-
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_pressGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_pressGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_upGameKeyEventHandler l_l_playerInputId jm_getInstanceForPlayer_1__hI l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_upGameKeyEventHandler l_l_playerInputId jm_getInstanceForPlayer_1__hI l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_downGameKeyEventHandler l_l_playerInputId jm_getInstanceForPlayer_1__hI l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_downGameKeyEventHandler l_l_playerInputId jm_getInstanceForPlayer_1__hI l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -156,7 +156,7 @@ SYMBOL: GameKeyEventHandler__sv_instance 0 GameKeyEventHandler__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyEventHandler__m_addListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
@@ -165,19 +165,19 @@ SYMBOL: GameKeyEventHandler__sv_instance 0 GameKeyEventHandler__sv_instance set-
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_pressGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_pressGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_upGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_upGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_downGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_downGameKeyEventHandler l_l_eventListenerInterface jm_addListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -186,7 +186,7 @@ SYMBOL: GameKeyEventHandler__sv_instance 0 GameKeyEventHandler__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
@@ -195,19 +195,19 @@ SYMBOL: GameKeyEventHandler__sv_instance 0 GameKeyEventHandler__sv_instance set-
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_pressGameKeyEventHandler l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_pressGameKeyEventHandler l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_upGameKeyEventHandler l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_upGameKeyEventHandler l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameKeyEventHandler__uget_downGameKeyEventHandler l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO drop
+        l_this GameKeyEventHandler__uget_downGameKeyEventHandler l_l_eventListenerInterface jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

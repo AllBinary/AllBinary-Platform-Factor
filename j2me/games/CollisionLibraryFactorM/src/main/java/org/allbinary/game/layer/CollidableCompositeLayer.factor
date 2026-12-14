@@ -80,7 +80,7 @@ SYMBOL: CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER 0 Collidabl
     jx 0 = [
         l_this CollidableCompositeLayer__initFields drop
         l_l_collidableBaseBehaviorFactory CollidableNeverCollideBehaviorFactory__s_getInstance_0 number= not [
-            l_this l_l_collidableBaseBehaviorFactory jm_createBehavior_0 jm_setCollidableInferface_1__hU drop
+            l_this l_l_collidableBaseBehaviorFactory jm_createBehavior_0 jm_setCollidableInferface_1__hU__xCollidableBaseBehavior drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -123,7 +123,7 @@ SYMBOL: CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER 0 Collidabl
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableCompositeLayer__m_setCollidableInferface_1__pO ( l_this l_p_collidableInferface -- jres )
+:: CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior ( l_this l_p_collidableInferface -- jres )
     0 :> l_l_collidableInferface!
     l_p_collidableInferface l_l_collidableInferface!
     l_this l_l_collidableInferface CollidableCompositeLayer__uset_collidableInferface drop
@@ -135,7 +135,7 @@ SYMBOL: CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER 0 Collidabl
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableCompositeLayer__m_toStringAppend_1__pO ( l_this l_p_stringBuffer -- jres )
+:: CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker ( l_this l_p_stringBuffer -- jres )
     0 :> l_l_stringBuffer!
     0 :> l_l_commonSeps!
     0 :> jret! 0 :> jx!
@@ -145,7 +145,7 @@ SYMBOL: CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER 0 Collidabl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_stringBuffer AllBinaryGameLayer__m_toStringAppend_1__hO drop
+        l_this l_l_stringBuffer AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -174,7 +174,7 @@ SYMBOL: CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER 0 Collidabl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_stringBuffer jm_toStringAppend_1__hO drop
+        l_this l_l_stringBuffer jm_toStringAppend_1__hO__xStringMaker drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

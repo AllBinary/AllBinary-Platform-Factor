@@ -85,7 +85,7 @@ SYMBOL: OpenGLESImage__sv_TYPE 0 OpenGLESImage__sv_TYPE set-global
     ] when
     jx 0 = [
         l_this OpenGLESImage__initFields drop
-        l_this l_l_bitmapFactory l_l_image jm_createBitmap_1__hO OpenGLESImage__uset_openGLBitmap drop
+        l_this l_l_bitmapFactory l_l_image jm_createBitmap_1__hO__xImage OpenGLESImage__uset_openGLBitmap drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -108,7 +108,7 @@ SYMBOL: OpenGLESImage__sv_TYPE 0 OpenGLESImage__sv_TYPE set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImage__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESImage__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
@@ -120,7 +120,7 @@ SYMBOL: OpenGLESImage__sv_TYPE 0 OpenGLESImage__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImage__m_initTexture_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESImage__m_initTexture_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
@@ -129,7 +129,7 @@ SYMBOL: OpenGLESImage__sv_TYPE 0 OpenGLESImage__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImage__m_drawRegion_9__pOIDDDDIII ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ( l_this l_p_gl l_p_viewHeight l_p_x_src l_p_y_src l_p_width l_p_height l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_viewHeight!
     0 :> l_l_x_src!
@@ -149,7 +149,7 @@ SYMBOL: OpenGLESImage__sv_TYPE 0 OpenGLESImage__sv_TYPE set-global
     l_p_y l_l_y!
     l_p_z l_l_z!
     0 ;
-:: OpenGLESImage__m_draw_4__pOIII ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_x!
     0 :> l_l_y!

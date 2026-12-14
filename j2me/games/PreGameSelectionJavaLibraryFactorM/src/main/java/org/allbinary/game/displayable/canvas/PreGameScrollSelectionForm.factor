@@ -63,7 +63,7 @@ SYMBOL: PreGameScrollSelectionForm__sinit 0 PreGameScrollSelectionForm__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PreGameScrollSelectionForm__m_init_1__pO ( l_this l_p_rectangle -- jres )
+:: PreGameScrollSelectionForm__m_init_1__pO__xRectangle ( l_this l_p_rectangle -- jres )
     0 :> l_l_rectangle!
     0 :> jret! 0 :> jx!
     l_p_rectangle l_l_rectangle!

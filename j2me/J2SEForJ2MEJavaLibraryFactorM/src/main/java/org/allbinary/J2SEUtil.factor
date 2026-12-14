@@ -69,7 +69,7 @@ SYMBOL: J2SEUtil__sv_instance 0 J2SEUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2SEUtil__m_getHashMapAsArray_1__pO ( l_this l_p_hashMap -- jres )
+:: J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap ( l_this l_p_hashMap -- jres )
     0 :> l_l_hashMap!
     0 :> l_l_objectArray!
     0 :> jret! 0 :> jx!
@@ -85,7 +85,7 @@ SYMBOL: J2SEUtil__sv_instance 0 J2SEUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2SEUtil__m_getMapAsArray_1__pO ( l_this l_p_map -- jres )
+:: J2SEUtil__m_getMapAsArray_1__pO__xMap ( l_this l_p_map -- jres )
     0 :> l_l_map!
     0 :> l_l_objectArray!
     0 :> jret! 0 :> jx!
@@ -101,7 +101,7 @@ SYMBOL: J2SEUtil__sv_instance 0 J2SEUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2SEUtil__m_getSetAsArray_1__pO ( l_this l_p_set -- jres )
+:: J2SEUtil__m_getSetAsArray_1__pO__xSet ( l_this l_p_set -- jres )
     0 :> l_l_set!
     0 :> l_l_objectArray!
     0 :> jret! 0 :> jx!

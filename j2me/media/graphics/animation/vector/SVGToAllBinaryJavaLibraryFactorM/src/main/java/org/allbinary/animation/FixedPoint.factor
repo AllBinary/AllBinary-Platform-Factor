@@ -64,7 +64,7 @@ SYMBOL: FixedPoint__sv_instance 0 FixedPoint__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FixedPoint__m_toFixed_1__pD ( l_this l_p_val -- jres )
+:: FixedPoint__m_toFixed_1__pD__xdouble ( l_this l_p_val -- jres )
     0 :> l_l_val!
     0 :> jret! 0 :> jx!
     l_p_val l_l_val!
@@ -73,7 +73,7 @@ SYMBOL: FixedPoint__sv_instance 0 FixedPoint__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FixedPoint__m_toFixed_1__pD ( l_this l_p_val -- jres )
+:: FixedPoint__m_toFixed_1__pD__xfloat ( l_this l_p_val -- jres )
     0 :> l_l_val!
     0 :> jret! 0 :> jx!
     l_p_val l_l_val!

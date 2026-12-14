@@ -113,7 +113,7 @@ SYMBOL: PressStartMenuPaintable__sinit 0 PressStartMenuPaintable__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PressStartMenuPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -129,7 +129,7 @@ SYMBOL: PressStartMenuPaintable__sinit 0 PressStartMenuPaintable__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_this 4 l_l_font MyFontProcessor__s_defaultCharWidth_1__hO * ji l_l_font jm_getHeight_0 1 jishr + ji PressStartMenuPaintable__uset_line drop
+        l_this 4 l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont * ji l_l_font jm_getHeight_0 1 jishr + ji PressStartMenuPaintable__uset_line drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -144,7 +144,7 @@ SYMBOL: PressStartMenuPaintable__sinit 0 PressStartMenuPaintable__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PressStartMenuPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PressStartMenuPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -163,7 +163,7 @@ SYMBOL: PressStartMenuPaintable__sinit 0 PressStartMenuPaintable__sinit set-glob
     ] when
     jx 0 = [
         l_this jm_isFlash_0 0 number= not [
-            l_this PressStartMenuPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+            l_this PressStartMenuPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

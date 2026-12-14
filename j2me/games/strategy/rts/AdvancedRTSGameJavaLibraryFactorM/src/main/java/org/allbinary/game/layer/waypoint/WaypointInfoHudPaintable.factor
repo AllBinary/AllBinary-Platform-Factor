@@ -68,12 +68,12 @@ SYMBOL: WaypointInfoHudPaintable__sinit 0 WaypointInfoHudPaintable__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WaypointInfoHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -102,7 +102,7 @@ SYMBOL: WaypointInfoHudPaintable__sinit 0 WaypointInfoHudPaintable__sinit set-gl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_rtsLayer jm_getVerticleBuildAnimationInterface_0 jm_setAnimationInterface_1__hU drop
+        l_this l_l_rtsLayer jm_getVerticleBuildAnimationInterface_0 jm_setAnimationInterface_1__hU__xAnimation drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -117,7 +117,7 @@ SYMBOL: WaypointInfoHudPaintable__sinit 0 WaypointInfoHudPaintable__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointInfoHudPaintable__m_setRtsLayer_1__pO ( l_this l_p_rtsLayer -- jres )
+:: WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     l_p_rtsLayer l_l_rtsLayer!
     l_this l_l_rtsLayer WaypointInfoHudPaintable__uset_rtsLayerP drop
@@ -129,16 +129,16 @@ SYMBOL: WaypointInfoHudPaintable__sinit 0 WaypointInfoHudPaintable__sinit set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointInfoHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: WaypointInfoHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this WaypointInfoHudPaintable__uget_keyvalueDrawString l_l_graphics l_this WaypointInfoHudPaintable__uget_textLine2Y jm_paint_2__hOI drop
+        l_this WaypointInfoHudPaintable__uget_keyvalueDrawString l_l_graphics l_this WaypointInfoHudPaintable__uget_textLine2Y jm_paint_2__hOI__xGraphics_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

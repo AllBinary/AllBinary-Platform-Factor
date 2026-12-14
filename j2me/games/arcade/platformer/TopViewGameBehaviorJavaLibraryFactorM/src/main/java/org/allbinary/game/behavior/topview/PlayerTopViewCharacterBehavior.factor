@@ -61,7 +61,7 @@ SYMBOL: PlayerTopViewCharacterBehavior__sinit 0 PlayerTopViewCharacterBehavior__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO ( l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellPosition -- jres )
+:: PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition ( l_this l_p_layer l_p_direction l_p_x l_p_y l_p_geographicMapInterfaceArray l_p_geographicMapCellPosition -- jres )
     0 :> l_l_layer!
     0 :> l_l_direction!
     0 :> l_l_x!
@@ -75,7 +75,7 @@ SYMBOL: PlayerTopViewCharacterBehavior__sinit 0 PlayerTopViewCharacterBehavior__
     l_p_y l_l_y!
     l_p_geographicMapInterfaceArray l_l_geographicMapInterfaceArray!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    TrackingEventHandler__s_getInstance_0 TrackingEventCircularStaticPool__s_getInstance_0 l_l_layer jm_getNextInstance_1__hO jm_fireEvent_1__hU drop
+    TrackingEventHandler__s_getInstance_0 TrackingEventCircularStaticPool__s_getInstance_0 l_l_layer jm_getNextInstance_1__hO__xAllBinaryLayer jm_fireEvent_1__hU__xTrackingEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -83,7 +83,7 @@ SYMBOL: PlayerTopViewCharacterBehavior__sinit 0 PlayerTopViewCharacterBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII ( l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y -- jres )
+:: PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int ( l_this l_p_layer l_p_geographicMapInterfaceArray l_p_x l_p_y -- jres )
     0 :> l_l_layer!
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_x!
@@ -99,7 +99,7 @@ SYMBOL: PlayerTopViewCharacterBehavior__sinit 0 PlayerTopViewCharacterBehavior__
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_basicGeographicMapUtil l_l_geographicMapInterfaceArray l_l_x l_l_y jm_setPosition_3__hAII drop
+        l_l_basicGeographicMapUtil l_l_geographicMapInterfaceArray l_l_x l_l_y jm_setPosition_3__hAII__xBasicGeographicMapA_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -108,7 +108,7 @@ SYMBOL: PlayerTopViewCharacterBehavior__sinit 0 PlayerTopViewCharacterBehavior__
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII ( l_this l_p_layer l_p_ax l_p_ay -- jres )
+:: PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int ( l_this l_p_layer l_p_ax l_p_ay -- jres )
     0 :> l_l_layer!
     0 :> l_l_ax!
     0 :> l_l_ay!
@@ -116,7 +116,7 @@ SYMBOL: PlayerTopViewCharacterBehavior__sinit 0 PlayerTopViewCharacterBehavior__
     l_p_ax l_l_ax!
     l_p_ay l_l_ay!
     0 ;
-:: PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII ( l_this l_p_terrainTiledLayer l_p_x l_p_y -- jres )
+:: PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int ( l_this l_p_terrainTiledLayer l_p_x l_p_y -- jres )
     0 :> l_l_terrainTiledLayer!
     0 :> l_l_x!
     0 :> l_l_y!

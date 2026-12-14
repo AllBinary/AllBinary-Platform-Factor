@@ -141,7 +141,7 @@ SYMBOL: AdjustedCircleAnimation__sinit 0 AdjustedCircleAnimation__sinit set-glob
         l_this l_this AdjustedCircleAnimation__uget_xAdjustment AdjustedCircleAnimation__uset_yAdjustment drop
     ] if
     0 ;
-:: AdjustedCircleAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

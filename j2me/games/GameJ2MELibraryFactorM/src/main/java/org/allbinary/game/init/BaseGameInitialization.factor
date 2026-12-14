@@ -99,14 +99,14 @@ SYMBOL: BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION 0 BaseGameIniti
     0 :> l_l_portion!
     l_p_portion l_l_portion!
     0 ;
-:: BaseGameInitialization__m_initKeyMapping_2__pOI ( l_this l_p_abeClientInformation l_p_portion -- jres )
+:: BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int ( l_this l_p_abeClientInformation l_p_portion -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_portion!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_portion l_l_portion!
     ChangedGameFeatureListener__s_getInstance_0 InputFeatureFactory__s_getInstance_0 jgetf_INPUT_MAPPING jm_isChangedFeature_1__hU 0 number= not [
-        PlatformInputMappingFactory__s_getInstance_0 jm_getPersistentInputMappingInstance_0 l_l_abeClientInformation jm_init_1__hO drop
+        PlatformInputMappingFactory__s_getInstance_0 jm_getPersistentInputMappingInstance_0 l_l_abeClientInformation jm_init_1__hO__xAbeClientInformationInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -127,7 +127,7 @@ SYMBOL: BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION 0 BaseGameIniti
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseGameInitialization__m_init_3__pOOI ( l_this l_p_abeClientInformation l_p_commandListener l_p_level -- jres )
+:: BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int ( l_this l_p_abeClientInformation l_p_commandListener l_p_level -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_commandListener!
     0 :> l_l_level!
@@ -159,7 +159,7 @@ SYMBOL: BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION 0 BaseGameIniti
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation l_this jm_getPortion_0 jm_initKeyMapping_2__hOI drop
+                l_this l_l_abeClientInformation l_this jm_getPortion_0 jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

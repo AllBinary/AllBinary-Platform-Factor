@@ -94,7 +94,7 @@ SYMBOL: WaypointPathRunnable__sinit 0 WaypointPathRunnable__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_waypointBehavior l_this WaypointPathRunnable__uget_targetPathFindingLayer jm_getWaypointBehavior_0 jm_getWaypoint_0 l_l_geographicMapCellPosition jm_getPathsListRunnable_1__hO jm_setWaypointPathsList_1__hU drop
+            l_l_waypointBehavior l_this WaypointPathRunnable__uget_targetPathFindingLayer jm_getWaypointBehavior_0 jm_getWaypoint_0 l_l_geographicMapCellPosition jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition jm_setWaypointPathsList_1__hU drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

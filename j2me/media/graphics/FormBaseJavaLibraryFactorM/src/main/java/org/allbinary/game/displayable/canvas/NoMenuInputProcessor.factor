@@ -70,15 +70,15 @@ SYMBOL: NoMenuInputProcessor__sv_SINGLETON 0 NoMenuInputProcessor__sv_SINGLETON 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: NoMenuInputProcessor__m_onMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     0 ;

@@ -93,7 +93,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
     jx 0 = [
         l_this WeaponLayer__initFields drop
         l_this l_l_animationInterface WeaponLayer__uset_initAnimationInterface drop
-        l_this l_l_animationInterface jm_setAnimationInterface_1__hO drop
+        l_this l_l_animationInterface jm_setAnimationInterface_1__hO__xAnimation drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -118,11 +118,11 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_setCollidableInferface_1__pO ( l_this l_p_collidableInferface -- jres )
+:: WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior ( l_this l_p_collidableInferface -- jres )
     0 :> l_l_collidableInferface!
     0 :> jret! 0 :> jx!
     l_p_collidableInferface l_l_collidableInferface!
-    l_this l_l_collidableInferface MultiPlayerGameLayer__m_setCollidableInferface_1__hO drop
+    l_this l_l_collidableInferface MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -147,7 +147,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
     l_this l_l_y WeaponLayer__uset_y drop
     l_this l_l_z WeaponLayer__uset_z drop
     0 ;
-:: WeaponLayer__m_init_5__pOIIOO ( l_this l_p_sourceLayerInterface l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable -- jres )
+:: WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface ( l_this l_p_sourceLayerInterface l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -159,7 +159,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
     l_p_otherAngle l_l_otherAngle!
     l_p_weaponProperties l_l_weaponProperties!
     l_p_scoreable l_l_scoreable!
-    l_this l_l_weaponProperties jm_setWeaponPropertiesP_1__hO drop
+    l_this l_l_weaponProperties jm_setWeaponPropertiesP_1__hO__xWeaponProperties drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -176,13 +176,13 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO drop
+        l_this l_l_sourceLayerInterface jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this WeaponLayer__uget_collidableWeaponBehavior l_l_sourceLayerInterface jm_init_1__hO drop
+        l_this WeaponLayer__uget_collidableWeaponBehavior l_l_sourceLayerInterface jm_init_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -210,7 +210,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this WeaponLayer__uget_movement l_l_weaponProperties jm_getSpeed_0 l_l_angle l_l_otherAngle jm_init_3__hUII drop
+        l_this WeaponLayer__uget_movement l_l_weaponProperties jm_getSpeed_0 l_l_angle l_l_otherAngle jm_init_3__hUII__xBasicDecimal_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -233,7 +233,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
                 0 jret! 1 jx!
             ] when
         ] [
-            l_this l_this WeaponLayer__uget_sourceLayerInterface jm_getGroupInterface_0 jm_setGroupInterface_1__hU drop
+            l_this l_this WeaponLayer__uget_sourceLayerInterface jm_getGroupInterface_0 jm_setGroupInterface_1__hU__xGroupA drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -243,7 +243,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_indexedAnimationInterface!
     0 :> l_l_currentFrame!
@@ -415,7 +415,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_setAnimationInterface_1__pO ( l_this l_p_animationInterface -- jres )
+:: WeaponLayer__m_setAnimationInterface_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     l_p_animationInterface l_l_animationInterface!
     l_this l_l_animationInterface WeaponLayer__uset_animationInterface drop
@@ -434,7 +434,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_setInitAnimationInterfaceP_1__pO ( l_this l_p_initAnimationInterface -- jres )
+:: WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation ( l_this l_p_initAnimationInterface -- jres )
     0 :> l_l_initAnimationInterface!
     l_p_initAnimationInterface l_l_initAnimationInterface!
     l_this l_l_initAnimationInterface WeaponLayer__uset_initAnimationInterface drop
@@ -453,12 +453,12 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_setOwnerLayerInterface_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+:: WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer ( l_this l_p_sourceLayerInterface -- jres )
     0 :> l_l_sourceLayerInterface!
     l_p_sourceLayerInterface l_l_sourceLayerInterface!
     l_this l_l_sourceLayerInterface WeaponLayer__uset_sourceLayerInterface drop
     0 ;
-:: WeaponLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: WeaponLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> jret! 0 :> jx!
@@ -468,7 +468,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this WeaponLayer__uget_animationInterface l_l_graphics l_l_viewPosition jm_getX_0 l_this jm_getHalfWidth_0 - ji l_l_viewPosition jm_getY_0 l_this jm_getHalfHeight_0 - ji jm_paintXY_3__hOII drop
+        l_this WeaponLayer__uget_animationInterface l_l_graphics l_l_viewPosition jm_getX_0 l_this jm_getHalfWidth_0 - ji l_l_viewPosition jm_getY_0 l_this jm_getHalfHeight_0 - ji jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -477,7 +477,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: WeaponLayer__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> jret! 0 :> jx!
@@ -487,7 +487,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this WeaponLayer__uget_animationInterface l_l_graphics l_l_viewPosition jm_getX_0 l_this jm_getHalfWidth_0 - ji l_l_viewPosition jm_getY_0 l_this jm_getHalfHeight_0 - ji l_l_viewPosition jm_getZ_0 l_this jm_getHalfDepth_0 - ji jm_paintThreedXYZ_4__hOIII drop
+        l_this WeaponLayer__uget_animationInterface l_l_graphics l_l_viewPosition jm_getX_0 l_this jm_getHalfWidth_0 - ji l_l_viewPosition jm_getY_0 l_this jm_getHalfHeight_0 - ji l_l_viewPosition jm_getZ_0 l_this jm_getHalfDepth_0 - ji jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -503,7 +503,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_setMovement_1__pO ( l_this l_p_movement -- jres )
+:: WeaponLayer__m_setMovement_1__pO__xMovement ( l_this l_p_movement -- jres )
     0 :> l_l_movement!
     l_p_movement l_l_movement!
     l_this l_l_movement WeaponLayer__uset_movement drop
@@ -530,7 +530,7 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_setWeaponPropertiesP_1__pO ( l_this l_p_weaponProperties -- jres )
+:: WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties ( l_this l_p_weaponProperties -- jres )
     0 :> l_l_weaponProperties!
     l_p_weaponProperties l_l_weaponProperties!
     l_this l_l_weaponProperties WeaponLayer__uset_weaponProperties drop
@@ -549,11 +549,11 @@ SYMBOL: WeaponLayer__sinit 0 WeaponLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayer__m_set_1__pO ( l_this l_p_gl -- jres )
+:: WeaponLayer__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
-    l_this WeaponLayer__uget_initAnimationInterface l_l_gl jm_set_1__hO drop
+    l_this WeaponLayer__uget_initAnimationInterface l_l_gl jm_set_1__hO__xGL drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

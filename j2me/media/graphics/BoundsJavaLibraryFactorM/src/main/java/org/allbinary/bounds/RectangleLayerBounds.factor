@@ -55,7 +55,7 @@ SYMBOL: RectangleLayerBounds__sinit 0 RectangleLayerBounds__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RectangleLayerBounds__m_visit_1__pO ( l_this l_p_boundsVisitorInterface -- jres )
+:: RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface ( l_this l_p_boundsVisitorInterface -- jres )
     0 :> l_l_boundsVisitorInterface!
     0 :> jret! 0 :> jx!
     l_p_boundsVisitorInterface l_l_boundsVisitorInterface!

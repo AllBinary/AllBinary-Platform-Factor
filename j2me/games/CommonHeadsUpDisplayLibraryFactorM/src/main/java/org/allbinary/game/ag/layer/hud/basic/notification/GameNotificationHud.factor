@@ -85,7 +85,7 @@ SYMBOL: GameNotificationHud__sv_NULL_GAME_NOTIFICATION 0 GameNotificationHud__sv
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameNotificationHud__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -97,7 +97,7 @@ SYMBOL: GameNotificationHud__sv_NULL_GAME_NOTIFICATION 0 GameNotificationHud__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameNotificationHud__m_onGameNotificationEvent_1__pO ( l_this l_p_gameNotificationEvent -- jres )
+:: GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent ( l_this l_p_gameNotificationEvent -- jres )
     0 :> l_l_gameNotificationEvent!
     0 :> jret! 0 :> jx!
     l_p_gameNotificationEvent l_l_gameNotificationEvent!
@@ -109,7 +109,7 @@ SYMBOL: GameNotificationHud__sv_NULL_GAME_NOTIFICATION 0 GameNotificationHud__sv
         ] when
     ] when
     jx 0 = [
-        l_this l_l_gameNotificationEvent jm_getString_0 l_l_gameNotificationEvent jm_getSeconds_0 l_l_gameNotificationEvent jm_getBasicColorP_0 l_l_gameNotificationEvent jm_getPermanent_0 jm_add_4__hSUUU drop
+        l_this l_l_gameNotificationEvent jm_getString_0 l_l_gameNotificationEvent jm_getSeconds_0 l_l_gameNotificationEvent jm_getBasicColorP_0 l_l_gameNotificationEvent jm_getPermanent_0 jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -118,7 +118,7 @@ SYMBOL: GameNotificationHud__sv_NULL_GAME_NOTIFICATION 0 GameNotificationHud__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameNotificationHud__m_add_4__pSOOO ( l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent -- jres )
+:: GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean ( l_this l_p_string l_p_seconds l_p_basicColor l_p_permanent -- jres )
     0 :> l_l_string!
     0 :> l_l_seconds!
     0 :> l_l_basicColor!
@@ -130,7 +130,7 @@ SYMBOL: GameNotificationHud__sv_NULL_GAME_NOTIFICATION 0 GameNotificationHud__sv
     0 ;
 :: GameNotificationHud__m_processTick_0 ( l_this -- jres )
     0 ;
-:: GameNotificationHud__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GameNotificationHud__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

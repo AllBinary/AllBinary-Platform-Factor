@@ -52,7 +52,7 @@ SYMBOL: WaypointEventHandler__sinit 0 WaypointEventHandler__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WaypointEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: WaypointEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_waypointEventListenerInterface!
@@ -60,7 +60,7 @@ SYMBOL: WaypointEventHandler__sinit 0 WaypointEventHandler__sinit set-global
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_waypointEventListenerInterface!
-    l_l_waypointEventListenerInterface l_l_eventObject jm_onWaypointEvent_1__hO drop
+    l_l_waypointEventListenerInterface l_l_eventObject jm_onWaypointEvent_1__hO__xRTSLayerEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

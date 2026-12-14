@@ -69,7 +69,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SWTJOGLProcessor__m_init_2__pOO ( l_this l_p_display l_p_comp -- jres )
+:: SWTJOGLProcessor__m_init_2__pOO__xAny_Any ( l_this l_p_display l_p_comp -- jres )
     0 :> l_l_display!
     0 :> l_l_comp!
     l_p_display l_l_display!
@@ -82,7 +82,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SWTJOGLProcessor__m_setRenderer_1__pO ( l_this l_p_renderer -- jres )
+:: SWTJOGLProcessor__m_setRenderer_1__pO__xAny ( l_this l_p_renderer -- jres )
     0 :> l_l_renderer!
     l_p_renderer l_l_renderer!
     0 ;
@@ -97,7 +97,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
     0 ;
 :: SWTJOGLProcessor__m_onSurfaceCreated_0 ( l_this -- jres )
     0 ;
-:: SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO ( l_this l_p_event -- jres )
+:: SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny ( l_this l_p_event -- jres )
     0 :> l_l_event!
     l_p_event l_l_event!
     0 ;
@@ -111,7 +111,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
     0 ;
 :: SWTJOGLProcessor__m_addListener_0 ( l_this -- jres )
     0 ;
-:: SWTJOGLProcessor__m_addListeners_1__pO ( l_this l_p_midlet -- jres )
+:: SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet ( l_this l_p_midlet -- jres )
     0 :> l_l_midlet!
     l_p_midlet l_l_midlet!
     0 ;
@@ -127,7 +127,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
     l_p_height l_l_height!
     l_p_ratio l_l_ratio!
     0 ;
-:: SWTJOGLProcessor__m_setRatioProcessor_1__pO ( l_this l_p_ratioProcessor -- jres )
+:: SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor ( l_this l_p_ratioProcessor -- jres )
     0 :> l_l_ratioProcessor!
     l_p_ratioProcessor l_l_ratioProcessor!
     0 ;
@@ -138,7 +138,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SWTJOGLProcessor__m_charWidth_2__pOC ( l_this l_p_font l_p_ch -- jres )
+:: SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char ( l_this l_p_font l_p_ch -- jres )
     0 :> l_l_font!
     0 :> l_l_ch!
     0 :> jret! 0 :> jx!
@@ -152,7 +152,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SWTJOGLProcessor__m_charsWidth_4__pOAII ( l_this l_p_font l_p_ch l_p_offset l_p_length -- jres )
+:: SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int ( l_this l_p_font l_p_ch l_p_offset l_p_length -- jres )
     0 :> l_l_font!
     0 :> l_l_ch!
     0 :> l_l_offset!
@@ -170,7 +170,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SWTJOGLProcessor__m_stringWidth_2__pOS ( l_this l_p_font l_p_str -- jres )
+:: SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String ( l_this l_p_font l_p_str -- jres )
     0 :> l_l_font!
     0 :> l_l_str!
     0 :> jret! 0 :> jx!
@@ -184,7 +184,7 @@ SYMBOL: SWTJOGLProcessor__sv_instance 0 SWTJOGLProcessor__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SWTJOGLProcessor__m_substringWidth_4__pOSII ( l_this l_p_font l_p_str l_p_offset l_p_len -- jres )
+:: SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int ( l_this l_p_font l_p_str l_p_offset l_p_len -- jres )
     0 :> l_l_font!
     0 :> l_l_str!
     0 :> l_l_offset!

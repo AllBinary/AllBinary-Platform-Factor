@@ -103,13 +103,13 @@ SYMBOL: InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple 0 InGameFe
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameFeatureChoiceGroups__m_add_2__pSO ( l_this l_p_name l_p_list -- jres )
+:: InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList ( l_this l_p_name l_p_list -- jres )
     0 :> l_l_name!
     0 :> l_l_list!
     0 :> jret! 0 :> jx!
     l_p_name l_l_name!
     l_p_list l_l_list!
-    l_this InGameFeatureChoiceGroups__uget_hashtable l_l_name l_l_list jm_put_2__hSO drop
+    l_this InGameFeatureChoiceGroups__uget_hashtable l_l_name l_l_list jm_put_2__hSO__xString_BasicArrayList drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

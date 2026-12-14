@@ -53,7 +53,7 @@ SYMBOL: WeaponLayerCircularPool__sinit 0 WeaponLayerCircularPool__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO ( l_this l_p_sourceLayerInterface l_p_x l_p_y l_p_z l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable -- jres )
+:: WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface ( l_this l_p_sourceLayerInterface l_p_x l_p_y l_p_z l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreable -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -83,7 +83,7 @@ SYMBOL: WeaponLayerCircularPool__sinit 0 WeaponLayerCircularPool__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_weaponLayer l_l_sourceLayerInterface l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable jm_init_5__hOIIOO drop
+        l_l_weaponLayer l_l_sourceLayerInterface l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreable jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

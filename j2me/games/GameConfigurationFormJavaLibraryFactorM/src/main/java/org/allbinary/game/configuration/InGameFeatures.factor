@@ -69,7 +69,7 @@ SYMBOL: InGameFeatures__sinit 0 InGameFeatures__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        GameFeatureChoiceGroups__s_getExclusiveInstance_0 jm_get_0 l_l_orientationData jgetf_ORIENTATION_SENSOR_INPUT jm_get_1__hO l_l_exclusiveOrientationSensorVector!
+        GameFeatureChoiceGroups__s_getExclusiveInstance_0 jm_get_0 l_l_orientationData jgetf_ORIENTATION_SENSOR_INPUT jm_get_1__hO__xAny l_l_exclusiveOrientationSensorVector!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -82,7 +82,7 @@ SYMBOL: InGameFeatures__sinit 0 InGameFeatures__sinit set-global
     ] when
     jx 0 = [
         l_l_exclusiveOrientationSensorVector 0 number= not [
-            l_l_inGameFeatureChoiceGroups jm_get_0 l_l_orientationData jgetf_ORIENTATION_SENSOR_INPUT jm_get_1__hO l_l_inGameExclusiveOrientationSensorVectorCanBeNull!
+            l_l_inGameFeatureChoiceGroups jm_get_0 l_l_orientationData jgetf_ORIENTATION_SENSOR_INPUT jm_get_1__hO__xAny l_l_inGameExclusiveOrientationSensorVectorCanBeNull!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -141,7 +141,7 @@ SYMBOL: InGameFeatures__sinit 0 InGameFeatures__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_inGameFeatureChoiceGroups l_l_LABEL l_l_exclusiveScreenButtonsVector jm_add_2__hSO drop
+                l_l_inGameFeatureChoiceGroups l_l_LABEL l_l_exclusiveScreenButtonsVector jm_add_2__hSO__xString_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -179,7 +179,7 @@ SYMBOL: InGameFeatures__sinit 0 InGameFeatures__sinit set-global
         ] when
     ] when
     jx 0 = [
-        InGameFeatureChoiceGroups__s_getExclusiveInstance_0 l_l_orientationData jgetf_ORIENTATION_SENSOR_INPUT l_l_inGameExclusiveOrientationSensorVector jm_add_2__hSO drop
+        InGameFeatureChoiceGroups__s_getExclusiveInstance_0 l_l_orientationData jgetf_ORIENTATION_SENSOR_INPUT l_l_inGameExclusiveOrientationSensorVector jm_add_2__hSO__xString_BasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -209,7 +209,7 @@ SYMBOL: InGameFeatures__sinit 0 InGameFeatures__sinit set-global
         ] when
     ] when
     jx 0 = [
-        GameFeatureChoiceGroups__s_getExclusiveInstance_0 jm_get_0 OrientationData__s_getInstance_0 jgetf_ORIENTATION_SENSOR_INPUT jm_get_1__hO l_l_exclusiveOrientationSensorVector!
+        GameFeatureChoiceGroups__s_getExclusiveInstance_0 jm_get_0 OrientationData__s_getInstance_0 jgetf_ORIENTATION_SENSOR_INPUT jm_get_1__hO__xAny l_l_exclusiveOrientationSensorVector!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

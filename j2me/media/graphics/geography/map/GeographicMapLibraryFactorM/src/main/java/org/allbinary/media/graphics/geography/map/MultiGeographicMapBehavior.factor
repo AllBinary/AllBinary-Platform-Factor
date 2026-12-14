@@ -52,7 +52,7 @@ SYMBOL: MultiGeographicMapBehavior__sinit 0 MultiGeographicMapBehavior__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition -- jres )
+:: MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ( l_this l_p_geographicMapInterfaceArray l_p_geographicMapCellTypeArray l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapInterfaceArray!
     0 :> l_l_geographicMapCellTypeArray!
     0 :> l_l_geographicMapCellPosition!
@@ -74,7 +74,7 @@ SYMBOL: MultiGeographicMapBehavior__sinit 0 MultiGeographicMapBehavior__sinit se
             2 jx!
         ] when
         jx 0 = [
-            l_l_geographicMapInterfaceArray l_l_index jr_aget l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO l_l_cellType!
+            l_l_geographicMapInterfaceArray l_l_index jr_aget l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_cellType!
             jexc get-global 0 number= not [
                 2 jx!
             ] when

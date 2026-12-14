@@ -66,7 +66,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit 0 Simultaneo
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA ( l_this l_p_animationArray -- jres )
+:: SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA ( l_this l_p_animationArray -- jres )
     0 :> l_l_animationArray!
     0 :> jret! 0 :> jx!
     l_p_animationArray l_l_animationArray!

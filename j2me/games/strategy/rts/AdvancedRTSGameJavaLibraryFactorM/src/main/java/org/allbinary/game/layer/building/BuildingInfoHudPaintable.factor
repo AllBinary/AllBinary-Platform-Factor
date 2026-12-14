@@ -185,7 +185,7 @@ SYMBOL: BuildingInfoHudPaintable__sv_instance 0 BuildingInfoHudPaintable__sv_ins
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BuildingInfoHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_totalLength!
@@ -202,7 +202,7 @@ SYMBOL: BuildingInfoHudPaintable__sv_instance 0 BuildingInfoHudPaintable__sv_ins
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_maxHealthHud l_this BuildingInfoHudPaintable__uget_textX l_l_font l_l_totalLength MyFontProcessor__s_defaultStringWidth_2__hOI + ji jm_setX_1__hU drop
+        l_this BuildingInfoHudPaintable__uget_maxHealthHud l_this BuildingInfoHudPaintable__uget_textX l_l_font l_l_totalLength MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int + ji jm_setX_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -217,34 +217,34 @@ SYMBOL: BuildingInfoHudPaintable__sv_instance 0 BuildingInfoHudPaintable__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingInfoHudPaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
-    l_this l_l_basicColor SelectionHudPaintable__m_setBasicColorP_1__hO drop
+    l_this l_l_basicColor SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_productivityHud l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_productivityHud l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_efficiencyHud l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_efficiencyHud l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_healthHud l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_healthHud l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_maxHealthHud l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_maxHealthHud l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -253,40 +253,40 @@ SYMBOL: BuildingInfoHudPaintable__sv_instance 0 BuildingInfoHudPaintable__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingInfoHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: BuildingInfoHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO drop
+    l_this l_l_graphics SelectionHudPaintable__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_productivityHud l_l_graphics jm_paint_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_productivityHud l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_efficiencyHud l_l_graphics jm_paint_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_efficiencyHud l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_healthHud l_l_graphics jm_paint_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_healthHud l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_maxHealthHud l_l_graphics jm_paint_1__hO drop
+        l_this BuildingInfoHudPaintable__uget_maxHealthHud l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -350,12 +350,12 @@ SYMBOL: BuildingInfoHudPaintable__sv_instance 0 BuildingInfoHudPaintable__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingInfoHudPaintable__m_setRtsLayer_1__pO ( l_this l_p_rtsLayer -- jres )
+:: BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     l_p_rtsLayer l_l_rtsLayer!
     l_this l_l_rtsLayer BuildingInfoHudPaintable__uset_rtsLayer drop
     0 ;
-! jclass BuildingNumberHud extends SelectionHudPaintable
+! jclass BuildingNumberHud extends NumberStringHud
 ! jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 ! jouter BuildingNumberHud BuildingInfoHudPaintable
 SYMBOL: BuildingNumberHud__sinit 0 BuildingNumberHud__sinit set-global
@@ -366,13 +366,13 @@ SYMBOL: BuildingNumberHud__sinit 0 BuildingNumberHud__sinit set-global
     ] when
     jx 0 = [
         1 BuildingNumberHud__sinit set-global
-        SelectionHudPaintable__clinit drop
+        NumberStringHud__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
 :: BuildingNumberHud__initFields ( l_this -- jres )
     0 ;
-:: BuildingInfoHudPaintable__init_9 ( l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement -- jres )
+:: BuildingNumberHud__init_9 ( l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement -- jres )
     0 :> l_l_label!
     0 :> l_l_maximum!
     0 :> l_l_basicHudFactory!
@@ -392,26 +392,26 @@ SYMBOL: BuildingNumberHud__sinit 0 BuildingNumberHud__sinit set-global
     l_p_row l_l_row!
     l_p_prefixLength l_l_prefixLength!
     l_p_positionBeforeMeasurement l_l_positionBeforeMeasurement!
-    l_this l_l_label l_l_maximum l_l_basicHudFactory jgetf_ABSOLUTE l_l_basicHudFactory jgetf_HORIZONTAL 0 l_l_basicColor SelectionHudPaintable__init_6 drop
+    l_this l_l_label l_l_maximum l_l_basicHudFactory jgetf_ABSOLUTE l_l_basicHudFactory jgetf_HORIZONTAL 0 l_l_basicColor NumberStringHud__init_6 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__initFields drop
-        l_this l_l_baseTextX BuildingInfoHudPaintable__uset_baseTextX drop
-        l_this l_l_baseY BuildingInfoHudPaintable__uset_baseY drop
-        l_this l_l_row BuildingInfoHudPaintable__uset_row drop
-        l_this l_l_prefixLength BuildingInfoHudPaintable__uset_prefixLength drop
-        l_this l_l_positionBeforeMeasurement BuildingInfoHudPaintable__uset_positionBeforeMeasurement drop
+        l_this BuildingNumberHud__initFields drop
+        l_this l_l_baseTextX BuildingNumberHud__uset_baseTextX drop
+        l_this l_l_baseY BuildingNumberHud__uset_baseY drop
+        l_this l_l_row BuildingNumberHud__uset_row drop
+        l_this l_l_prefixLength BuildingNumberHud__uset_prefixLength drop
+        l_this l_l_positionBeforeMeasurement BuildingNumberHud__uset_positionBeforeMeasurement drop
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingInfoHudPaintable__new_9 ( l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement -- jres )
+:: BuildingNumberHud__new_9 ( l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    BuildingInfoHudPaintable__clinit drop
-    jcid_BuildingInfoHudPaintable jsize_BuildingInfoHudPaintable jnew l_this!
-    l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement BuildingInfoHudPaintable__init_9 drop
+    BuildingNumberHud__clinit drop
+    jcid_BuildingNumberHud jsize_BuildingNumberHud jnew l_this!
+    l_this l_p_label l_p_maximum l_p_basicHudFactory l_p_basicColor l_p_baseTextX l_p_baseY l_p_row l_p_prefixLength l_p_positionBeforeMeasurement BuildingNumberHud__init_9 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -419,13 +419,13 @@ SYMBOL: BuildingNumberHud__sinit 0 BuildingNumberHud__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BuildingInfoHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this BuildingInfoHudPaintable__uget_positionBeforeMeasurement 0 number= not not [
-        l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO drop
+    l_this BuildingNumberHud__uget_positionBeforeMeasurement 0 number= not not [
+        l_this l_l_graphics NumberStringHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -437,20 +437,20 @@ SYMBOL: BuildingNumberHud__sinit 0 BuildingNumberHud__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_this BuildingInfoHudPaintable__uget_baseTextX l_this BuildingInfoHudPaintable__uget_prefixLength l_l_font jm_getHeight_0 * ji + ji BuildingInfoHudPaintable__uset_updateMaxWidth drop
+        l_this l_this BuildingNumberHud__uget_baseTextX l_this BuildingNumberHud__uget_prefixLength l_l_font jm_getHeight_0 * ji + ji BuildingNumberHud__uset_updateMaxWidth drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_this BuildingInfoHudPaintable__uget_baseY l_this BuildingInfoHudPaintable__uget_row l_l_font jm_getHeight_0 * ji + ji BuildingInfoHudPaintable__uset_updateMaxHeight drop
+        l_this l_this BuildingNumberHud__uget_baseY l_this BuildingNumberHud__uget_row l_l_font jm_getHeight_0 * ji + ji BuildingNumberHud__uset_updateMaxHeight drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BuildingInfoHudPaintable__uget_positionBeforeMeasurement 0 number= not [
-            l_this l_l_graphics SelectionHudPaintable__m_updateMeasurement_1__hO drop
+        l_this BuildingNumberHud__uget_positionBeforeMeasurement 0 number= not [
+            l_this l_l_graphics NumberStringHud__m_updateMeasurement_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

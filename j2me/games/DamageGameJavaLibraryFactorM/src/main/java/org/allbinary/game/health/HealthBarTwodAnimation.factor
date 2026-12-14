@@ -57,7 +57,7 @@ SYMBOL: HealthBarTwodAnimation__sinit 0 HealthBarTwodAnimation__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HealthBarTwodAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

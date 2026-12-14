@@ -153,7 +153,7 @@ SYMBOL: BooleanUtil__sv_instance 0 BooleanUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BooleanUtil__m_toStringFromBooleanArray_1__pA ( l_this l_p_booleanArray -- jres )
+:: BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA ( l_this l_p_booleanArray -- jres )
     0 :> l_l_booleanArray!
     0 :> l_l_stringMaker!
     0 :> l_l_size!

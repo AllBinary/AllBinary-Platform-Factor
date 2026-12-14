@@ -61,15 +61,15 @@ SYMBOL: NullEmulatorView__sv_NULL_EMULATOR_VIEW 0 NullEmulatorView__sv_NULL_EMUL
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullEmulatorView__m_setMidlet_1__pO ( l_this l_p_midlet -- jres )
+:: NullEmulatorView__m_setMidlet_1__pO__xMIDlet ( l_this l_p_midlet -- jres )
     0 :> l_l_midlet!
     l_p_midlet l_l_midlet!
     0 ;
-:: NullEmulatorView__m_onEmulatorInitComplete_1__pO ( l_this l_p_midletActivity -- jres )
+:: NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny ( l_this l_p_midletActivity -- jres )
     0 :> l_l_midletActivity!
     l_p_midletActivity l_l_midletActivity!
     0 ;
-:: NullEmulatorView__m_onSetDisplayable_1__pO ( l_this l_p_displayable -- jres )
+:: NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable ( l_this l_p_displayable -- jres )
     0 :> l_l_displayable!
     l_p_displayable l_l_displayable!
     0 ;

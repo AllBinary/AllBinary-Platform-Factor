@@ -60,7 +60,7 @@ SYMBOL: LineAnimation__sinit 0 LineAnimation__sinit set-global
     ] when
     jx 0 = [
         l_this LineAnimation__initFields drop
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -154,7 +154,7 @@ SYMBOL: LineAnimation__sinit 0 LineAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LineAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: LineAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -187,11 +187,11 @@ SYMBOL: LineAnimation__sinit 0 LineAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LineAnimation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: LineAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
-    l_this l_l_basicColor Animation__m_setBasicColorP_1__hO drop
+    l_this l_l_basicColor Animation__m_setBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

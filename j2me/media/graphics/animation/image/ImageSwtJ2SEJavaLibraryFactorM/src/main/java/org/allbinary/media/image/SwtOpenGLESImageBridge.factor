@@ -46,7 +46,7 @@ SYMBOL: SwtOpenGLESImageBridge__sinit 0 SwtOpenGLESImageBridge__sinit set-global
     SwtOpenGLESImageBridge__clinit drop
     l_p_util l_l_util!
     l_p_image l_l_image!
-    l_l_util l_l_image jm_addImage_1__hO jret! 1 jx!
+    l_l_util l_l_image jm_addImage_1__hO__xImage jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -58,7 +58,7 @@ SYMBOL: SwtOpenGLESImageBridge__sinit 0 SwtOpenGLESImageBridge__sinit set-global
     SwtOpenGLESImageBridge__clinit drop
     l_p_util l_l_util!
     l_p_image l_l_image!
-    l_l_util l_l_image jm_isCustomScaling_1__hO jret! 1 jx!
+    l_l_util l_l_image jm_isCustomScaling_1__hO__xImage jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

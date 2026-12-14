@@ -62,7 +62,7 @@ SYMBOL: ImageArrayAnimation__sinit 0 ImageArrayAnimation__sinit set-global
     ] when
     jx 0 = [
         l_this ImageArrayAnimation__initFields drop
-        l_this l_l_imageArray jm_setImageArray_1__hA drop
+        l_this l_l_imageArray jm_setImageArray_1__hA__xImageA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -137,7 +137,7 @@ SYMBOL: ImageArrayAnimation__sinit 0 ImageArrayAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: ImageArrayAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -164,7 +164,7 @@ SYMBOL: ImageArrayAnimation__sinit 0 ImageArrayAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayAnimation__m_setImageArray_1__pA ( l_this l_p_imageArray -- jres )
+:: ImageArrayAnimation__m_setImageArray_1__pA__xImageA ( l_this l_p_imageArray -- jres )
     0 :> l_l_imageArray!
     0 :> jret! 0 :> jx!
     l_p_imageArray l_l_imageArray!
@@ -178,7 +178,7 @@ SYMBOL: ImageArrayAnimation__sinit 0 ImageArrayAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageArrayAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

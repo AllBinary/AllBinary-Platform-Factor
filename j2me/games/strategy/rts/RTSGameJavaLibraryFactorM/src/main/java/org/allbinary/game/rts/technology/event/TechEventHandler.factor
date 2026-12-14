@@ -69,7 +69,7 @@ SYMBOL: TechEventHandler__sv_eventHandler 0 TechEventHandler__sv_eventHandler se
         0 jret! 1 jx!
     ] when
     jret ;
-:: TechEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_techEventListenerInterface!
@@ -77,7 +77,7 @@ SYMBOL: TechEventHandler__sv_eventHandler 0 TechEventHandler__sv_eventHandler se
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_techEventListenerInterface!
-    l_l_techEventListenerInterface l_l_eventObject jm_onTechEvent_1__hO drop
+    l_l_techEventListenerInterface l_l_eventObject jm_onTechEvent_1__hO__xAllBinaryEventObject drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -69,7 +69,7 @@ SYMBOL: ConstantVelocityNotifyViewChangeMovement__sinit 0 ConstantVelocityNotify
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_speedBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -84,7 +84,7 @@ SYMBOL: ConstantVelocityNotifyViewChangeMovement__sinit 0 ConstantVelocityNotify
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties l_l_speedBasicDecimal l_l_angleFactory l_l_angle jm_getAt_1__hI l_l_angleFactory l_l_otherAngle jm_getAt_1__hI jm_setVelocityWithBigDecimal_3__hOUU drop
+        l_this ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties l_l_speedBasicDecimal l_l_angleFactory l_l_angle jm_getAt_1__hI l_l_angleFactory l_l_otherAngle jm_getAt_1__hI jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -93,7 +93,7 @@ SYMBOL: ConstantVelocityNotifyViewChangeMovement__sinit 0 ConstantVelocityNotify
         0 jret! 1 jx!
     ] when
     jret ;
-:: ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII ( l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle -- jres )
+:: ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int ( l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_layer!
     0 :> l_l_radius!
     0 :> l_l_angle!
@@ -139,7 +139,7 @@ SYMBOL: ConstantVelocityNotifyViewChangeMovement__sinit 0 ConstantVelocityNotify
         0 jret! 1 jx!
     ] when
     jret ;
-:: ConstantVelocityNotifyViewChangeMovement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     0 :> l_l_x!
     0 :> l_l_y!

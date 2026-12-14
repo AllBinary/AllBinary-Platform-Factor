@@ -66,7 +66,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_commandListener jm_initCommands_1__hO drop
+        l_this l_l_commandListener jm_initCommands_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -88,7 +88,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LoadGameForm__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: LoadGameForm__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> l_l_gameCommandsFactory!
     0 :> jret! 0 :> jx!
@@ -122,7 +122,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -146,7 +146,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
     ] when
     jx 0 = [
         l_l_list jm_size_0 0 > [
-            l_this l_l_list "Select A Saved Game" jr_str Choice__sget_EXCLUSIVE jm_add_3__hOSI drop
+            l_this l_l_list "Select A Saved Game" jr_str Choice__sget_EXCLUSIVE jm_add_3__hOSI__xBasicArrayList_String_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -173,7 +173,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LoadGameForm__m_add_3__pOSI ( l_this l_p_list l_p_name l_p_option -- jres )
+:: LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int ( l_this l_p_list l_p_name l_p_option -- jres )
     0 :> l_l_list!
     0 :> l_l_name!
     0 :> l_l_option!
@@ -182,7 +182,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
     l_p_list l_l_list!
     l_p_name l_l_name!
     l_p_option l_l_option!
-    l_this l_l_list l_l_name l_l_option jm_getChoiceGroup_3__hOSI l_l_choiceGroup!
+    l_this l_l_list l_l_name l_l_option jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int l_l_choiceGroup!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -204,7 +204,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LoadGameForm__m_getChoiceGroup_3__pOSI ( l_this l_p_list l_p_name l_p_option -- jres )
+:: LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int ( l_this l_p_list l_p_name l_p_option -- jres )
     0 :> l_l_list!
     0 :> l_l_name!
     0 :> l_l_option!
@@ -213,7 +213,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
     0 :> l_l_choiceGroup!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80747!
+    f :> l_jfirst_N81226!
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -233,12 +233,12 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N80747!
+        t l_jfirst_N81226!
         [
-            l_jfirst_N80747 not [
+            l_jfirst_N81226 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80747!
+            f l_jfirst_N81226!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

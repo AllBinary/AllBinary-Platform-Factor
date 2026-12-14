@@ -91,16 +91,16 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationGenerator__m_getInstance_1__pO ( l_this l_p_vectorRotationInfo -- jres )
+:: VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo ( l_this l_p_vectorRotationInfo -- jres )
     0 :> l_l_vectorRotationInfo!
     0 :> jret! 0 :> jx!
     l_p_vectorRotationInfo l_l_vectorRotationInfo!
-    l_this l_l_vectorRotationInfo jm_getWidth_0 l_l_vectorRotationInfo jm_getHeight_0 l_l_vectorRotationInfo jm_getPoints_0 l_l_vectorRotationInfo jm_getTotalFrames_0 jm_getInstanceFrames_4__hIIUI jret! 1 jx!
+    l_this l_l_vectorRotationInfo jm_getWidth_0 l_l_vectorRotationInfo jm_getHeight_0 l_l_vectorRotationInfo jm_getPoints_0 l_l_vectorRotationInfo jm_getTotalFrames_0 jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationGenerator__m_getInstanceFrames_4__pIIAI ( l_this l_p_width l_p_height l_p_points l_p_frames -- jres )
+:: VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int ( l_this l_p_width l_p_height l_p_points l_p_frames -- jres )
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_points!
@@ -153,7 +153,7 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_pointBasicArrayList l_l_pointFactory l_l_points l_l_index jr_aget 0 jr_aget l_l_points l_l_index jr_aget 1 jr_aget jm_createXY_2__hUU jm_add_1__hU drop
+                    l_l_pointBasicArrayList l_l_pointFactory l_l_points l_l_index jr_aget 0 jr_aget l_l_points l_l_index jr_aget 1 jr_aget jm_createXY_2__hUU jm_add_1__hU__xGPoint drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -167,7 +167,7 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
         jx 0 = [
             0 l_l_index!
             [ jx 0 = [ l_l_index l_l_totalAngle < ] [ f ] if ] [
-                l_l_pointsBasicArrayList l_this l_l_width l_l_height l_l_pointBasicArrayList l_this VectorRotationGenerator__uget_angleFactory l_l_index jm_getAt_1__hI jm_getListAtAngle_4__hIIOU jm_add_1__hO drop
+                l_l_pointsBasicArrayList l_this l_l_width l_l_height l_l_pointBasicArrayList l_this VectorRotationGenerator__uget_angleFactory l_l_index jm_getAt_1__hI jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle jm_add_1__hO drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -180,7 +180,7 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
             ] when
         ] when
         jx 0 = [
-            l_this VectorRotationGenerator__uget_vectorAnimationUtil l_l_pointsBasicArrayList l_l_pointBasicArrayList jm_size_0 jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI l_l_newPoints!
+            l_this VectorRotationGenerator__uget_vectorAnimationUtil l_l_pointsBasicArrayList l_l_pointBasicArrayList jm_size_0 jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int l_l_newPoints!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -221,7 +221,7 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationGenerator__m_getListAtAngle_4__pIIOO ( l_this l_p_width l_p_height l_p_pointBasicArrayList l_p_angle -- jres )
+:: VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle ( l_this l_p_width l_p_height l_p_pointBasicArrayList l_p_angle -- jres )
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_pointBasicArrayList!
@@ -249,7 +249,7 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
         ] when
     ] when
     jx 0 = [
-        l_l_graphicsPipe l_l_angle jm_rotateToAngle_1__hO drop
+        l_l_graphicsPipe l_l_angle jm_rotateToAngle_1__hO__xAngle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

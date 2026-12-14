@@ -216,7 +216,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -234,7 +234,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                     ] when
                 ] [
                     l_this UnitWaypointBehavior2__uget_waitingOnWaypointPath 0 number= not [
-                        l_this l_this UnitWaypointBehavior2__uget_waypointPathRunnable jm_getTargetLayer_0 jm_setWaypointPath_1__hO drop
+                        l_this l_this UnitWaypointBehavior2__uget_waypointPathRunnable jm_getTargetLayer_0 jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -290,7 +290,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_onEnemyMovement_1__pO ( l_this l_p_layerInterface -- jres )
+:: UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_anotherTargetDistance!
     0 :> jret! 0 :> jx!
@@ -306,7 +306,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                 0 jret! 1 jx!
             ] when
         ] [
-            l_this l_l_layerInterface l_l_anotherTargetDistance jm_processPossibleTarget_2__hOI drop
+            l_this l_l_layerInterface l_l_anotherTargetDistance jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -316,7 +316,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_processPossibleTarget_2__pOI ( l_this l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int ( l_this l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_anotherTargetDistance!
     0 :> l_l_isShorterThanCurrentTargetDistance!
@@ -341,25 +341,25 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         ] when
     ] when
     jx 0 = [
-        l_this jm_isWaypointListEmptyOrOnlyTargets_0 0 number= not [ l_this l_l_layerInterface l_l_anotherTargetDistance jm_isInSensorRange_2__hOI 0 number= not ] [ f ] if [ l_l_isShorterThanCurrentTargetDistance 0 number= not [ t ] [ l_l_isCurrentTargetDestroyed 0 number= not ] if ] [ f ] if [
+        l_this jm_isWaypointListEmptyOrOnlyTargets_0 0 number= not [ l_this l_l_layerInterface l_l_anotherTargetDistance jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int 0 number= not ] [ f ] if [ l_l_isShorterThanCurrentTargetDistance 0 number= not [ t ] [ l_l_isCurrentTargetDestroyed 0 number= not ] if ] [ f ] if [
             l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer jgetf_waypoint2LogHelperP l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this l_l_layerInterface l_l_anotherTargetDistance jm_processSetTarget_4__hUOOI drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_layerInterface l_l_anotherTargetDistance jm_setTarget_2__hOI drop
+                l_this l_l_layerInterface l_l_anotherTargetDistance jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
         ] [
-            l_this l_l_layerInterface l_l_anotherTargetDistance jm_isCloseRange_2__hOI 0 number= not [ l_l_isShorterThanCurrentTargetDistance 0 number= not [ t ] [ l_l_isCurrentTargetDestroyed 0 number= not ] if ] [ f ] if [
+            l_this l_l_layerInterface l_l_anotherTargetDistance jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int 0 number= not [ l_l_isShorterThanCurrentTargetDistance 0 number= not [ t ] [ l_l_isCurrentTargetDestroyed 0 number= not ] if ] [ f ] if [
                 l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer jgetf_waypoint2LogHelperP l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_this l_l_layerInterface l_l_anotherTargetDistance jm_processPossibleTargetCloser_4__hUOOI drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_layerInterface l_l_anotherTargetDistance jm_setTarget_2__hOI drop
+                    l_this l_l_layerInterface l_l_anotherTargetDistance jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -388,7 +388,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_l_geographicMapCellPosition jm_teleportTo_1__hO drop
+                    l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_l_geographicMapCellPosition jm_teleportTo_1__hO__xGeographicMapCellPosition drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -400,7 +400,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_setTarget_2__pOI ( l_this l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int ( l_this l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_anotherTargetDistance!
     0 :> l_l_geographicMapCellPosition!
@@ -433,7 +433,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         ] when
     ] when
     jx 0 = [
-        l_this l_l_layerInterface jm_setCurrentTargetLayerInterface_1__hO drop
+        l_this l_l_layerInterface jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -451,7 +451,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         ] when
     ] when
     jx 0 = [
-        l_this l_l_layerInterface l_l_anotherTargetDistance jm_isCloseRange_2__hOI 0 number= not not [ l_this 0 l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP jm_canInsertWaypoint_2__hIU 0 number= not ] [ f ] if [
+        l_this l_l_layerInterface l_l_anotherTargetDistance jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int 0 number= not not [ l_this 0 l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP jm_canInsertWaypoint_2__hIU 0 number= not ] [ f ] if [
             l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer jm_getCurrentGeographicMapCellPosition_0 l_l_geographicMapCellPosition!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
@@ -464,13 +464,13 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                 ] when
             ] when
             jx 0 = [
-                l_l_waypoint l_l_geographicMapCellPosition jm_getPathsListFromCacheOnly_1__hO l_l_list!
+                l_l_waypoint l_l_geographicMapCellPosition jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition l_l_list!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_list jm_setWaypointPathsList_1__hO drop
+                l_this l_l_list jm_setWaypointPathsList_1__hO__xBasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -542,7 +542,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO ( l_this l_p_geographicMapCellPositionBasicArrayList -- jres )
+:: UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList ( l_this l_p_geographicMapCellPositionBasicArrayList -- jres )
     0 :> l_l_geographicMapCellPositionBasicArrayList!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPositionBasicArrayList l_l_geographicMapCellPositionBasicArrayList!
@@ -552,7 +552,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
     ] when
     jx 0 = [
         l_this SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition drop
-        l_this l_l_geographicMapCellPositionBasicArrayList UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO drop
+        l_this l_l_geographicMapCellPositionBasicArrayList UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -591,7 +591,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this l_l_targetLayer l_this UnitWaypointBehavior2__uget_unitWaypointStrings jgetf_WAYPOINT_DESTROYED jm_removeWaypoint_2__hOS drop
+                        l_this l_l_targetLayer l_this UnitWaypointBehavior2__uget_unitWaypointStrings jgetf_WAYPOINT_DESTROYED jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -608,7 +608,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                                 0 jret! 1 jx!
                             ] when
                             jx 0 = [
-                                l_this l_l_geographicMapCellPosition jm_visitIfAtMidPoint_1__hO 0 number= not [
+                                l_this l_l_geographicMapCellPosition jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition 0 number= not [
                                     l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer jgetf_waypoint2LogHelperP l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_l_geographicMapCellPosition jm_processWaypointTrackedVisit_2__hUO drop
                                     jexc get-global 0 number= not [
                                         0 jret! 1 jx!
@@ -629,7 +629,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                                         ] when
                                     ] when
                                     jx 0 = [
-                                        l_this l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this UnitWaypointBehavior2__uget_unitWaypointStrings jgetf_ALL_VISITED jm_removeWaypoint_2__hOS drop
+                                        l_this l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP l_this UnitWaypointBehavior2__uget_unitWaypointStrings jgetf_ALL_VISITED jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String drop
                                         jexc get-global 0 number= not [
                                             0 jret! 1 jx!
                                         ] when
@@ -638,12 +638,12 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                             ] when
                         ] [
                             l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP 0 number= [ t ] [ l_this UnitWaypointBehavior2__uget_waypointOverridesAttacking 0 number= not ] if [
-                                l_l_targetLayer jm_getWaypointBehavior_0 jm_getWaypoint_0 l_l_geographicMapCellPosition jm_getPathsListFromCacheOnly_1__hO l_l_list!
+                                l_l_targetLayer jm_getWaypointBehavior_0 jm_getWaypoint_0 l_l_geographicMapCellPosition jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition l_l_list!
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
                                 jx 0 = [
-                                    l_this l_l_list jm_setWaypointPathsList_1__hO drop
+                                    l_this l_l_list jm_setWaypointPathsList_1__hO__xBasicArrayList drop
                                     jexc get-global 0 number= not [
                                         0 jret! 1 jx!
                                     ] when
@@ -656,7 +656,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                                             0 jret! 1 jx!
                                         ] when
                                         jx 0 = [
-                                            l_this l_l_targetLayer jm_runWaypointPathTask_1__hO drop
+                                            l_this l_l_targetLayer jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer drop
                                             jexc get-global 0 number= not [
                                                 0 jret! 1 jx!
                                             ] when
@@ -667,7 +667,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                                     ] when
                                 ] when
                                 jx 0 = [
-                                    l_this l_l_targetLayer jm_setWaypointPath_1__hO drop
+                                    l_this l_l_targetLayer jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer drop
                                     jexc get-global 0 number= not [
                                         0 jret! 1 jx!
                                     ] when
@@ -737,7 +737,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_unitLayer!
     0 :> l_l_point!
@@ -784,7 +784,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                 ] if
             ] if
             l_l_beyondMidPoint 0 number= not [
-                l_this UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP l_l_geographicMapCellPosition jm_visit_1__hO jret! 1 jx!
+                l_this UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP l_l_geographicMapCellPosition jm_visit_1__hO__xGeographicMapCellPosition jret! 1 jx!
             ] when
         ] when
     ] when
@@ -797,7 +797,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
     jret ;
 :: UnitWaypointBehavior2__m_processTargetList_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N88514!
+    f :> l_jfirst_N88529!
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_this CollidableDestroyableDamageableLayer__s_getNullInstance_0 UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface drop
@@ -806,12 +806,12 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
     ] when
     jx 0 = [
         l_this jm_getPossibleTargetList_0 jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N88514!
+        t l_jfirst_N88529!
         [
-            l_jfirst_N88514 not [
+            l_jfirst_N88529 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N88514!
+            f l_jfirst_N88529!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -823,12 +823,12 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
             ] when
             jx 0 = [
                 l_l_layerInterface jm_isDestroyed_0 0 number= not [
-                    l_this jm_getPossibleTargetList_0 l_l_layerInterface jm_remove_1__hO drop
+                    l_this jm_getPossibleTargetList_0 l_l_layerInterface jm_remove_1__hO__xAdvancedRTSGameLayer drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] [
-                    l_this l_l_layerInterface jm_onEnemyMovement_1__hO drop
+                    l_this l_l_layerInterface jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -848,7 +848,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP jm_runWaypointPathTask_1__hO drop
+                l_this l_this UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -1010,13 +1010,13 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_setWaypointPath_1__pO ( l_this l_p_waypointLayer -- jres )
+:: UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer ( l_this l_p_waypointLayer -- jres )
     0 :> l_l_waypointLayer!
     0 :> l_l_MAX!
     0 :> jret! 0 :> jx!
     l_p_waypointLayer l_l_waypointLayer!
     l_this UnitWaypointBehavior2__uget_waypointPathsListP jm_size_0 0 number= not [
-        l_this l_l_waypointLayer jm_setCurrentTargetLayerInterface_1__hO drop
+        l_this l_l_waypointLayer jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1045,7 +1045,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
             ] when
         ] when
         jx 0 = [
-            l_this l_l_waypointLayer l_this UnitWaypointBehavior2__uget_unitWaypointStrings jgetf_ALREADY_THERE jm_removeWaypoint_2__hOS drop
+            l_this l_l_waypointLayer l_this UnitWaypointBehavior2__uget_unitWaypointStrings jgetf_ALREADY_THERE jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -1055,7 +1055,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_runWaypointPathTask_1__pO ( l_this l_p_waypointLayer -- jres )
+:: UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer ( l_this l_p_waypointLayer -- jres )
     0 :> l_l_waypointLayer!
     0 :> jret! 0 :> jx!
     l_p_waypointLayer l_l_waypointLayer!
@@ -1084,7 +1084,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         ] when
     ] when
     jx 0 = [
-        l_this UnitWaypointBehavior2__uget_waypointPathRunnable l_l_waypointLayer jm_setTargetLayer_1__hO drop
+        l_this UnitWaypointBehavior2__uget_waypointPathRunnable l_l_waypointLayer jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1099,7 +1099,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_removeWaypoint_2__pOS ( l_this l_p_waypointLayer l_p_reason -- jres )
+:: UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String ( l_this l_p_waypointLayer l_p_reason -- jres )
     0 :> l_l_waypointLayer!
     0 :> l_l_reason!
     0 :> jret! 0 :> jx!
@@ -1110,7 +1110,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this UnitWaypointBehavior2__uget_targetList l_l_waypointLayer jm_remove_1__hO drop
+        l_this UnitWaypointBehavior2__uget_targetList l_l_waypointLayer jm_remove_1__hO__xRTSLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1147,7 +1147,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setCurrentTargetLayerInterface_1__hU drop
+        l_this CollidableDestroyableDamageableLayer__s_getNullInstance_0 jm_setCurrentTargetLayerInterface_1__hU__xCollidableDestroyableDamageableLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1178,7 +1178,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
 :: UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 ( l_this -- jres )
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N91934!
+    f :> l_jfirst_N91949!
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_this UnitWaypointBehavior2__uget_targetList l_l_list!
@@ -1187,12 +1187,12 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
     ] when
     jx 0 = [
         l_l_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N91934!
+        t l_jfirst_N91949!
         [
-            l_jfirst_N91934 not [
+            l_jfirst_N91949 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N91934!
+            f l_jfirst_N91949!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -1222,7 +1222,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_isCloseRange_2__pOI ( l_this l_p_layerInterface l_p_targetDistance -- jres )
+:: UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int ( l_this l_p_layerInterface l_p_targetDistance -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_targetDistance!
     0 :> jret! 0 :> jx!
@@ -1233,7 +1233,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_isInSensorRange_2__pOI ( l_this l_p_layerInterface l_p_targetDistance -- jres )
+:: UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int ( l_this l_p_layerInterface l_p_targetDistance -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_targetDistance!
     0 :> jret! 0 :> jx!
@@ -1302,7 +1302,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_addWaypointFromUser_1__pO ( l_this l_p_advancedRTSGameLayer -- jres )
+:: UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer ( l_this l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_advancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_advancedRTSGameLayer l_l_advancedRTSGameLayer!
@@ -1325,7 +1325,7 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         ] when
     ] when
     jx 0 = [
-        l_this UnitWaypointBehavior2__uget_targetList l_l_advancedRTSGameLayer jm_add_1__hO drop
+        l_this UnitWaypointBehavior2__uget_targetList l_l_advancedRTSGameLayer jm_add_1__hO__xAdvancedRTSGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1340,19 +1340,19 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_addBuildingChase_2__pOO ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
+:: UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
     0 :> l_l_allbinaryLayer!
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayer l_l_allbinaryLayer!
     l_p_cellPosition l_l_cellPosition!
-    l_this UnitWaypointBehavior2__uget_buildingSteeringVisitor jm_getList_0 l_l_allbinaryLayer jm_contains_1__hO 0 number= not not [
-        l_this UnitWaypointBehavior2__uget_buildingSteeringVisitor jm_getList_0 l_l_allbinaryLayer jm_add_1__hO drop
+    l_this UnitWaypointBehavior2__uget_buildingSteeringVisitor jm_getList_0 l_l_allbinaryLayer jm_contains_1__hO__xAllBinaryLayer 0 number= not not [
+        l_this UnitWaypointBehavior2__uget_buildingSteeringVisitor jm_getList_0 l_l_allbinaryLayer jm_add_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this UnitWaypointBehavior2__uget_buildingSteeringVisitor jm_getPositionList_0 l_l_cellPosition jm_add_1__hO drop
+            l_this UnitWaypointBehavior2__uget_buildingSteeringVisitor jm_getPositionList_0 l_l_cellPosition jm_add_1__hO__xGeographicMapCellPosition drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -1370,18 +1370,18 @@ SYMBOL: UnitWaypointBehavior2__sv_TARGET_LAYER 0 UnitWaypointBehavior2__sv_TARGE
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_buildingChase_2__pOO ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
+:: UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
     0 :> l_l_allbinaryLayer!
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayer l_l_allbinaryLayer!
     l_p_cellPosition l_l_cellPosition!
-    l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_l_allbinaryLayer l_l_cellPosition jm_buildingChase_2__hOO jret! 1 jx!
+    l_this UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer l_l_allbinaryLayer l_l_cellPosition jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-! jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+! jclass BuildingSteeringVisitor extends SteeringVisitor
 ! jfield BuildingSteeringVisitor jouter positionList
 ! jouter BuildingSteeringVisitor UnitWaypointBehavior2
 SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-global
@@ -1392,7 +1392,7 @@ SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-glob
     ] when
     jx 0 = [
         1 BuildingSteeringVisitor__sinit set-global
-        UnitWaypointBehavior__clinit drop
+        SteeringVisitor__clinit drop
         0 jret! 1 jx!
     ] when
     jret ;
@@ -1409,7 +1409,7 @@ SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-glob
 :: BuildingSteeringVisitor__init_1 ( l_this l_p_jouter -- jres )
     0 :> jret! 0 :> jx!
     l_this l_p_jouter BuildingSteeringVisitor__uset_jouter drop
-    l_this UnitWaypointBehavior__init_0 drop
+    l_this SteeringVisitor__init_0 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -1430,7 +1430,7 @@ SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: BuildingSteeringVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_logUtil!
     0 :> l_l_allbinaryLayer!
@@ -1458,7 +1458,7 @@ SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-glob
                     ] when
                 ] when
                 jx 0 = [
-                    l_this l_l_allbinaryLayer l_l_cellPosition jm_buildingChase_2__hOO l_l_clear!
+                    l_this BuildingSteeringVisitor__uget_jouter l_l_allbinaryLayer l_l_cellPosition jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition l_l_clear!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -1470,7 +1470,7 @@ SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-glob
                             2 jx!
                         ] when
                         jx 0 = [
-                            l_this UnitWaypointBehavior2__uget_positionList jm_clear_0 drop
+                            l_this BuildingSteeringVisitor__uget_positionList jm_clear_0 drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -1521,9 +1521,9 @@ SYMBOL: BuildingSteeringVisitor__sinit 0 BuildingSteeringVisitor__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: UnitWaypointBehavior2__m_getPositionList_0 ( l_this -- jres )
+:: BuildingSteeringVisitor__m_getPositionList_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this UnitWaypointBehavior2__uget_positionList jret! 1 jx!
+    l_this BuildingSteeringVisitor__uget_positionList jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

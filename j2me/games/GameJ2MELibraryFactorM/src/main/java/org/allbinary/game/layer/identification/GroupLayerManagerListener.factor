@@ -95,7 +95,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     0 :> l_l_groupList!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71357!
+    f :> l_jfirst_N72567!
     0 :> jret! 0 :> jx!
     0 l_l_groupList!
     l_this GroupLayerManagerListener__uget_list jm_size_0 l_l_size!
@@ -104,12 +104,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N71357!
+        t l_jfirst_N72567!
         [
-            l_jfirst_N71357 not [
+            l_jfirst_N72567 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N71357!
+            f l_jfirst_N72567!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -135,7 +135,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO ( l_this l_p_groupInterfaceCompositeInterface -- jres )
+:: GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface ( l_this l_p_groupInterfaceCompositeInterface -- jres )
     0 :> l_l_groupInterfaceCompositeInterface!
     0 :> l_l_groupInterfaceArray!
     0 :> jret! 0 :> jx!
@@ -151,7 +151,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_getGroupSize_1__pO ( l_this l_p_groupInterface -- jres )
+:: GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup ( l_this l_p_groupInterface -- jres )
     0 :> l_l_groupInterface!
     0 :> l_l_id!
     0 :> jret! 0 :> jx!
@@ -167,7 +167,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_getList_1__pO ( l_this l_p_groupInterface -- jres )
+:: GroupLayerManagerListener__m_getList_1__pO__xGroup ( l_this l_p_groupInterface -- jres )
     0 :> l_l_groupInterface!
     0 :> l_l_id!
     0 :> jret! 0 :> jx!
@@ -222,12 +222,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO ( l_this l_p_groupInterface -- jres )
+:: GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup ( l_this l_p_groupInterface -- jres )
     0 :> l_l_groupInterface!
     0 :> l_l_id!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N72390!
+    f :> l_jfirst_N73600!
     0 :> l_l_groupSize!
     0 :> jret! 0 :> jx!
     l_p_groupInterface l_l_groupInterface!
@@ -243,12 +243,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N72390!
+        t l_jfirst_N73600!
         [
-            l_jfirst_N72390 not [
+            l_jfirst_N73600 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N72390!
+            f l_jfirst_N73600!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -286,7 +286,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_isIdInList_2__pIO ( l_this l_p_id l_p_excludeGroupList -- jres )
+:: GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList ( l_this l_p_id l_p_excludeGroupList -- jres )
     0 :> l_l_id!
     0 :> l_l_excludeGroupList!
     0 :> l_l_size!
@@ -294,10 +294,10 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     0 :> l_l_groupInterface!
     0 :> l_l_groupId!
     0 :> l_l_index!
-    f :> l_jfirst_N72862!
+    f :> l_jfirst_N74072!
     0 :> l_l_size2!
     0 :> l_l_index2!
-    f :> l_jfirst_N72978!
+    f :> l_jfirst_N74188!
     0 :> jret! 0 :> jx!
     l_p_id l_l_id!
     l_p_excludeGroupList l_l_excludeGroupList!
@@ -310,12 +310,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 l_l_groupInterface!
         0 l_l_groupId!
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N72862!
+        t l_jfirst_N74072!
         [
-            l_jfirst_N72862 not [
+            l_jfirst_N74072 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N72862!
+            f l_jfirst_N74072!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -328,12 +328,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
             jx 0 = [
                 l_l_groupInterfaceArray jr_alen l_l_size2!
                 0 l_l_index2!
-                t l_jfirst_N72978!
+                t l_jfirst_N74188!
                 [
-                    l_jfirst_N72978 not [
+                    l_jfirst_N74188 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N72978!
+                    f l_jfirst_N74188!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when
@@ -377,12 +377,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI ( l_this l_p_excludeGroupList l_p_maxSize -- jres )
+:: GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int ( l_this l_p_excludeGroupList l_p_maxSize -- jres )
     0 :> l_l_excludeGroupList!
     0 :> l_l_maxSize!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N73379!
+    f :> l_jfirst_N74589!
     0 :> l_l_groupSize!
     0 :> jret! 0 :> jx!
     l_p_excludeGroupList l_l_excludeGroupList!
@@ -393,17 +393,17 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N73379!
+        t l_jfirst_N74589!
         [
-            l_jfirst_N73379 not [
+            l_jfirst_N74589 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N73379!
+            f l_jfirst_N74589!
             l_l_index 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_index l_l_excludeGroupList jm_isIdInList_2__hIO 0 number= not not [
+                l_this l_l_index l_l_excludeGroupList jm_isIdInList_2__hIO__xint_BasicArrayList 0 number= not not [
                     l_this l_l_index jm_getGroupSizeById_1__hI l_l_groupSize!
                     jexc get-global 0 number= not [
                         2 jx!
@@ -435,7 +435,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     0 :> jret! 0 :> jx!
     l_p_total l_l_total!
     [ jx 0 = [ l_this GroupLayerManagerListener__uget_list jm_size_0 l_l_total 1 + ji <= ] [ f ] if ] [
-        l_this GroupLayerManagerListener__uget_list BasicArrayListD__new_0 jm_add_1__hO drop
+        l_this GroupLayerManagerListener__uget_list BasicArrayListD__new_0 jm_add_1__hO__xBasicArrayListD drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -447,7 +447,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -459,7 +459,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO ( l_this l_p_layerManagerEvent -- jres )
+:: GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent ( l_this l_p_layerManagerEvent -- jres )
     0 :> l_l_layerManagerEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_groupInterfaceArray!
@@ -467,7 +467,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     0 :> l_l_id!
     0 :> l_l_groupList!
     0 :> l_l_index!
-    f :> l_jfirst_N74131!
+    f :> l_jfirst_N75341!
     0 :> jret! 0 :> jx!
     l_p_layerManagerEvent l_l_layerManagerEvent!
     l_l_layerManagerEvent jm_getLayerInterface_0 l_l_layerInterface!
@@ -485,12 +485,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 l_l_id!
         0 l_l_groupList!
         0 l_l_index!
-        t l_jfirst_N74131!
+        t l_jfirst_N75341!
         [
-            l_jfirst_N74131 not [
+            l_jfirst_N75341 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74131!
+            f l_jfirst_N75341!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -515,8 +515,8 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
                 ] when
             ] when
             jx 0 = [
-                l_l_groupList l_l_layerInterface jm_contains_1__hO 0 number= not not [
-                    l_l_groupList l_l_layerInterface jm_add_1__hO drop
+                l_l_groupList l_l_layerInterface jm_contains_1__hO__xAllBinaryLayer 0 number= not not [
+                    l_l_groupList l_l_layerInterface jm_add_1__hO__xAllBinaryLayer drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -533,7 +533,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO ( l_this l_p_layerManagerEvent -- jres )
+:: GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent ( l_this l_p_layerManagerEvent -- jres )
     0 :> l_l_layerManagerEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_groupInterfaceArray!
@@ -541,7 +541,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     0 :> l_l_id!
     0 :> l_l_groupList!
     0 :> l_l_index!
-    f :> l_jfirst_N74796!
+    f :> l_jfirst_N76006!
     0 :> jret! 0 :> jx!
     l_p_layerManagerEvent l_l_layerManagerEvent!
     l_l_layerManagerEvent jm_getLayerInterface_0 l_l_layerInterface!
@@ -559,12 +559,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
         0 l_l_id!
         0 l_l_groupList!
         0 l_l_index!
-        t l_jfirst_N74796!
+        t l_jfirst_N76006!
         [
-            l_jfirst_N74796 not [
+            l_jfirst_N76006 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74796!
+            f l_jfirst_N76006!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -581,7 +581,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
                 ] when
             ] when
             jx 0 = [
-                l_l_groupList l_l_layerInterface jm_remove_1__hO drop
+                l_l_groupList l_l_layerInterface jm_remove_1__hO__xAllBinaryLayer drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -603,7 +603,7 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     0 :> l_l_TOTAL_LABEL!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N75334!
+    f :> l_jfirst_N76544!
     0 :> l_l_groupList!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_l_stringBuffer!
@@ -631,12 +631,12 @@ SYMBOL: GroupLayerManagerListener__sv_SINGLETON 0 GroupLayerManagerListener__sv_
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N75334!
+        t l_jfirst_N76544!
         [
-            l_jfirst_N75334 not [
+            l_jfirst_N76544 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N75334!
+            f l_jfirst_N76544!
             l_l_index 0 >= not [
                 2 jx!
             ] when

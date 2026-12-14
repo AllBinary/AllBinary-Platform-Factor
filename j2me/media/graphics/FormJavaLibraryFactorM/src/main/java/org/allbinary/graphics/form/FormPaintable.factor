@@ -57,11 +57,11 @@ SYMBOL: FormPaintable__sinit 0 FormPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: FormPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: FormPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this FormPaintable__uget_form l_l_graphics jm_paint_1__hO drop
+    l_this FormPaintable__uget_form l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

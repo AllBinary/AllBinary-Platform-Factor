@@ -79,7 +79,7 @@ SYMBOL: SWTProcessor__sv_instance 0 SWTProcessor__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SWTProcessor__m_process_1__pO ( l_this l_p_display -- jres )
+:: SWTProcessor__m_process_1__pO__xEclipseDisplay ( l_this l_p_display -- jres )
     0 :> l_l_display!
     0 :> jret! 0 :> jx!
     l_p_display l_l_display!

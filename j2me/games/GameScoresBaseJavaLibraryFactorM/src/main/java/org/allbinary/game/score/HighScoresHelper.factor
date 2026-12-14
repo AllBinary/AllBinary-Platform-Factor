@@ -67,11 +67,11 @@ SYMBOL: HighScoresHelper__sinit 0 HighScoresHelper__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresHelper__m_setHighScoresArray_1__pA ( l_this l_p_highScoresArrayP -- jres )
+:: HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA ( l_this l_p_highScoresArrayP -- jres )
     0 :> l_l_highScoresArrayP!
     0 :> jret! 0 :> jx!
     l_p_highScoresArrayP l_l_highScoresArrayP!
-    l_this l_l_highScoresArrayP HighScoresHelperBase__m_setHighScoresArray_1__hA drop
+    l_this l_l_highScoresArrayP HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

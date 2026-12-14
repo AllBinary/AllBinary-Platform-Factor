@@ -102,7 +102,7 @@ SYMBOL: RTSLayerEvent__sinit 0 RTSLayerEvent__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerEvent__m_setRtsLayer_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     l_p_rtsLayer l_l_rtsLayer!
     l_this l_l_rtsLayer RTSLayerEvent__uset_rtsLayer drop

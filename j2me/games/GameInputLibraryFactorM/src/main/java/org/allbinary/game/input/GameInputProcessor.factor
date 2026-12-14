@@ -70,19 +70,19 @@ SYMBOL: GameInputProcessor__sv_instance 0 GameInputProcessor__sv_instance set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameInputProcessor__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: GameInputProcessor__m_processReleasedEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: GameInputProcessor__m_processAnalog_3__pOOI ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_analogValue -- jres )
+:: GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_analogValue -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_analogValue!
@@ -90,13 +90,13 @@ SYMBOL: GameInputProcessor__sv_instance 0 GameInputProcessor__sv_instance set-gl
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_p_analogValue l_l_analogValue!
     0 ;
-:: GameInputProcessor__m_process_2__pOO ( l_this l_p_allbinaryLayerManager l_p_keyAsInteger -- jres )
+:: GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer ( l_this l_p_allbinaryLayerManager l_p_keyAsInteger -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_keyAsInteger!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_keyAsInteger l_l_keyAsInteger!
     0 ;
-:: GameInputProcessor__m_processReleased_2__pOO ( l_this l_p_allbinaryLayerManager l_p_keyAsInteger -- jres )
+:: GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer ( l_this l_p_allbinaryLayerManager l_p_keyAsInteger -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_keyAsInteger!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!

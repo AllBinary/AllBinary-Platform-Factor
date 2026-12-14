@@ -79,7 +79,7 @@ SYMBOL: Globals__sv_instance 0 Globals__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Globals__m_init_2__pOS ( l_this l_p_classLoader l_p_pathString -- jres )
+:: Globals__m_init_2__pOS__xClassLoader_String ( l_this l_p_classLoader l_p_pathString -- jres )
     0 :> l_l_classLoader!
     0 :> l_l_pathString!
     0 :> l_l_commonStrings!
@@ -106,13 +106,13 @@ SYMBOL: Globals__sv_instance 0 Globals__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_appUrlGlobals URLGLOBALS__s_init_1__hO drop
+        l_l_appUrlGlobals URLGLOBALS__s_init_1__hO__xAppUrlGlobals drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_classLoader WebappClassLoaderInfo__s_setLoader_1__hO drop
+        l_l_classLoader WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

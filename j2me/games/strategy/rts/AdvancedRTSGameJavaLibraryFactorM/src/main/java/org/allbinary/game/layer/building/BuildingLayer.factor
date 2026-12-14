@@ -102,13 +102,13 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
     ] when
     jx 0 = [
         l_this BuildingLayer__initFields drop
-        l_this 1 CollidableRTSBehavior__new_1 jm_setCollidableInferface_1__hO drop
+        l_this 1 CollidableRTSBehavior__new_1 jm_setCollidableInferface_1__hO__xCollidableRTSBehavior drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this jm_getWaypointBehavior_0 l_this SelectSound__s_getInstance_0 Waypoint__new_2 jm_setWaypoint_1__hO drop
+        l_this jm_getWaypointBehavior_0 l_this SelectSound__s_getInstance_0 Waypoint__new_2 jm_setWaypoint_1__hO__xWaypoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -186,7 +186,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BuildingLayer__m_initVisibility_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_advancedRTSPlayerLayerInterface!
     0 :> jret! 0 :> jx!
@@ -202,7 +202,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         l_this 0 BuildingLayer__uset_local drop
     ] if
     jx 0 = [
-        l_this l_l_rtsPlayerLayerInterface AdvancedRTSGameLayer__m_initVisibility_1__hO drop
+        l_this l_l_rtsPlayerLayerInterface AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -211,11 +211,11 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingLayer__m_construct_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
-    l_this l_l_rtsPlayerLayerInterface AdvancedRTSGameLayer__m_construct_1__hO drop
+    l_this l_l_rtsPlayerLayerInterface AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -229,7 +229,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingLayer__m_onMovement_1__pO ( l_this l_p_trackingEvent -- jres )
+:: BuildingLayer__m_onMovement_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_e!
@@ -270,7 +270,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingLayer__m_processBuiltTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_currentFrame!
     0 :> l_l_size!
@@ -316,7 +316,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU drop
+                    SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU__xSound drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -347,7 +347,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
                 ] when
             ] if
         ] [
-            l_this l_l_allBinaryLayerManager AdvancedRTSGameLayer__m_processBuiltTick_1__hO drop
+            l_this l_l_allBinaryLayerManager AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -520,9 +520,9 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
     0 :> l_l_surroundGeographicMapCellPosition!
     0 :> l_l_list!
     0 :> l_l_index2!
-    f :> l_jfirst_N90315!
+    f :> l_jfirst_N91561!
     0 :> l_l_index!
-    f :> l_jfirst_N90408!
+    f :> l_jfirst_N91654!
     0 :> jret! 0 :> jx!
     l_this BuildingLayer__uget_geographicMapCellPositionAreaBase jm_getOccupyingGeographicMapCellPositionList_0 l_l_occupyList!
     jexc get-global 0 number= not [
@@ -552,12 +552,12 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 l_l_surroundGeographicMapCellPosition!
         0 l_l_list!
         l_l_occupyList jm_size_0 1 - ji l_l_index2!
-        t l_jfirst_N90315!
+        t l_jfirst_N91561!
         [
-            l_jfirst_N90315 not [
+            l_jfirst_N91561 not [
                 l_l_index2 1 - ji l_l_index2!
             ] when
-            f l_jfirst_N90315!
+            f l_jfirst_N91561!
             l_l_index2 0 >= not [
                 2 jx!
             ] when
@@ -575,12 +575,12 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
             ] when
             jx 0 = [
                 l_l_surroundList jm_size_0 1 - ji l_l_index!
-                t l_jfirst_N90408!
+                t l_jfirst_N91654!
                 [
-                    l_jfirst_N90408 not [
+                    l_jfirst_N91654 not [
                         l_l_index 1 - ji l_l_index!
                     ] when
-                    f l_jfirst_N90408!
+                    f l_jfirst_N91654!
                     l_l_index 0 >= not [
                         2 jx!
                     ] when
@@ -591,19 +591,19 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_geographicMapDirectionUtil l_l_surroundGeographicMapCellPosition l_l_occupyGeographicMapCellPosition jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO l_l_NO_DIRECTION number= not [
+                        l_l_geographicMapDirectionUtil l_l_surroundGeographicMapCellPosition l_l_occupyGeographicMapCellPosition jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_NO_DIRECTION number= not [
                             1 BasicArrayListS__new_1 l_l_list!
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_l_list l_l_surroundGeographicMapCellPosition jm_add_1__hO drop
+                                l_l_list l_l_surroundGeographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
                             ] when
                             jx 0 = [
-                                l_l_pathsList l_l_list jm_add_1__hO drop
+                                l_l_pathsList l_l_list jm_add_1__hO__xBasicArrayList drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
@@ -617,7 +617,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this BuildingLayer__uget_pathsHashtable l_l_occupyGeographicMapCellPosition l_l_pathsList jm_put_2__hOO drop
+                l_this BuildingLayer__uget_pathsHashtable l_l_occupyGeographicMapCellPosition l_l_pathsList jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -632,12 +632,12 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_pathsList!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this BuildingLayer__uget_pathsHashtable l_l_geographicMapCellPosition jm_get_1__hO l_l_pathsList!
+    l_this BuildingLayer__uget_pathsHashtable l_l_geographicMapCellPosition jm_get_1__hO__xGeographicMapCellPosition l_l_pathsList!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -662,23 +662,23 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BuildingLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: BuildingLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this jm_isVisible_0 0 number= not [
-        l_this l_l_graphics AdvancedRTSGameLayer__m_paint_1__hO drop
+        l_this l_l_graphics AdvancedRTSGameLayer__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this BuildingLayer__uget_damageFloatersPaintableInterface l_l_graphics jm_paint_1__hO drop
+            l_this BuildingLayer__uget_damageFloatersPaintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this BuildingLayer__uget_healthBar l_l_graphics jm_paint_1__hO drop
+            l_this BuildingLayer__uget_healthBar l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -736,7 +736,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        VisibleCellPositionsSingleton__s_getInstance_0 l_l_occupyList jm_addStationaryCellPositions_1__hO drop
+        VisibleCellPositionsSingleton__s_getInstance_0 l_l_occupyList jm_addStationaryCellPositions_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -748,7 +748,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        VisibleCellPositionsSingleton__s_getInstance_0 l_l_surroundList jm_addStationaryCellPositions_1__hO drop
+        VisibleCellPositionsSingleton__s_getInstance_0 l_l_surroundList jm_addStationaryCellPositions_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -766,7 +766,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        VisibleCellPositionsSingleton__s_getInstance_0 l_l_occupyList jm_removeStationaryCellPositions_1__hO drop
+        VisibleCellPositionsSingleton__s_getInstance_0 l_l_occupyList jm_removeStationaryCellPositions_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -778,7 +778,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        VisibleCellPositionsSingleton__s_getInstance_0 l_l_surroundList jm_removeStationaryCellPositions_1__hO drop
+        VisibleCellPositionsSingleton__s_getInstance_0 l_l_surroundList jm_removeStationaryCellPositions_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -824,7 +824,7 @@ SYMBOL: BuildingLayer__sinit 0 BuildingLayer__sinit set-global
                     ] when
                     jx 0 = [
                         l_l_damage 10 > [
-                            SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU drop
+                            SecondaryPlayerQueueFactory__s_getInstance_0 ExplosionBasicSound__s_getInstance_0 jm_add_1__hU__xSound drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when

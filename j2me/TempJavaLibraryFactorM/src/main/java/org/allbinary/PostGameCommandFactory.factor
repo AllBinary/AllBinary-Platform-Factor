@@ -72,7 +72,7 @@ SYMBOL: PostGameCommandFactory__sv_instance 0 PostGameCommandFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PostGameCommandFactory__m_addCommands_1__pO ( l_this l_p_canvas -- jres )
+:: PostGameCommandFactory__m_addCommands_1__pO__xCanvas ( l_this l_p_canvas -- jres )
     0 :> l_l_canvas!
     l_p_canvas l_l_canvas!
     0 ;

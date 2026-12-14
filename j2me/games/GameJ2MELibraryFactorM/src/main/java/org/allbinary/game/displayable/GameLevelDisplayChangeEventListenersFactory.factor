@@ -78,16 +78,16 @@ SYMBOL: GameLevelDisplayChangeEventListenersFactory__sv_instance 0 GameLevelDisp
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameLevelDisplayChangeEventListenersFactory__m_add_1__pO ( l_this l_p_displayChangeEventListener -- jres )
+:: GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener ( l_this l_p_displayChangeEventListener -- jres )
     0 :> l_l_displayChangeEventListener!
     0 :> jret! 0 :> jx!
     l_p_displayChangeEventListener l_l_displayChangeEventListener!
-    l_this GameLevelDisplayChangeEventListenersFactory__uget_list l_l_displayChangeEventListener jm_add_1__hO drop
+    l_this GameLevelDisplayChangeEventListenersFactory__uget_list l_l_displayChangeEventListener jm_add_1__hO__xDisplayChangeEventListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        DisplayChangeEventHandler__s_getInstance_0 l_l_displayChangeEventListener jm_addListenerInterface_1__hO drop
+        DisplayChangeEventHandler__s_getInstance_0 l_l_displayChangeEventListener jm_addListenerInterface_1__hO__xDisplayChangeEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -122,7 +122,7 @@ SYMBOL: GameLevelDisplayChangeEventListenersFactory__sv_instance 0 GameLevelDisp
                 ] when
             ] when
             jx 0 = [
-                l_l_displayChangeEventHandler l_l_displayChangeEventListener jm_removeListener_1__hO drop
+                l_l_displayChangeEventHandler l_l_displayChangeEventListener jm_removeListener_1__hO__xDisplayChangeEventListener drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

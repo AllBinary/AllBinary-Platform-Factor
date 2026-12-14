@@ -52,7 +52,7 @@ SYMBOL: OpenGLVUtilBase__sinit 0 OpenGLVUtilBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLVUtilBase__m_glTexEnvix_4__pOIII ( l_this l_p_gl l_p_target l_p_pname l_p_param -- jres )
+:: OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_target l_p_pname l_p_param -- jres )
     0 :> l_l_gl!
     0 :> l_l_target!
     0 :> l_l_pname!
@@ -62,7 +62,7 @@ SYMBOL: OpenGLVUtilBase__sinit 0 OpenGLVUtilBase__sinit set-global
     l_p_pname l_l_pname!
     l_p_param l_l_param!
     0 ;
-:: OpenGLVUtilBase__m_glTexParameterix_4__pOIII ( l_this l_p_gl l_p_target l_p_pname l_p_param -- jres )
+:: OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_target l_p_pname l_p_param -- jres )
     0 :> l_l_gl!
     0 :> l_l_target!
     0 :> l_l_pname!
@@ -72,7 +72,7 @@ SYMBOL: OpenGLVUtilBase__sinit 0 OpenGLVUtilBase__sinit set-global
     l_p_pname l_l_pname!
     l_p_param l_l_param!
     0 ;
-:: OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ ( l_this l_p_gl l_p_textureId l_p_target l_p_generateMipMap -- jres )
+:: OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean ( l_this l_p_gl l_p_textureId l_p_target l_p_generateMipMap -- jres )
     0 :> l_l_gl!
     0 :> l_l_textureId!
     0 :> l_l_target!

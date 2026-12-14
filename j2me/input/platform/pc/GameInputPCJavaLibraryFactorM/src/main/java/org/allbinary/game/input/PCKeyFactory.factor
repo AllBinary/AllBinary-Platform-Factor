@@ -558,7 +558,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isSubmission_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isSubmission_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -572,7 +572,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isDelete_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isDelete_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -586,7 +586,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isBackSpace_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isBackSpace_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -600,7 +600,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isUp_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isUp_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -614,7 +614,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isDown_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isDown_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -628,7 +628,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isLeft_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isLeft_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -642,7 +642,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isRight_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isRight_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -656,7 +656,7 @@ SYMBOL: PCKeyFactory__sv_SINGLETON 0 PCKeyFactory__sv_SINGLETON set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCKeyFactory__m_isEnter_1__pO ( l_this l_p_input -- jres )
+:: PCKeyFactory__m_isEnter_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!

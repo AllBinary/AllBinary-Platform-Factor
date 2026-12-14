@@ -79,7 +79,7 @@ SYMBOL: Sound__sinit 0 Sound__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Sound__m_setPlayerP_1__pO ( l_this l_p_player -- jres )
+:: Sound__m_setPlayerP_1__pO__xPlayer ( l_this l_p_player -- jres )
     0 :> l_l_player!
     l_p_player l_l_player!
     l_this l_l_player Sound__uset_player drop

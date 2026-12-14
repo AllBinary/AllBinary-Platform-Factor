@@ -79,12 +79,12 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ViewPositionEventHandler__m_addListener_1__pO ( l_this l_p_layerInterface -- jres )
+:: ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this ViewPositionEventHandler__uget_list l_l_layerInterface jm_contains_1__hO 0 number= not not [
-        l_this ViewPositionEventHandler__uget_list l_l_layerInterface jm_add_1__hO drop
+    l_this ViewPositionEventHandler__uget_list l_l_layerInterface jm_contains_1__hO__xAllBinaryLayer 0 number= not not [
+        l_this ViewPositionEventHandler__uget_list l_l_layerInterface jm_add_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -109,16 +109,16 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
         0 jret! 1 jx!
     ] when
     jret ;
-:: ViewPositionEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this ViewPositionEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this ViewPositionEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -127,18 +127,18 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
         0 jret! 1 jx!
     ] when
     jret ;
-:: ViewPositionEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N69686!
+    f :> l_jfirst_N69701!
     0 :> l_l_layerInterface!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this ViewPositionEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N69686!
+    t l_jfirst_N69701!
     [
-        f l_jfirst_N69686!
+        f l_jfirst_N69701!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -149,7 +149,7 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_layerInterface l_l_eventObject jm_onChangeEvent_1__hO drop
+                    l_l_layerInterface l_l_eventObject jm_onChangeEvent_1__hO__xViewPositionEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -179,7 +179,7 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO drop
+        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -188,7 +188,7 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
         0 jret! 1 jx!
     ] when
     jret ;
-:: ViewPositionEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_viewPositionEventListenerInterface!
@@ -196,7 +196,7 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_viewPositionEventListenerInterface!
-    l_l_viewPositionEventListenerInterface l_l_eventObject jm_onChangeEvent_1__hO drop
+    l_l_viewPositionEventListenerInterface l_l_eventObject jm_onChangeEvent_1__hO__xViewPositionEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -67,7 +67,7 @@ SYMBOL: SingleSensorGameUpdateProcessor__sinit 0 SingleSensorGameUpdateProcessor
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SingleSensorGameUpdateProcessor__m_process_1__pO ( l_this l_p_anyType -- jres )
+:: SingleSensorGameUpdateProcessor__m_process_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -79,7 +79,7 @@ SYMBOL: SingleSensorGameUpdateProcessor__sinit 0 SingleSensorGameUpdateProcessor
         0 jret! 1 jx!
     ] when
     jret ;
-:: SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO ( l_this l_p_anyType -- jres )
+:: SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     l_p_anyType l_l_anyType!
     0 ;

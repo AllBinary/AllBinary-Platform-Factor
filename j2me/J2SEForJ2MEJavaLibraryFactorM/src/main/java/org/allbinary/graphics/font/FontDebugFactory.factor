@@ -69,13 +69,13 @@ SYMBOL: FontDebugFactory__sv_instance 0 FontDebugFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FontDebugFactory__m_setFont_2__pOO ( l_this l_p_font l_p_graphics -- jres )
+:: FontDebugFactory__m_setFont_2__pOO__xFont_Graphics ( l_this l_p_font l_p_graphics -- jres )
     0 :> l_l_font!
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_font l_l_font!
     l_p_graphics l_l_graphics!
-    l_l_graphics l_l_font jm_setFont_1__hO drop
+    l_l_graphics l_l_font jm_setFont_1__hO__xFont drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

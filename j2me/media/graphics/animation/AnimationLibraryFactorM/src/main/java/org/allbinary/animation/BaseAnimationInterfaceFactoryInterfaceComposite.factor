@@ -73,12 +73,12 @@ SYMBOL: BaseAnimationInterfaceFactoryInterfaceComposite__sinit 0 BaseAnimationIn
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA ( l_this l_p_basicAnimationInterfaceFactoryInterfaceArray -- jres )
+:: BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA ( l_this l_p_basicAnimationInterfaceFactoryInterfaceArray -- jres )
     0 :> l_l_basicAnimationInterfaceFactoryInterfaceArray!
     l_p_basicAnimationInterfaceFactoryInterfaceArray l_l_basicAnimationInterfaceFactoryInterfaceArray!
     l_this l_l_basicAnimationInterfaceFactoryInterfaceArray BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray drop
     0 ;
-:: BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

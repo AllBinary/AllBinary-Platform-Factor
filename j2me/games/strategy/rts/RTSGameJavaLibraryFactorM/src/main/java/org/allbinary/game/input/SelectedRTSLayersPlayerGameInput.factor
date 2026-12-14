@@ -142,7 +142,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
@@ -154,19 +154,19 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this SelectedRTSLayersPlayerGameInput__uget_upgradeGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this SelectedRTSLayersPlayerGameInput__uget_upgradeGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this SelectedRTSLayersPlayerGameInput__uget_downgradeGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this SelectedRTSLayersPlayerGameInput__uget_downgradeGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -175,11 +175,11 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO ( l_this l_p_rtsLayer -- jres )
+:: SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
-    l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_rtsLayer jm_contains_1__hO 0 number= not [
+    l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_rtsLayer jm_contains_1__hO__xRTSLayer 0 number= not [
         1 jret! 1 jx!
     ] [
         0 jret! 1 jx!
@@ -191,7 +191,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
 :: SelectedRTSLayersPlayerGameInput__m_upgrade_0 ( l_this -- jres )
     0 :> l_l_anyChanged!
     0 :> l_l_index!
-    f :> l_jfirst_N90781!
+    f :> l_jfirst_N90874!
     0 :> l_l_rtsLayer!
     0 :> l_l_capital!
     0 :> l_l_upgradeCost!
@@ -199,12 +199,12 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
     0 :> jret! 0 :> jx!
     0 l_l_anyChanged!
     l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N90781!
+    t l_jfirst_N90874!
     [
-        l_jfirst_N90781 not [
+        l_jfirst_N90874 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N90781!
+        f l_jfirst_N90874!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -229,7 +229,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
                 jx 0 = [
                     l_l_upgradeCost l_l_capital jm_getTotalMoney_0 <= [
                         1 l_l_anyChanged!
-                        l_this SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface UpgradeSound__s_getInstance_0 jm_add_1__hU drop
+                        l_this SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface UpgradeSound__s_getInstance_0 jm_add_1__hU__xSound drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -254,7 +254,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
                             ] when
                         ] when
                     ] [
-                        l_this SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+                        l_this SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -296,7 +296,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
 :: SelectedRTSLayersPlayerGameInput__m_downgrade_0 ( l_this -- jres )
     0 :> l_l_anyChanged!
     0 :> l_l_index!
-    f :> l_jfirst_N91596!
+    f :> l_jfirst_N91689!
     0 :> l_l_rtsLayer!
     0 :> l_l_downgradeCost!
     0 :> l_l_capital!
@@ -304,9 +304,9 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
     0 :> jret! 0 :> jx!
     0 l_l_anyChanged!
     l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList jm_size_0 l_l_index!
-    t l_jfirst_N91596!
+    t l_jfirst_N91689!
     [
-        f l_jfirst_N91596!
+        f l_jfirst_N91689!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -319,7 +319,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         jx 0 = [
             l_l_rtsLayer jm_isDowngradeable_0 0 number= not [
                 1 l_l_anyChanged!
-                l_this SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface DowngradeSound__s_getInstance_0 jm_add_1__hU drop
+                l_this SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface DowngradeSound__s_getInstance_0 jm_add_1__hU__xSound drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -416,12 +416,12 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectedRTSLayersPlayerGameInput__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_size!
     0 :> l_l_key!
     0 :> l_l_index!
-    f :> l_jfirst_N92598!
+    f :> l_jfirst_N92691!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -434,12 +434,12 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         jx 0 = [
             0 l_l_key!
             0 l_l_index!
-            t l_jfirst_N92598!
+            t l_jfirst_N92691!
             [
-                l_jfirst_N92598 not [
+                l_jfirst_N92691 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N92598!
+                f l_jfirst_N92691!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -509,7 +509,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO ( l_this l_p_selectedLayer -- jres )
+:: SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer ( l_this l_p_selectedLayer -- jres )
     0 :> l_l_selectedLayer!
     0 :> jret! 0 :> jx!
     l_p_selectedLayer l_l_selectedLayer!
@@ -530,8 +530,8 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
                 ] when
             ] when
         ] [
-            l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_selectedLayer jm_contains_1__hO 0 number= not not [
-                l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_selectedLayer jm_add_1__hO drop
+            l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_selectedLayer jm_contains_1__hO__xRTSLayer 0 number= not not [
+                l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_selectedLayer jm_add_1__hO__xRTSLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -543,7 +543,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO ( l_this l_p_selectedLayer -- jres )
+:: SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer ( l_this l_p_selectedLayer -- jres )
     0 :> l_l_selectedLayer!
     0 :> l_l_stringBuffer!
     0 :> l_l_tempList!
@@ -580,7 +580,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
         ] when
     ] when
     jx 0 = [
-        l_this SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface l_l_selectedLayer jm_visit_1__hO drop
+        l_this SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface l_l_selectedLayer jm_visit_1__hO__xCollidableDestroyableDamageableLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -615,7 +615,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
     ] when
     jx 0 = [
         l_l_selectedLayer CollidableDestroyableDamageableLayer__s_getNullInstance_0 number= not [
-            l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_selectedLayer jm_add_1__hO drop
+            l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList l_l_selectedLayer jm_add_1__hO__xCollidableDestroyableDamageableLayer drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -640,7 +640,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
 :: SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 ( l_this -- jres )
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N94374!
+    f :> l_jfirst_N94467!
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_l_stringBuffer!
@@ -667,12 +667,12 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
     ] when
     jx 0 = [
         l_this SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N94374!
+        t l_jfirst_N94467!
         [
-            l_jfirst_N94374 not [
+            l_jfirst_N94467 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N94374!
+            f l_jfirst_N94467!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -701,7 +701,7 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
 :: SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 ( l_this -- jres )
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N94746!
+    f :> l_jfirst_N94839!
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_l_stringBuffer!
@@ -728,12 +728,12 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
     ] when
     jx 0 = [
         l_this SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N94746!
+        t l_jfirst_N94839!
         [
-            l_jfirst_N94746 not [
+            l_jfirst_N94839 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N94746!
+            f l_jfirst_N94839!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -767,16 +767,16 @@ SYMBOL: SelectedRTSLayersPlayerGameInput__sinit 0 SelectedRTSLayersPlayerGameInp
     jret ;
 :: SelectedRTSLayersPlayerGameInput__m_deselectAll_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N94977!
+    f :> l_jfirst_N95070!
     0 :> l_l_rtsLayer!
     0 :> jret! 0 :> jx!
     l_this SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N94977!
+    t l_jfirst_N95070!
     [
-        l_jfirst_N94977 not [
+        l_jfirst_N95070 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N94977!
+        f l_jfirst_N95070!
         l_l_index 0 >= not [
             2 jx!
         ] when

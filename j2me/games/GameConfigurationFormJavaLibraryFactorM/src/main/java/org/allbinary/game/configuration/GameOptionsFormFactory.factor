@@ -79,7 +79,7 @@ SYMBOL: GameOptionsFormFactory__sv_instance 0 GameOptionsFormFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameOptionsFormFactory__m_init_4__pOSOO ( l_this l_p_commandListener l_p_title l_p_backgrounBasicColor l_p_foregroundBasicColor -- jres )
+:: GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor ( l_this l_p_commandListener l_p_title l_p_backgrounBasicColor l_p_foregroundBasicColor -- jres )
     0 :> l_l_commandListener!
     0 :> l_l_title!
     0 :> l_l_backgrounBasicColor!

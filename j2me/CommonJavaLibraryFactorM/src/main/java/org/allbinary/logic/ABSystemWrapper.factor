@@ -69,7 +69,7 @@ SYMBOL: ABSystemWrapper__sv_instance 0 ABSystemWrapper__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ABSystemWrapper__m_arraycopy_5__pOIOII ( l_this l_p_src l_p_srcPos l_p_dest l_p_destPos l_p_length -- jres )
+:: ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int ( l_this l_p_src l_p_srcPos l_p_dest l_p_destPos l_p_length -- jres )
     0 :> l_l_src!
     0 :> l_l_srcPos!
     0 :> l_l_dest!

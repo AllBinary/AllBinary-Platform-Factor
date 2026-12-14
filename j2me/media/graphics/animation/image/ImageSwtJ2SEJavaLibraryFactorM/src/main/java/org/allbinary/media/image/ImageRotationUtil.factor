@@ -85,7 +85,7 @@ SYMBOL: ImageRotationUtil__sv_instance 0 ImageRotationUtil__sv_instance set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageRotationUtil__m_rotateImage_3__pOOI ( l_this l_p_originalImage l_p_image l_p_totalAngle -- jres )
+:: ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int ( l_this l_p_originalImage l_p_image l_p_totalAngle -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_image!
     0 :> l_l_totalAngle!
@@ -102,7 +102,7 @@ SYMBOL: ImageRotationUtil__sv_instance 0 ImageRotationUtil__sv_instance set-glob
     l_l_originalImage l_l_originalImage2!
     l_this ImageRotationUtil__uget_features OpenGLFeatureFactory__s_getInstance_0 jgetf_OPENGL jm_isFeature_1__hU 0 number= not [
         l_l_image jm_getType_0 OpenGLESImage__sget_TYPE >= [
-            l_l_image SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO l_l_openGLESImage!
+            l_l_image SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage l_l_openGLESImage!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -139,7 +139,7 @@ SYMBOL: ImageRotationUtil__sv_instance 0 ImageRotationUtil__sv_instance set-glob
                 ] when
             ] when
             jx 0 = [
-                l_this ImageRotationUtil__uget_imageSwtRotationUtil l_l_originalSwtImage l_l_copySwtImage l_l_gc l_l_totalAngle jm_rotateImage_4__hOOOI drop
+                l_this ImageRotationUtil__uget_imageSwtRotationUtil l_l_originalSwtImage l_l_copySwtImage l_l_gc l_l_totalAngle jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -155,7 +155,7 @@ SYMBOL: ImageRotationUtil__sv_instance 0 ImageRotationUtil__sv_instance set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageRotationUtil__m_createRotatedImage_2__pOI ( l_this l_p_originalImage l_p_rotationInDegrees -- jres )
+:: ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ( l_this l_p_originalImage l_p_rotationInDegrees -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_rotationInDegrees!
     0 :> jret! 0 :> jx!

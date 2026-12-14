@@ -61,7 +61,7 @@ SYMBOL: NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER 0 NullXmlRpcHandler__sv_NULL_
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullXmlRpcHandler__m_execute_2__pSO ( l_this l_p_method l_p_params -- jres )
+:: NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList ( l_this l_p_method l_p_params -- jres )
     0 :> l_l_method!
     0 :> l_l_params!
     0 :> jret! 0 :> jx!

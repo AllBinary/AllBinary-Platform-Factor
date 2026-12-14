@@ -81,7 +81,7 @@ SYMBOL: PtsDamageFloaters__sv_basicColorArrayIndexer 0 PtsDamageFloaters__sv_bas
     0 :> l_l_layerInterface!
     0 :> l_l_CHAR_ARRAY!
     0 :> l_l_index!
-    f :> l_jfirst_N70656!
+    f :> l_jfirst_N70671!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     l_this DamageFloaters__init_0 drop
@@ -104,12 +104,12 @@ SYMBOL: PtsDamageFloaters__sv_basicColorArrayIndexer 0 PtsDamageFloaters__sv_bas
     ] when
     jx 0 = [
         l_this PtsDamageFloaters__uget_lastDamageString jr_alen 1 - ji l_l_index!
-        t l_jfirst_N70656!
+        t l_jfirst_N70671!
         [
-            l_jfirst_N70656 not [
+            l_jfirst_N70671 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N70656!
+            f l_jfirst_N70671!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -179,13 +179,13 @@ SYMBOL: PtsDamageFloaters__sv_basicColorArrayIndexer 0 PtsDamageFloaters__sv_bas
         0 jret! 1 jx!
     ] when
     jret ;
-:: PtsDamageFloaters__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PtsDamageFloaters__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_viewPosition!
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_index!
-    f :> l_jfirst_N71316!
+    f :> l_jfirst_N71331!
     0 :> l_l_delta!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -207,12 +207,12 @@ SYMBOL: PtsDamageFloaters__sv_basicColorArrayIndexer 0 PtsDamageFloaters__sv_bas
     ] when
     jx 0 = [
         l_this PtsDamageFloaters__uget_lastDamage jr_alen 1 - ji l_l_index!
-        t l_jfirst_N71316!
+        t l_jfirst_N71331!
         [
-            l_jfirst_N71316 not [
+            l_jfirst_N71331 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N71316!
+            f l_jfirst_N71331!
             l_l_index 0 >= not [
                 2 jx!
             ] when

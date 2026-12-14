@@ -80,7 +80,7 @@ SYMBOL: LockedFeatureNotificationUtil__sv_instance 0 LockedFeatureNotificationUt
     jret ;
 :: LockedFeatureNotificationUtil__m_fire_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    PrimaryPlayerQueueFactory__s_getInstance_0 ErrorSound__s_getInstance_0 jm_add_1__hU drop
+    PrimaryPlayerQueueFactory__s_getInstance_0 ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -94,16 +94,16 @@ SYMBOL: LockedFeatureNotificationUtil__sv_instance 0 LockedFeatureNotificationUt
         0 jret! 1 jx!
     ] when
     jret ;
-:: LockedFeatureNotificationUtil__m_fireWithColor_1__pO ( l_this l_p_basicColor -- jres )
+:: LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
-    PrimaryPlayerQueueFactory__s_getInstance_0 ErrorSound__s_getInstance_0 jm_add_1__hU drop
+    PrimaryPlayerQueueFactory__s_getInstance_0 ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this LockedFeatureNotificationUtil__uget_gameNotificationEvent l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this LockedFeatureNotificationUtil__uget_gameNotificationEvent l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

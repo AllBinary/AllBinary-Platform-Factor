@@ -59,13 +59,13 @@ SYMBOL: BaseDropCellPositionGenerator__sinit 0 BaseDropCellPositionGenerator__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseDropCellPositionGenerator__m_update_2__pOO ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
+:: BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapInterface!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
     l_p_geographicMapInterface l_l_geographicMapInterface!
     0 ;
-:: BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -74,7 +74,7 @@ SYMBOL: BaseDropCellPositionGenerator__sinit 0 BaseDropCellPositionGenerator__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseDropCellPositionGenerator__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     0 ;

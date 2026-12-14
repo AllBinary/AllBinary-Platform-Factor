@@ -109,7 +109,7 @@ SYMBOL: CompositeShaderUpdater__sv_instanceC 0 CompositeShaderUpdater__sv_instan
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI ( l_this l_p_gl l_p_eglConfig l_p_programHandle -- jres )
+:: CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int ( l_this l_p_gl l_p_eglConfig l_p_programHandle -- jres )
     0 :> l_l_gl!
     0 :> l_l_eglConfig!
     0 :> l_l_programHandle!
@@ -117,7 +117,7 @@ SYMBOL: CompositeShaderUpdater__sv_instanceC 0 CompositeShaderUpdater__sv_instan
     l_p_eglConfig l_l_eglConfig!
     l_p_programHandle l_l_programHandle!
     0 ;
-:: CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO ( l_this l_p_gl -- jres )
+:: CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;

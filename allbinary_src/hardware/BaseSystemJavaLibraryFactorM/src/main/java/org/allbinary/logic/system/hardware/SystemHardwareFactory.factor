@@ -91,14 +91,14 @@ SYMBOL: SystemHardwareFactory__sv_instance 0 SystemHardwareFactory__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SystemHardwareFactory__m_getInstance_1__pO ( l_this l_p_operatingSystemInterface -- jres )
+:: SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem ( l_this l_p_operatingSystemInterface -- jres )
     0 :> l_l_operatingSystemInterface!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_operatingSystemInterface l_l_operatingSystemInterface!
     [
         l_this SystemHardwareFactory__uget_hardwareInterface NoHardware__s_getInstance_0 number= [
-            l_this HardwareFactory__s_getInstance_0 l_l_operatingSystemInterface jm_getInstance_1__hO SystemHardwareFactory__uset_hardwareInterface drop
+            l_this HardwareFactory__s_getInstance_0 l_l_operatingSystemInterface jm_getInstance_1__hO__xGenericOperatingSystem SystemHardwareFactory__uset_hardwareInterface drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

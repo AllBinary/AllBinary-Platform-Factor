@@ -67,7 +67,7 @@ SYMBOL: MotionGestureToMotionGestureActionAssociation__sinit 0 MotionGestureToMo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO ( l_this l_p_list -- jres )
+:: MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     l_p_list l_l_list!
     l_this l_l_list MotionGestureToMotionGestureActionAssociation__uset_list drop
@@ -79,12 +79,12 @@ SYMBOL: MotionGestureToMotionGestureActionAssociation__sinit 0 MotionGestureToMo
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO ( l_this l_p_commandAction -- jres )
+:: MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent ( l_this l_p_commandAction -- jres )
     0 :> l_l_commandAction!
     l_p_commandAction l_l_commandAction!
     l_this l_l_commandAction MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction drop
     0 ;
-:: MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO ( l_this l_p_aList -- jres )
+:: MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList ( l_this l_p_aList -- jres )
     0 :> l_l_aList!
     0 :> l_l_size!
     0 :> l_l_i!

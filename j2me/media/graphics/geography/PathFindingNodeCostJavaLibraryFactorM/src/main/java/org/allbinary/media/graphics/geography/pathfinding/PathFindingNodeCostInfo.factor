@@ -107,7 +107,7 @@ SYMBOL: PathFindingNodeCostInfo__sinit 0 PathFindingNodeCostInfo__sinit set-glob
     l_p_cost l_l_cost!
     l_this l_this PathFindingNodeCostInfo__uget_costFromStartP l_l_cost + jw PathFindingNodeCostInfo__uset_costFromStartP drop
     0 ;
-:: PathFindingNodeCostInfo__m_compareTo_1__pO ( l_this l_p_pathFindingNodeCostInfo -- jres )
+:: PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo ( l_this l_p_pathFindingNodeCostInfo -- jres )
     0 :> l_l_pathFindingNodeCostInfo!
     0 :> jret! 0 :> jx!
     l_p_pathFindingNodeCostInfo l_l_pathFindingNodeCostInfo!

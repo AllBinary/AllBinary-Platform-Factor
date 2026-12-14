@@ -81,7 +81,7 @@ SYMBOL: AdConfiguration__sinit 0 AdConfiguration__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdConfiguration__m_process_1__pO ( l_this l_p_gameState -- jres )
+:: AdConfiguration__m_process_1__pO__xGameState ( l_this l_p_gameState -- jres )
     0 :> l_l_gameState!
     l_p_gameState l_l_gameState!
     0 ;

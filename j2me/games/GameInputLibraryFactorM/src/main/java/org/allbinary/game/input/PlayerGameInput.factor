@@ -69,16 +69,16 @@ SYMBOL: PlayerGameInput__sinit 0 PlayerGameInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameInput__m_onPressGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent jm_add_1__hO drop
+    l_this l_l_gameKeyEvent jm_add_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_gameKeyEvent jm_addForRemoval_1__hO drop
+        l_this l_l_gameKeyEvent jm_addForRemoval_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -87,11 +87,11 @@ SYMBOL: PlayerGameInput__sinit 0 PlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameInput__m_onDownGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent jm_add_1__hO drop
+    l_this l_l_gameKeyEvent jm_add_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -99,16 +99,16 @@ SYMBOL: PlayerGameInput__sinit 0 PlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameInput__m_onDownKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent jm_add_1__hO drop
+    l_this l_l_gameKeyEvent jm_add_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_gameKeyEvent jm_addForRemoval_1__hO drop
+        l_this l_l_gameKeyEvent jm_addForRemoval_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -117,7 +117,7 @@ SYMBOL: PlayerGameInput__sinit 0 PlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameInput__m_onDownKey_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: PlayerGameInput__m_onDownKey_1__pO__xInteger ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
@@ -129,11 +129,11 @@ SYMBOL: PlayerGameInput__sinit 0 PlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameInput__m_onUpGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this l_l_gameKeyEvent jm_addForRemoval_1__hO drop
+    l_this l_l_gameKeyEvent jm_addForRemoval_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -141,11 +141,11 @@ SYMBOL: PlayerGameInput__sinit 0 PlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerGameInput__m_onUpKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: PlayerGameInput__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!

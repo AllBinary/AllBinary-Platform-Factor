@@ -110,7 +110,7 @@ SYMBOL: SelectionHudPaintable__sinit 0 SelectionHudPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SelectionHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_commonButtons!
     0 :> l_l_font!
@@ -203,7 +203,7 @@ SYMBOL: SelectionHudPaintable__sinit 0 SelectionHudPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectionHudPaintable__m_setAnimationInterface_1__pO ( l_this l_p_animationInterface -- jres )
+:: SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     l_p_animationInterface l_l_animationInterface!
     l_this l_l_animationInterface SelectionHudPaintable__uset_animationInterface drop
@@ -227,7 +227,7 @@ SYMBOL: SelectionHudPaintable__sinit 0 SelectionHudPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectionHudPaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
@@ -285,11 +285,11 @@ SYMBOL: SelectionHudPaintable__sinit 0 SelectionHudPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SelectionHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: SelectionHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this SelectionHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this SelectionHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -55,7 +55,7 @@ SYMBOL: SpecialAnalogRightTriggerGameInputProcessor__sinit 0 SpecialAnalogRightT
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue -- jres )
+:: SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent l_p_yAnalogValue -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_yAnalogValue!
@@ -63,7 +63,7 @@ SYMBOL: SpecialAnalogRightTriggerGameInputProcessor__sinit 0 SpecialAnalogRightT
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_p_yAnalogValue l_l_yAnalogValue!
-    l_this SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue jm_rightTrigger_3__hOOI drop
+    l_this SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer l_l_allbinaryLayerManager l_l_gameKeyEvent l_l_yAnalogValue jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -47,7 +47,7 @@ SYMBOL: BasicPaintablesCanvas__sinit 0 BasicPaintablesCanvas__sinit set-global
     jx 0 = [
         l_this BasicPaintablesCanvas__initFields drop
         l_this l_l_paintableArray BasicPaintablesCanvas__uset_paintableArray drop
-        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ BasicPaintablesCanvas__uset_colorFillPaintable drop
+        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ__xBasicColor_boolean BasicPaintablesCanvas__uset_colorFillPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -69,13 +69,13 @@ SYMBOL: BasicPaintablesCanvas__sinit 0 BasicPaintablesCanvas__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicPaintablesCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: BasicPaintablesCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N78999!
+    f :> l_jfirst_N79104!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this BasicPaintablesCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO drop
+    l_this BasicPaintablesCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -87,17 +87,17 @@ SYMBOL: BasicPaintablesCanvas__sinit 0 BasicPaintablesCanvas__sinit set-global
     ] when
     jx 0 = [
         l_this BasicPaintablesCanvas__uget_paintableArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N78999!
+        t l_jfirst_N79104!
         [
-            l_jfirst_N78999 not [
+            l_jfirst_N79104 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N78999!
+            f l_jfirst_N79104!
             l_l_index 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this BasicPaintablesCanvas__uget_paintableArray l_l_index jr_aget l_l_graphics jm_paint_1__hO drop
+                l_this BasicPaintablesCanvas__uget_paintableArray l_l_index jr_aget l_l_graphics jm_paint_1__hO__xGraphics drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -109,7 +109,7 @@ SYMBOL: BasicPaintablesCanvas__sinit 0 BasicPaintablesCanvas__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO drop
+        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -69,7 +69,7 @@ SYMBOL: TiledLayerUtil__sv_instance 0 TiledLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII ( l_this l_p_terrainTiledLayer l_p_x l_p_width l_p_mapBorderBufferWidth -- jres )
+:: TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int ( l_this l_p_terrainTiledLayer l_p_x l_p_width l_p_mapBorderBufferWidth -- jres )
     0 :> l_l_terrainTiledLayer!
     0 :> l_l_x!
     0 :> l_l_width!
@@ -99,7 +99,7 @@ SYMBOL: TiledLayerUtil__sv_instance 0 TiledLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII ( l_this l_p_terrainTiledLayer l_p_y l_p_height l_p_mapBorderBufferHeight -- jres )
+:: TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int ( l_this l_p_terrainTiledLayer l_p_y l_p_height l_p_mapBorderBufferHeight -- jres )
     0 :> l_l_terrainTiledLayer!
     0 :> l_l_y!
     0 :> l_l_height!
@@ -129,7 +129,7 @@ SYMBOL: TiledLayerUtil__sv_instance 0 TiledLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TiledLayerUtil__m_keepOnMapX_3__pOII ( l_this l_p_terrainTiledLayer l_p_x l_p_width -- jres )
+:: TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int ( l_this l_p_terrainTiledLayer l_p_x l_p_width -- jres )
     0 :> l_l_terrainTiledLayer!
     0 :> l_l_x!
     0 :> l_l_width!
@@ -157,7 +157,7 @@ SYMBOL: TiledLayerUtil__sv_instance 0 TiledLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TiledLayerUtil__m_keepOnMapY_3__pOII ( l_this l_p_terrainTiledLayer l_p_y l_p_height -- jres )
+:: TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int ( l_this l_p_terrainTiledLayer l_p_y l_p_height -- jres )
     0 :> l_l_terrainTiledLayer!
     0 :> l_l_y!
     0 :> l_l_height!

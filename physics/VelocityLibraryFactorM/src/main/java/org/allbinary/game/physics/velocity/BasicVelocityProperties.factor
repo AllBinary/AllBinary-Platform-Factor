@@ -135,7 +135,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO ( l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection -- jres )
+:: BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction ( l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection -- jres )
     0 :> l_l_magnitudeBasicDecimal!
     0 :> l_l_direction!
     0 :> l_l_otherDirection!
@@ -145,18 +145,18 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
     l_p_magnitudeBasicDecimal l_l_magnitudeBasicDecimal!
     l_p_direction l_l_direction!
     l_p_otherDirection l_l_otherDirection!
-    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO l_l_angle!
+    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO__xDirection l_l_angle!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO l_l_otherAngle!
+        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO__xDirection l_l_otherAngle!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle jm_setVelocityWithBigDecimal_3__hOOO drop
+        l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -165,7 +165,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO ( l_this l_p_magnitude l_p_direction l_p_otherDirection -- jres )
+:: BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction ( l_this l_p_magnitude l_p_direction l_p_otherDirection -- jres )
     0 :> l_l_magnitude!
     0 :> l_l_direction!
     0 :> l_l_otherDirection!
@@ -175,18 +175,18 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
     l_p_magnitude l_l_magnitude!
     l_p_direction l_l_direction!
     l_p_otherDirection l_l_otherDirection!
-    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO l_l_angle!
+    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO__xDirection l_l_angle!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO l_l_otherAngle!
+        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO__xDirection l_l_otherAngle!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_setVelocity_3__hLOO drop
+        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_setVelocity_3__hLOO__xlong_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -195,7 +195,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO ( l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection -- jres )
+:: BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction ( l_this l_p_magnitudeBasicDecimal l_p_direction l_p_otherDirection -- jres )
     0 :> l_l_magnitudeBasicDecimal!
     0 :> l_l_direction!
     0 :> l_l_otherDirection!
@@ -205,18 +205,18 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
     l_p_magnitudeBasicDecimal l_l_magnitudeBasicDecimal!
     l_p_direction l_l_direction!
     l_p_otherDirection l_l_otherDirection!
-    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO l_l_angle!
+    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO__xDirection l_l_angle!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO l_l_otherAngle!
+        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO__xDirection l_l_otherAngle!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle jm_addVelocityWithBigDecimal_3__hOOO drop
+        l_this l_l_magnitudeBasicDecimal l_l_angle l_l_otherAngle jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -225,7 +225,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO ( l_this l_p_magnitude l_p_direction l_p_otherDirection -- jres )
+:: BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction ( l_this l_p_magnitude l_p_direction l_p_otherDirection -- jres )
     0 :> l_l_magnitude!
     0 :> l_l_direction!
     0 :> l_l_otherDirection!
@@ -235,18 +235,18 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
     l_p_magnitude l_l_magnitude!
     l_p_direction l_l_direction!
     l_p_otherDirection l_l_otherDirection!
-    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO l_l_angle!
+    l_this BasicVelocityProperties__uget_directionUtil l_l_direction jm_getAngle_1__hO__xDirection l_l_angle!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO l_l_otherAngle!
+        l_this BasicVelocityProperties__uget_directionUtil l_l_otherDirection jm_getAngle_1__hO__xDirection l_l_otherAngle!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_addVelocity_3__hLOO drop
+        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_addVelocity_3__hLOO__xlong_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -255,7 +255,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO ( l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle ( l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_magnitudeBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -269,7 +269,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_setVelocity_3__hLOO drop
+        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_setVelocity_3__hLOO__xlong_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -278,7 +278,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO ( l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle ( l_this l_p_magnitudeBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_magnitudeBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -292,7 +292,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_addVelocity_3__hLOO drop
+        l_this l_l_magnitude l_l_angle l_l_otherAngle jm_addVelocity_3__hLOO__xlong_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -301,7 +301,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_setVelocity_3__pLOO ( l_this l_p_magnitude l_p_angle l_p_otherAngle -- jres )
+:: BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle ( l_this l_p_magnitude l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_magnitude!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -317,7 +317,7 @@ SYMBOL: BasicVelocityProperties__sinit 0 BasicVelocityProperties__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicVelocityProperties__m_addVelocity_3__pLOO ( l_this l_p_magnitude l_p_angle l_p_otherAngle -- jres )
+:: BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle ( l_this l_p_magnitude l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_magnitude!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!

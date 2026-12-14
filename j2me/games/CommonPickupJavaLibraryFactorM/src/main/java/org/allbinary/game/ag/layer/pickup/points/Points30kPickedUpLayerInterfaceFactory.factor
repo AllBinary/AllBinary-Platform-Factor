@@ -97,11 +97,11 @@ SYMBOL: Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactory
         0 jret! 1 jx!
     ] when
     jret ;
-:: Points30kPickedUpLayerInterfaceFactory__m_process_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+:: Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer ( l_this l_p_sourceLayerInterface -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_sourceLayerInterface l_l_sourceLayerInterface!
-    l_this Points30kPickedUpLayerInterfaceFactory__uget_pool l_l_sourceLayerInterface jm_visit_1__hO drop
+    l_this Points30kPickedUpLayerInterfaceFactory__uget_pool l_l_sourceLayerInterface jm_visit_1__hO__xAllBinaryLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

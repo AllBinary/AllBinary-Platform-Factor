@@ -162,7 +162,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_initCommands_1__hO drop
+        l_this l_l_cmdListener jm_initCommands_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -217,7 +217,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameCommandCanvas__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_rectangle!
@@ -230,7 +230,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
             2 jx!
         ] when
         jx 0 = [
-            l_this GameCommandCanvas__uget_logUtil StringMaker__new_0 l_this GameCommandCanvas__uget_commonStrings jgetf_START jm_append_1__hS l_this GameCommandCanvas__uget_canvasStrings jgetf_FD_WIDTH jm_append_1__hS l_l_font MyFontProcessor__s_defaultCharWidth_1__hO jm_appendint_1__hI l_this GameCommandCanvas__uget_canvasStrings jgetf_FD_HEIGHT jm_append_1__hS l_l_font jm_getHeight_0 jm_appendint_1__hI jm_toString_0 l_this l_this GameCommandCanvas__uget_canvasStrings jgetf_UPDATE_MEASUREMENT jm_putF_3__hSOS drop
+            l_this GameCommandCanvas__uget_logUtil StringMaker__new_0 l_this GameCommandCanvas__uget_commonStrings jgetf_START jm_append_1__hS l_this GameCommandCanvas__uget_canvasStrings jgetf_FD_WIDTH jm_append_1__hS l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont jm_appendint_1__hI l_this GameCommandCanvas__uget_canvasStrings jgetf_FD_HEIGHT jm_append_1__hS l_l_font jm_getHeight_0 jm_appendint_1__hI jm_toString_0 l_this l_this GameCommandCanvas__uget_canvasStrings jgetf_UPDATE_MEASUREMENT jm_putF_3__hSOS drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -287,7 +287,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCommandCanvas__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -299,7 +299,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCommandCanvas__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> jret! 0 :> jx!
     l_p_displayChangeEvent l_l_displayChangeEvent!
@@ -312,7 +312,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCommandCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: GameCommandCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -327,7 +327,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -346,7 +346,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
     jx 0 = [
         l_this l_l_form GameCommandCanvas__uset_menuForm drop
         l_l_form ScrollSelectionFormNoneFactory__s_getInstance_0 number= not [
-            l_this BasicArrayListD__new_0 -1 l_this l_l_form ImmediateCommandFormInputProcessor__new_4 jm_setMenuInputProcessor_1__hO drop
+            l_this BasicArrayListD__new_0 -1 l_this l_l_form ImmediateCommandFormInputProcessor__new_4 jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -603,13 +603,13 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this GameCommandCanvas__uget_downGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCommandCanvas__uget_downGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this GameCommandCanvas__uget_downGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCommandCanvas__uget_downGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -666,13 +666,13 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this GameCommandCanvas__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCommandCanvas__uget_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this GameCommandCanvas__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    l_this GameCommandCanvas__uget_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -706,16 +706,16 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCommandCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GameCommandCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this GameCommandCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this GameCommandCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameCommandCanvas__uget_menuPaintable l_l_graphics jm_paint_1__hO drop
+        l_this GameCommandCanvas__uget_menuPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -730,7 +730,7 @@ SYMBOL: GameCommandCanvas__sv_id 0 GameCommandCanvas__sv_id set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameCommandCanvas__m_setMenuInputProcessor_1__pO ( l_this l_p_menuInputProcessor -- jres )
+:: GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ( l_this l_p_menuInputProcessor -- jres )
     0 :> l_l_menuInputProcessor!
     l_p_menuInputProcessor l_l_menuInputProcessor!
     l_this l_l_menuInputProcessor GameCommandCanvas__uset_menuInputProcessor drop

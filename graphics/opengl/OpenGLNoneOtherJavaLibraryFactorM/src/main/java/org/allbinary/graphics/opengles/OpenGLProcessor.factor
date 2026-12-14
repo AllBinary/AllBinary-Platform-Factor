@@ -53,7 +53,7 @@ SYMBOL: OpenGLProcessor__sinit 0 OpenGLProcessor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLProcessor__m_process_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLProcessor__m_process_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;

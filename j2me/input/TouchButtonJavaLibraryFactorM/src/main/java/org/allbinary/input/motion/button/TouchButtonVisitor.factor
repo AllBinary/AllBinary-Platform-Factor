@@ -52,7 +52,7 @@ SYMBOL: TouchButtonVisitor__sinit 0 TouchButtonVisitor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonVisitor__m_process_2__pOS ( l_this l_p_touchButtonInput l_p_string -- jres )
+:: TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String ( l_this l_p_touchButtonInput l_p_string -- jres )
     0 :> l_l_touchButtonInput!
     0 :> l_l_string!
     l_p_touchButtonInput l_l_touchButtonInput!

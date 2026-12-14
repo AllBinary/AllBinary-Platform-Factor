@@ -95,11 +95,11 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicPersitance__m_deleteRecoreStore_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this l_l_abeClientInformation jm_getRecordId_1__hO RecordStore__s_deleteRecordStore_1__hO drop
+    l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface RecordStore__s_deleteRecordStore_1__hO drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -107,7 +107,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPersitance__m_deleteAll_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_size!
     0 :> l_l_index!
@@ -137,7 +137,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation l_l_integer jm_intValue_0 jm_delete_2__hOI drop
+                l_this l_l_abeClientInformation l_l_integer jm_intValue_0 jm_delete_2__hOI__xAbeClientInformationInterface_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -158,7 +158,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPersitance__m_delete_2__pOI ( l_this l_p_abeClientInformation l_p_deleteId -- jres )
+:: BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int ( l_this l_p_abeClientInformation l_p_deleteId -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_deleteId!
     0 :> l_l_recordStore!
@@ -174,7 +174,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
             2 jx!
         ] when
         jx 0 = [
-            l_this l_l_abeClientInformation jm_getRecordId_1__hO 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
+            l_this l_l_abeClientInformation jm_getRecordId_1__hO__xAbeClientInformationInterface 1 RecordStore__s_openRecordStore_2__hOZ l_l_recordStore!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -228,11 +228,11 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPersitance__m_getRecordId_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
-    l_this BasicPersitance__uget_platformRecordIdUtil l_l_abeClientInformation l_this BasicPersitance__uget_recordId jm_getRecordId_2__hOS jret! 1 jx!
+    l_this BasicPersitance__uget_platformRecordIdUtil l_l_abeClientInformation l_this BasicPersitance__uget_recordId jm_getRecordId_2__hOS__xAbeClientInformationInterface_String jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

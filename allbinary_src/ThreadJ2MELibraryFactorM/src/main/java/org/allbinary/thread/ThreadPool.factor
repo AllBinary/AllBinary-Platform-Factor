@@ -187,7 +187,7 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadPool__m_runTaskWithPriority_1__pO ( l_this l_p_task -- jres )
+:: ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> l_l_size!
     0 :> l_l_runnable!
@@ -241,17 +241,17 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
             ] when
             jx 0 = [
                 l_l_lowerPriorityRunnable l_this ThreadPool__uget_threadObjectUtil jgetf_NULL_PRIORITY_RUNNABLE number= [
-                    l_this ThreadPool__uget_taskQueue l_l_task jm_add_1__hO drop
+                    l_this ThreadPool__uget_taskQueue l_l_task jm_add_1__hO__xPriorityRunnable drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] [
-                    l_this ThreadPool__uget_taskQueue l_l_lowerPriorityRunnable jm_indexOf_1__hO l_l_index!
+                    l_this ThreadPool__uget_taskQueue l_l_lowerPriorityRunnable jm_indexOf_1__hO__xPriorityRunnable l_l_index!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this ThreadPool__uget_taskQueue l_l_index l_l_task jm_addAt_2__hIO drop
+                        l_this ThreadPool__uget_taskQueue l_l_index l_l_task jm_addAt_2__hIO__xint_PriorityRunnable drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -270,7 +270,7 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadPool__m_runTask_1__pO ( l_this l_p_task -- jres )
+:: ThreadPool__m_runTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
@@ -282,7 +282,7 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
     ] when
     jx 0 = [
         l_l_task 0 number= not [
-            l_this ThreadPool__uget_taskQueue l_l_task jm_add_1__hO drop
+            l_this ThreadPool__uget_taskQueue l_l_task jm_add_1__hO__xRunnable drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -409,11 +409,11 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: ThreadPool__m_startTask_1__pO ( l_this l_p_task -- jres )
+:: ThreadPool__m_startTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     l_p_task l_l_task!
     0 ;
-:: ThreadPool__m_completedTask_1__pO ( l_this l_p_task -- jres )
+:: ThreadPool__m_completedTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     l_p_task l_l_task!
     0 ;

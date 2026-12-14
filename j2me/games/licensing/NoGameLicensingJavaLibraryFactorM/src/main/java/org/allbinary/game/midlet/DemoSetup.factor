@@ -52,7 +52,7 @@ SYMBOL: DemoSetup__sinit 0 DemoSetup__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DemoSetup__m_init_1__pO ( l_this l_p_gameMidlet -- jres )
+:: DemoSetup__m_init_1__pO__xGameMidlet ( l_this l_p_gameMidlet -- jres )
     0 :> l_l_gameMidlet!
     l_p_gameMidlet l_l_gameMidlet!
     0 ;

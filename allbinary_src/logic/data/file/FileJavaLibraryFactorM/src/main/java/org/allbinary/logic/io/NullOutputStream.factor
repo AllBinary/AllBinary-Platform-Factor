@@ -65,7 +65,7 @@ SYMBOL: NullOutputStream__sv_NULL_OUTPUT_STREAM 0 NullOutputStream__sv_NULL_OUTP
     0 :> l_l_b!
     l_p_b l_l_b!
     0 ;
-:: NullOutputStream__m_write_3__pAII ( l_this l_p_b l_p_off l_p_len -- jres )
+:: NullOutputStream__m_write_3__pAII__xbyteA_int_int ( l_this l_p_b l_p_off l_p_len -- jres )
     0 :> l_l_b!
     0 :> l_l_off!
     0 :> l_l_len!

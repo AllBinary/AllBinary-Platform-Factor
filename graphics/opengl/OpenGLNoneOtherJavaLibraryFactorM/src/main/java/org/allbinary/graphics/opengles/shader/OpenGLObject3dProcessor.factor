@@ -47,13 +47,13 @@ SYMBOL: OpenGLObject3dProcessor__sinit 0 OpenGLObject3dProcessor__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLObject3dProcessor__m_process_2__pOO ( l_this l_p_gl l_p_object3d -- jres )
+:: OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any ( l_this l_p_gl l_p_object3d -- jres )
     0 :> l_l_gl!
     0 :> l_l_object3d!
     l_p_gl l_l_gl!
     l_p_object3d l_l_object3d!
     0 ;
-:: OpenGLObject3dProcessor__m_process_3__pOOI ( l_this l_p_gl l_p_object3d l_p_index -- jres )
+:: OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int ( l_this l_p_gl l_p_object3d l_p_index -- jres )
     0 :> l_l_gl!
     0 :> l_l_object3d!
     0 :> l_l_index!

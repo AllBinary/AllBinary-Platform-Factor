@@ -84,7 +84,7 @@ SYMBOL: RandomPatrolAI__sinit 0 RandomPatrolAI__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RandomPatrolAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!

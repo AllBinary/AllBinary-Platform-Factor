@@ -99,7 +99,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ( l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor -- jres )
+:: TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor ( l_this l_p_gl l_p_filename l_p_cellSize l_p_basicColor -- jres )
     0 :> l_l_gl!
     0 :> l_l_filename!
     0 :> l_l_cellSize!
@@ -131,7 +131,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
             jx 0 = [
                 l_l_openGLCapabilities 1024 jm_isTextureSizeValid_1__hI 0 number= not [ l_this TrueTypeFontUtil__uget_scale 2 number= ] [ f ] if [
                     "/font_1024.png" jr_str l_l_FONT_ATLAS_1024!
-                    ResourceUtil__s_getInstance_0 l_l_FONT_ATLAS_1024 jm_getResourceAsStream_1__hS Image__s_createImageFromInputStream_1__hU l_l_image!
+                    ResourceUtil__s_getInstance_0 l_l_FONT_ATLAS_1024 jm_getResourceAsStream_1__hS Image__s_createImageFromInputStream_1__hU__xInputStream l_l_image!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -142,7 +142,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_this l_this TrueTypeFontUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO TrueTypeFontUtil__uset_fontImage drop
+                        l_this l_this TrueTypeFontUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO__xImage TrueTypeFontUtil__uset_fontImage drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -150,7 +150,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
                 ] [
                     l_l_openGLCapabilities 512 jm_isTextureSizeValid_1__hI 0 number= not [
                         "/font_512.png" jr_str l_l_FONT_ATLAS_512!
-                        ResourceUtil__s_getInstance_0 l_l_FONT_ATLAS_512 jm_getResourceAsStream_1__hS Image__s_createImageFromInputStream_1__hU l_l_image!
+                        ResourceUtil__s_getInstance_0 l_l_FONT_ATLAS_512 jm_getResourceAsStream_1__hS Image__s_createImageFromInputStream_1__hU__xInputStream l_l_image!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -161,14 +161,14 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this l_this TrueTypeFontUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO TrueTypeFontUtil__uset_fontImage drop
+                            l_this l_this TrueTypeFontUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO__xImage TrueTypeFontUtil__uset_fontImage drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                         ] when
                     ] [
                         "/font_512.png" jr_str l_l_FONT_ATLAS_512!
-                        ResourceUtil__s_getInstance_0 l_l_FONT_ATLAS_512 jm_getResourceAsStream_1__hS Image__s_createImageFromInputStream_1__hU l_l_image!
+                        ResourceUtil__s_getInstance_0 l_l_FONT_ATLAS_512 jm_getResourceAsStream_1__hS Image__s_createImageFromInputStream_1__hU__xInputStream l_l_image!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -179,7 +179,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this l_this TrueTypeFontUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO TrueTypeFontUtil__uset_fontImage drop
+                            l_this l_this TrueTypeFontUtil__uget_preResourceImageUtil l_l_image jm_encapsulate_1__hO__xImage TrueTypeFontUtil__uset_fontImage drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -237,9 +237,9 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     0 :> l_l_pixels!
     0 :> l_l_imageData!
     0 :> l_l_index!
-    f :> l_jfirst_N81788!
+    f :> l_jfirst_N81920!
     0 :> l_l_row!
-    f :> l_jfirst_N81903!
+    f :> l_jfirst_N82035!
     0 :> jret! 0 :> jx!
     l_this 0 l_this TrueTypeFontUtil__uget_cellSize BasicColorFactory__s_getInstance_0 jgetf_WHITE jm_getFontBitmap_3__hNUU l_l_image!
     jexc get-global 0 number= not [
@@ -270,7 +270,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_image l_l_pixels 0 l_l_width 0 0 l_l_width l_l_height jm_getRGB_7__hAIIIIII drop
+        l_l_image l_l_pixels 0 l_l_width 0 0 l_l_width l_l_height jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -283,12 +283,12 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N81788!
+        t l_jfirst_N81920!
         [
-            l_jfirst_N81788 not [
+            l_jfirst_N81920 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N81788!
+            f l_jfirst_N81920!
             l_l_index l_l_pixels jr_alen < not [
                 2 jx!
             ] when
@@ -306,17 +306,17 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_row!
-        t l_jfirst_N81903!
+        t l_jfirst_N82035!
         [
-            l_jfirst_N81903 not [
+            l_jfirst_N82035 not [
                 l_l_row 1 + ji l_l_row!
             ] when
-            f l_jfirst_N81903!
+            f l_jfirst_N82035!
             l_l_row l_l_height < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_imageData 0 l_l_row l_l_width l_l_pixels l_l_row l_l_width * ji jm_setPixels_5__hIIIAI drop
+                l_l_imageData 0 l_l_row l_l_width l_l_pixels l_l_row l_l_width * ji jm_setPixels_5__hIIIAI__xint_int_int_intA_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -349,7 +349,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TrueTypeFontUtil__m_getFontBitmap_3__pSIO ( l_this l_p_filename l_p_cellSize l_p_basicColor -- jres )
+:: TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor ( l_this l_p_filename l_p_cellSize l_p_basicColor -- jres )
     0 :> l_l_filename!
     0 :> l_l_cellSize!
     0 :> l_l_basicColor!
@@ -366,7 +366,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_index!
-    f :> l_jfirst_N82923!
+    f :> l_jfirst_N83055!
     0 :> jret! 0 :> jx!
     l_p_filename l_l_filename!
     l_p_cellSize l_l_cellSize!
@@ -404,12 +404,12 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
         0 l_l_x!
         0 l_l_y!
         0 l_l_index!
-        t l_jfirst_N82923!
+        t l_jfirst_N83055!
         [
-            l_jfirst_N82923 not [
+            l_jfirst_N83055 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N82923!
+            f l_jfirst_N83055!
             l_l_index l_this TrueTypeFontUtil__uget_size < not [
                 2 jx!
             ] when
@@ -489,7 +489,7 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     0 :> l_l_fontSize!
     0 :> l_l_commonStrings!
     0 :> l_l_index!
-    f :> l_jfirst_N84071!
+    f :> l_jfirst_N84203!
     0 :> l_l_shortPatternIndex!
     0 :> l_l_w!
     0 :> jret! 0 :> jx!
@@ -501,12 +501,12 @@ SYMBOL: TrueTypeFontUtil__sv_instance 0 TrueTypeFontUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N84071!
+        t l_jfirst_N84203!
         [
-            l_jfirst_N84071 not [
+            l_jfirst_N84203 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N84071!
+            f l_jfirst_N84203!
             l_l_index l_this TrueTypeFontUtil__uget_size < not [
                 2 jx!
             ] when

@@ -77,30 +77,30 @@ SYMBOL: LayerInterfaceFactoryImageItem__sinit 0 LayerInterfaceFactoryImageItem__
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerInterfaceFactoryImageItem__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_index!
-    f :> l_jfirst_N75991!
+    f :> l_jfirst_N76026!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_this l_l_graphics l_l_x l_l_y ABCustomImageItem__m_paintXY_3__hOII drop
+    l_this l_l_graphics l_l_x l_l_y ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_this LayerInterfaceFactoryImageItem__uget_animationArray jr_alen l_l_index!
-        t l_jfirst_N75991!
+        t l_jfirst_N76026!
         [
-            f l_jfirst_N75991!
+            f l_jfirst_N76026!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this LayerInterfaceFactoryImageItem__uget_animationArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+                l_this LayerInterfaceFactoryImageItem__uget_animationArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

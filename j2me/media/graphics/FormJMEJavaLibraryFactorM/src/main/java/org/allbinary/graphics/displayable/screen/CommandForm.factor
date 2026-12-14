@@ -139,7 +139,7 @@ SYMBOL: CommandForm__sv_NULL_COMMAND_FORM 0 CommandForm__sv_NULL_COMMAND_FORM se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CommandForm__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: CommandForm__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     l_p_cmdListener l_l_cmdListener!
     0 ;
@@ -180,16 +180,16 @@ SYMBOL: CommandForm__sv_NULL_COMMAND_FORM 0 CommandForm__sv_NULL_COMMAND_FORM se
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandForm__m_addCommand_1__pO ( l_this l_p_command -- jres )
+:: CommandForm__m_addCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
-    l_this CommandForm__uget_commandStack l_l_command jm_push_1__hO drop
+    l_this CommandForm__uget_commandStack l_l_command jm_push_1__hO__xCommand drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_command Form__m_addCommand_1__hO drop
+        l_this l_l_command Form__m_addCommand_1__hO__xCommand drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -201,7 +201,7 @@ SYMBOL: CommandForm__sv_NULL_COMMAND_FORM 0 CommandForm__sv_NULL_COMMAND_FORM se
 :: CommandForm__m_removeAllCommands_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N77903!
+    f :> l_jfirst_N78666!
     0 :> jret! 0 :> jx!
     l_this CommandForm__uget_commandStack jm_size_0 l_l_size!
     jexc get-global 0 number= not [
@@ -209,17 +209,17 @@ SYMBOL: CommandForm__sv_NULL_COMMAND_FORM 0 CommandForm__sv_NULL_COMMAND_FORM se
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N77903!
+        t l_jfirst_N78666!
         [
-            l_jfirst_N77903 not [
+            l_jfirst_N78666 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77903!
+            f l_jfirst_N78666!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_this CommandForm__uget_commandStack jm_pop_0 Form__m_removeCommand_1__hO drop
+                l_this l_this CommandForm__uget_commandStack jm_pop_0 Form__m_removeCommand_1__hO__xCommand drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

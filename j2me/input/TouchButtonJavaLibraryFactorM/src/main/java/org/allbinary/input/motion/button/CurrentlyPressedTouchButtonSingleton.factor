@@ -95,11 +95,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingleton__sv_instance 0 CurrentlyPressedTouc
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingleton__m_remove_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this CurrentlyPressedTouchButtonSingleton__uget_list l_l_touchButtonInput jm_remove_1__hO jret! 1 jx!
+    l_this CurrentlyPressedTouchButtonSingleton__uget_list l_l_touchButtonInput jm_remove_1__hO__xTouchButtonInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -113,20 +113,20 @@ SYMBOL: CurrentlyPressedTouchButtonSingleton__sv_instance 0 CurrentlyPressedTouc
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingleton__m_contains_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this CurrentlyPressedTouchButtonSingleton__uget_list l_l_touchButtonInput jm_contains_1__hO jret! 1 jx!
+    l_this CurrentlyPressedTouchButtonSingleton__uget_list l_l_touchButtonInput jm_contains_1__hO__xTouchButtonInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingleton__m_add_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this CurrentlyPressedTouchButtonSingleton__uget_list l_l_touchButtonInput jm_add_1__hO drop
+    l_this CurrentlyPressedTouchButtonSingleton__uget_list l_l_touchButtonInput jm_add_1__hO__xTouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

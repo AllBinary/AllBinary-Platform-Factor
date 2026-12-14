@@ -52,15 +52,15 @@ SYMBOL: Paintable__sinit 0 Paintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Paintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: Paintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     0 ;
-:: Paintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: Paintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: Paintable__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: Paintable__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

@@ -79,7 +79,7 @@ SYMBOL: BasicProjectileWeaponPart__sinit 0 BasicProjectileWeaponPart__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicProjectileWeaponPart__m_processScore_5__pOIIOO ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
+:: BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ( l_this l_p_allbinaryLayerManager l_p_angle l_p_otherAngle l_p_weaponProperties l_p_scoreableInterface -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!

@@ -84,7 +84,7 @@ SYMBOL: ShaderUpdater__sv_instance 0 ShaderUpdater__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ShaderUpdater__m_onSurfaceCreated_2__pOO ( l_this l_p_gl l_p_eglConfig -- jres )
+:: ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig ( l_this l_p_gl l_p_eglConfig -- jres )
     0 :> l_l_gl!
     0 :> l_l_eglConfig!
     l_p_gl l_l_gl!

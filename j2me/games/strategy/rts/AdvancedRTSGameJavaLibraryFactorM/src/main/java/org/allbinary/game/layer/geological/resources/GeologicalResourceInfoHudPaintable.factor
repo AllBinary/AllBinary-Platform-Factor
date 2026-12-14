@@ -77,12 +77,12 @@ SYMBOL: GeologicalResourceInfoHudPaintable__sv_RESOURCES 0 GeologicalResourceInf
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics WaypointInfoHudPaintable__m_updateMeasurement_1__hO drop
+    l_this l_l_graphics WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -107,7 +107,7 @@ SYMBOL: GeologicalResourceInfoHudPaintable__sv_RESOURCES 0 GeologicalResourceInf
     0 :> l_l_list!
     0 :> l_l_total!
     0 :> l_l_index!
-    f :> l_jfirst_N77123!
+    f :> l_jfirst_N77138!
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_this WaypointInfoHudPaintable__m_updateSelectionInfo_0 drop
@@ -124,9 +124,9 @@ SYMBOL: GeologicalResourceInfoHudPaintable__sv_RESOURCES 0 GeologicalResourceInf
     jx 0 = [
         0 l_l_total!
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N77123!
+        t l_jfirst_N77138!
         [
-            f l_jfirst_N77123!
+            f l_jfirst_N77138!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -158,11 +158,11 @@ SYMBOL: GeologicalResourceInfoHudPaintable__sv_RESOURCES 0 GeologicalResourceInf
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeologicalResourceInfoHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics WaypointInfoHudPaintable__m_paint_1__hO drop
+    l_this l_l_graphics WaypointInfoHudPaintable__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

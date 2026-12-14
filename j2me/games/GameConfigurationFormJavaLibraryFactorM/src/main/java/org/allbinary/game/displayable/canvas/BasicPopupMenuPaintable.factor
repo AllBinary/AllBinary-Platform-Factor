@@ -89,7 +89,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         ] if
     ] when
     jx 0 = [
-        l_this l_l_rectangle jm_init_1__hO drop
+        l_this l_l_rectangle jm_init_1__hO__xRectangle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -111,7 +111,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicPopupMenuPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_features!
@@ -136,7 +136,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         ] when
     ] when
     jx 0 = [
-        l_this BasicPopupMenuPaintable__uget_drawStringUtil l_l_graphics l_this BasicPopupMenuPaintable__uget_label jm_updateMeasurement_2__hOS drop
+        l_this BasicPopupMenuPaintable__uget_drawStringUtil l_l_graphics l_this BasicPopupMenuPaintable__uget_label jm_updateMeasurement_2__hOS__xGraphics_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -144,18 +144,18 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
     jx 0 = [
         0 l_l_BORDER!
         J2MEUtil__s_isHTML_0 0 number= not [ t ] [ l_l_isOpenGL 0 number= not ] if [
-            l_l_font MyFontProcessor__s_defaultCharWidth_1__hO 2 jidiv l_l_BORDER!
+            l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont 2 jidiv l_l_BORDER!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             AndroidUtil__s_isAndroid_0 0 number= not [ t ] [ J2MEUtil__s_isJ2SE_0 0 number= not ] if [ t ] [ SWTUtil__sget_isSWT 0 number= not ] if [
-                l_l_font MyFontProcessor__s_defaultCharWidth_1__hO l_l_BORDER!
+                l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont l_l_BORDER!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
-                l_l_font MyFontProcessor__s_defaultCharWidth_1__hO 2 * ji l_l_BORDER!
+                l_l_font MyFontProcessor__s_defaultCharWidth_1__hO__xFont 2 * ji l_l_BORDER!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -206,7 +206,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPopupMenuPaintable__m_init_1__pO ( l_this l_p_rectangle -- jres )
+:: BasicPopupMenuPaintable__m_init_1__pO__xRectangle ( l_this l_p_rectangle -- jres )
     0 :> l_l_rectangle!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -244,7 +244,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPopupMenuPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: BasicPopupMenuPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_point!
     0 :> l_l_x!
@@ -253,7 +253,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
     0 :> l_l_height!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this BasicPopupMenuPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicPopupMenuPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -288,7 +288,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         ] when
     ] when
     jx 0 = [
-        l_this BasicPopupMenuPaintable__uget_animationInterface l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+        l_this BasicPopupMenuPaintable__uget_animationInterface l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -300,7 +300,7 @@ SYMBOL: BasicPopupMenuPaintable__sv_NAME 0 BasicPopupMenuPaintable__sv_NAME set-
         ] when
     ] when
     jx 0 = [
-        l_this BasicPopupMenuPaintable__uget_drawStringUtil l_l_graphics l_this BasicPopupMenuPaintable__uget_label l_l_x l_this BasicPopupMenuPaintable__uget_BORDER + ji l_l_y l_this BasicPopupMenuPaintable__uget_offset + ji 0 jm_paintVerticle_5__hOSIII drop
+        l_this BasicPopupMenuPaintable__uget_drawStringUtil l_l_graphics l_this BasicPopupMenuPaintable__uget_label l_l_x l_this BasicPopupMenuPaintable__uget_BORDER + ji l_l_y l_this BasicPopupMenuPaintable__uget_offset + ji 0 jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

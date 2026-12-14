@@ -73,7 +73,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicInputMappingHelpPaintable__m_update_2__pOO ( l_this l_p_selectedGameKey l_p_selectedInput -- jres )
+:: BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input ( l_this l_p_selectedGameKey l_p_selectedInput -- jres )
     0 :> l_l_selectedGameKey!
     0 :> l_l_selectedInput!
     0 :> l_l_gameKeyMapping!
@@ -134,7 +134,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
                 ] when
             ] when
             jx 0 = [
-                l_l_gameKeyMapping jm_getInputMapping_0 l_l_gameKey jm_getMappedInput_1__hO l_l_list!
+                l_l_gameKeyMapping jm_getInputMapping_0 l_l_gameKey jm_getMappedInput_1__hO__xGameKey l_l_list!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -146,7 +146,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
                 ] when
             ] when
             jx 0 = [
-                l_l_keyInfo l_l_index l_l_stringMaker l_l_gameInputMapping jm_getName_0 jm_append_1__hS l_l_EQUAL jm_append_1__hS l_this l_l_list jm_get_1__hO jr_strOf jm_append_1 jm_toString_0 jr_aset drop
+                l_l_keyInfo l_l_index l_l_stringMaker l_l_gameInputMapping jm_getName_0 jm_append_1__hS l_l_EQUAL jm_append_1__hS l_this l_l_list jm_get_1__hO__xBasicArrayList jr_strOf jm_append_1 jm_toString_0 jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -158,7 +158,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
         ] when
     ] when
     jx 0 = [
-        l_this l_l_keyInfo HelpPaintable__m_setInputInfoP_1__hA drop
+        l_this l_l_keyInfo HelpPaintable__m_setInputInfoP_1__hA__xStringA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -167,7 +167,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicInputMappingHelpPaintable__m_get_1__pO ( l_this l_p_keyList -- jres )
+:: BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList ( l_this l_p_keyList -- jres )
     0 :> l_l_keyList!
     0 :> l_l_commonSeps!
     0 :> l_l_stringBuffer!

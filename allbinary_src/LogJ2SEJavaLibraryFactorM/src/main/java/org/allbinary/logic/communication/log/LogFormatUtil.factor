@@ -151,7 +151,7 @@ SYMBOL: LogFormatUtil__sv_instance 0 LogFormatUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LogFormatUtil__m_get_4__pSSSO ( l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception -- jres )
+:: LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any ( l_this l_p_className l_p_functionName l_p_specialMessage l_p_exception -- jres )
     0 :> l_l_className!
     0 :> l_l_functionName!
     0 :> l_l_specialMessage!
@@ -167,7 +167,7 @@ SYMBOL: LogFormatUtil__sv_instance 0 LogFormatUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this l_l_exception jm_getO_1__hO jr_strOf jm_append_1 drop
+        l_l_stringBuffer l_this l_l_exception jm_getO_1__hO__xAny jr_strOf jm_append_1 drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -289,7 +289,7 @@ SYMBOL: LogFormatUtil__sv_instance 0 LogFormatUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LogFormatUtil__m_getO_1__pO ( l_this l_p_exception -- jres )
+:: LogFormatUtil__m_getO_1__pO__xAny ( l_this l_p_exception -- jres )
     0 :> l_l_exception!
     0 :> l_l_stringBuffer!
     0 :> l_l_exceptionAsString!
@@ -326,7 +326,7 @@ SYMBOL: LogFormatUtil__sv_instance 0 LogFormatUtil__sv_instance set-global
         ] when
         jx 0 = [
             l_l_exception l_this LogFormatUtil__uget_nullUtil jgetf_NULL_OBJECT number= not [
-                l_l_stringBuffer l_this LogFormatUtil__uget_exceptionUtil l_l_exception jm_getStackTrace_1__hO jm_append_1__hS drop
+                l_l_stringBuffer l_this LogFormatUtil__uget_exceptionUtil l_l_exception jm_getStackTrace_1__hO__xThrowable jm_append_1__hS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

@@ -87,7 +87,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_hashCode_1__pO ( l_this l_p_anyType -- jres )
+:: TsUtil__m_hashCode_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
@@ -96,7 +96,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TsUtil__m_waitFor_2__pOL ( l_this l_p_any l_p_timeoutMillis -- jres )
+:: TsUtil__m_waitFor_2__pOL__xAny_long ( l_this l_p_any l_p_timeoutMillis -- jres )
     0 :> l_l_any!
     0 :> l_l_timeoutMillis!
     0 :> l_l_anyType!

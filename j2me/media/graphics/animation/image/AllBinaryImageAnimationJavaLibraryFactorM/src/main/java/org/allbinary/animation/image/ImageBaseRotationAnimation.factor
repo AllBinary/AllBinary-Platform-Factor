@@ -78,7 +78,7 @@ SYMBOL: ImageBaseRotationAnimation__sinit 0 ImageBaseRotationAnimation__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageBaseRotationAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: ImageBaseRotationAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -89,7 +89,7 @@ SYMBOL: ImageBaseRotationAnimation__sinit 0 ImageBaseRotationAnimation__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageBaseRotationAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

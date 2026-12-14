@@ -52,7 +52,7 @@ SYMBOL: LoadTextures__sinit 0 LoadTextures__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LoadTextures__m_load_1__pO ( l_this l_p_gl -- jres )
+:: LoadTextures__m_load_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;

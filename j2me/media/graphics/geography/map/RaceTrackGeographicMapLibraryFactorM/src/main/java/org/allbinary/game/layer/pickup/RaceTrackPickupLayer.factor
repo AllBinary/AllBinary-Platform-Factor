@@ -71,7 +71,7 @@ SYMBOL: RaceTrackPickupLayer__sv_NAME 0 RaceTrackPickupLayer__sv_NAME set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackPickupLayer__m_setTiledLayer_1__pO ( l_this l_p_tiledLayer -- jres )
+:: RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer ( l_this l_p_tiledLayer -- jres )
     0 :> l_l_tiledLayer!
     0 :> l_l_viewPosition!
     0 :> jret! 0 :> jx!
@@ -81,13 +81,13 @@ SYMBOL: RaceTrackPickupLayer__sv_NAME 0 RaceTrackPickupLayer__sv_NAME set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_viewPosition l_l_tiledLayer jm_setTiledLayer_1__hO drop
+        l_l_viewPosition l_l_tiledLayer jm_setTiledLayer_1__hO__xAllBinaryTiledLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this RaceTrackPickupLayer__uget_viewPositionEventHandler l_this jm_addListener_1__hO drop
+        l_this RaceTrackPickupLayer__uget_viewPositionEventHandler l_this jm_addListener_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

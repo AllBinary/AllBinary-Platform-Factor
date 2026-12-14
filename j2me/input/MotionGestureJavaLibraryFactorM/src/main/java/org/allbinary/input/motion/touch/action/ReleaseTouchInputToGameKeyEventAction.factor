@@ -79,7 +79,7 @@ SYMBOL: ReleaseTouchInputToGameKeyEventAction__sv_instance 0 ReleaseTouchInputTo
                 2 jx!
             ] when
             jx 0 = [
-                l_this GameKeyEventFactory__s_getInstance_0 l_this l_this ReleaseTouchInputToGameKeyEventAction__uget_NONE jm_getInstanceForInput_2__hOO jm_setGameKeyEvent_1__hU drop
+                l_this GameKeyEventFactory__s_getInstance_0 l_this l_this ReleaseTouchInputToGameKeyEventAction__uget_NONE jm_getInstanceForInput_2__hOO jm_setGameKeyEvent_1__hU__xGameKeyEvent drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

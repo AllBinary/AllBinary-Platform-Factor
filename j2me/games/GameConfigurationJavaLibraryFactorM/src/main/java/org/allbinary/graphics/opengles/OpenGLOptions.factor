@@ -75,7 +75,7 @@ SYMBOL: OpenGLOptions__sinit 0 OpenGLOptions__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                GameFeatureChoiceGroups__s_getMultipleInstance_0 "OpenGL (Complete Restart)" jr_str l_l_openGLMultipleList jm_add_2__hSO drop
+                GameFeatureChoiceGroups__s_getMultipleInstance_0 "OpenGL (Complete Restart)" jr_str l_l_openGLMultipleList jm_add_2__hSO__xString_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -99,7 +99,7 @@ SYMBOL: OpenGLOptions__sinit 0 OpenGLOptions__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                GameFeatureChoiceGroups__s_getExclusiveInstance_0 "OpenGL Version Selector" jr_str l_l_openGLVersionSelectorMultipleList jm_add_2__hSO drop
+                GameFeatureChoiceGroups__s_getExclusiveInstance_0 "OpenGL Version Selector" jr_str l_l_openGLVersionSelectorMultipleList jm_add_2__hSO__xString_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -123,7 +123,7 @@ SYMBOL: OpenGLOptions__sinit 0 OpenGLOptions__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                GameFeatureChoiceGroups__s_getExclusiveInstance_0 "OpenGL Image Color RGBA" jr_str l_l_openGLImageColorMultipleList jm_add_2__hSO drop
+                GameFeatureChoiceGroups__s_getExclusiveInstance_0 "OpenGL Image Color RGBA" jr_str l_l_openGLImageColorMultipleList jm_add_2__hSO__xString_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

@@ -112,13 +112,13 @@ SYMBOL: BuildingScrollTouchButtonsBuilder__sinit 0 BuildingScrollTouchButtonsBui
             ] when
         ] when
         jx 0 = [
-            l_l_list l_l_LEFT jm_add_1__hO drop
+            l_l_list l_l_LEFT jm_add_1__hO__xTouchButton drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_l_list l_l_RIGHT jm_add_1__hO drop
+            l_l_list l_l_RIGHT jm_add_1__hO__xTouchButton drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

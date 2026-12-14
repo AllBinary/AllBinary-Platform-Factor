@@ -97,7 +97,7 @@ SYMBOL: InGameOptionsForm__sv_DEFAULT 0 InGameOptionsForm__sv_DEFAULT set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_commandListener jm_initCommands_1__hO drop
+        l_this l_l_commandListener jm_initCommands_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -119,7 +119,7 @@ SYMBOL: InGameOptionsForm__sv_DEFAULT 0 InGameOptionsForm__sv_DEFAULT set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: InGameOptionsForm__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: InGameOptionsForm__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -140,7 +140,7 @@ SYMBOL: InGameOptionsForm__sv_DEFAULT 0 InGameOptionsForm__sv_DEFAULT set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

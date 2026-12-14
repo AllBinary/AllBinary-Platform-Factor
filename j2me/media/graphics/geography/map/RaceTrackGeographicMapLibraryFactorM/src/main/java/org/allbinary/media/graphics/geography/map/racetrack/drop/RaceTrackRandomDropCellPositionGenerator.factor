@@ -103,14 +103,14 @@ SYMBOL: RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackRandom
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
+:: RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_tiledLayer!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
     l_p_geographicMapInterface l_l_geographicMapInterface!
-    l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface RaceTrackDropCellPositionGenerator__m_update_2__hOO drop
+    l_this l_l_allBinaryGameLayerManager l_l_geographicMapInterface RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -136,7 +136,7 @@ SYMBOL: RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackRandom
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI ( l_this l_p_allBinaryLayerManager l_p_index -- jres )
+:: RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int ( l_this l_p_allBinaryLayerManager l_p_index -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_index!
     0 :> l_l_geographicMapCellPosition!
@@ -205,13 +205,13 @@ SYMBOL: RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON 0 RaceTrackRandom
         ] when
     ] when
     jx 0 = [
-        PickupLayerCircularStaticPool__s_getInstance_0 l_l_pickedUpLayerInterfaceFactory l_l_x l_l_y l_l_tiledLayer jm_getZP_0 3 + ji jm_getInstanceXYZ_4__hOIII l_l_pickupLayer!
+        PickupLayerCircularStaticPool__s_getInstance_0 l_l_pickedUpLayerInterfaceFactory l_l_x l_l_y l_l_tiledLayer jm_getZP_0 3 + ji jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int l_l_pickupLayer!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_pickupLayer l_l_tiledLayer jm_setTiledLayer_1__hO drop
+        l_l_pickupLayer l_l_tiledLayer jm_setTiledLayer_1__hO__xAllBinaryTiledLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

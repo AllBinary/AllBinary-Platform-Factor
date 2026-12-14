@@ -65,7 +65,7 @@ SYMBOL: HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION 0 HudGraphicsPosition
         ] when
     ] when
     jx 0 = [
-        l_this l_l_point jm_setPoint_1__hO drop
+        l_this l_l_point jm_setPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -106,7 +106,7 @@ SYMBOL: HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION 0 HudGraphicsPosition
         0 jret! 1 jx!
     ] when
     jret ;
-:: HudGraphicsPosition__m_setPoint_1__pO ( l_this l_p_point -- jres )
+:: HudGraphicsPosition__m_setPoint_1__pO__xGPoint ( l_this l_p_point -- jres )
     0 :> l_l_point!
     l_p_point l_l_point!
     l_this l_l_point HudGraphicsPosition__uset_point drop

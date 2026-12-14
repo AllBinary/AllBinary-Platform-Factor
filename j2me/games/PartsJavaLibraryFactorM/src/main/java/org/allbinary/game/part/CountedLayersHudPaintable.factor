@@ -92,7 +92,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CountedLayersHudPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_XXString!
@@ -130,7 +130,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayersHudPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: CountedLayersHudPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_lastWidth!
     0 :> l_l_widthEdge!
@@ -142,10 +142,10 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
     0 :> l_l_layerInterface!
     0 :> l_l_charArray!
     0 :> l_l_index!
-    f :> l_jfirst_N73070!
+    f :> l_jfirst_N73085!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this CountedLayersHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this CountedLayersHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -165,12 +165,12 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
         0 l_l_layerInterface!
         0 l_l_charArray!
         l_this CountedLayersHudPaintable__uget_startIndex l_l_index!
-        t l_jfirst_N73070!
+        t l_jfirst_N73085!
         [
-            l_jfirst_N73070 not [
+            l_jfirst_N73085 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73070!
+            f l_jfirst_N73085!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -200,7 +200,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_layerInterface l_l_graphics jm_paint_1__hO drop
+                        l_l_layerInterface l_l_graphics jm_paint_1__hO__xGraphics drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -212,7 +212,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_countedLayerInterfaceFactory l_l_graphics jm_paint_1__hO drop
+                        l_l_countedLayerInterfaceFactory l_l_graphics jm_paint_1__hO__xGraphics drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -224,7 +224,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_graphics l_l_charArray 0 l_l_charArray jr_alen l_l_widthEdge l_l_countedLayerInterfaceFactory jm_getXOffset_0 - ji l_l_y 0 jm_drawChars_6__hAIIIII drop
+                        l_l_graphics l_l_charArray 0 l_l_charArray jr_alen l_l_widthEdge l_l_countedLayerInterfaceFactory jm_getXOffset_0 - ji l_l_y 0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -258,7 +258,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
         0 jret! 1 jx!
     ] when
     jret ;
-:: CountedLayersHudPaintable__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

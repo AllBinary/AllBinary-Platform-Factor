@@ -100,8 +100,8 @@ SYMBOL: BasicPlatormGeographicMapCellTypeFactory__sinit 0 BasicPlatormGeographic
         0 l_l_idsWithTypeList!
         0 l_l_key!
         0 l_l_basicPlatormGeographicMapCellType!
-        [ jx 0 = [ l_this BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_this BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO l_l_key!
+        [ jx 0 = [ l_this BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_this BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration l_l_key!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -192,7 +192,7 @@ SYMBOL: BasicPlatormGeographicMapCellTypeFactory__sinit 0 BasicPlatormGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO ( l_this l_p_cellType -- jres )
+:: BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ( l_this l_p_cellType -- jres )
     0 :> l_l_cellType!
     0 :> jret! 0 :> jx!
     l_p_cellType l_l_cellType!

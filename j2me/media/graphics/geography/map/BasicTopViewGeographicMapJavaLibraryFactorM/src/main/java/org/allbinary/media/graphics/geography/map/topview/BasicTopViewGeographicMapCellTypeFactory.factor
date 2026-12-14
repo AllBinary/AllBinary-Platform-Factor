@@ -51,7 +51,7 @@ SYMBOL: BasicTopViewGeographicMapCellTypeFactory__sinit 0 BasicTopViewGeographic
     0 :> l_l_key!
     0 :> l_l_basicPlatormGeographicMapCellType!
     0 :> l_l_index!
-    f :> l_jfirst_N69310!
+    f :> l_jfirst_N69353!
     0 :> jret! 0 :> jx!
     l_p_tileTypeToTileIdsMap l_l_tileTypeToTileIdsMap!
     l_p_maxTileId l_l_maxTileId!
@@ -114,7 +114,7 @@ SYMBOL: BasicTopViewGeographicMapCellTypeFactory__sinit 0 BasicTopViewGeographic
         l_l_BLOCK_CELL_TYPE l_l_STAIRS_UP_CELL_TYPE!
         l_l_BLOCK_CELL_TYPE l_l_STAIRS_DOWN_CELL_TYPE!
         l_l_BLOCK_CELL_TYPE l_l_OTHER_CELL_TYPE!
-        HashtableUtil__s_getInstance_0 l_l_tileTypeToTileIdsMap jm_getKeysAsArray_1__hO l_l_keyArray!
+        HashtableUtil__s_getInstance_0 l_l_tileTypeToTileIdsMap jm_getKeysAsArray_1__hO__xABHashtable l_l_keyArray!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -125,12 +125,12 @@ SYMBOL: BasicTopViewGeographicMapCellTypeFactory__sinit 0 BasicTopViewGeographic
         0 l_l_key!
         0 l_l_basicPlatormGeographicMapCellType!
         0 l_l_index!
-        t l_jfirst_N69310!
+        t l_jfirst_N69353!
         [
-            l_jfirst_N69310 not [
+            l_jfirst_N69353 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69310!
+            f l_jfirst_N69353!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -288,11 +288,11 @@ SYMBOL: BasicTopViewGeographicMapCellTypeFactory__sinit 0 BasicTopViewGeographic
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO ( l_this l_p_cellType -- jres )
+:: BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ( l_this l_p_cellType -- jres )
     0 :> l_l_cellType!
     0 :> jret! 0 :> jx!
     l_p_cellType l_l_cellType!
-    l_this BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE l_l_cellType jm_isType_1__hO 0 number= not [
+    l_this BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE l_l_cellType jm_isType_1__hO__xGeographicMapCellType 0 number= not [
         1 jret! 1 jx!
     ] when
     jx 0 = [

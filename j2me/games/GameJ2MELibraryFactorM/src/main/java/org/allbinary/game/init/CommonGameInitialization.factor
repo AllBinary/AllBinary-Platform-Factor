@@ -66,7 +66,7 @@ SYMBOL: CommonGameInitialization__sinit 0 CommonGameInitialization__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CommonGameInitialization__m_init_3__pOOI ( l_this l_p_abeClientInformation l_p_commandListener l_p_level -- jres )
+:: CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int ( l_this l_p_abeClientInformation l_p_commandListener l_p_level -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_commandListener!
     0 :> l_l_level!
@@ -76,7 +76,7 @@ SYMBOL: CommonGameInitialization__sinit 0 CommonGameInitialization__sinit set-gl
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_commandListener l_l_commandListener!
     l_p_level l_l_level!
-    l_this l_l_abeClientInformation l_l_commandListener l_l_level BaseGameInitialization__m_init_3__hOOI drop
+    l_this l_l_abeClientInformation l_l_commandListener l_l_level BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

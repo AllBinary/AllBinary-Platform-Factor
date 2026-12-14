@@ -106,7 +106,7 @@ SYMBOL: OwnershipPaintable__sinit 0 OwnershipPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OwnershipPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -137,7 +137,7 @@ SYMBOL: OwnershipPaintable__sinit 0 OwnershipPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OwnershipPaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
@@ -157,13 +157,13 @@ SYMBOL: OwnershipPaintable__sinit 0 OwnershipPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OwnershipPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: OwnershipPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_halfWidth!
     0 :> l_l_height!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this OwnershipPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this OwnershipPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

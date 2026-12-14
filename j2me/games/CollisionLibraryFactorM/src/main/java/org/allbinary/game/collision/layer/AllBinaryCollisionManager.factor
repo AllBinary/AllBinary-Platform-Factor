@@ -70,13 +70,13 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryCollisionManager__m_process_3__pOOI ( l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_startIndex -- jres )
+:: AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int ( l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_startIndex -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_startIndex!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69963!
+    f :> l_jfirst_N69978!
     0 :> l_l_collidableInterfaceCompositeInterface2!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
@@ -88,12 +88,12 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
     ] when
     jx 0 = [
         l_l_startIndex 1 + ji l_l_index!
-        t l_jfirst_N69963!
+        t l_jfirst_N69978!
         [
-            l_jfirst_N69963 not [
+            l_jfirst_N69978 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69963!
+            f l_jfirst_N69978!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -104,7 +104,7 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_collide_3__hOOO drop
+                l_this l_l_layerManager l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -119,7 +119,7 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryCollisionManager__m_collide_3__pOOO ( l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_collidableInterfaceCompositeInterface2 -- jres )
+:: AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface ( l_this l_p_layerManager l_p_collidableInterfaceCompositeInterface l_p_collidableInterfaceCompositeInterface2 -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_collidableInterfaceCompositeInterface2!
@@ -140,14 +140,14 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
         ] when
     ] when
     jx 0 = [
-        l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO 0 number= not [
-            l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_isCollisionInterface_2__hOO 0 number= not [
-                l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_collideInterface_2__hOO drop
+        l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO__xCollidableCompositeLayer 0 number= not [
+            l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 0 number= not [
+                l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
                 jx 0 = [
-                    l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface jm_collideInterface_2__hOO drop
+                    l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when

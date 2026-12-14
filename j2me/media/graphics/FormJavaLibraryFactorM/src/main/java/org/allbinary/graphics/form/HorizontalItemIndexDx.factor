@@ -57,7 +57,7 @@ SYMBOL: HorizontalItemIndexDx__sinit 0 HorizontalItemIndexDx__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HorizontalItemIndexDx__m_getDx_4__pIOII ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
+:: HorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
     0 :> l_l_index!
     0 :> l_l_item!
     0 :> l_l_dx!
@@ -67,7 +67,7 @@ SYMBOL: HorizontalItemIndexDx__sinit 0 HorizontalItemIndexDx__sinit set-global
     l_p_item l_l_item!
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
-    l_this HorizontalItemIndexDx__uget_scrollCurrentSelectionForm l_l_index l_l_item l_l_dx l_l_dy jm_getXHorizontalForm_4__hIOII jret! 1 jx!
+    l_this HorizontalItemIndexDx__uget_scrollCurrentSelectionForm l_l_index l_l_item l_l_dx l_l_dy jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

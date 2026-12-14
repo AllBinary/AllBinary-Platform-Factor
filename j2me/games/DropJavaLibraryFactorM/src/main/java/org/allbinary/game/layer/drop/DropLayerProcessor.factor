@@ -70,14 +70,14 @@ SYMBOL: DropLayerProcessor__sv_LAYER_PROCESSOR 0 DropLayerProcessor__sv_LAYER_PR
         0 jret! 1 jx!
     ] when
     jret ;
-:: DropLayerProcessor__m_process_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_layerInterface!
     0 :> l_l_dropLayerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N70131!
+    f :> l_jfirst_N70146!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this jm_getList_0 l_l_list!
@@ -94,12 +94,12 @@ SYMBOL: DropLayerProcessor__sv_LAYER_PROCESSOR 0 DropLayerProcessor__sv_LAYER_PR
         0 l_l_layerInterface!
         0 l_l_dropLayerInterface!
         0 l_l_index!
-        t l_jfirst_N70131!
+        t l_jfirst_N70146!
         [
-            l_jfirst_N70131 not [
+            l_jfirst_N70146 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70131!
+            f l_jfirst_N70146!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

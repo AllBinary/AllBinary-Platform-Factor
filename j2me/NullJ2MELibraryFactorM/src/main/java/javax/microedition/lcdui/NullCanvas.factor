@@ -68,7 +68,7 @@ SYMBOL: NullCanvas__sv_NULL_CANVAS 0 NullCanvas__sv_NULL_CANVAS set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullCanvas__m_isCommand_1__pO ( l_this l_p_command -- jres )
+:: NullCanvas__m_isCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
@@ -80,17 +80,17 @@ SYMBOL: NullCanvas__sv_NULL_CANVAS 0 NullCanvas__sv_NULL_CANVAS set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullCanvas__m_addCommand_1__pO ( l_this l_p_command -- jres )
+:: NullCanvas__m_addCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     l_p_command l_l_command!
     0 ;
-:: NullCanvas__m_removeCommand_1__pO ( l_this l_p_command -- jres )
+:: NullCanvas__m_removeCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     l_p_command l_l_command!
     0 ;
 :: NullCanvas__m_removeAllCommands_0 ( l_this -- jres )
     0 ;
-:: NullCanvas__m_setCommandListener_1__pO ( l_this l_p_l -- jres )
+:: NullCanvas__m_setCommandListener_1__pO__xCommandListener ( l_this l_p_l -- jres )
     0 :> l_l_l!
     l_p_l l_l_l!
     0 ;
@@ -122,7 +122,7 @@ SYMBOL: NullCanvas__sv_NULL_CANVAS 0 NullCanvas__sv_NULL_CANVAS set-global
     0 ;
 :: NullCanvas__m_process_0 ( l_this -- jres )
     0 ;
-:: NullCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: NullCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

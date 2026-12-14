@@ -195,7 +195,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_objectArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70519!
+    f :> l_jfirst_N71140!
     0 :> l_l_key!
     0 :> l_l_value!
     0 :> l_l_e!
@@ -206,7 +206,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     ] when
     jx 0 = [
         [
-            l_l_svgAsJson JSONObject__new_1 l_l_root!
+            l_l_svgAsJson JSONObject__new_c_1 l_l_root!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -217,7 +217,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
                 ] when
             ] when
             jx 0 = [
-                l_l_svgValue 0 number= [ l_l_root ] [ l_this l_l_svgValue l_this SVGAsJSONSimpleLoader__uget_KEY_SVG jm_asObject_2__hOS ] if l_l_svg!
+                l_l_svgValue 0 number= [ l_l_root ] [ l_this l_l_svgValue l_this SVGAsJSONSimpleLoader__uget_KEY_SVG jm_asObject_2__hOS__xAny_String ] if l_l_svg!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -237,12 +237,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
             jx 0 = [
                 l_l_objectArray jr_alen l_l_size!
                 0 l_l_index!
-                t l_jfirst_N70519!
+                t l_jfirst_N71140!
                 [
-                    l_jfirst_N70519 not [
+                    l_jfirst_N71140 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N70519!
+                    f l_jfirst_N71140!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -287,7 +287,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_pointVector jm_toPoints_1__hO jret! 1 jx!
+                l_this l_l_pointVector jm_toPoints_1__hO__xBasicArrayList jret! 1 jx!
             ] when
             jx 0 = [
                 2 jx!
@@ -314,14 +314,14 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addShapes_3__pOOO ( l_this l_p_pointVector l_p_value l_p_shapeType -- jres )
+:: SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType ( l_this l_p_pointVector l_p_value l_p_shapeType -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_value!
     0 :> l_l_shapeType!
     0 :> l_l_array!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71414!
+    f :> l_jfirst_N72035!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
     l_p_value l_l_value!
@@ -334,17 +334,17 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N71414!
+            t l_jfirst_N72035!
             [
-                l_jfirst_N71414 not [
+                l_jfirst_N72035 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N71414!
+                f l_jfirst_N72035!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_this l_l_pointVector l_l_array l_l_index jm_opt_1__hI l_l_shapeType jm_addShape_3__hOUO drop
+                    l_this l_l_pointVector l_l_array l_l_index jm_opt_1__hI l_l_shapeType jm_addShape_3__hOUO__xBasicArrayList_Any_ShapeType drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -356,7 +356,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
             ] when
         ] when
     ] [
-        l_this l_l_pointVector l_l_value l_l_shapeType jm_addShape_3__hOOO drop
+        l_this l_l_pointVector l_l_value l_l_shapeType jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -365,7 +365,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addShape_3__pOOO ( l_this l_p_pointVector l_p_value l_p_shapeType -- jres )
+:: SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType ( l_this l_p_pointVector l_p_value l_p_shapeType -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_value!
     0 :> l_l_shapeType!
@@ -374,24 +374,24 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     l_p_pointVector l_l_pointVector!
     l_p_value l_l_value!
     l_p_shapeType l_l_shapeType!
-    l_this l_l_value l_l_shapeType jm_getName_0 jm_asObject_2__hOS l_l_shape!
+    l_this l_l_value l_l_shapeType jm_getName_0 jm_asObject_2__hOS__xAny_String l_l_shape!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_l_shapeType l_this SVGAsJSONSimpleLoader__uget_shapeTypeFactory jgetf_LINE number= [
-            l_this l_l_pointVector l_l_shape jm_addLine_2__hOO drop
+            l_this l_l_pointVector l_l_shape jm_addLine_2__hOO__xBasicArrayList_JSONObject drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             l_l_shapeType l_this SVGAsJSONSimpleLoader__uget_shapeTypeFactory jgetf_CIRCLE number= [
-                l_this l_l_pointVector l_l_shape jm_addCircle_2__hOO drop
+                l_this l_l_pointVector l_l_shape jm_addCircle_2__hOO__xBasicArrayList_JSONObject drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
-                l_this l_l_pointVector l_l_shape jm_addRectangle_2__hOO drop
+                l_this l_l_pointVector l_l_shape jm_addRectangle_2__hOO__xBasicArrayList_JSONObject drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -402,24 +402,24 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addLine_2__pOO ( l_this l_p_pointVector l_p_line -- jres )
+:: SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject ( l_this l_p_pointVector l_p_line -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_line!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
     l_p_line l_l_line!
-    l_this l_l_pointVector l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_X1 jm_readInt_2__hOS l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_Y1 jm_readInt_2__hOS jm_addPoint_3__hOII drop
+    l_this l_l_pointVector l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_X1 jm_readInt_2__hOS__xJSONObject_String l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_Y1 jm_readInt_2__hOS__xJSONObject_String jm_addPoint_3__hOII__xBasicArrayList_int_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_pointVector l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_X2 jm_readInt_2__hOS l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_Y2 jm_readInt_2__hOS jm_addPoint_3__hOII drop
+        l_this l_l_pointVector l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_X2 jm_readInt_2__hOS__xJSONObject_String l_this l_l_line l_this SVGAsJSONSimpleLoader__uget_KEY_Y2 jm_readInt_2__hOS__xJSONObject_String jm_addPoint_3__hOII__xBasicArrayList_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector jm_addSeparator_1__hO drop
+        l_this l_l_pointVector jm_addSeparator_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -428,44 +428,44 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addCircle_2__pOO ( l_this l_p_pointVector l_p_circle -- jres )
+:: SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject ( l_this l_p_pointVector l_p_circle -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_circle!
     0 :> l_l_cx!
     0 :> l_l_cy!
     0 :> l_l_radius!
     0 :> l_l_index!
-    f :> l_jfirst_N72506!
+    f :> l_jfirst_N73127!
     0 :> l_l_angle!
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
     l_p_circle l_l_circle!
-    l_this l_l_circle l_this SVGAsJSONSimpleLoader__uget_KEY_CX jm_readInt_2__hOS l_l_cx!
+    l_this l_l_circle l_this SVGAsJSONSimpleLoader__uget_KEY_CX jm_readInt_2__hOS__xJSONObject_String l_l_cx!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_circle l_this SVGAsJSONSimpleLoader__uget_KEY_CY jm_readInt_2__hOS l_l_cy!
+        l_this l_l_circle l_this SVGAsJSONSimpleLoader__uget_KEY_CY jm_readInt_2__hOS__xJSONObject_String l_l_cy!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_circle l_this SVGAsJSONSimpleLoader__uget_KEY_R jm_readInt_2__hOS l_l_radius!
+        l_this l_l_circle l_this SVGAsJSONSimpleLoader__uget_KEY_R jm_readInt_2__hOS__xJSONObject_String l_l_radius!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N72506!
+        t l_jfirst_N73127!
         [
-            l_jfirst_N72506 not [
+            l_jfirst_N73127 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72506!
+            f l_jfirst_N73127!
             l_l_index l_this SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS <= not [
                 2 jx!
             ] when
@@ -483,7 +483,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_pointVector l_l_x l_l_y jm_addPoint_3__hOII drop
+                l_this l_l_pointVector l_l_x l_l_y jm_addPoint_3__hOII__xBasicArrayList_int_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -495,7 +495,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector jm_addSeparator_1__hO drop
+        l_this l_l_pointVector jm_addSeparator_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -504,7 +504,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addRectangle_2__pOO ( l_this l_p_pointVector l_p_rectangle -- jres )
+:: SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject ( l_this l_p_pointVector l_p_rectangle -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_rectangle!
     0 :> l_l_x!
@@ -514,60 +514,60 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
     l_p_rectangle l_l_rectangle!
-    l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_KEY_X 0 jm_readInt_3__hOSI l_l_x!
+    l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_KEY_X 0 jm_readInt_3__hOSI__xJSONObject_String_int l_l_x!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_KEY_Y 0 jm_readInt_3__hOSI l_l_y!
+        l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_KEY_Y 0 jm_readInt_3__hOSI__xJSONObject_String_int l_l_y!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_graphicsStrings jgetf_WIDTH jm_readInt_2__hOS l_l_width!
+        l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_graphicsStrings jgetf_WIDTH jm_readInt_2__hOS__xJSONObject_String l_l_width!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_graphicsStrings jgetf_HEIGHT jm_readInt_2__hOS l_l_height!
+        l_this l_l_rectangle l_this SVGAsJSONSimpleLoader__uget_graphicsStrings jgetf_HEIGHT jm_readInt_2__hOS__xJSONObject_String l_l_height!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector l_l_x l_l_y jm_addPoint_3__hOII drop
+        l_this l_l_pointVector l_l_x l_l_y jm_addPoint_3__hOII__xBasicArrayList_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector l_l_x l_l_width + ji l_l_y jm_addPoint_3__hOII drop
+        l_this l_l_pointVector l_l_x l_l_width + ji l_l_y jm_addPoint_3__hOII__xBasicArrayList_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector l_l_x l_l_width + ji l_l_y l_l_height + ji jm_addPoint_3__hOII drop
+        l_this l_l_pointVector l_l_x l_l_width + ji l_l_y l_l_height + ji jm_addPoint_3__hOII__xBasicArrayList_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector l_l_x l_l_y l_l_height + ji jm_addPoint_3__hOII drop
+        l_this l_l_pointVector l_l_x l_l_y l_l_height + ji jm_addPoint_3__hOII__xBasicArrayList_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector l_l_x l_l_y jm_addPoint_3__hOII drop
+        l_this l_l_pointVector l_l_x l_l_y jm_addPoint_3__hOII__xBasicArrayList_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_pointVector jm_addSeparator_1__hO drop
+        l_this l_l_pointVector jm_addSeparator_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -576,7 +576,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addPoint_3__pOII ( l_this l_p_pointVector l_p_x l_p_y -- jres )
+:: SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int ( l_this l_p_pointVector l_p_x l_p_y -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -584,7 +584,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     l_p_pointVector l_l_pointVector!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_l_pointVector 2 jr_avec l_l_x suffix! l_l_y suffix! jr_arrayOf jm_add_1__hA drop
+    l_l_pointVector 2 jr_avec l_l_x suffix! l_l_y suffix! jr_arrayOf jm_add_1__hA__xintA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -592,11 +592,11 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_addSeparator_1__pO ( l_this l_p_pointVector -- jres )
+:: SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList ( l_this l_p_pointVector -- jres )
     0 :> l_l_pointVector!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
-    l_l_pointVector 2 jr_avec l_this SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR 0 jr_aget suffix! l_this SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR 1 jr_aget suffix! jr_arrayOf jm_add_1__hA drop
+    l_l_pointVector 2 jr_avec l_this SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR 0 jr_aget suffix! l_this SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR 1 jr_aget suffix! jr_arrayOf jm_add_1__hA__xintA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -604,7 +604,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_readInt_2__pOS ( l_this l_p_anyType l_p_key -- jres )
+:: SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String ( l_this l_p_anyType l_p_key -- jres )
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> l_l_value!
@@ -624,13 +624,13 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         ] when
     ] when
     jx 0 = [
-        l_this l_l_value l_l_key jm_toInt_2__hOS jret! 1 jx!
+        l_this l_l_value l_l_key jm_toInt_2__hOS__xAny_String jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_readInt_3__pOSI ( l_this l_p_anyType l_p_key l_p_defaultValue -- jres )
+:: SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int ( l_this l_p_anyType l_p_key l_p_defaultValue -- jres )
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> l_l_defaultValue!
@@ -647,7 +647,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_value l_l_key jm_toInt_2__hOS jret! 1 jx!
+                l_this l_l_value l_l_key jm_toInt_2__hOS__xAny_String jret! 1 jx!
             ] when
         ] when
         jx 0 = [
@@ -677,7 +677,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_toInt_2__pOS ( l_this l_p_value l_p_key -- jres )
+:: SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String ( l_this l_p_value l_p_key -- jres )
     0 :> l_l_value!
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
@@ -688,7 +688,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     ] when
     jx 0 = [
         l_l_value jclass jcid_String jisa [
-            l_l_value Double__s_parseDouble_1__hO Math__s_round_1 ji jret! 1 jx!
+            l_l_value Double__s_parseDouble_1__hO__xString Math__s_round_1 ji jret! 1 jx!
         ] when
     ] when
     jx 0 = [
@@ -701,7 +701,7 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_asObject_2__pOS ( l_this l_p_value l_p_name -- jres )
+:: SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String ( l_this l_p_value l_p_name -- jres )
     0 :> l_l_value!
     0 :> l_l_name!
     0 :> jret! 0 :> jx!
@@ -720,11 +720,11 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: SVGAsJSONSimpleLoader__m_toPoints_1__pO ( l_this l_p_pointVector -- jres )
+:: SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList ( l_this l_p_pointVector -- jres )
     0 :> l_l_pointVector!
     0 :> l_l_points!
     0 :> l_l_index!
-    f :> l_jfirst_N75136!
+    f :> l_jfirst_N75757!
     0 :> l_l_point!
     0 :> jret! 0 :> jx!
     l_p_pointVector l_l_pointVector!
@@ -739,12 +739,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N75136!
+        t l_jfirst_N75757!
         [
-            l_jfirst_N75136 not [
+            l_jfirst_N75757 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75136!
+            f l_jfirst_N75757!
             l_l_index l_l_pointVector jm_size_0 < not [
                 2 jx!
             ] when
@@ -780,10 +780,10 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     0 :> l_l_stringBuilder!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N75695!
+    f :> l_jfirst_N76316!
     0 :> l_l_size2!
     0 :> l_l_index2!
-    f :> l_jfirst_N75761!
+    f :> l_jfirst_N76382!
     0 :> jret! 0 :> jx!
     SVGAsJSONSimpleLoader__clinit drop
     l_p_args l_l_args!
@@ -801,12 +801,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
     jx 0 = [
         l_l_points jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N75695!
+        t l_jfirst_N76316!
         [
-            l_jfirst_N75695 not [
+            l_jfirst_N76316 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75695!
+            f l_jfirst_N76316!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -818,12 +818,12 @@ SYMBOL: SVGAsJSONSimpleLoader__sv_instance 0 SVGAsJSONSimpleLoader__sv_instance 
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N75761!
+                t l_jfirst_N76382!
                 [
-                    l_jfirst_N75761 not [
+                    l_jfirst_N76382 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N75761!
+                    f l_jfirst_N76382!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when

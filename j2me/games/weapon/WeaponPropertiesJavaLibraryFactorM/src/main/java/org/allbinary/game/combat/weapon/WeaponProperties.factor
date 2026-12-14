@@ -160,7 +160,7 @@ SYMBOL: WeaponProperties__sv_RELOAD 0 WeaponProperties__sv_RELOAD set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_speed BasicDecimal__new_1 jm_setSpeed_1__hO drop
+        l_this l_l_speed BasicDecimal__new_1 jm_setSpeed_1__hO__xBasicDecimal drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -234,7 +234,7 @@ SYMBOL: WeaponProperties__sv_RELOAD 0 WeaponProperties__sv_RELOAD set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WeaponProperties__m_setSpeed_1__pO ( l_this l_p_speed -- jres )
+:: WeaponProperties__m_setSpeed_1__pO__xBasicDecimal ( l_this l_p_speed -- jres )
     0 :> l_l_speed!
     l_p_speed l_l_speed!
     l_this l_l_speed WeaponProperties__uset_speed drop

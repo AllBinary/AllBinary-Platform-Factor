@@ -70,7 +70,7 @@ SYMBOL: ScreenRepaintProcessorFactory__sv_instance 0 ScreenRepaintProcessorFacto
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ScreenRepaintProcessorFactory__m_create_1__pO ( l_this l_p_displayable -- jres )
+:: ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable ( l_this l_p_displayable -- jres )
     0 :> l_l_displayable!
     0 :> jret! 0 :> jx!
     l_p_displayable l_l_displayable!

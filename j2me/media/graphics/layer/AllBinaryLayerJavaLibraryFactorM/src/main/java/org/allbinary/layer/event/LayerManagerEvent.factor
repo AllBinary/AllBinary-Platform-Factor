@@ -74,7 +74,7 @@ SYMBOL: LayerManagerEvent__sinit 0 LayerManagerEvent__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEvent__m_setLayerInterface_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     l_p_layerInterface l_l_layerInterface!
     l_this l_l_layerInterface LayerManagerEvent__uset_layerInterface drop

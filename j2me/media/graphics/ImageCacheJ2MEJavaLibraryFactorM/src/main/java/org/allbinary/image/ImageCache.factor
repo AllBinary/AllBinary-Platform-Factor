@@ -77,17 +77,17 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageCache__m_addListener_1__pO ( l_this l_p_renderer -- jres )
+:: ImageCache__m_addListener_1__pO__xAny ( l_this l_p_renderer -- jres )
     0 :> l_l_renderer!
     l_p_renderer l_l_renderer!
     0 ;
-:: ImageCache__m_getIndex_1__pO ( l_this l_p_key -- jres )
+:: ImageCache__m_getIndex_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> l_l_gdResources!
     0 :> l_l_resourceStringArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N75331!
+    f :> l_jfirst_N75556!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     GDResources__s_getInstance_0 l_l_gdResources!
@@ -98,12 +98,12 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
         l_l_gdResources jgetf_resourceStringArray l_l_resourceStringArray!
         l_l_resourceStringArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N75331!
+        t l_jfirst_N75556!
         [
-            l_jfirst_N75331 not [
+            l_jfirst_N75556 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75331!
+            f l_jfirst_N75556!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -121,7 +121,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
         ] when
     ] when
     jx 0 = [
-        l_this ImageCache__uget_logUtil StringMaker__new_0 "unable to find key: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_key jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this ImageCache__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
+        l_this ImageCache__uget_logUtil StringMaker__new_0 "unable to find key: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_key jm_toString_1__hO__xAny jm_append_1__hS jm_toString_0 l_this l_this ImageCache__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -195,7 +195,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
                         ] when
                     ] when
                     jx 0 = [
-                        l_this ImageCache__uget_listOfList l_l_foundIndex jr_aget l_l_image jm_add_1__hO drop
+                        l_this ImageCache__uget_listOfList l_l_foundIndex jr_aget l_l_image jm_add_1__hO__xImage drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -211,7 +211,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCache__m_getWithKey_1__pO ( l_this l_p_key -- jres )
+:: ImageCache__m_getWithKey_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> l_l_image!
     0 :> l_l_resourceUtil!
@@ -219,7 +219,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
-    l_this l_l_key jm_getImage_1__hO l_l_image!
+    l_this l_l_key jm_getImage_1__hO__xAny l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -230,14 +230,14 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_l_resourceUtil l_l_key jm_getResourceAsStream_1__hO l_l_resourceInputStream!
+                l_l_resourceUtil l_l_key jm_getResourceAsStream_1__hO__xString l_l_resourceInputStream!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_resourceInputStream 0 number= [
-                    StringMaker__new_0 "Image resource is not available for key: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_key jm_toString_1__hO jm_append_1__hS jm_toString_0 RuntimeException__new_1 jthrow drop
+                    StringMaker__new_0 "Image resource is not available for key: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_key jm_toString_1__hO__xAny jm_append_1__hS jm_toString_0 RuntimeException__new_1 jthrow drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -245,7 +245,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
             ] when
             jx 0 = [
                 [
-                    l_this l_l_key l_l_resourceInputStream jm_createImageFromInputStream_2__hOO l_l_image!
+                    l_this l_l_key l_l_resourceInputStream jm_createImageFromInputStream_2__hOO__xAny_InputStream l_l_image!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -262,7 +262,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this ImageCache__uget_logUtil StringMaker__new_0 "InputStream: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_resourceInputStream jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this ImageCache__uget_commonStrings jgetf_GET jm_putF_3__hSOS drop
+                        l_this ImageCache__uget_logUtil StringMaker__new_0 "InputStream: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_resourceInputStream jm_toString_1__hO__xInputStream jm_append_1__hS jm_toString_0 l_this l_this ImageCache__uget_commonStrings jgetf_GET jm_putF_3__hSOS drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -292,7 +292,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
                         ] when
                     ] when
                     jx 0 = [
-                        l_this l_l_key l_l_resourceInputStream jm_createImageFromInputStream_2__hOO l_l_image!
+                        l_this l_l_key l_l_resourceInputStream jm_createImageFromInputStream_2__hOO__xAny_InputStream l_l_image!
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -314,7 +314,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
                 ] if
             ] when
             jx 0 = [
-                l_this ImageCache__uget_hashtable l_l_key l_l_image jm_put_2__hOO drop
+                l_this ImageCache__uget_hashtable l_l_key l_l_image jm_put_2__hOO__xAny_Image drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

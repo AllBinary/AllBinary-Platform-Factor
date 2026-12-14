@@ -91,13 +91,13 @@ SYMBOL: FileStreamFactory__sv_SINGLETON 0 FileStreamFactory__sv_SINGLETON set-gl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_FILEABPATH AbFile__s_createAbFileFromAbPath_1__hO l_l_file!
+        l_l_FILEABPATH AbFile__s_createAbFileFromAbPath_1__hO__xAbPath l_l_file!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_file AbFileInputStream__s_createFromAbFile_1__hO jret! 1 jx!
+        l_l_file AbFileInputStream__s_createFromAbFile_1__hO__xAbFile jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
@@ -116,7 +116,7 @@ SYMBOL: FileStreamFactory__sv_SINGLETON 0 FileStreamFactory__sv_SINGLETON set-gl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_FILEABPATH AbFile__s_createAbFileFromAbPath_1__hO l_l_file!
+        l_l_FILEABPATH AbFile__s_createAbFileFromAbPath_1__hO__xAbPath l_l_file!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -136,7 +136,7 @@ SYMBOL: FileStreamFactory__sv_SINGLETON 0 FileStreamFactory__sv_SINGLETON set-gl
         ] when
     ] when
     jx 0 = [
-        l_l_file AbFileOutputStream__s_createFromAbFile_1__hO jret! 1 jx!
+        l_l_file AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
@@ -155,7 +155,7 @@ SYMBOL: FileStreamFactory__sv_SINGLETON 0 FileStreamFactory__sv_SINGLETON set-gl
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_FILEABPATH AbFile__s_createAbFileFromAbPath_1__hO l_l_file!
+        l_l_FILEABPATH AbFile__s_createAbFileFromAbPath_1__hO__xAbPath l_l_file!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

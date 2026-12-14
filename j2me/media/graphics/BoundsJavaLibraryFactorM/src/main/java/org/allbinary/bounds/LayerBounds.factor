@@ -72,11 +72,11 @@ SYMBOL: LayerBounds__sinit 0 LayerBounds__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerBounds__m_visit_1__pO ( l_this l_p_boundsVisitorInterface -- jres )
+:: LayerBounds__m_visit_1__pO__xBoundsVisitorInterface ( l_this l_p_boundsVisitorInterface -- jres )
     0 :> l_l_boundsVisitorInterface!
     l_p_boundsVisitorInterface l_l_boundsVisitorInterface!
     0 ;
-:: LayerBounds__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -88,7 +88,7 @@ SYMBOL: LayerBounds__sinit 0 LayerBounds__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerBounds__m_onBoundsChangeEvent_1__pO ( l_this l_p_boundsChangeEvent -- jres )
+:: LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent ( l_this l_p_boundsChangeEvent -- jres )
     0 :> l_l_boundsChangeEvent!
     0 :> jret! 0 :> jx!
     l_p_boundsChangeEvent l_l_boundsChangeEvent!

@@ -94,8 +94,8 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
     jret ;
 :: ImageCacheBase__init_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N74824!
-    f :> l_jfirst_N74966!
+    f :> l_jfirst_N74894!
+    f :> l_jfirst_N75036!
     0 :> jret! 0 :> jx!
     l_this Object__init_0 drop
     jexc get-global 0 number= not [
@@ -104,12 +104,12 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
     jx 0 = [
         l_this ImageCacheBase__initFields drop
         l_this ImageCacheBase__uget_listOfList jr_alen 1 - ji l_l_index!
-        t l_jfirst_N74824!
+        t l_jfirst_N74894!
         [
-            l_jfirst_N74824 not [
+            l_jfirst_N74894 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N74824!
+            f l_jfirst_N74894!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -127,12 +127,12 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
     ] when
     jx 0 = [
         l_this ImageCacheBase__uget_availableListOfList jr_alen 1 - ji l_l_index!
-        t l_jfirst_N74966!
+        t l_jfirst_N75036!
         [
-            l_jfirst_N74966 not [
+            l_jfirst_N75036 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N74966!
+            f l_jfirst_N75036!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -165,12 +165,12 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageCacheBase__m_getImage_1__pO ( l_this l_p_resourceId -- jres )
+:: ImageCacheBase__m_getImage_1__pO__xAny ( l_this l_p_resourceId -- jres )
     0 :> l_l_resourceId!
     0 :> l_l_imageCanBeNull!
     0 :> jret! 0 :> jx!
     l_p_resourceId l_l_resourceId!
-    l_this ImageCacheBase__uget_hashtable l_l_resourceId jm_get_1__hO l_l_imageCanBeNull!
+    l_this ImageCacheBase__uget_hashtable l_l_resourceId jm_get_1__hO__xAny l_l_imageCanBeNull!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -188,15 +188,15 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
     jret ;
 :: ImageCacheBase__m_releaseAll_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N75322!
+    f :> l_jfirst_N75392!
     0 :> jret! 0 :> jx!
     l_this ImageCacheBase__uget_listOfList jr_alen 1 - ji l_l_index!
-    t l_jfirst_N75322!
+    t l_jfirst_N75392!
     [
-        l_jfirst_N75322 not [
+        l_jfirst_N75392 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N75322!
+        f l_jfirst_N75392!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -233,19 +233,19 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
     0 :> l_l_foundIndex!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N75701!
+    f :> l_jfirst_N75771!
     0 :> jret! 0 :> jx!
     l_p_width l_l_width!
     l_p_height l_l_height!
     -1 l_l_foundIndex!
     l_this ImageCacheBase__uget_widths jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N75701!
+    t l_jfirst_N75771!
     [
-        l_jfirst_N75701 not [
+        l_jfirst_N75771 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N75701!
+        f l_jfirst_N75771!
         l_l_index l_l_size < not [
             2 jx!
         ] when
@@ -312,7 +312,7 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCacheBase__m_getWithKey_1__pO ( l_this l_p_key -- jres )
+:: ImageCacheBase__m_getWithKey_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
@@ -337,13 +337,13 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCacheBase__m_createImageFromInputStream_2__pOO ( l_this l_p_key l_p_inputStream -- jres )
+:: ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream ( l_this l_p_key l_p_inputStream -- jres )
     0 :> l_l_key!
     0 :> l_l_inputStream!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     l_p_inputStream l_l_inputStream!
-    l_this ImageCacheBase__uget_imageFactory l_l_key l_l_inputStream jm_createImageFromInputStream_2__hOO jret! 1 jx!
+    l_this ImageCacheBase__uget_imageFactory l_l_key l_l_inputStream jm_createImageFromInputStream_2__hOO__xAny_InputStream jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -351,7 +351,7 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
 :: ImageCacheBase__m_toString_0 ( l_this -- jres )
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N76842!
+    f :> l_jfirst_N76912!
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_total!
@@ -363,12 +363,12 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
     ] when
     jx 0 = [
         l_this ImageCacheBase__uget_nextIndex 1 - ji l_l_index!
-        t l_jfirst_N76842!
+        t l_jfirst_N76912!
         [
-            l_jfirst_N76842 not [
+            l_jfirst_N76912 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N76842!
+            f l_jfirst_N76912!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -470,7 +470,7 @@ SYMBOL: ImageCacheBase__sinit 0 ImageCacheBase__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCacheBase__m_init_1__pO ( l_this l_p_image -- jres )
+:: ImageCacheBase__m_init_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     l_p_image l_l_image!
     0 ;

@@ -65,7 +65,7 @@ SYMBOL: LayerProcessor__sinit 0 LayerProcessor__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerProcessor__m_processAt_3__pOOI ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
+:: LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
@@ -81,7 +81,7 @@ SYMBOL: LayerProcessor__sinit 0 LayerProcessor__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerProcessor__m_isProcessorLayer_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
@@ -100,12 +100,12 @@ SYMBOL: LayerProcessor__sinit 0 LayerProcessor__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerProcessor__m_process_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: LayerProcessor__m_process_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerManager!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69925!
+    f :> l_jfirst_N69940!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this jm_getLayerManager_0 l_l_layerManager!
@@ -120,17 +120,17 @@ SYMBOL: LayerProcessor__sinit 0 LayerProcessor__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69925!
+        t l_jfirst_N69940!
         [
-            l_jfirst_N69925 not [
+            l_jfirst_N69940 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69925!
+            f l_jfirst_N69940!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_allBinaryLayerManager l_l_layerManager l_l_index jm_getLayerAt_1__hI l_l_index jm_processAt_3__hOOI drop
+                l_this l_l_allBinaryLayerManager l_l_layerManager l_l_index jm_getLayerAt_1__hI l_l_index jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

@@ -67,7 +67,7 @@ SYMBOL: AnyRandomDropCellPositionGenerator__sinit 0 AnyRandomDropCellPositionGen
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AnyRandomDropCellPositionGenerator__m_update_2__pOO ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
+:: AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_basicGeographicMapCellPositionFactory!
@@ -135,8 +135,8 @@ SYMBOL: AnyRandomDropCellPositionGenerator__sinit 0 AnyRandomDropCellPositionGen
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_geographicMapCellPosition jm_isDropAllowedAt_1__hO 0 number= not [
-                    l_this AnyRandomDropCellPositionGenerator__uget_list l_l_geographicMapCellPosition jm_add_1__hO drop
+                l_this l_l_geographicMapCellPosition jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition 0 number= not [
+                    l_this AnyRandomDropCellPositionGenerator__uget_list l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -152,7 +152,7 @@ SYMBOL: AnyRandomDropCellPositionGenerator__sinit 0 AnyRandomDropCellPositionGen
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnyRandomDropCellPositionGenerator__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     0 ;

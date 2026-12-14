@@ -64,7 +64,7 @@ SYMBOL: FontDebugBase__sv_instanceBase 0 FontDebugBase__sv_instanceBase set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: FontDebugBase__m_debugMetrics_4__pODOO ( l_this l_p_currentFont l_p_convertedTextSize l_p_displayMetrics l_p_stringBuffer -- jres )
+:: FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker ( l_this l_p_currentFont l_p_convertedTextSize l_p_displayMetrics l_p_stringBuffer -- jres )
     0 :> l_l_currentFont!
     0 :> l_l_convertedTextSize!
     0 :> l_l_displayMetrics!
@@ -74,13 +74,13 @@ SYMBOL: FontDebugBase__sv_instanceBase 0 FontDebugBase__sv_instanceBase set-glob
     l_p_displayMetrics l_l_displayMetrics!
     l_p_stringBuffer l_l_stringBuffer!
     0 ;
-:: FontDebugBase__m_debugDpi_2__pIO ( l_this l_p_densityDpi l_p_stringBuffer -- jres )
+:: FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker ( l_this l_p_densityDpi l_p_stringBuffer -- jres )
     0 :> l_l_densityDpi!
     0 :> l_l_stringBuffer!
     l_p_densityDpi l_l_densityDpi!
     l_p_stringBuffer l_l_stringBuffer!
     0 ;
-:: FontDebugBase__m_debugDimension_4__pODIO ( l_this l_p_currentFont l_p_convertedTextSize l_p_longestDimensionTotalPixels l_p_stringBuffer -- jres )
+:: FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker ( l_this l_p_currentFont l_p_convertedTextSize l_p_longestDimensionTotalPixels l_p_stringBuffer -- jres )
     0 :> l_l_currentFont!
     0 :> l_l_convertedTextSize!
     0 :> l_l_longestDimensionTotalPixels!

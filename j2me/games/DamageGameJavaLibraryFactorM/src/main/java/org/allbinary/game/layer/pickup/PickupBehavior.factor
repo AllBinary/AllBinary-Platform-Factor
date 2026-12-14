@@ -93,7 +93,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PickupBehavior__m_doPickup_1__pO ( l_this l_p_pickupProcessorInterface -- jres )
+:: PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface ( l_this l_p_pickupProcessorInterface -- jres )
     0 :> l_l_pickupProcessorInterface!
     0 :> l_l_healthInterfaceCompositeInterface!
     0 :> l_l_e!
@@ -136,7 +136,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupBehavior__m_doPickupLayer_1__pO ( l_this l_p_pickupLayerInterface -- jres )
+:: PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface ( l_this l_p_pickupLayerInterface -- jres )
     0 :> l_l_pickupLayerInterface!
     0 :> l_l_pickedUpLayerInterfaceFactoryInterface!
     0 :> l_l_pickedUpLayerType!
@@ -166,14 +166,14 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         ] when
         jx 0 = [
             l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory jgetf_BEAM number= [ t ] [ l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory jgetf_MINE number= ] if [ t ] [ l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory jgetf_PROJECTILE number= ] if [ t ] [ l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory jgetf_ENHANCEMENT number= ] if [
-                l_this l_l_pickedUpLayerInterfaceFactoryInterface jm_add_1__hO drop
+                l_this l_l_pickedUpLayerInterfaceFactoryInterface jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] [
                 l_l_pickedUpLayerInterfaceFactoryInterface jm_getPickedUpLayerType_0 l_l_pickedUpLayerTypeFactory jgetf_PART number= [
                     l_this PickupBehavior__uget_ownerLayerInterface l_l_collidableDestroyableDamageableLayer!
-                    l_l_collidableDestroyableDamageableLayer l_l_pickedUpLayerInterfaceFactoryInterface jm_addPart_1__hO drop
+                    l_l_collidableDestroyableDamageableLayer l_l_pickedUpLayerInterfaceFactoryInterface jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -181,7 +181,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
                     l_l_pickedUpLayerType l_l_pickedUpLayerTypeFactory jgetf_NONE number= [
                     ] [
                         l_l_pickedUpLayerInterfaceFactoryInterface l_l_pickupProcessorInterface!
-                        l_this l_l_pickupProcessorInterface jm_doPickup_1__hO drop
+                        l_this l_l_pickupProcessorInterface jm_doPickup_1__hO__xPickupProcessorInterface drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -223,7 +223,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupBehavior__m_add_1__pO ( l_this l_p_countedPickedUpLayerInterfaceFactoryInterface -- jres )
+:: PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface ( l_this l_p_countedPickedUpLayerInterfaceFactoryInterface -- jres )
     0 :> l_l_countedPickedUpLayerInterfaceFactoryInterface!
     0 :> l_l_partIndex!
     0 :> jret! 0 :> jx!
@@ -233,7 +233,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex jm_addAt_2__hOI drop
+        l_this l_l_countedPickedUpLayerInterfaceFactoryInterface l_l_partIndex jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -242,7 +242,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupBehavior__m_addAt_2__pOI ( l_this l_p_countedPickedUpLayerInterfaceFactoryInterface l_p_partIndex -- jres )
+:: PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int ( l_this l_p_countedPickedUpLayerInterfaceFactoryInterface l_p_partIndex -- jres )
     0 :> l_l_countedPickedUpLayerInterfaceFactoryInterface!
     0 :> l_l_partIndex!
     0 :> l_l_collidableDestroyableDamageableLayer!
@@ -265,7 +265,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ( l_this l_p_pickedUpLayerTypeArray -- jres )
+:: PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA ( l_this l_p_pickedUpLayerTypeArray -- jres )
     0 :> l_l_pickedUpLayerTypeArray!
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> l_l_partInterfaceArray!
@@ -273,9 +273,9 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
     0 :> l_l_nextCountedLayerInterfaceFactory!
     0 :> l_l_countedPickedUpLayerInterfaceFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N74677!
+    f :> l_jfirst_N74692!
     0 :> l_l_index2!
-    f :> l_jfirst_N74775!
+    f :> l_jfirst_N74790!
     0 :> jret! 0 :> jx!
     l_p_pickedUpLayerTypeArray l_l_pickedUpLayerTypeArray!
     l_this PickupBehavior__uget_ownerLayerInterface l_l_collidableDestroyableDamageableLayer!
@@ -288,12 +288,12 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         0 l_l_nextCountedLayerInterfaceFactory!
         0 l_l_countedPickedUpLayerInterfaceFactory!
         l_this PickupBehavior__uget_countedIndex l_l_index!
-        t l_jfirst_N74677!
+        t l_jfirst_N74692!
         [
-            l_jfirst_N74677 not [
+            l_jfirst_N74692 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74677!
+            f l_jfirst_N74692!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -311,9 +311,9 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
             ] when
             jx 0 = [
                 l_l_pickedUpLayerTypeArray jr_alen l_l_index2!
-                t l_jfirst_N74775!
+                t l_jfirst_N74790!
                 [
-                    f l_jfirst_N74775!
+                    f l_jfirst_N74790!
                     l_l_index2 1 - ji dup l_l_index2! 0 >= not [
                         2 jx!
                     ] when
@@ -355,7 +355,7 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
     0 :> l_l_size!
     0 :> l_l_nextCountedLayerInterfaceFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N75310!
+    f :> l_jfirst_N75325!
     0 :> jret! 0 :> jx!
     l_p_slotIndex l_l_slotIndex!
     0 l_l_currentSlot!
@@ -368,12 +368,12 @@ SYMBOL: PickupBehavior__sv_NULL_PICKUP_BEHAVIOR 0 PickupBehavior__sv_NULL_PICKUP
         l_l_partInterfaceArray jr_alen l_l_size!
         0 l_l_nextCountedLayerInterfaceFactory!
         l_this PickupBehavior__uget_countedIndex l_l_index!
-        t l_jfirst_N75310!
+        t l_jfirst_N75325!
         [
-            l_jfirst_N75310 not [
+            l_jfirst_N75325 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75310!
+            f l_jfirst_N75325!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

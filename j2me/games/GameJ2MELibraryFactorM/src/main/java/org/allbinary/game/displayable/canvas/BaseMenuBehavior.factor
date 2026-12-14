@@ -69,17 +69,17 @@ SYMBOL: BaseMenuBehavior__sv_instance 0 BaseMenuBehavior__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO ( l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent -- jres )
+:: BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent ( l_this l_p_allBinaryGameCanvas l_p_displayChangeEvent -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> l_l_displayChangeEvent!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     l_p_displayChangeEvent l_l_displayChangeEvent!
     0 ;
-:: BaseMenuBehavior__m_initSpecialPaint_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
-    l_l_allBinaryGameCanvas NullPaintable__s_getInstance_0 jm_setNonBotPaintableP_1__hU drop
+    l_l_allBinaryGameCanvas NullPaintable__s_getInstance_0 jm_setNonBotPaintableP_1__hU__xPaintable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -87,19 +87,19 @@ SYMBOL: BaseMenuBehavior__sv_instance 0 BaseMenuBehavior__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseMenuBehavior__m_initMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     0 ;
-:: BaseMenuBehavior__m_updateMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     0 ;
-:: BaseMenuBehavior__m_popupMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     0 ;
-:: BaseMenuBehavior__m_closeMenu_1__pO ( l_this l_p_allBinaryGameCanvas -- jres )
+:: BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas ( l_this l_p_allBinaryGameCanvas -- jres )
     0 :> l_l_allBinaryGameCanvas!
     l_p_allBinaryGameCanvas l_l_allBinaryGameCanvas!
     0 ;

@@ -92,11 +92,11 @@ SYMBOL: PositionWidget__sinit 0 PositionWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PositionWidget__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: PositionWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics l_this PositionWidget__uget_positionString BasicHud__m_paintString_2__hOS drop
+    l_this l_l_graphics l_this PositionWidget__uget_positionString BasicHud__m_paintString_2__hOS__xGraphics_String drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

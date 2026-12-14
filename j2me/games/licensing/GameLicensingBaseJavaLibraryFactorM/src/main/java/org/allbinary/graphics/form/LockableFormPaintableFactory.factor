@@ -57,7 +57,7 @@ SYMBOL: LockableFormPaintableFactory__sinit 0 LockableFormPaintableFactory__sini
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO ( l_this l_p_paintableForm -- jres )
+:: LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm ( l_this l_p_paintableForm -- jres )
     0 :> l_l_paintableForm!
     0 :> jret! 0 :> jx!
     l_p_paintableForm l_l_paintableForm!

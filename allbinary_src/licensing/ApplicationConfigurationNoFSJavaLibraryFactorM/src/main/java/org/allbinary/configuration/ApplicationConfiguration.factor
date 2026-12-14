@@ -154,7 +154,7 @@ SYMBOL: ApplicationConfiguration__sv_instance 0 ApplicationConfiguration__sv_ins
     jret ;
 :: ApplicationConfiguration__m_write_0 ( l_this -- jres )
     0 ;
-:: ApplicationConfiguration__m_update_1__pO ( l_this l_p_gameFeature -- jres )
+:: ApplicationConfiguration__m_update_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> l_l_features!
     0 :> jret! 0 :> jx!
@@ -165,7 +165,7 @@ SYMBOL: ApplicationConfiguration__sv_instance 0 ApplicationConfiguration__sv_ins
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                 l_this jm_isFullscreen_0 0 number= not not [
                     l_this 1 jm_setFullscreen_1__hZ drop
                     jexc get-global 0 number= not [

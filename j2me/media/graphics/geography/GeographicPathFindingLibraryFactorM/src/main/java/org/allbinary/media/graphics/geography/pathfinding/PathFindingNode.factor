@@ -57,7 +57,7 @@ SYMBOL: PathFindingNode__sinit 0 PathFindingNode__sinit set-global
     jx 0 = [
         l_this PathFindingNode__initFields drop
         l_this l_l_parent PathFindingNode__uset_parent drop
-        l_this l_l_geographicMapCellPosition jm_setGeographicMapCellPositionP_1__hO drop
+        l_this l_l_geographicMapCellPosition jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -94,7 +94,7 @@ SYMBOL: PathFindingNode__sinit 0 PathFindingNode__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNode__m_setGeographicMapCellPositionP_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     l_this l_l_geographicMapCellPosition PathFindingNode__uset_geographicMapCellPosition drop

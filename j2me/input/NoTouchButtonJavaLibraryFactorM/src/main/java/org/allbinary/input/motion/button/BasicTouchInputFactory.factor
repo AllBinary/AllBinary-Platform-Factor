@@ -164,7 +164,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTouchInputFactory__m_init_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> jret! 0 :> jx!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
@@ -193,37 +193,37 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
             ] when
         ] when
         jx 0 = [
-            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO jm_add_1__hO drop
+            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO jm_add_1__hO__xTouchButtonInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR jm_add_1__hO drop
+            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR jm_add_1__hO__xTouchButtonInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE jm_add_1__hO drop
+            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE jm_add_1__hO__xTouchButtonInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE jm_add_1__hO drop
+            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE jm_add_1__hO__xTouchButtonInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE jm_add_1__hO drop
+            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE jm_add_1__hO__xTouchButtonInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
         jx 0 = [
-            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX jm_add_1__hO drop
+            l_this BasicTouchInputFactory__uget_list l_this BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX jm_add_1__hO__xTouchButtonInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -239,7 +239,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTouchInputFactory__m_updateAll_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> jret! 0 :> jx!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
@@ -251,7 +251,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicTouchInputFactory__m_updateAllList_2__pOO ( l_this l_p_list l_p_inputToGameKeyMapping -- jres )
+:: BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping ( l_this l_p_list l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_list!
     0 :> l_l_inputToGameKeyMapping!
     0 :> l_l_index!
@@ -282,7 +282,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
                 ] when
             ] when
             jx 0 = [
-                l_l_touchButtonInput l_l_inputToGameKeyMapping jm_update_1__hO drop
+                l_l_touchButtonInput l_l_inputToGameKeyMapping jm_update_1__hO__xInputToGameKeyMapping drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

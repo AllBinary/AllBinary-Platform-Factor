@@ -78,7 +78,7 @@ SYMBOL: TimedFireAI__sv_TIME 0 TimedFireAI__sv_TIME set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TimedFireAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_timeFiredInterface!
     0 :> jret! 0 :> jx!

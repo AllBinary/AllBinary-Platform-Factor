@@ -41,7 +41,7 @@ SYMBOL: PointsLayerCircularStaticPool__sinit 0 PointsLayerCircularStaticPool__si
     ] when
     jx 0 = [
         l_this PointsLayerCircularStaticPool__initFields drop
-        l_this l_l_allbinaryLayerFactoryInterface l_l_total AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI drop
+        l_this l_l_allbinaryLayerFactoryInterface l_l_total AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -63,7 +63,7 @@ SYMBOL: PointsLayerCircularStaticPool__sinit 0 PointsLayerCircularStaticPool__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PointsLayerCircularStaticPool__m_visit_1__pO ( l_this l_p_sourceLayerInterface -- jres )
+:: PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer ( l_this l_p_sourceLayerInterface -- jres )
     0 :> l_l_sourceLayerInterface!
     0 :> l_l_pointsLayer!
     0 :> l_l_scoreableInterface!
@@ -75,7 +75,7 @@ SYMBOL: PointsLayerCircularStaticPool__sinit 0 PointsLayerCircularStaticPool__si
     ] when
     jx 0 = [
         l_l_sourceLayerInterface l_l_scoreableInterface!
-        l_l_pointsLayer l_l_scoreableInterface jm_visit_1__hO drop
+        l_l_pointsLayer l_l_scoreableInterface jm_visit_1__hO__xScoreableInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

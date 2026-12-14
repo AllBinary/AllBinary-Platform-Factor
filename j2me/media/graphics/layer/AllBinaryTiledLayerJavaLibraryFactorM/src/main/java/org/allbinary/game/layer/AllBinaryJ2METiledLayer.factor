@@ -56,7 +56,7 @@ SYMBOL: AllBinaryJ2METiledLayer__sinit 0 AllBinaryJ2METiledLayer__sinit set-glob
         l_this AllBinaryJ2METiledLayer__initFields drop
         l_this l_l_tiledLayer AllBinaryJ2METiledLayer__uset_tiledLayerP drop
         l_this l_l_debugColor AllBinaryJ2METiledLayer__uset_debugColor drop
-        l_this l_l_mapTwoDArray jm_setCells_1__hA drop
+        l_this l_l_mapTwoDArray jm_setCells_1__hA__xintAA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -78,11 +78,11 @@ SYMBOL: AllBinaryJ2METiledLayer__sinit 0 AllBinaryJ2METiledLayer__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryJ2METiledLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this AllBinaryJ2METiledLayer__uget_tiledLayerP l_l_graphics jm_paint_1__hO drop
+    l_this AllBinaryJ2METiledLayer__uget_tiledLayerP l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -90,7 +90,7 @@ SYMBOL: AllBinaryJ2METiledLayer__sinit 0 AllBinaryJ2METiledLayer__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryJ2METiledLayer__m_paintDebug_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_x!
@@ -250,7 +250,7 @@ SYMBOL: AllBinaryJ2METiledLayer__sinit 0 AllBinaryJ2METiledLayer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_font jm_setFont_1__hO drop
+        l_l_graphics l_l_font jm_setFont_1__hO__xFont drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

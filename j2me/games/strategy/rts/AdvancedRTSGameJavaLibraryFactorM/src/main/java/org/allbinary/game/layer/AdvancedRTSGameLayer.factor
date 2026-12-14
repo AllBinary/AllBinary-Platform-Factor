@@ -116,7 +116,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this WaypointBehaviorBase__new_0 jm_setWaypointBehavior_1__hO drop
+        l_this WaypointBehaviorBase__new_0 jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -125,7 +125,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         l_this l_l_advancedRTSProperties jgetf_shakeListener AdvancedRTSGameLayer__uset_shakeListener drop
         l_this l_l_advancedRTSProperties jgetf_vibration AdvancedRTSGameLayer__uset_vibration drop
         l_this l_l_advancedRTSProperties jgetf_duration AdvancedRTSGameLayer__uset_duration drop
-        l_this l_l_parentLayer jm_setParentLayer_1__hO drop
+        l_this l_l_parentLayer jm_setParentLayer_1__hO__xPathFindingLayerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -147,11 +147,11 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO ( l_this l_p_geographicMapInterface -- jres )
+:: AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap ( l_this l_p_geographicMapInterface -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterface l_l_geographicMapInterface!
-    l_this l_l_geographicMapInterface RTSLayer__m_updateWaypointBehavior_1__hO drop
+    l_this l_l_geographicMapInterface RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -165,7 +165,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_initVisibility_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_advancedRTSPlayerLayerInterface!
     0 :> jret! 0 :> jx!
@@ -186,22 +186,22 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_construct_1__pO ( l_this l_p_rtsPlayerLayerInterface -- jres )
+:: AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface ( l_this l_p_rtsPlayerLayerInterface -- jres )
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> jret! 0 :> jx!
     l_p_rtsPlayerLayerInterface l_l_rtsPlayerLayerInterface!
-    l_this l_l_rtsPlayerLayerInterface RTSLayer__m_construct_1__hO drop
+    l_this l_l_rtsPlayerLayerInterface RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_rtsPlayerLayerInterface jm_initVisibility_1__hO drop
+        l_this l_l_rtsPlayerLayerInterface jm_initVisibility_1__hO__xRTSPlayerLayerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        BuildingEventHandler__s_getInstance_0 l_this jm_getWaypointBehavior_0 jm_getWaypoint_0 jm_addListenerInterface_1__hU drop
+        BuildingEventHandler__s_getInstance_0 l_this jm_getWaypointBehavior_0 jm_getWaypoint_0 jm_addListenerInterface_1__hU__xWaypointBase drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -220,7 +220,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
     ] when
     jx 0 = [
         l_this jm_isDestroyed_0 0 number= not [
-            BuildingEventHandler__s_getInstance_0 l_this jm_getWaypointBehavior_0 jm_getWaypoint_0 jm_removeListener_1__hU drop
+            BuildingEventHandler__s_getInstance_0 l_this jm_getWaypointBehavior_0 jm_getWaypoint_0 jm_removeListener_1__hU__xWaypointBase drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -237,7 +237,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                RTSLayerUtil__s_getInstance_0 l_this jm_getWaypointBehavior_0 jm_getOwnedWaypointList_0 jm_destroyAndClear_1__hU drop
+                RTSLayerUtil__s_getInstance_0 l_this jm_getWaypointBehavior_0 jm_getOwnedWaypointList_0 jm_destroyAndClear_1__hU__xBasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -255,7 +255,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_setParentLayer_1__pO ( l_this l_p_parentLayer -- jres )
+:: AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface ( l_this l_p_parentLayer -- jres )
     0 :> l_l_parentLayer!
     l_p_parentLayer l_l_parentLayer!
     l_this l_l_parentLayer AdvancedRTSGameLayer__uset_parentLayer drop
@@ -267,7 +267,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO ( l_this l_p_unitWaypointHelper -- jres )
+:: AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase ( l_this l_p_unitWaypointHelper -- jres )
     0 :> l_l_unitWaypointHelper!
     l_p_unitWaypointHelper l_l_unitWaypointHelper!
     l_this l_l_unitWaypointHelper AdvancedRTSGameLayer__uset_waypointBehaviorBase drop
@@ -321,7 +321,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_buildingChase_2__pOO ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
+:: AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
     0 :> l_l_allbinaryLayer!
     0 :> l_l_cellPosition!
     0 :> l_l_geographicMapCellPosition!
@@ -337,7 +337,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        GeographicMapDirectionUtil__s_getInstance_0 l_l_geographicMapCellPosition l_l_cellPosition jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO l_l_buildingDirection!
+        GeographicMapDirectionUtil__s_getInstance_0 l_l_geographicMapCellPosition l_l_cellPosition jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition l_l_buildingDirection!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -373,7 +373,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                        l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -389,7 +389,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                        l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -414,7 +414,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                             0 jret! 1 jx!
                         ] when
                         jx 0 = [
-                            l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                            l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -430,7 +430,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                             0 jret! 1 jx!
                         ] when
                         jx 0 = [
-                            l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                            l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -455,7 +455,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                                 0 jret! 1 jx!
                             ] when
                             jx 0 = [
-                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
@@ -471,7 +471,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                                 0 jret! 1 jx!
                             ] when
                             jx 0 = [
-                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                                l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
@@ -496,7 +496,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                                     0 jret! 1 jx!
                                 ] when
                                 jx 0 = [
-                                    l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                                    l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_RIGHT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                                     jexc get-global 0 number= not [
                                         0 jret! 1 jx!
                                     ] when
@@ -512,7 +512,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
                                     0 jret! 1 jx!
                                 ] when
                                 jx 0 = [
-                                    l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU drop
+                                    l_this jm_getGameKeyEventList_0 l_l_gameKeyEventFactory l_this Canvas__sget_LEFT jm_getInstanceForKey_2__hOU jm_add_1__hU__xGameKeyEvent drop
                                     jexc get-global 0 number= not [
                                         0 jret! 1 jx!
                                     ] when
@@ -548,7 +548,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO drop
+        l_this AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase l_l_geographicMapInterface jm_update_1__hO__xBasicGeographicMap drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -611,7 +611,7 @@ SYMBOL: AdvancedRTSGameLayer__sinit 0 AdvancedRTSGameLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSGameLayer__m_onDestroyed_1__pO ( l_this l_p_destroyedEvent -- jres )
+:: AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent ( l_this l_p_destroyedEvent -- jres )
     0 :> l_l_destroyedEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_waypoint!

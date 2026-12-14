@@ -145,7 +145,7 @@ SYMBOL: Tokenizer__sinit 0 Tokenizer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Tokenizer__m_getTokensFromString_2__pSO ( l_this l_p_string l_p_tokenVector -- jres )
+:: Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList ( l_this l_p_string l_p_tokenVector -- jres )
     0 :> l_l_string!
     0 :> l_l_tokenVector!
     0 :> l_l_index!
@@ -193,14 +193,14 @@ SYMBOL: Tokenizer__sinit 0 Tokenizer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Tokenizer__m_getTokens_1__pO ( l_this l_p_stringVector -- jres )
+:: Tokenizer__m_getTokens_1__pO__xBasicArrayList ( l_this l_p_stringVector -- jres )
     0 :> l_l_stringVector!
     0 :> l_l_tokenHashtable!
     0 :> l_l_string!
     0 :> l_l_end!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69647!
+    f :> l_jfirst_N70873!
     0 :> jret! 0 :> jx!
     l_p_stringVector l_l_stringVector!
     StdUtil__s_getInstance_0 jm_createHashtable_0 l_l_tokenHashtable!
@@ -222,12 +222,12 @@ SYMBOL: Tokenizer__sinit 0 Tokenizer__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69647!
+        t l_jfirst_N70873!
         [
-            l_jfirst_N69647 not [
+            l_jfirst_N70873 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69647!
+            f l_jfirst_N70873!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

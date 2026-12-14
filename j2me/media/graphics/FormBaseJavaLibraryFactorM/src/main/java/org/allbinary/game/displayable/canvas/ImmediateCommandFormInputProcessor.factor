@@ -71,13 +71,13 @@ SYMBOL: ImmediateCommandFormInputProcessor__sinit 0 ImmediateCommandFormInputPro
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     [
-        l_this l_l_gameKeyEvent CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO drop
+        l_this l_l_gameKeyEvent CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -117,13 +117,13 @@ SYMBOL: ImmediateCommandFormInputProcessor__sinit 0 ImmediateCommandFormInputPro
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     [
-        l_this l_l_gameKeyEvent CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO drop
+        l_this l_l_gameKeyEvent CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -163,13 +163,13 @@ SYMBOL: ImmediateCommandFormInputProcessor__sinit 0 ImmediateCommandFormInputPro
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     [
-        l_this l_l_gameKeyEvent CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO drop
+        l_this l_l_gameKeyEvent CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -209,13 +209,13 @@ SYMBOL: ImmediateCommandFormInputProcessor__sinit 0 ImmediateCommandFormInputPro
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     [
-        l_this l_l_motionGestureEvent CommandFormInputProcessor__m_onMotionGestureEvent_1__hO drop
+        l_this l_l_motionGestureEvent CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent drop
         jexc get-global 0 number= not [
             2 jx!
         ] when

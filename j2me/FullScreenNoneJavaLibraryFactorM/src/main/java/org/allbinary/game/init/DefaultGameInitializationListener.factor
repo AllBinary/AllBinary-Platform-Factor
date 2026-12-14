@@ -71,7 +71,7 @@ SYMBOL: DefaultGameInitializationListener__sinit 0 DefaultGameInitializationList
         ] when
     ] when
     jx 0 = [
-        l_l_gameInitializedEventHandler l_this jm_addListenerInterface_1__hO drop
+        l_l_gameInitializedEventHandler l_this jm_addListenerInterface_1__hO__xGameInitializedListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -93,7 +93,7 @@ SYMBOL: DefaultGameInitializationListener__sinit 0 DefaultGameInitializationList
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DefaultGameInitializationListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -105,7 +105,7 @@ SYMBOL: DefaultGameInitializationListener__sinit 0 DefaultGameInitializationList
         0 jret! 1 jx!
     ] when
     jret ;
-:: DefaultGameInitializationListener__m_onGameInitialized_1__pO ( l_this l_p_gameInitializedEvent -- jres )
+:: DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent ( l_this l_p_gameInitializedEvent -- jres )
     0 :> l_l_gameInitializedEvent!
     0 :> l_l_ON_GAME_INITIALIZED!
     0 :> l_l_commonStrings!

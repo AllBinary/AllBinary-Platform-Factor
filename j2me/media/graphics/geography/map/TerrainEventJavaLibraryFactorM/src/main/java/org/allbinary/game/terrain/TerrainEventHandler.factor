@@ -64,7 +64,7 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
     0 :> jret! 0 :> jx!
     TerrainEventHandler__clinit drop
     l_p_anyType l_l_anyType!
-    TerrainEventHandler__sget_hashtable l_l_anyType jm_get_1__hO l_l_eventHandlerCanBeNull!
+    TerrainEventHandler__sget_hashtable l_l_anyType jm_get_1__hO__xAny l_l_eventHandlerCanBeNull!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -75,7 +75,7 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                TerrainEventHandler__sget_hashtable l_l_anyType l_l_eventHandlerCanBeNull jm_put_2__hOO drop
+                TerrainEventHandler__sget_hashtable l_l_anyType l_l_eventHandlerCanBeNull jm_put_2__hOO__xAny_Any drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -113,12 +113,12 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TerrainEventHandler__m_addListener_1__pO ( l_this l_p_terrainEventListener -- jres )
+:: TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener ( l_this l_p_terrainEventListener -- jres )
     0 :> l_l_terrainEventListener!
     0 :> jret! 0 :> jx!
     l_p_terrainEventListener l_l_terrainEventListener!
-    l_this TerrainEventHandler__uget_list l_l_terrainEventListener jm_contains_1__hO 0 number= not not [
-        l_this TerrainEventHandler__uget_list l_l_terrainEventListener jm_add_1__hO drop
+    l_this TerrainEventHandler__uget_list l_l_terrainEventListener jm_contains_1__hO__xTerrainEventListener 0 number= not not [
+        l_this TerrainEventHandler__uget_list l_l_terrainEventListener jm_add_1__hO__xTerrainEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -143,16 +143,16 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
         0 jret! 1 jx!
     ] when
     jret ;
-:: TerrainEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this TerrainEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this TerrainEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -161,18 +161,18 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
         0 jret! 1 jx!
     ] when
     jret ;
-:: TerrainEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N69420!
+    f :> l_jfirst_N69463!
     0 :> l_l_terrainEventListener!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this TerrainEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N69420!
+    t l_jfirst_N69463!
     [
-        f l_jfirst_N69420!
+        f l_jfirst_N69463!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -183,7 +183,7 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_terrainEventListener l_l_eventObject jm_onTerrainEvent_1__hO drop
+                    l_l_terrainEventListener l_l_eventObject jm_onTerrainEvent_1__hO__xTerrainEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -213,7 +213,7 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO drop
+        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -222,7 +222,7 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
         0 jret! 1 jx!
     ] when
     jret ;
-:: TerrainEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_terrainEventListenerInterface!
@@ -230,7 +230,7 @@ SYMBOL: TerrainEventHandler__sv_hashtable 0 TerrainEventHandler__sv_hashtable se
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_terrainEventListenerInterface!
-    l_l_terrainEventListenerInterface l_l_eventObject jm_onTerrainEvent_1__hO drop
+    l_l_terrainEventListenerInterface l_l_eventObject jm_onTerrainEvent_1__hO__xTerrainEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

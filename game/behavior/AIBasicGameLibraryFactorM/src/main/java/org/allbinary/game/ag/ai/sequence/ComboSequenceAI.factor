@@ -59,12 +59,12 @@ SYMBOL: ComboSequenceAI__sinit 0 ComboSequenceAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ComboSequenceAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_artificialIntelligenceInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70244!
+    f :> l_jfirst_N70259!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this jm_getArtificialIntelligenceInterface_0 l_l_artificialIntelligenceInterfaceArray!
@@ -74,12 +74,12 @@ SYMBOL: ComboSequenceAI__sinit 0 ComboSequenceAI__sinit set-global
     jx 0 = [
         l_l_artificialIntelligenceInterfaceArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N70244!
+        t l_jfirst_N70259!
         [
-            l_jfirst_N70244 not [
+            l_jfirst_N70259 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70244!
+            f l_jfirst_N70259!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -90,7 +90,7 @@ SYMBOL: ComboSequenceAI__sinit 0 ComboSequenceAI__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_allBinaryLayerManager SequenceAI__m_processAI_1__hO drop
+                l_this l_l_allBinaryLayerManager SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

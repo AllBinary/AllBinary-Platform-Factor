@@ -139,13 +139,13 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_fileName l_l_bytes jm_readAsString_2__hSA jret! 1 jx!
+        l_this l_l_fileName l_l_bytes jm_readAsString_2__hSA__xString_byteA jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFileSystem__m_readAsString_2__pSA ( l_this l_p_fileName l_p_bytes -- jres )
+:: AbFileSystem__m_readAsString_2__pSA__xString_byteA ( l_this l_p_fileName l_p_bytes -- jres )
     0 :> l_l_fileName!
     0 :> l_l_bytes!
     0 :> l_l_closeable!
@@ -168,7 +168,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
             ] when
             jx 0 = [
                 l_l_idFile l_l_closeable!
-                l_l_idFile l_l_bytes jm_read_1__hA l_l_size!
+                l_l_idFile l_l_bytes jm_read_1__hA__xbyteA l_l_size!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -197,7 +197,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
     jx 0 = [
         jexc get-global l_jsave_N70261!
         0 jexc set-global
-        l_this l_l_closeable jm_close_1__hO drop
+        l_this l_l_closeable jm_close_1__hO__xAny drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -219,7 +219,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AbFileSystem__m_close_1__pO ( l_this l_p_closeable -- jres )
+:: AbFileSystem__m_close_1__pO__xAny ( l_this l_p_closeable -- jres )
     0 :> l_l_closeable!
     0 :> l_l_inputStream!
     0 :> l_l_e!

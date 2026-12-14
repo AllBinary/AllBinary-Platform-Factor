@@ -62,7 +62,7 @@ SYMBOL: TextItemUserIdentifierVisitor__sinit 0 TextItemUserIdentifierVisitor__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TextItemUserIdentifierVisitor__m_visit_1__pO ( l_this l_p_anyType -- jres )
+:: TextItemUserIdentifierVisitor__m_visit_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_value!
     0 :> l_l_charValue!

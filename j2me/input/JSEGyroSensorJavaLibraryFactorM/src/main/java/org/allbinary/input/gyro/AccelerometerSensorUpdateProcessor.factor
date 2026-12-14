@@ -61,19 +61,19 @@ SYMBOL: AccelerometerSensorUpdateProcessor__sinit 0 AccelerometerSensorUpdatePro
     ] when
     jx 0 = [
         Features__s_getInstance_0 l_l_sensorFeatureFactory jgetf_ORIENTATION_SENSORS jm_isFeature_1__hU 0 number= not [
-            AccelerometerSensorFactory__s_getInstance_0 SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 jm_setCompleteMotionGestureInputEventListener_1__hO drop
+            AccelerometerSensorFactory__s_getInstance_0 SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             Features__s_getInstance_0 l_l_sensorFeatureFactory jgetf_SIMULATED_ORIENTATION_SENSORS jm_isFeature_1__hU 0 number= not [
-                AccelerometerSensorFactory__s_getInstance_0 SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 jm_setCompleteMotionGestureInputEventListener_1__hO drop
+                AccelerometerSensorFactory__s_getInstance_0 SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
                 Features__s_getInstance_0 l_l_sensorFeatureFactory jgetf_NO_ORIENTATION jm_isFeature_1__hU 0 number= not [
-                    AccelerometerSensorFactory__s_getInstance_0 NoCompleteMotionGestureInputEventListener__s_getInstance_0 jm_setCompleteMotionGestureInputEventListener_1__hU drop
+                    AccelerometerSensorFactory__s_getInstance_0 NoCompleteMotionGestureInputEventListener__s_getInstance_0 jm_setCompleteMotionGestureInputEventListener_1__hU__xNoCompleteMotionGestureInputEventListener drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when

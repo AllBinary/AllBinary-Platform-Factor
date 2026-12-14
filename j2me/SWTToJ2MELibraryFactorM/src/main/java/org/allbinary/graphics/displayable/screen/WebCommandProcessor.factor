@@ -90,7 +90,7 @@ SYMBOL: WebCommandProcessor__sv_instance 0 WebCommandProcessor__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: WebCommandProcessor__m_process_3__pOOO ( l_this l_p_midletCommandListener l_p_command l_p_canvas -- jres )
+:: WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ( l_this l_p_midletCommandListener l_p_command l_p_canvas -- jres )
     0 :> l_l_midletCommandListener!
     0 :> l_l_command!
     0 :> l_l_canvas!
@@ -102,7 +102,7 @@ SYMBOL: WebCommandProcessor__sv_instance 0 WebCommandProcessor__sv_instance set-
     l_p_canvas l_l_canvas!
     [
         Desktop__s_isDesktopSupported_0 0 number= not [ Desktop__s_getDesktop_0 Desktop__sget_Action jgetf_BROWSE jm_isSupported_1__hU 0 number= not ] [ f ] if [
-            Desktop__s_getDesktop_0 l_this WebCommandProcessor__uget_list 0 jm_removeAt_1__hI URI__new_1 jm_browse_1__hO drop
+            Desktop__s_getDesktop_0 l_this WebCommandProcessor__uget_list 0 jm_removeAt_1__hI URI__new_1 jm_browse_1__hO__xURI drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

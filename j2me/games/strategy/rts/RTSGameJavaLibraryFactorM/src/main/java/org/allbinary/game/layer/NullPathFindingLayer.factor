@@ -111,7 +111,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_handleCost_1__pO ( l_this l_p_ownerLayer -- jres )
+:: NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface ( l_this l_p_ownerLayer -- jres )
     0 :> l_l_ownerLayer!
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
@@ -143,7 +143,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_setTarget_1__pO ( l_this l_p_targetGameLayer -- jres )
+:: NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface ( l_this l_p_targetGameLayer -- jres )
     0 :> l_l_targetGameLayer!
     0 :> jret! 0 :> jx!
     l_p_targetGameLayer l_l_targetGameLayer!
@@ -155,7 +155,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_init_2__pOO ( l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList -- jres )
+:: NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList ( l_this l_p_geographicMapCellHistory l_p_geographicMapCellPositionBasicArrayList -- jres )
     0 :> l_l_geographicMapCellHistory!
     0 :> l_l_geographicMapCellPositionBasicArrayList!
     0 :> jret! 0 :> jx!
@@ -169,7 +169,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -181,7 +181,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO ( l_this l_p_pathsList -- jres )
+:: NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList ( l_this l_p_pathsList -- jres )
     0 :> l_l_pathsList!
     0 :> jret! 0 :> jx!
     l_p_pathsList l_l_pathsList!
@@ -193,7 +193,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_teleportTo_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -283,7 +283,7 @@ SYMBOL: NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER 0 NullPathFindingLayer_
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullPathFindingLayer__m_buildingChase_2__pOO ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
+:: NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ( l_this l_p_allbinaryLayer l_p_cellPosition -- jres )
     0 :> l_l_allbinaryLayer!
     0 :> l_l_cellPosition!
     0 :> jret! 0 :> jx!

@@ -84,7 +84,7 @@ SYMBOL: DrawStringUtil__sv_instance 0 DrawStringUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DrawStringUtil__m_drawCenterString_6__pOSIIII ( l_this l_p_graphics l_p_string l_p_offset l_p_length l_p_x l_p_y -- jres )
+:: DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int ( l_this l_p_graphics l_p_string l_p_offset l_p_length l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_string!
     0 :> l_l_offset!
@@ -133,7 +133,7 @@ SYMBOL: DrawStringUtil__sv_instance 0 DrawStringUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DrawStringUtil__m_drawCenterStrings_6__pOAIIII ( l_this l_p_graphics l_p_stringArray l_p_maxWidth l_p_charHeight l_p_x l_p_y -- jres )
+:: DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int ( l_this l_p_graphics l_p_stringArray l_p_maxWidth l_p_charHeight l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_stringArray!
     0 :> l_l_maxWidth!
@@ -217,7 +217,7 @@ SYMBOL: DrawStringUtil__sv_instance 0 DrawStringUtil__sv_instance set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this l_l_graphics l_l_string l_l_offset l_l_currentLength l_l_x l_l_y l_l_index l_l_extraLines dup 1 + ji l_l_extraLines! + ji l_l_charHeight * ji + ji jm_drawCenterString_6__hOSIIII drop
+                            l_this l_l_graphics l_l_string l_l_offset l_l_currentLength l_l_x l_l_y l_l_index l_l_extraLines dup 1 + ji l_l_extraLines! + ji l_l_charHeight * ji + ji jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when

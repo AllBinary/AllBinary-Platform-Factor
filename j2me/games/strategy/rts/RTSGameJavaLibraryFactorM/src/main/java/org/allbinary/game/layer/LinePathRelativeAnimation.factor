@@ -69,7 +69,7 @@ SYMBOL: LinePathRelativeAnimation__sv_instanceC 0 LinePathRelativeAnimation__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: LinePathRelativeAnimation__m_paint_4__pOOOO ( l_this l_p_graphics l_p_point l_p_nextPoint l_p_tiledLayer -- jres )
+:: LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer ( l_this l_p_graphics l_p_point l_p_nextPoint l_p_tiledLayer -- jres )
     0 :> l_l_graphics!
     0 :> l_l_point!
     0 :> l_l_nextPoint!

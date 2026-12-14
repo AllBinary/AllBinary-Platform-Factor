@@ -78,7 +78,7 @@ SYMBOL: OpenGLESGraphicsCompositeFactory__sv_instance 0 OpenGLESGraphicsComposit
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGraphicsCompositeFactory__m_set_1__pO ( l_this l_p_openGLESGraphicsFactory -- jres )
+:: OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory ( l_this l_p_openGLESGraphicsFactory -- jres )
     0 :> l_l_openGLESGraphicsFactory!
     l_p_openGLESGraphicsFactory l_l_openGLESGraphicsFactory!
     l_this l_l_openGLESGraphicsFactory OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory drop

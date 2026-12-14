@@ -97,7 +97,7 @@ SYMBOL: TouchButtonInput__sinit 0 TouchButtonInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonInput__m_update_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> l_l_gameKey!
     0 :> l_l_e!

@@ -68,12 +68,12 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerPlacer__m_processList_1__pO ( l_this l_p_list -- jres )
+:: LayerPlacer__m_processList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_layerPlacementInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N70008!
+    f :> l_jfirst_N70066!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_l_list jm_size_0 l_l_size!
@@ -83,12 +83,12 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
     jx 0 = [
         0 l_l_layerPlacementInterface!
         0 l_l_index!
-        t l_jfirst_N70008!
+        t l_jfirst_N70066!
         [
-            l_jfirst_N70008 not [
+            l_jfirst_N70066 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70008!
+            f l_jfirst_N70066!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -99,7 +99,7 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_layerPlacementInterface jm_process_1__hO drop
+                l_this l_l_layerPlacementInterface jm_process_1__hO__xLayerPlacementInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -114,7 +114,7 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerPlacer__m_process_1__pO ( l_this l_p_layerPlacementInterface -- jres )
+:: LayerPlacer__m_process_1__pO__xLayerPlacementInterface ( l_this l_p_layerPlacementInterface -- jres )
     0 :> l_l_layerPlacementInterface!
     0 :> l_l_relativePoint!
     0 :> l_l_layerInterfaceFactory!
@@ -128,7 +128,7 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerPlacementInterface l_l_layerPlacementInterface!
-    l_this l_l_layerPlacementInterface jm_getPoint_1__hO l_l_relativePoint!
+    l_this l_l_layerPlacementInterface jm_getPoint_1__hO__xLayerPlacementInterface l_l_relativePoint!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -157,13 +157,13 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
         0 l_l_y!
         0 l_l_z!
         0 l_l_layerInterface!
-        [ jx 0 = [ l_this LayerPlacer__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_this LayerPlacer__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO l_l_point!
+        [ jx 0 = [ l_this LayerPlacer__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_this LayerPlacer__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration l_l_point!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_hashtable l_l_point jm_get_1__hO l_l_layerHashtable!
+                l_l_hashtable l_l_point jm_get_1__hO__xGPoint l_l_layerHashtable!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -187,13 +187,13 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_layerInterfaceFactory l_l_layerHashtable l_l_x l_l_y l_l_z jm_getNexInstance_4__hOIII l_l_layerInterface!
+                l_l_layerInterfaceFactory l_l_layerHashtable l_l_x l_l_y l_l_z jm_getNexInstance_4__hOIII__xABHashtable_int_int_int l_l_layerInterface!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this LayerPlacer__uget_layerInterfaceVisitor l_l_layerInterface jm_visit_1__hO drop
+                l_this LayerPlacer__uget_layerInterfaceVisitor l_l_layerInterface jm_visit_1__hO__xAllBinaryLayer drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -207,7 +207,7 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerPlacer__m_getPoint_1__pO ( l_this l_p_layerPlacementInterface -- jres )
+:: LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface ( l_this l_p_layerPlacementInterface -- jres )
     0 :> l_l_layerPlacementInterface!
     0 :> l_l_pointFactory!
     0 :> l_l_layerPlacementType!

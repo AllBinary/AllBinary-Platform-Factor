@@ -150,7 +150,7 @@ SYMBOL: InputFactory__sv_instance 0 InputFactory__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: InputFactory__m_add_2__pIO ( l_this l_p_id l_p_input -- jres )
+:: InputFactory__m_add_2__pIO__xint_Input ( l_this l_p_id l_p_input -- jres )
     0 :> l_l_id!
     0 :> l_l_input!
     0 :> jret! 0 :> jx!

@@ -65,7 +65,7 @@ SYMBOL: OpenGLTextureFactory__sv_instance 0 OpenGLTextureFactory__sv_instance se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLTextureFactory__m_load_6__pOIIOIZ ( l_this l_p_gl l_p_target l_p_level l_p_image l_p_border l_p_flip -- jres )
+:: OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean ( l_this l_p_gl l_p_target l_p_level l_p_image l_p_border l_p_flip -- jres )
     0 :> l_l_gl!
     0 :> l_l_target!
     0 :> l_l_level!

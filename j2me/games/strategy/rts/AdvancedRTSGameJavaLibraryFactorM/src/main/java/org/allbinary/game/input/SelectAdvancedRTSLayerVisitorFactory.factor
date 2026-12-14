@@ -70,7 +70,7 @@ SYMBOL: SelectAdvancedRTSLayerVisitorFactory__sv_instance 0 SelectAdvancedRTSLay
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO ( l_this l_p_selectedRTSLayersPlayerGameInput -- jres )
+:: SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput ( l_this l_p_selectedRTSLayersPlayerGameInput -- jres )
     0 :> l_l_selectedRTSLayersPlayerGameInput!
     0 :> jret! 0 :> jx!
     l_p_selectedRTSLayersPlayerGameInput l_l_selectedRTSLayersPlayerGameInput!

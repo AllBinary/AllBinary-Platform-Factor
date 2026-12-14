@@ -90,7 +90,7 @@ SYMBOL: WebCommandProcessor__sv_instance 0 WebCommandProcessor__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: WebCommandProcessor__m_process_3__pOOO ( l_this l_p_midletCommandListener l_p_command l_p_canvas -- jres )
+:: WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ( l_this l_p_midletCommandListener l_p_command l_p_canvas -- jres )
     0 :> l_l_midletCommandListener!
     0 :> l_l_command!
     0 :> l_l_canvas!

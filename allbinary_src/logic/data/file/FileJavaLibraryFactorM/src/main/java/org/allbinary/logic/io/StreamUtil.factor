@@ -79,7 +79,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: StreamUtil__m_get_3__pOOA ( l_this l_p_inputStream l_p_outputStream l_p_buffer -- jres )
+:: StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA ( l_this l_p_inputStream l_p_outputStream l_p_buffer -- jres )
     0 :> l_l_inputStream!
     0 :> l_l_outputStream!
     0 :> l_l_buffer!
@@ -90,7 +90,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
     l_p_buffer l_l_buffer!
     0 l_l_len!
     [ jx 0 = [ 1 0 number= not ] [ f ] if ] [
-        l_l_inputStream l_l_buffer 0 l_l_buffer jr_alen jm_read_3__hAII l_l_len!
+        l_l_inputStream l_l_buffer 0 l_l_buffer jr_alen jm_read_3__hAII__xbyteA_int_int l_l_len!
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -101,7 +101,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
             ] if
         ] when
         jx 0 = [
-            l_l_outputStream l_l_buffer 0 l_l_len jm_write_3__hAII drop
+            l_l_outputStream l_l_buffer 0 l_l_len jm_write_3__hAII__xbyteA_int_int drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -117,7 +117,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: StreamUtil__m_getByteArray_3__pOOA ( l_this l_p_inputStream l_p_outputStream2 l_p_byteArray -- jres )
+:: StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA ( l_this l_p_inputStream l_p_outputStream2 l_p_byteArray -- jres )
     0 :> l_l_inputStream!
     0 :> l_l_outputStream2!
     0 :> l_l_byteArray!
@@ -130,7 +130,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
     l_p_byteArray l_l_byteArray!
     l_l_outputStream2 l_l_outputStream!
     [
-        l_this l_l_inputStream l_l_outputStream l_l_byteArray jm_get_3__hOOA drop
+        l_this l_l_inputStream l_l_outputStream l_l_byteArray jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -155,7 +155,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
     jx 0 = [
         jexc get-global l_jsave_N69233!
         0 jexc set-global
-        l_this l_l_outputStream jm_close_1__hO drop
+        l_this l_l_outputStream jm_close_1__hO__xByteArrayOutputStream drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -174,7 +174,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: StreamUtil__m_close_1__pO ( l_this l_p_closeable -- jres )
+:: StreamUtil__m_close_1__pO__xCloseable ( l_this l_p_closeable -- jres )
     0 :> l_l_closeable!
     0 :> l_l_e!
     0 :> l_l_commonStrings!

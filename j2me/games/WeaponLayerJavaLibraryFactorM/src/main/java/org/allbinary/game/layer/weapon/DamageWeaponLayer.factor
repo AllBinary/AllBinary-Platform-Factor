@@ -59,7 +59,7 @@ SYMBOL: DamageWeaponLayer__sinit 0 DamageWeaponLayer__sinit set-global
     ] when
     jx 0 = [
         l_this DamageWeaponLayer__initFields drop
-        l_this 1 CollidableDamageWeaponBehavior__new_1 jm_setCollidableInferface_1__hO drop
+        l_this 1 CollidableDamageWeaponBehavior__new_1 jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

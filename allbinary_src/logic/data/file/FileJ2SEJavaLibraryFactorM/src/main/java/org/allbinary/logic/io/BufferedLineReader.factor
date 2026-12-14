@@ -40,7 +40,7 @@ SYMBOL: BufferedLineReader__sinit 0 BufferedLineReader__sinit set-global
     ] when
     jx 0 = [
         l_this BufferedLineReader__initFields drop
-        l_this l_l_file AbFileNativeUtil__s_get_1__hO FileReader__new_1 BufferedReader__new_1 BufferedLineReader__uset_tmpIn drop
+        l_this l_l_file AbFileNativeUtil__s_get_1__hO__xAbFile FileReader__new_1 BufferedReader__new_1 BufferedLineReader__uset_tmpIn drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -67,7 +67,7 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
     0 :> l_l_level!
     0 :> jret! 0 :> jx!
     l_p_level l_l_level!
-    l_this ImageCacheFactory__s_getInstance_0 l_l_level jm_initImageCache_2__hUI drop
+    l_this ImageCacheFactory__s_getInstance_0 l_l_level jm_initImageCache_2__hUI__xImageCache_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -75,7 +75,7 @@ SYMBOL: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 To
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI ( l_this l_p_imageCache l_p_level -- jres )
+:: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int ( l_this l_p_imageCache l_p_level -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_level!
     0 :> jret! 0 :> jx!

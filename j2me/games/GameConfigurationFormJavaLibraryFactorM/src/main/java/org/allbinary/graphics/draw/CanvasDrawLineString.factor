@@ -89,7 +89,7 @@ SYMBOL: CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING 0 CanvasDrawLineSt
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CanvasDrawLineString__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -114,7 +114,7 @@ SYMBOL: CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING 0 CanvasDrawLineSt
         0 jret! 1 jx!
     ] when
     jret ;
-:: CanvasDrawLineString__m_paint_3__pOSI ( l_this l_p_graphics l_p_string l_p_line -- jres )
+:: CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int ( l_this l_p_graphics l_p_string l_p_line -- jres )
     0 :> l_l_graphics!
     0 :> l_l_string!
     0 :> l_l_line!
@@ -122,12 +122,12 @@ SYMBOL: CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING 0 CanvasDrawLineSt
     l_p_graphics l_l_graphics!
     l_p_string l_l_string!
     l_p_line l_l_line!
-    l_this CanvasDrawLineString__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this CanvasDrawLineString__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this CanvasDrawLineString__uget_drawStringUtil l_l_graphics l_l_string 0 l_l_string jm_length_0 l_this CanvasDrawLineString__uget_x l_this CanvasDrawLineString__uget_y l_l_line l_this CanvasDrawLineString__uget_fontHeight * ji + ji jm_drawCenterString_6__hOSIIII drop
+        l_this CanvasDrawLineString__uget_drawStringUtil l_l_graphics l_l_string 0 l_l_string jm_length_0 l_this CanvasDrawLineString__uget_x l_this CanvasDrawLineString__uget_y l_l_line l_this CanvasDrawLineString__uget_fontHeight * ji + ji jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

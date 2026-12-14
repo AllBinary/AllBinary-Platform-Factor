@@ -85,7 +85,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LogUtil__m_putL_1__pO ( l_this l_p_log -- jres )
+:: LogUtil__m_putL_1__pO__xLog ( l_this l_p_log -- jres )
     0 :> l_l_log!
     0 :> l_l_specialMessage!
     0 :> l_l_anyType!
@@ -116,7 +116,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_specialMessage l_l_anyType l_l_functionName l_l_exception jm_put_4__hSOSO drop
+        l_this l_l_specialMessage l_l_anyType l_l_functionName l_l_exception jm_put_4__hSOSO__xString_Any_String_Any drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -125,7 +125,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LogUtil__m_putF_3__pSOS ( l_this l_p_specialMessage l_p_anyType l_p_functionName -- jres )
+:: LogUtil__m_putF_3__pSOS__xString_Any_String ( l_this l_p_specialMessage l_p_anyType l_p_functionName -- jres )
     0 :> l_l_specialMessage!
     0 :> l_l_anyType!
     0 :> l_l_functionName!
@@ -141,7 +141,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
     ] when
     jx 0 = [
         l_l_anyType jr_classNameOf 0 number= not [
-            StringMaker__new_0 l_l_anyType jr_classNameOf jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO Integer__s_toHexString_1__hI jm_append_1__hS jm_toString_0 jr_newString1 l_l_className!
+            StringMaker__new_0 l_l_anyType jr_classNameOf jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny Integer__s_toHexString_1__hI jm_append_1__hS jm_toString_0 jr_newString1 l_l_className!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -198,7 +198,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LogUtil__m_put_4__pSOSO ( l_this l_p_specialMessage l_p_anyType l_p_functionName l_p_exception -- jres )
+:: LogUtil__m_put_4__pSOSO__xString_Any_String_Any ( l_this l_p_specialMessage l_p_anyType l_p_functionName l_p_exception -- jres )
     0 :> l_l_specialMessage!
     0 :> l_l_anyType!
     0 :> l_l_functionName!
@@ -218,7 +218,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
     ] when
     jx 0 = [
         l_l_anyType jr_classNameOf 0 number= not [
-            TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO l_l_hashCodeValue!
+            TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny l_l_hashCodeValue!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -237,7 +237,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_this LogUtil__uget_logFormatUtil l_l_className l_l_functionName l_l_specialMessage l_l_exception jm_get_4__hSSSO l_l_message!
+        l_this LogUtil__uget_logFormatUtil l_l_className l_l_functionName l_l_specialMessage l_l_exception jm_get_4__hSSSO__xString_String_String_Any l_l_message!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

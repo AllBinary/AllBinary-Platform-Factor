@@ -113,7 +113,7 @@ SYMBOL: GeographicMapCellPosition__sinit 0 GeographicMapCellPosition__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPosition__m_setMidPoint_1__pO ( l_this l_p_midPoint -- jres )
+:: GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint ( l_this l_p_midPoint -- jres )
     0 :> l_l_midPoint!
     l_p_midPoint l_l_midPoint!
     l_this l_l_midPoint GeographicMapCellPosition__uset_midPoint drop

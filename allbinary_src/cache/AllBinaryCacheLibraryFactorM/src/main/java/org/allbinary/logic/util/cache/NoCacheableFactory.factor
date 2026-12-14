@@ -53,7 +53,7 @@ SYMBOL: NoCacheableFactory__sinit 0 NoCacheableFactory__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoCacheableFactory__m_getInstance_1__pO ( l_this l_p_key -- jres )
+:: NoCacheableFactory__m_getInstance_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!

@@ -55,13 +55,13 @@ SYMBOL: RTSPlayerFireGameInputProcessor__sinit 0 RTSPlayerFireGameInputProcessor
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
+:: RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_allbinaryLayerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_allbinaryLayerManager!
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput l_l_gameKeyEvent jm_addForRemoval_1__hO drop
+    l_this RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput l_l_gameKeyEvent jm_addForRemoval_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

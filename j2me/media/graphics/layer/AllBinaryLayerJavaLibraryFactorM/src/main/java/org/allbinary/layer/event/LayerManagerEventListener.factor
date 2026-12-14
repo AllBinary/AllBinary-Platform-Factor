@@ -52,15 +52,15 @@ SYMBOL: LayerManagerEventListener__sinit 0 LayerManagerEventListener__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     l_p_eventObject l_l_eventObject!
     0 ;
-:: LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO ( l_this l_p_layerManagerEvent -- jres )
+:: LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent ( l_this l_p_layerManagerEvent -- jres )
     0 :> l_l_layerManagerEvent!
     l_p_layerManagerEvent l_l_layerManagerEvent!
     0 ;
-:: LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO ( l_this l_p_layerManagerEvent -- jres )
+:: LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent ( l_this l_p_layerManagerEvent -- jres )
     0 :> l_l_layerManagerEvent!
     l_p_layerManagerEvent l_l_layerManagerEvent!
     0 ;

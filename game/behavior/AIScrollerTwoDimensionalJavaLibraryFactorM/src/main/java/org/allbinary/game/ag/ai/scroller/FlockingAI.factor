@@ -73,7 +73,7 @@ SYMBOL: FlockingAI__sinit 0 FlockingAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: FlockingAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_maxDistance!
     0 :> l_l_farAllbinaryLayer!
@@ -83,7 +83,7 @@ SYMBOL: FlockingAI__sinit 0 FlockingAI__sinit set-global
     0 :> l_l_allBinaryLayer!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N80771!
+    f :> l_jfirst_N80907!
     0 :> l_l_distance!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -109,12 +109,12 @@ SYMBOL: FlockingAI__sinit 0 FlockingAI__sinit set-global
         0 l_l_allBinaryLayer!
         0 l_l_ownerLayerInterface!
         0 l_l_index!
-        t l_jfirst_N80771!
+        t l_jfirst_N80907!
         [
-            l_jfirst_N80771 not [
+            l_jfirst_N80907 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80771!
+            f l_jfirst_N80907!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -126,7 +126,7 @@ SYMBOL: FlockingAI__sinit 0 FlockingAI__sinit set-global
             ] when
             jx 0 = [
                 l_l_allBinaryLayer jm_getType_0 WeaponLayer__s_getStaticType_0 number= not [
-                    l_this l_l_allBinaryLayer jm_getXYDistance_1__hO l_l_distance!
+                    l_this l_l_allBinaryLayer jm_getXYDistance_1__hO__xAllBinaryLayer l_l_distance!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -190,7 +190,7 @@ SYMBOL: FlockingAI__sinit 0 FlockingAI__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: FlockingAI__m_getXYDistance_1__pO ( l_this l_p_allBinaryLayer -- jres )
+:: FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer ( l_this l_p_allBinaryLayer -- jres )
     0 :> l_l_allBinaryLayer!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_xTotalDistance!

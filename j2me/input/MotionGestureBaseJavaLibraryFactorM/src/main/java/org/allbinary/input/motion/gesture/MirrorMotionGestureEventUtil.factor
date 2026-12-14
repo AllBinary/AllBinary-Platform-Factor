@@ -69,7 +69,7 @@ SYMBOL: MirrorMotionGestureEventUtil__sv_instance 0 MirrorMotionGestureEventUtil
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI ( l_this l_p_motionGestureEvent l_p_halfWidth -- jres )
+:: MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int ( l_this l_p_motionGestureEvent l_p_halfWidth -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> l_l_halfWidth!
     0 :> l_l_event!
@@ -81,7 +81,7 @@ SYMBOL: MirrorMotionGestureEventUtil__sv_instance 0 MirrorMotionGestureEventUtil
     0 :> jret! 0 :> jx!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     l_p_halfWidth l_l_halfWidth!
-    l_this MirrorMotionGestureEventUtil__uget_motionEventCircularPool l_l_motionGestureEvent jm_getMotionGesture_0 jm_getInstance_1__hU l_l_event!
+    l_this MirrorMotionGestureEventUtil__uget_motionEventCircularPool l_l_motionGestureEvent jm_getMotionGesture_0 jm_getInstance_1__hU__xMotionGestureInput l_l_event!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -116,13 +116,13 @@ SYMBOL: MirrorMotionGestureEventUtil__sv_instance 0 MirrorMotionGestureEventUtil
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_mirroredPreviousPoint jm_setPreviousPoint_1__hO drop
+        l_l_event l_l_mirroredPreviousPoint jm_setPreviousPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_event l_l_mirroredCurrentPoint jm_setCurrentPoint_1__hO drop
+        l_l_event l_l_mirroredCurrentPoint jm_setCurrentPoint_1__hO__xGPoint drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

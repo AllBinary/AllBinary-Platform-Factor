@@ -183,7 +183,7 @@ SYMBOL: Layer__sv_ID 0 Layer__sv_ID set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Layer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: Layer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_commonStrings!
     0 :> l_l_canvasStrings!
@@ -239,7 +239,7 @@ SYMBOL: Layer__sv_ID 0 Layer__sv_ID set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Layer__m_toStringAppend_1__pO ( l_this l_p_stringBuffer -- jres )
+:: Layer__m_toStringAppend_1__pO__xStringMaker ( l_this l_p_stringBuffer -- jres )
     0 :> l_l_stringBuffer!
     l_p_stringBuffer l_l_stringBuffer!
     0 ;

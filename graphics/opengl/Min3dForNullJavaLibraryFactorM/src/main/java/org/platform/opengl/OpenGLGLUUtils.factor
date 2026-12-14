@@ -55,7 +55,7 @@ SYMBOL: OpenGLGLUUtils__sv_instance 0 OpenGLGLUUtils__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLUUtils__m_makeByteBuffer_2__pOZ ( l_this l_p_bmp l_p_flip -- jres )
+:: OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean ( l_this l_p_bmp l_p_flip -- jres )
     0 :> l_l_bmp!
     0 :> l_l_flip!
     0 :> jret! 0 :> jx!
@@ -69,7 +69,7 @@ SYMBOL: OpenGLGLUUtils__sv_instance 0 OpenGLGLUUtils__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ ( l_this l_p_gl l_p_glVersion l_p_target l_p_level l_p_generateMipMap l_p_openGLESImage l_p_border l_p_flip -- jres )
+:: OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean ( l_this l_p_gl l_p_glVersion l_p_target l_p_level l_p_generateMipMap l_p_openGLESImage l_p_border l_p_flip -- jres )
     0 :> l_l_gl!
     0 :> l_l_glVersion!
     0 :> l_l_target!
@@ -95,7 +95,7 @@ SYMBOL: OpenGLGLUUtils__sv_instance 0 OpenGLGLUUtils__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ ( l_this l_p_gl l_p_glVersion l_p_target l_p_level l_p_generateMipMap l_p_bitmap l_p_border l_p_flip -- jres )
+:: OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean ( l_this l_p_gl l_p_glVersion l_p_target l_p_level l_p_generateMipMap l_p_bitmap l_p_border l_p_flip -- jres )
     0 :> l_l_gl!
     0 :> l_l_glVersion!
     0 :> l_l_target!

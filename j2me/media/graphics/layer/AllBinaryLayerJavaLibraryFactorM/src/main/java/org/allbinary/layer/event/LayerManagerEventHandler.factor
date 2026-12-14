@@ -91,12 +91,12 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEventHandler__m_addListener_1__pO ( l_this l_p_layerManagerEventListener -- jres )
+:: LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener ( l_this l_p_layerManagerEventListener -- jres )
     0 :> l_l_layerManagerEventListener!
     0 :> jret! 0 :> jx!
     l_p_layerManagerEventListener l_l_layerManagerEventListener!
-    l_this LayerManagerEventHandler__uget_list l_l_layerManagerEventListener jm_contains_1__hO 0 number= not not [
-        l_this LayerManagerEventHandler__uget_list l_l_layerManagerEventListener jm_add_1__hO drop
+    l_this LayerManagerEventHandler__uget_list l_l_layerManagerEventListener jm_contains_1__hO__xLayerManagerEventListener 0 number= not not [
+        l_this LayerManagerEventHandler__uget_list l_l_layerManagerEventListener jm_add_1__hO__xLayerManagerEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -121,16 +121,16 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this LayerManagerEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this LayerManagerEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -139,7 +139,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEventHandler__m_fireEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     f :> l_jfirst_N68378!
@@ -161,7 +161,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_layerManagerEventListener l_l_eventObject jm_onCreateLayerManagerEvent_1__hO drop
+                    l_l_layerManagerEventListener l_l_eventObject jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -191,7 +191,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO drop
+        l_this l_l_eventObject BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -200,7 +200,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEventHandler__m_fireDeleteEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
     f :> l_jfirst_N68870!
@@ -226,7 +226,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
                     2 jx!
                 ] when
                 jx 0 = [
-                    l_l_layerManagerEventListener l_l_eventObject jm_onDeleteLayerManagerEvent_1__hO drop
+                    l_l_layerManagerEventListener l_l_eventObject jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -268,7 +268,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
                 ] when
                 jx 0 = [
                     l_l_eventListenerInterface l_l_layerManagerEventListenerInterface!
-                    l_l_layerManagerEventListenerInterface l_l_eventObject jm_onDeleteLayerManagerEvent_1__hO drop
+                    l_l_layerManagerEventListenerInterface l_l_eventObject jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -303,7 +303,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManagerEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_layerManagerEventListenerInterface!
@@ -311,7 +311,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_layerManagerEventListenerInterface!
-    l_l_layerManagerEventListenerInterface l_l_eventObject jm_onCreateLayerManagerEvent_1__hO drop
+    l_l_layerManagerEventListenerInterface l_l_eventObject jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

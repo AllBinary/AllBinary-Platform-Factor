@@ -70,7 +70,7 @@ SYMBOL: ScrollMapEventHandler__sv_SINGLETON 0 ScrollMapEventHandler__sv_SINGLETO
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScrollMapEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_scrollMapEventListenerInterface!
@@ -78,7 +78,7 @@ SYMBOL: ScrollMapEventHandler__sv_SINGLETON 0 ScrollMapEventHandler__sv_SINGLETO
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_scrollMapEventListenerInterface!
-    l_l_scrollMapEventListenerInterface l_l_eventObject jm_onMoveEvent_1__hO drop
+    l_l_scrollMapEventListenerInterface l_l_eventObject jm_onMoveEvent_1__hO__xScrollMapEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

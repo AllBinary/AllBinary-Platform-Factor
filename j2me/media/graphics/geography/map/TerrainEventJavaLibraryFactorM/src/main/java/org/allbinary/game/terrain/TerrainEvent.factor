@@ -109,12 +109,12 @@ SYMBOL: TerrainEvent__sinit 0 TerrainEvent__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TerrainEvent__m_setBasicTerrainInfo_1__pO ( l_this l_p_basicTerrainInfo -- jres )
+:: TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo ( l_this l_p_basicTerrainInfo -- jres )
     0 :> l_l_basicTerrainInfo!
     l_p_basicTerrainInfo l_l_basicTerrainInfo!
     l_this l_l_basicTerrainInfo TerrainEvent__uset_basicTerrainInfo drop
     0 ;
-:: TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO ( l_this l_p_basicTerrainInfo -- jres )
+:: TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo ( l_this l_p_basicTerrainInfo -- jres )
     0 :> l_l_basicTerrainInfo!
     l_p_basicTerrainInfo l_l_basicTerrainInfo!
     l_this l_l_basicTerrainInfo TerrainEvent__uset_basicTerrainInfo drop

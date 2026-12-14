@@ -78,7 +78,7 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HashtableUtil__m_putAll_2__pOO ( l_this l_p_fromHashtable l_p_hashtable -- jres )
+:: HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable ( l_this l_p_fromHashtable l_p_hashtable -- jres )
     0 :> l_l_fromHashtable!
     0 :> l_l_hashtable!
     0 :> l_l_enumeration!
@@ -94,13 +94,13 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
     jx 0 = [
         0 l_l_keyCanBeNull!
         0 l_l_valueCanBeNull!
-        [ jx 0 = [ l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO l_l_keyCanBeNull!
+        [ jx 0 = [ l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration l_l_keyCanBeNull!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_hashtable l_l_keyCanBeNull jm_get_1__hO l_l_valueCanBeNull!
+                l_l_hashtable l_l_keyCanBeNull jm_get_1__hO__xAny l_l_valueCanBeNull!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -108,7 +108,7 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
             jx 0 = [
                 l_l_valueCanBeNull 0 number= [
                 ] [
-                    l_l_hashtable l_l_keyCanBeNull l_l_valueCanBeNull jm_put_2__hOO drop
+                    l_l_hashtable l_l_keyCanBeNull l_l_valueCanBeNull jm_put_2__hOO__xAny_Any drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -123,7 +123,7 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HashtableUtil__m_getKeysAsArray_1__pO ( l_this l_p_hashtable -- jres )
+:: HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_objectArray!
     0 :> l_l_index!
@@ -142,8 +142,8 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        [ jx 0 = [ l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_l_objectArray l_l_index dup 1 + ji l_l_index! l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO jr_aset drop
+        [ jx 0 = [ l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_l_objectArray l_l_index dup 1 + ji l_l_index! l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration jr_aset drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -159,7 +159,7 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HashtableUtil__m_getKeysAsList_1__pO ( l_this l_p_hashtable -- jres )
+:: HashtableUtil__m_getKeysAsList_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_list!
     0 :> l_l_enumeration!
@@ -176,8 +176,8 @@ SYMBOL: HashtableUtil__sv_instance 0 HashtableUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        [ jx 0 = [ l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_l_list l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO jm_add_1__hU drop
+        [ jx 0 = [ l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_l_list l_this HashtableUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration jm_add_1__hU__xAny drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

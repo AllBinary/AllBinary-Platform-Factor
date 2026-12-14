@@ -139,7 +139,7 @@ SYMBOL: PathParser__sinit 0 PathParser__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_tokens l_l_res jm_toArrayType_1__hA drop
+        l_l_tokens l_l_res jm_toArrayType_1__hA__xStringA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -360,7 +360,7 @@ SYMBOL: PathParser__sinit 0 PathParser__sinit set-global
                                         l_l_x3 l_l_curX + ji l_l_x3!
                                         l_l_y3 l_l_curY + ji l_l_y3!
                                     ] when
-                                    PGUtil__s_getInstance_0 l_l_curX l_l_curY l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_x3 l_l_y3 l_l_outX l_l_outY l_l_count l_l_maxPoints jm_flattenCubicBezier_12__hIIIIIIIIAAAI drop
+                                    PGUtil__s_getInstance_0 l_l_curX l_l_curY l_l_x1 l_l_y1 l_l_x2 l_l_y2 l_l_x3 l_l_y3 l_l_outX l_l_outY l_l_count l_l_maxPoints jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int drop
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when

@@ -86,11 +86,11 @@ SYMBOL: PlayerComposite__sinit 0 PlayerComposite__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlayerComposite__m_addPlayerListener_1__pO ( l_this l_p_playerListener -- jres )
+:: PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener ( l_this l_p_playerListener -- jres )
     0 :> l_l_playerListener!
     0 :> jret! 0 :> jx!
     l_p_playerListener l_l_playerListener!
-    l_this PlayerComposite__uget_player l_l_playerListener jm_addPlayerListener_1__hO drop
+    l_this PlayerComposite__uget_player l_l_playerListener jm_addPlayerListener_1__hO__xPlayerListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -98,11 +98,11 @@ SYMBOL: PlayerComposite__sinit 0 PlayerComposite__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PlayerComposite__m_removePlayerListener_1__pO ( l_this l_p_playerListener -- jres )
+:: PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener ( l_this l_p_playerListener -- jres )
     0 :> l_l_playerListener!
     0 :> jret! 0 :> jx!
     l_p_playerListener l_l_playerListener!
-    l_this PlayerComposite__uget_player l_l_playerListener jm_removePlayerListener_1__hO drop
+    l_this PlayerComposite__uget_player l_l_playerListener jm_removePlayerListener_1__hO__xPlayerListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

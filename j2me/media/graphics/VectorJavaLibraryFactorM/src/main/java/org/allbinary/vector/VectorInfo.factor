@@ -97,7 +97,7 @@ SYMBOL: VectorInfo__sinit 0 VectorInfo__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorInfo__m_setPoints_1__pA ( l_this l_p_points -- jres )
+:: VectorInfo__m_setPoints_1__pA__xintAA ( l_this l_p_points -- jres )
     0 :> l_l_points!
     l_p_points l_l_points!
     l_this l_l_points VectorInfo__uset_points drop

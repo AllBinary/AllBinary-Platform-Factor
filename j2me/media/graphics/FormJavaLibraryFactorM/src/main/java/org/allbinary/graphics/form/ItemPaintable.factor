@@ -52,7 +52,7 @@ SYMBOL: ItemPaintable__sinit 0 ItemPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ItemPaintable__m_paint_4__pOIII ( l_this l_p_graphics l_p_currentIndex l_p_x l_p_y -- jres )
+:: ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_currentIndex l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_currentIndex!
     0 :> l_l_x!

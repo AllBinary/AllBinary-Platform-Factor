@@ -55,7 +55,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLUtil__m_addImage_1__pO ( l_this l_p_image -- jres )
+:: OpenGLUtil__m_addImage_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!
@@ -66,7 +66,7 @@ SYMBOL: OpenGLUtil__sv_instance 0 OpenGLUtil__sv_instance set-global
     jret ;
 :: OpenGLUtil__m_clear_0 ( l_this -- jres )
     0 ;
-:: OpenGLUtil__m_addRunnable_1__pO ( l_this l_p_runnable -- jres )
+:: OpenGLUtil__m_addRunnable_1__pO__xRunnable ( l_this l_p_runnable -- jres )
     0 :> l_l_runnable!
     l_p_runnable l_l_runnable!
     0 ;

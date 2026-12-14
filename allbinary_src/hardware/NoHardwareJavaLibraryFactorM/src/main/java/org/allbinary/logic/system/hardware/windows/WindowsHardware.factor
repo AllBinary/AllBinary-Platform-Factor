@@ -204,7 +204,7 @@ SYMBOL: WindowsHardware__sinit 0 WindowsHardware__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WindowsHardware__m_compareTo_1__pO ( l_this l_p_hardwareInterface -- jres )
+:: WindowsHardware__m_compareTo_1__pO__xHardwareInterface ( l_this l_p_hardwareInterface -- jres )
     0 :> l_l_hardwareInterface!
     0 :> jret! 0 :> jx!
     l_p_hardwareInterface l_l_hardwareInterface!
@@ -213,7 +213,7 @@ SYMBOL: WindowsHardware__sinit 0 WindowsHardware__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: WindowsHardware__m_difference_1__pO ( l_this l_p_hardwareInterface -- jres )
+:: WindowsHardware__m_difference_1__pO__xHardwareInterface ( l_this l_p_hardwareInterface -- jres )
     0 :> l_l_hardwareInterface!
     0 :> jret! 0 :> jx!
     l_p_hardwareInterface l_l_hardwareInterface!

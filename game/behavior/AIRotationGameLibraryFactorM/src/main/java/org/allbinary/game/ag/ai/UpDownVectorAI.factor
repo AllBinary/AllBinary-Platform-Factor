@@ -85,7 +85,7 @@ SYMBOL: UpDownVectorAI__sinit 0 UpDownVectorAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UpDownVectorAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_y!
     0 :> l_l_basicDecimal!
@@ -139,7 +139,7 @@ SYMBOL: UpDownVectorAI__sinit 0 UpDownVectorAI__sinit set-global
                 ] when
             ] [
                 l_this 0 UpDownVectorAI__uset_index drop
-                l_this l_l_allBinaryLayerManager jm_processAI_1__hO drop
+                l_this l_l_allBinaryLayerManager jm_processAI_1__hO__xAllBinaryLayerManager drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

@@ -53,7 +53,7 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_startIndex -- jres )
+:: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_startIndex -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerInterface!
     0 :> l_l_startIndex!
@@ -64,7 +64,7 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
     0 :> l_l_collidableInterfaceCompositeInterface2!
     0 :> l_l_collidableBase2!
     0 :> l_l_index!
-    f :> l_jfirst_N70569!
+    f :> l_jfirst_N70584!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_p_layerInterface l_l_layerInterface!
@@ -75,7 +75,7 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_collidableBase l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO 0 number= not [
+        l_l_collidableBase l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO__xCollidableCompositeLayer 0 number= not [
             l_this jm_getLayerManager_0 l_l_layerManager!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
@@ -90,12 +90,12 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
                 0 l_l_collidableInterfaceCompositeInterface2!
                 0 l_l_collidableBase2!
                 l_l_startIndex 1 + ji l_l_index!
-                t l_jfirst_N70569!
+                t l_jfirst_N70584!
                 [
-                    l_jfirst_N70569 not [
+                    l_jfirst_N70584 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N70569!
+                    f l_jfirst_N70584!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -112,13 +112,13 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO 0 number= not [ l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_isCollision_2__hOO 0 number= not ] [ f ] if [
-                            l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_collide_2__hOO drop
+                        l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO__xCollidableCompositeLayer 0 number= not [ l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer 0 number= not ] [ f ] if [
+                            l_l_collidableBase l_l_collidableInterfaceCompositeInterface l_l_collidableInterfaceCompositeInterface2 jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface2 l_l_collidableInterfaceCompositeInterface jm_collide_2__hOO drop
+                                l_l_collidableBase2 l_l_collidableInterfaceCompositeInterface2 l_l_collidableInterfaceCompositeInterface jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when
@@ -137,7 +137,7 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
         0 jret! 1 jx!
     ] when
     jret ;
-:: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO ( l_this l_p_layerInterface -- jres )
+:: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

@@ -114,12 +114,12 @@ SYMBOL: BasicPlayer__sv_CONTROL_TYPE 0 BasicPlayer__sv_CONTROL_TYPE set-global
     jret ;
 :: BasicPlayer__m_close_0 ( l_this -- jres )
     0 ;
-:: BasicPlayer__m_addPlayerListener_1__pO ( l_this l_p_playerListener -- jres )
+:: BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener ( l_this l_p_playerListener -- jres )
     0 :> l_l_playerListener!
     0 :> jret! 0 :> jx!
     l_p_playerListener l_l_playerListener!
-    l_this BasicPlayer__uget_listenersList l_l_playerListener jm_contains_1__hO 0 number= not not [
-        l_this BasicPlayer__uget_listenersList l_l_playerListener jm_add_1__hO drop
+    l_this BasicPlayer__uget_listenersList l_l_playerListener jm_contains_1__hO__xPlayerListener 0 number= not not [
+        l_this BasicPlayer__uget_listenersList l_l_playerListener jm_add_1__hO__xPlayerListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -128,11 +128,11 @@ SYMBOL: BasicPlayer__sv_CONTROL_TYPE 0 BasicPlayer__sv_CONTROL_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicPlayer__m_removePlayerListener_1__pO ( l_this l_p_playerListener -- jres )
+:: BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener ( l_this l_p_playerListener -- jres )
     0 :> l_l_playerListener!
     0 :> jret! 0 :> jx!
     l_p_playerListener l_l_playerListener!
-    l_this BasicPlayer__uget_listenersList l_l_playerListener jm_remove_1__hO drop
+    l_this BasicPlayer__uget_listenersList l_l_playerListener jm_remove_1__hO__xPlayerListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

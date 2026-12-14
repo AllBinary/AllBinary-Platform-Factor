@@ -175,26 +175,26 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyCanvas__m_isCommand_1__pO ( l_this l_p_command -- jres )
+:: MyCanvas__m_isCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
-    l_this MyCanvas__uget_commandStack l_l_command jm_contains_1__hO jret! 1 jx!
+    l_this MyCanvas__uget_commandStack l_l_command jm_contains_1__hO__xCommand jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyCanvas__m_addCommand_1__pO ( l_this l_p_command -- jres )
+:: MyCanvas__m_addCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
-    l_this MyCanvas__uget_commandStack l_l_command jm_contains_1__hO 0 number= not not [
-        l_this MyCanvas__uget_commandStack l_l_command jm_push_1__hO drop
+    l_this MyCanvas__uget_commandStack l_l_command jm_contains_1__hO__xCommand 0 number= not not [
+        l_this MyCanvas__uget_commandStack l_l_command jm_push_1__hO__xCommand drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this l_l_command Canvas__m_addCommand_1__hO drop
+            l_this l_l_command Canvas__m_addCommand_1__hO__xCommand drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -204,16 +204,16 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyCanvas__m_removeCommand_1__pO ( l_this l_p_command -- jres )
+:: MyCanvas__m_removeCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
-    l_this MyCanvas__uget_commandStack l_l_command jm_removeElement_1__hO drop
+    l_this MyCanvas__uget_commandStack l_l_command jm_removeElement_1__hO__xCommand drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_command Canvas__m_removeCommand_1__hO drop
+        l_this l_l_command Canvas__m_removeCommand_1__hO__xCommand drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -225,7 +225,7 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
 :: MyCanvas__m_removeAllCommands_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80596!
+    f :> l_jfirst_N80708!
     0 :> jret! 0 :> jx!
     l_this MyCanvas__uget_commandStack jm_size_0 l_l_size!
     jexc get-global 0 number= not [
@@ -233,17 +233,17 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N80596!
+        t l_jfirst_N80708!
         [
-            l_jfirst_N80596 not [
+            l_jfirst_N80708 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80596!
+            f l_jfirst_N80708!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_this MyCanvas__uget_commandStack jm_pop_0 Canvas__m_removeCommand_1__hO drop
+                l_this l_this MyCanvas__uget_commandStack jm_pop_0 Canvas__m_removeCommand_1__hO__xCommand drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -258,11 +258,11 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyCanvas__m_setCommandListener_1__pO ( l_this l_p_l -- jres )
+:: MyCanvas__m_setCommandListener_1__pO__xCommandListener ( l_this l_p_l -- jres )
     0 :> l_l_l!
     0 :> jret! 0 :> jx!
     l_p_l l_l_l!
-    l_this l_l_l Canvas__m_setCommandListener_1__hO drop
+    l_this l_l_l Canvas__m_setCommandListener_1__hO__xCommandListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -361,15 +361,15 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: MyCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: MyCanvas__m_draw_1__pO ( l_this l_p_graphics -- jres )
+:: MyCanvas__m_draw_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: MyCanvas__m_hasChild_1__pO ( l_this l_p_displayable -- jres )
+:: MyCanvas__m_hasChild_1__pO__xMyCanvas ( l_this l_p_displayable -- jres )
     0 :> l_l_displayable!
     0 :> jret! 0 :> jx!
     l_p_displayable l_l_displayable!
@@ -453,7 +453,7 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyCanvas__m_nextSong_3__pOII ( l_this l_p_nextSongSound l_p_leftVolume l_p_rightVolume -- jres )
+:: MyCanvas__m_nextSong_3__pOII__xSound_int_int ( l_this l_p_nextSongSound l_p_leftVolume l_p_rightVolume -- jres )
     0 :> l_l_nextSongSound!
     0 :> l_l_leftVolume!
     0 :> l_l_rightVolume!

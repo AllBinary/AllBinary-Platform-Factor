@@ -65,7 +65,7 @@ SYMBOL: PreGameLockablePaintable__sinit 0 PreGameLockablePaintable__sinit set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PreGameLockablePaintable__m_paint_4__pOIII ( l_this l_p_graphics l_p_currentIndex l_p_x l_p_y -- jres )
+:: PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_currentIndex l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_currentIndex!
     0 :> l_l_x!
@@ -76,7 +76,7 @@ SYMBOL: PreGameLockablePaintable__sinit 0 PreGameLockablePaintable__sinit set-gl
     l_p_x l_l_x!
     l_p_y l_l_y!
     LockedUtil__s_getInstance_0 jm_isLocked_0 0 number= not [ l_this jm_getPaintableForm_0 jm_getSelectedIndex_0 l_this jm_getLockedIndex_0 >= ] [ f ] if [
-        l_this jm_getAnimation_0 l_l_graphics l_this jm_getPaintableForm_0 jm_getDx_0 l_this PreGameLockablePaintable__uget_halfWidth - ji l_this jm_getPaintableForm_0 jm_getDy_0 34 + ji jm_paintXY_3__hOII drop
+        l_this jm_getAnimation_0 l_l_graphics l_this jm_getPaintableForm_0 jm_getDx_0 l_this PreGameLockablePaintable__uget_halfWidth - ji l_this jm_getPaintableForm_0 jm_getDy_0 34 + ji jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

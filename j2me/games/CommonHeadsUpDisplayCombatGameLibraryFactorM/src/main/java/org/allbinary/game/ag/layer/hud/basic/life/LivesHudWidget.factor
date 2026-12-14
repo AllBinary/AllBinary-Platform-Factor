@@ -84,14 +84,14 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LivesHudWidget__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: LivesHudWidget__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_maxLives!
     0 :> l_l_index!
     f :> l_jfirst_N69809!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO drop
+    l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -128,11 +128,11 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LivesHudWidget__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> jret! 0 :> jx!
     l_p_displayChangeEvent l_l_displayChangeEvent!
-    l_this l_l_displayChangeEvent BasicHud__m_onDisplayChangeEvent_1__hO drop
+    l_this l_l_displayChangeEvent BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -154,13 +154,13 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LivesHudWidget__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: LivesHudWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
     f :> l_jfirst_N70275!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this LivesHudWidget__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this LivesHudWidget__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -173,7 +173,7 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
                 2 jx!
             ] when
             jx 0 = [
-                l_this LivesHudWidget__uget_animationInterface l_l_graphics l_this LivesHudWidget__uget_xArray l_l_index jr_aget l_this jm_getY_0 jm_paintXY_3__hOII drop
+                l_this LivesHudWidget__uget_animationInterface l_l_graphics l_this LivesHudWidget__uget_xArray l_l_index jr_aget l_this jm_getY_0 jm_paintXY_3__hOII__xGraphics_int_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -188,7 +188,7 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LivesHudWidget__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: LivesHudWidget__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

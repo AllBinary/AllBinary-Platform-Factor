@@ -87,7 +87,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
     l_this l_l_allBinaryGameLayerManager WaypointBase__uset_allBinaryGameLayerManagerP drop
@@ -99,7 +99,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -111,7 +111,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_getPathFindingInfo_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -123,7 +123,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_getPathsList_3__pOOO ( l_this l_p_geographicMapCellPosition l_p_pathFindingInfo l_p_multipassState -- jres )
+:: WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState ( l_this l_p_geographicMapCellPosition l_p_pathFindingInfo l_p_multipassState -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_multipassState!
@@ -139,7 +139,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_getPathsListRunnable_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -151,7 +151,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_getPathsListFromCacheOnly_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -163,7 +163,7 @@ SYMBOL: WaypointBase__sv_NULL_WAYPOINT_BASE 0 WaypointBase__sv_NULL_WAYPOINT_BAS
         0 jret! 1 jx!
     ] when
     jret ;
-:: WaypointBase__m_visit_1__pO ( l_this l_p_unitLayer -- jres )
+:: WaypointBase__m_visit_1__pO__xPathFindingLayerInterface ( l_this l_p_unitLayer -- jres )
     0 :> l_l_unitLayer!
     l_p_unitLayer l_l_unitLayer!
     0 ;

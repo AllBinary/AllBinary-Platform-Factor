@@ -83,7 +83,7 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PopupMenuInputProcessor__m_init_1__pO ( l_this l_p_rectangle -- jres )
+:: PopupMenuInputProcessor__m_init_1__pO__xRectangle ( l_this l_p_rectangle -- jres )
     0 :> l_l_rectangle!
     l_p_rectangle l_l_rectangle!
     l_this l_l_rectangle PopupMenuInputProcessor__uset_rectangle drop
@@ -122,7 +122,7 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
     0 :> l_l_key!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N82819!
+    f :> l_jfirst_N82909!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -146,12 +146,12 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
             0 l_l_key!
             0 l_l_gameKeyEvent!
             0 l_l_index!
-            t l_jfirst_N82819!
+            t l_jfirst_N82909!
             [
-                l_jfirst_N82819 not [
+                l_jfirst_N82909 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N82819!
+                f l_jfirst_N82909!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -235,7 +235,7 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_motionGestureEvent jm_processMotionInput_1__hO drop
+                l_this l_l_motionGestureEvent jm_processMotionInput_1__hO__xMotionGestureEvent drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -255,7 +255,7 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PopupMenuInputProcessor__m_processMotionInput_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> l_l_touchMotionGestureFactory!
     0 :> l_l_motionGestureInput!

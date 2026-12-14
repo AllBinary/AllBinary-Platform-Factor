@@ -108,7 +108,7 @@ SYMBOL: HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND 0 HighScoreUtil__sv_SUBMIT_TEXT
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoreUtil__m_setHighScoresArray_1__pA ( l_this l_p_highScoresArray -- jres )
+:: HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA ( l_this l_p_highScoresArray -- jres )
     0 :> l_l_highScoresArray!
     0 :> jret! 0 :> jx!
     l_p_highScoresArray l_l_highScoresArray!
@@ -145,7 +145,7 @@ SYMBOL: HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND 0 HighScoreUtil__sv_SUBMIT_TEXT
     0 :> l_l_highScores!
     0 :> l_l_highScoresAsString!
     0 :> l_l_index!
-    f :> l_jfirst_N80081!
+    f :> l_jfirst_N80167!
     0 :> jret! 0 :> jx!
     l_this HighScoreUtil__uget_logUtil StringMaker__new_0 l_this HighScoreUtil__uget_commonStrings jgetf_START jm_append_1__hS StringUtil__s_getInstance_0 l_this HighScoreUtil__uget_highScore jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "saveHighScore" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
@@ -173,12 +173,12 @@ SYMBOL: HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND 0 HighScoreUtil__sv_SUBMIT_TEXT
         0 l_l_highScores!
         0 l_l_highScoresAsString!
         0 l_l_index!
-        t l_jfirst_N80081!
+        t l_jfirst_N80167!
         [
-            l_jfirst_N80081 not [
+            l_jfirst_N80167 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80081!
+            f l_jfirst_N80167!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -222,7 +222,7 @@ SYMBOL: HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND 0 HighScoreUtil__sv_SUBMIT_TEXT
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoreUtil__m_submit_1__pO ( l_this l_p_myCanvas -- jres )
+:: HighScoreUtil__m_submit_1__pO__xMyCanvas ( l_this l_p_myCanvas -- jres )
     0 :> l_l_myCanvas!
     0 :> l_l_commandListener!
     0 :> jret! 0 :> jx!

@@ -61,26 +61,26 @@ SYMBOL: ArrayAI__sinit 0 ArrayAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ArrayAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70194!
+    f :> l_jfirst_N70209!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this ArrayAI__uget_artificialIntelligenceInterfaceArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N70194!
+    t l_jfirst_N70209!
     [
-        l_jfirst_N70194 not [
+        l_jfirst_N70209 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N70194!
+        f l_jfirst_N70209!
         l_l_index l_l_size < not [
             2 jx!
         ] when
         jx 0 = [
-            l_this ArrayAI__uget_artificialIntelligenceInterfaceArray l_l_index jr_aget l_l_allBinaryLayerManager jm_processAI_1__hO drop
+            l_this ArrayAI__uget_artificialIntelligenceInterfaceArray l_l_index jr_aget l_l_allBinaryLayerManager jm_processAI_1__hO__xAllBinaryLayerManager drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

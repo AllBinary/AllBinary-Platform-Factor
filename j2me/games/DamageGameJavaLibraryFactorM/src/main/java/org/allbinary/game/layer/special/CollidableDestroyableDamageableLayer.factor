@@ -168,11 +168,11 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     l_this l_l_y CollidableDestroyableDamageableLayer__uset_initY drop
     l_this l_l_z CollidableDestroyableDamageableLayer__uset_initZ drop
     0 ;
-:: CollidableDestroyableDamageableLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics CollidableCompositeLayer__m_paint_1__hO drop
+    l_this l_l_graphics CollidableCompositeLayer__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -223,12 +223,12 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA ( l_this l_p_teamInterface -- jres )
+:: CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA ( l_this l_p_teamInterface -- jres )
     0 :> l_l_teamInterface!
     l_p_teamInterface l_l_teamInterface!
     l_this l_l_teamInterface CollidableDestroyableDamageableLayer__uset_groupInterface drop
     0 ;
-:: CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
@@ -295,37 +295,37 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     0 ;
 :: CollidableDestroyableDamageableLayer__m_strafeRight_0 ( l_this -- jres )
     0 ;
-:: CollidableDestroyableDamageableLayer__m_fire_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_special1_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_special2_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_special3_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_special4_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_special5_2__pOO ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent ( l_this l_p_layerManager l_p_gameKeyEvent -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     l_p_layerManager l_l_layerManager!
@@ -347,7 +347,7 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     0 :> l_l_xAnalogValue!
     l_p_xAnalogValue l_l_xAnalogValue!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI ( l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue -- jres )
+:: CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ( l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_xAnalogValue!
@@ -355,7 +355,7 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_p_xAnalogValue l_l_xAnalogValue!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI ( l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue -- jres )
+:: CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ( l_this l_p_layerManager l_p_gameKeyEvent l_p_xAnalogValue -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_xAnalogValue!
@@ -363,7 +363,7 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_p_xAnalogValue l_l_xAnalogValue!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO ( l_this l_p_destroyedEvent -- jres )
+:: CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent ( l_this l_p_destroyedEvent -- jres )
     0 :> l_l_destroyedEvent!
     l_p_destroyedEvent l_l_destroyedEvent!
     0 ;
@@ -374,16 +374,16 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO ( l_this l_p_pickupBehavior -- jres )
+:: CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior ( l_this l_p_pickupBehavior -- jres )
     0 :> l_l_pickupBehavior!
     l_p_pickupBehavior l_l_pickupBehavior!
     l_this l_l_pickupBehavior CollidableDestroyableDamageableLayer__uset_pickupBehavior drop
     0 ;
-:: CollidableDestroyableDamageableLayer__m_addPart_1__pO ( l_this l_p_pickedUpLayerInterfaceFactoryInterface -- jres )
+:: CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface ( l_this l_p_pickedUpLayerInterfaceFactoryInterface -- jres )
     0 :> l_l_pickedUpLayerInterfaceFactoryInterface!
     l_p_pickedUpLayerInterfaceFactoryInterface l_l_pickedUpLayerInterfaceFactoryInterface!
     0 ;
-:: CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA ( l_this l_p_partInterfaceArray -- jres )
+:: CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA ( l_this l_p_partInterfaceArray -- jres )
     0 :> l_l_partInterfaceArray!
     l_p_partInterfaceArray l_l_partInterfaceArray!
     l_this l_l_partInterfaceArray CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP drop
@@ -395,14 +395,14 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO ( l_this l_p_stringBuffer -- jres )
+:: CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker ( l_this l_p_stringBuffer -- jres )
     0 :> l_l_stringBuffer!
     0 :> l_l_commonSeps!
     0 :> l_l_positionStrings!
     0 :> l_l_groupInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N81261!
+    f :> l_jfirst_N82082!
     0 :> l_l_pickupBehavior!
     0 :> jret! 0 :> jx!
     l_p_stringBuffer l_l_stringBuffer!
@@ -417,7 +417,7 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
         ] when
     ] when
     jx 0 = [
-        l_this l_l_stringBuffer CollidableCompositeLayer__m_toStringAppend_1__hO drop
+        l_this l_l_stringBuffer CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -437,12 +437,12 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     jx 0 = [
         l_l_groupInterfaceArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N81261!
+        t l_jfirst_N82082!
         [
-            l_jfirst_N81261 not [
+            l_jfirst_N82082 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N81261!
+            f l_jfirst_N82082!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -568,7 +568,7 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_stringBuffer jm_toStringAppend_1__hO drop
+        l_this l_l_stringBuffer jm_toStringAppend_1__hO__xStringMaker drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

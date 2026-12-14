@@ -102,13 +102,13 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_raceTrackGeographicMapCellType!
     0 :> l_l_raceTrackGeographicMapCellTypeFactory!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO l_l_raceTrackGeographicMapCellType!
+    l_this RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition l_l_raceTrackGeographicMapCellType!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -125,7 +125,7 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackDropCellPositionGenerator__m_update_2__pOO ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
+:: RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ( l_this l_p_allBinaryGameLayerManager l_p_geographicMapInterface -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_baseRaceTrackGeographicMap!
@@ -195,10 +195,10 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
             jx 0 = [
                 0 l_l_total!
                 l_l_index l_l_ahead!
-                [ jx 0 = [ l_this l_l_trackedList l_l_ahead jm_get_1__hI jm_isDropAllowedAt_1__hO 0 number= not ] [ f ] if ] [
+                [ jx 0 = [ l_this l_l_trackedList l_l_ahead jm_get_1__hI jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition 0 number= not ] [ f ] if ] [
                     l_l_total 1 + ji l_l_total!
                     l_l_total l_this RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY > [
-                        l_this RaceTrackDropCellPositionGenerator__uget_list l_l_geographicMapCellPosition jm_add_1__hO drop
+                        l_this RaceTrackDropCellPositionGenerator__uget_list l_l_geographicMapCellPosition jm_add_1__hO__xGeographicMapCellPosition drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -241,7 +241,7 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_allBinaryGameLayerManager l_l_index jm_drop_2__hOI drop
+                l_this l_l_allBinaryGameLayerManager l_l_index jm_drop_2__hOI__xAllBinaryGameLayerManager_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -256,7 +256,7 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackDropCellPositionGenerator__m_processTick_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
@@ -267,7 +267,7 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_this l_l_allBinaryLayerManager l_l_index jm_drop_2__hOI drop
+            l_this l_l_allBinaryLayerManager l_l_index jm_drop_2__hOI__xAllBinaryLayerManager_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -277,7 +277,7 @@ SYMBOL: RaceTrackDropCellPositionGenerator__sinit 0 RaceTrackDropCellPositionGen
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackDropCellPositionGenerator__m_drop_2__pOI ( l_this l_p_allBinaryLayerManager l_p_index -- jres )
+:: RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int ( l_this l_p_allBinaryLayerManager l_p_index -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!

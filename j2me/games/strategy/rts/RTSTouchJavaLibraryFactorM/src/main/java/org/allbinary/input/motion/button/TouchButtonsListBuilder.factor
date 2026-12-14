@@ -61,7 +61,7 @@ SYMBOL: TouchButtonsListBuilder__sinit 0 TouchButtonsListBuilder__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonsListBuilder__m_addList_1__pO ( l_this l_p_list -- jres )
+:: TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_baseTouchInput!
@@ -92,7 +92,7 @@ SYMBOL: TouchButtonsListBuilder__sinit 0 TouchButtonsListBuilder__sinit set-glob
                 ] when
             ] when
             jx 0 = [
-                l_l_list l_l_baseTouchInput jm_getList_0 jm_addAllList_1__hU drop
+                l_l_list l_l_baseTouchInput jm_getList_0 jm_addAllList_1__hU__xBasicArrayList drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -107,11 +107,11 @@ SYMBOL: TouchButtonsListBuilder__sinit 0 TouchButtonsListBuilder__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonsListBuilder__m_add_1__pO ( l_this l_p_baseTouchInput -- jres )
+:: TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput ( l_this l_p_baseTouchInput -- jres )
     0 :> l_l_baseTouchInput!
     0 :> jret! 0 :> jx!
     l_p_baseTouchInput l_l_baseTouchInput!
-    l_this TouchButtonsListBuilder__uget_baseTouchInputList l_l_baseTouchInput jm_add_1__hO drop
+    l_this TouchButtonsListBuilder__uget_baseTouchInputList l_l_baseTouchInput jm_add_1__hO__xBaseTouchInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

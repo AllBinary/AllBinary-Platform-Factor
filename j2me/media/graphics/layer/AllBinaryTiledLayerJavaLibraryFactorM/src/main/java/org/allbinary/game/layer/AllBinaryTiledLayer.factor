@@ -99,7 +99,7 @@ SYMBOL: AllBinaryTiledLayer__sinit 0 AllBinaryTiledLayer__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryTiledLayer__m_setCells_1__pA ( l_this l_p_mapTwoDArray -- jres )
+:: AllBinaryTiledLayer__m_setCells_1__pA__xintAA ( l_this l_p_mapTwoDArray -- jres )
     0 :> l_l_mapTwoDArray!
     0 :> l_l_stringBuffer!
     0 :> l_l_rows!
@@ -224,7 +224,7 @@ SYMBOL: AllBinaryTiledLayer__sinit 0 AllBinaryTiledLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryTiledLayer__m_updateCells_3__pAII ( l_this l_p_mapTwoDArray l_p_fromTileId l_p_toTileId -- jres )
+:: AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int ( l_this l_p_mapTwoDArray l_p_fromTileId l_p_toTileId -- jres )
     0 :> l_l_mapTwoDArray!
     0 :> l_l_fromTileId!
     0 :> l_l_toTileId!
@@ -307,11 +307,11 @@ SYMBOL: AllBinaryTiledLayer__sinit 0 AllBinaryTiledLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryTiledLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryTiledLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
-:: AllBinaryTiledLayer__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

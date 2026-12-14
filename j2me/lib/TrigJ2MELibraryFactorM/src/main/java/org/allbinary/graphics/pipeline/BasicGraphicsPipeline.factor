@@ -65,7 +65,7 @@ SYMBOL: BasicGraphicsPipeline__sinit 0 BasicGraphicsPipeline__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicGraphicsPipeline__m_setInitMatrix_1__pO ( l_this l_p_points -- jres )
+:: BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList ( l_this l_p_points -- jres )
     0 :> l_l_points!
     l_p_points l_l_points!
     l_this l_l_points BasicGraphicsPipeline__uset_pointBasicArrayList drop
@@ -120,12 +120,12 @@ SYMBOL: BasicGraphicsPipeline__sinit 0 BasicGraphicsPipeline__sinit set-global
             ] when
             jx 0 = [
                 l_l_secondPoint jm_getX_0 1000 number= not [
-                    l_l_newBasicArrayList l_l_pointFactory l_l_secondPoint jm_getX_0 l_l_x + ji l_l_secondPoint jm_getY_0 l_l_y + ji jm_createXY_2__hII jm_add_1__hU drop
+                    l_l_newBasicArrayList l_l_pointFactory l_l_secondPoint jm_getX_0 l_l_x + ji l_l_secondPoint jm_getY_0 l_l_y + ji jm_createXY_2__hII jm_add_1__hU__xGPoint drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] [
-                    l_l_newBasicArrayList l_l_secondPoint jm_add_1__hO drop
+                    l_l_newBasicArrayList l_l_secondPoint jm_add_1__hO__xGPoint drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -142,7 +142,7 @@ SYMBOL: BasicGraphicsPipeline__sinit 0 BasicGraphicsPipeline__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGraphicsPipeline__m_rotateToAngle_1__pO ( l_this l_p_angle -- jres )
+:: BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle ( l_this l_p_angle -- jres )
     0 :> l_l_angle!
     0 :> jret! 0 :> jx!
     l_p_angle l_l_angle!
@@ -247,13 +247,13 @@ SYMBOL: BasicGraphicsPipeline__sinit 0 BasicGraphicsPipeline__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_newBasicArrayList l_l_point jm_add_1__hO drop
+                        l_l_newBasicArrayList l_l_point jm_add_1__hO__xGPoint drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                 ] [
-                    l_l_newBasicArrayList l_l_secondPoint jm_add_1__hO drop
+                    l_l_newBasicArrayList l_l_secondPoint jm_add_1__hO__xGPoint drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -341,13 +341,13 @@ SYMBOL: BasicGraphicsPipeline__sinit 0 BasicGraphicsPipeline__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_newBasicArrayList l_l_point jm_add_1__hO drop
+                        l_l_newBasicArrayList l_l_point jm_add_1__hO__xGPoint drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                 ] [
-                    l_l_newBasicArrayList l_l_secondPoint jm_add_1__hO drop
+                    l_l_newBasicArrayList l_l_secondPoint jm_add_1__hO__xGPoint drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

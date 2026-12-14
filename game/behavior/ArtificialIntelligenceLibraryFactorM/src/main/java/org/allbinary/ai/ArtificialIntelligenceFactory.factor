@@ -52,7 +52,7 @@ SYMBOL: ArtificialIntelligenceFactory__sinit 0 ArtificialIntelligenceFactory__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ArtificialIntelligenceFactory__m_getInstance_1__pO ( l_this l_p_anyType -- jres )
+:: ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!

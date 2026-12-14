@@ -92,7 +92,7 @@ SYMBOL: ImageAnimationFactory__sinit 0 ImageAnimationFactory__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_openGLUtil l_l_scaledImage jm_addImage_1__hO l_l_scaledImage!
+        l_l_openGLUtil l_l_scaledImage jm_addImage_1__hO__xImage l_l_scaledImage!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

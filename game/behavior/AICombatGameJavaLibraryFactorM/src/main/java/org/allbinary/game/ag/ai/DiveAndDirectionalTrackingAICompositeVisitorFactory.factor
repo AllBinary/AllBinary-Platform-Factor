@@ -52,7 +52,7 @@ SYMBOL: DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit 0 DiveAndDire
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO ( l_this l_p_diveBombAI -- jres )
+:: DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI ( l_this l_p_diveBombAI -- jres )
     0 :> l_l_diveBombAI!
     0 :> jret! 0 :> jx!
     l_p_diveBombAI l_l_diveBombAI!

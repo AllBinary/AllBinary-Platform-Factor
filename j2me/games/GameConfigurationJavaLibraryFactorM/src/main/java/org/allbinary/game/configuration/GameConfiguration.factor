@@ -99,7 +99,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_this l_l_defaultValue jm_setDefaultValue_1__hO drop
+        l_this l_l_defaultValue jm_setDefaultValue_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -111,13 +111,13 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_this l_l_minValue jm_setMinValue_1__hO drop
+        l_this l_l_minValue jm_setMinValue_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_maxValue jm_setMaxValue_1__hO drop
+        l_this l_l_maxValue jm_setMaxValue_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -145,7 +145,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameConfiguration__m_setValue_1__pO ( l_this l_p_value -- jres )
+:: GameConfiguration__m_setValue_1__pO__xInteger ( l_this l_p_value -- jres )
     0 :> l_l_value!
     0 :> l_l_oldValue!
     0 :> jret! 0 :> jx!
@@ -153,7 +153,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
     l_this GameConfiguration__uget_value l_l_value number= not [
         l_this GameConfiguration__uget_value l_l_oldValue!
         l_this l_l_value GameConfiguration__uset_value drop
-        GameFeatureEventHandler__s_getInstance_0 l_this StringMaker__new_0 l_this GameConfiguration__uget_name jm_append_1__hS " value: from: " jr_str jm_append_1__hS l_l_oldValue jm_intValue_0 jm_appendint_1__hI " to " jr_str jm_append_1__hS l_this GameConfiguration__uget_value jm_intValue_0 jm_appendint_1__hI jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO drop
+        GameFeatureEventHandler__s_getInstance_0 l_this StringMaker__new_0 l_this GameConfiguration__uget_name jm_append_1__hS " value: from: " jr_str jm_append_1__hS l_l_oldValue jm_intValue_0 jm_appendint_1__hI " to " jr_str jm_append_1__hS l_this GameConfiguration__uget_value jm_intValue_0 jm_appendint_1__hI jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO__xGameFeatureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -169,7 +169,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfiguration__m_setMaxValue_1__pO ( l_this l_p_maxValue -- jres )
+:: GameConfiguration__m_setMaxValue_1__pO__xInteger ( l_this l_p_maxValue -- jres )
     0 :> l_l_maxValue!
     l_p_maxValue l_l_maxValue!
     l_this l_l_maxValue GameConfiguration__uset_maxValue drop
@@ -181,7 +181,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfiguration__m_setMinValue_1__pO ( l_this l_p_minValue -- jres )
+:: GameConfiguration__m_setMinValue_1__pO__xInteger ( l_this l_p_minValue -- jres )
     0 :> l_l_minValue!
     l_p_minValue l_l_minValue!
     l_this l_l_minValue GameConfiguration__uset_minValue drop
@@ -205,7 +205,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfiguration__m_setDefaultValue_1__pO ( l_this l_p_defaultValue -- jres )
+:: GameConfiguration__m_setDefaultValue_1__pO__xInteger ( l_this l_p_defaultValue -- jres )
     0 :> l_l_defaultValue!
     l_p_defaultValue l_l_defaultValue!
     l_this l_l_defaultValue GameConfiguration__uset_defaultValue drop
@@ -313,7 +313,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameConfiguration__m_setModifiable_1__pO ( l_this l_p_modifiable -- jres )
+:: GameConfiguration__m_setModifiable_1__pO__xBoolean ( l_this l_p_modifiable -- jres )
     0 :> l_l_modifiable!
     l_p_modifiable l_l_modifiable!
     l_this l_l_modifiable GameConfiguration__uset_modifiable drop

@@ -141,13 +141,13 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_display l_l_width l_l_height Image__new_3 jret! 1 jx!
+        l_l_display l_l_width l_l_height SwtGraphicsImage__new_3 jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_createBufferedImage_3__pAIZ ( l_this l_p_bufferedImageArray l_p_percent l_p_scale -- jres )
+:: ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean ( l_this l_p_bufferedImageArray l_p_percent l_p_scale -- jres )
     0 :> l_l_bufferedImageArray!
     0 :> l_l_percent!
     0 :> l_l_scale!
@@ -156,7 +156,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     0 :> l_l_bufferedImage!
     0 :> l_l_imageData!
     0 :> l_l_index!
-    f :> l_jfirst_N91094!
+    f :> l_jfirst_N96644!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
     0 :> jret! 0 :> jx!
@@ -172,12 +172,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 l_l_bufferedImage!
         0 l_l_imageData!
         0 l_l_index!
-        t l_jfirst_N91094!
+        t l_jfirst_N96644!
         [
-            l_jfirst_N91094 not [
+            l_jfirst_N96644 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N91094!
+            f l_jfirst_N96644!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -196,7 +196,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
             jx 0 = [
                 l_l_imageData jgetf_width l_l_percent * ji 100 jidiv l_l_newWidth!
                 l_l_imageData jgetf_height l_l_percent * ji 100 jidiv l_l_newHeight!
-                l_l_scaledBufferedImageArray l_l_index l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale jm_createBufferedImage5_4__hOIIZ jr_aset drop
+                l_l_scaledBufferedImageArray l_l_index l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -214,7 +214,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_createBufferedImage2_3__pADZ ( l_this l_p_bufferedImageArray l_p_percent l_p_scale -- jres )
+:: ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean ( l_this l_p_bufferedImageArray l_p_percent l_p_scale -- jres )
     0 :> l_l_bufferedImageArray!
     0 :> l_l_percent!
     0 :> l_l_scale!
@@ -223,7 +223,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     0 :> l_l_bufferedImage!
     0 :> l_l_imageData!
     0 :> l_l_index!
-    f :> l_jfirst_N91769!
+    f :> l_jfirst_N97319!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
     0 :> jret! 0 :> jx!
@@ -239,12 +239,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 l_l_bufferedImage!
         0 l_l_imageData!
         0 l_l_index!
-        t l_jfirst_N91769!
+        t l_jfirst_N97319!
         [
-            l_jfirst_N91769 not [
+            l_jfirst_N97319 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N91769!
+            f l_jfirst_N97319!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -263,7 +263,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
             jx 0 = [
                 l_l_imageData jgetf_width >float jd2f l_l_percent * jd2f jr_d2i l_l_newWidth!
                 l_l_imageData jgetf_height >float jd2f l_l_percent * jd2f jr_d2i l_l_newHeight!
-                l_l_scaledBufferedImageArray l_l_index l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale jm_createBufferedImage5_4__hOIIZ jr_aset drop
+                l_l_scaledBufferedImageArray l_l_index l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -281,7 +281,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_createBufferedImage3_4__pAIIZ ( l_this l_p_bufferedImageArray l_p_width l_p_height l_p_scale -- jres )
+:: ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean ( l_this l_p_bufferedImageArray l_p_width l_p_height l_p_scale -- jres )
     0 :> l_l_bufferedImageArray!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -289,7 +289,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     0 :> l_l_size!
     0 :> l_l_scaledBufferedImageArray!
     0 :> l_l_index!
-    f :> l_jfirst_N92372!
+    f :> l_jfirst_N97922!
     0 :> jret! 0 :> jx!
     l_p_bufferedImageArray l_l_bufferedImageArray!
     l_p_width l_l_width!
@@ -302,12 +302,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N92372!
+        t l_jfirst_N97922!
         [
-            l_jfirst_N92372 not [
+            l_jfirst_N97922 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N92372!
+            f l_jfirst_N97922!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -330,7 +330,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_createBufferedImage4_3__pOII ( l_this l_p_bufferedImage l_p_newWidth l_p_newHeight -- jres )
+:: ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int ( l_this l_p_bufferedImage l_p_newWidth l_p_newHeight -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
@@ -338,12 +338,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     l_p_bufferedImage l_l_bufferedImage!
     l_p_newWidth l_l_newWidth!
     l_p_newHeight l_l_newHeight!
-    l_this l_l_bufferedImage l_l_newWidth l_l_newHeight 1 jm_createBufferedImage5_4__hOIIZ jret! 1 jx!
+    l_this l_l_bufferedImage l_l_newWidth l_l_newHeight 1 jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_createBufferedImage5_4__pOIIZ ( l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale -- jres )
+:: ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean ( l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
@@ -353,12 +353,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     l_p_newWidth l_l_newWidth!
     l_p_newHeight l_l_newHeight!
     l_p_scale l_l_scale!
-    l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale 0 jm_createBufferedImage6_5__hOIIZZ jret! 1 jx!
+    l_this l_l_bufferedImage l_l_newWidth l_l_newHeight l_l_scale 0 jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_createBufferedImage6_5__pOIIZZ ( l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale l_p_allowTranslate -- jres )
+:: ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean ( l_this l_p_bufferedImage l_p_newWidth l_p_newHeight l_p_scale l_p_allowTranslate -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
@@ -419,7 +419,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        BareMain__sget_shell jm_getDisplay_0 l_l_newWidth l_l_newHeight Image__new_3 l_l_newBufferedImage!
+        BareMain__sget_shell jm_getDisplay_0 l_l_newWidth l_l_newHeight SwtGraphicsImage__new_3 l_l_newBufferedImage!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -449,7 +449,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_gc l_l_affineTransform jm_setTransform_1__hO drop
+        l_l_gc l_l_affineTransform jm_setTransform_1__hO__xTransform drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -467,7 +467,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_gc l_l_bufferedImage 0 0 l_l_bufferedImage jm_getBounds_0 jgetf_width l_l_bufferedImage jm_getBounds_0 jgetf_height 0 0 l_l_newWidth l_l_newHeight jm_drawImage_9__hOIIUIIIII drop
+        l_l_gc l_l_bufferedImage 0 0 l_l_bufferedImage jm_getBounds_0 jgetf_width l_l_bufferedImage jm_getBounds_0 jgetf_height 0 0 l_l_newWidth l_l_newHeight jm_drawImage_9__hOIIUUIIII drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -485,7 +485,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_drawTransformedImage_6__pOOIIII ( l_this l_p_image l_p_parent l_p_dx l_p_dy l_p_width l_p_height -- jres )
+:: ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int ( l_this l_p_image l_p_parent l_p_dx l_p_dy l_p_width l_p_height -- jres )
     0 :> l_l_image!
     0 :> l_l_parent!
     0 :> l_l_dx!
@@ -500,12 +500,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     l_p_dy l_l_dy!
     l_p_width l_l_width!
     l_p_height l_l_height!
-    l_l_parent SWT__sget_NONE Canvas__new_2 l_l_imageCanvas!
+    l_l_parent SWT__sget_NONE SwtWidgetsCanvas__new_2 l_l_imageCanvas!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_imageCanvas l_this l_l_dx l_l_dy l_l_image l_l_width l_l_height ImageUtil_1__new_6 jm_addPaintListener_1__hO drop
+        l_l_imageCanvas l_this l_l_dx l_l_dy l_l_image l_l_width l_l_height ImageUtil_1__new_6 jm_addPaintListener_1__hO__xPaintListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -517,7 +517,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil__m_toString_1__pO ( l_this l_p_bufferedImage -- jres )
+:: ImageUtil__m_toString_1__pO__xSwtGraphicsImage ( l_this l_p_bufferedImage -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_commonLabels!
     0 :> l_l_stringBuffer!
@@ -620,7 +620,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageUtil_1__m_paintControl_1__pO ( l_this l_p_event -- jres )
+:: ImageUtil_1__m_paintControl_1__pO__xPaintEvent ( l_this l_p_event -- jres )
     0 :> l_l_event!
     0 :> l_l_gc!
     0 :> l_l_affineTransform!
@@ -650,7 +650,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_gc l_this ImageUtil_1__uget_c_image 0 0 l_this ImageUtil_1__uget_c_image jm_getBounds_0 jgetf_width l_this ImageUtil_1__uget_c_image jm_getBounds_0 jgetf_height 0 0 l_this ImageUtil_1__uget_c_width l_this ImageUtil_1__uget_c_height jm_drawImage_9__hOIIUIIIII drop
+        l_l_gc l_this ImageUtil_1__uget_c_image 0 0 l_this ImageUtil_1__uget_c_image jm_getBounds_0 jgetf_width l_this ImageUtil_1__uget_c_image jm_getBounds_0 jgetf_height 0 0 l_this ImageUtil_1__uget_c_width l_this ImageUtil_1__uget_c_height jm_drawImage_9__hOIIUUIIII drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

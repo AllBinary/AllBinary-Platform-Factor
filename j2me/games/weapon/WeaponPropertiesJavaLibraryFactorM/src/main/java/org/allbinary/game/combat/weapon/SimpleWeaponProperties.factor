@@ -53,7 +53,7 @@ SYMBOL: SimpleWeaponProperties__sinit 0 SimpleWeaponProperties__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SimpleWeaponProperties__m_set_1__pO ( l_this l_p_simpleWeaponProperties -- jres )
+:: SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties ( l_this l_p_simpleWeaponProperties -- jres )
     0 :> l_l_simpleWeaponProperties!
     0 :> jret! 0 :> jx!
     l_p_simpleWeaponProperties l_l_simpleWeaponProperties!

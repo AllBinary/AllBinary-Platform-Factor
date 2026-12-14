@@ -78,11 +78,11 @@ SYMBOL: GameMidletStateFactory__sv_INSTANCE 0 GameMidletStateFactory__sv_INSTANC
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameMidletStateFactory__m_setCurrentGameState_1__pO ( l_this l_p_currentGameState -- jres )
+:: GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState ( l_this l_p_currentGameState -- jres )
     0 :> l_l_currentGameState!
     0 :> jret! 0 :> jx!
     l_p_currentGameState l_l_currentGameState!
-    l_this GameMidletStateFactory__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_CURRENT jm_append_1__hS " GameState: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_currentGameState jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setCurrentGameState" jr_str jm_putF_3__hSOS drop
+    l_this GameMidletStateFactory__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_CURRENT jm_append_1__hS " GameState: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_currentGameState jm_toString_1__hO__xGameState jm_append_1__hS jm_toString_0 l_this "setCurrentGameState" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

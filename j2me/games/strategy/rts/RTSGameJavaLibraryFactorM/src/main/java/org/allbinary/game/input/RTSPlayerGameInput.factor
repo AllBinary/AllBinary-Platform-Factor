@@ -103,7 +103,7 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
     ] when
     jx 0 = [
         l_this RTSPlayerGameInput__uget_rtsPlayerLayerInterface NullRTSLayer__sget_NULL_RTS_LAYER number= not [
-            l_this l_this RTSPlayerGameInput__uget_rtsPlayerLayerInterface jm_getRTSFormInput_0 jm_setSelectedRtsFormInput_1__hU drop
+            l_this l_this RTSPlayerGameInput__uget_rtsPlayerLayerInterface jm_getRTSFormInput_0 jm_setSelectedRtsFormInput_1__hU__xRTSFormInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -145,17 +145,17 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO drop
+    l_this RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_this RTSPlayerGameInput__uget_selectedRtsFormInput NullRTSFormInputFactory__s_getInstance_0 number= not [
-            l_this RTSPlayerGameInput__uget_selectedRtsFormInput l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO drop
+            l_this RTSPlayerGameInput__uget_selectedRtsFormInput l_l_allBinaryGameLayerManager jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -165,7 +165,7 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -305,18 +305,18 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_processInput_1__pO ( l_this l_p_layerManager -- jres )
+:: RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     0 :> l_l_size!
     0 :> l_l_key!
     0 :> l_l_index!
-    f :> l_jfirst_N97708!
+    f :> l_jfirst_N97809!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
     [
-        l_this l_l_layerManager jm_processMotionInput_1__hO drop
+        l_this l_l_layerManager jm_processMotionInput_1__hO__xAllBinaryLayerManager drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -329,12 +329,12 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         jx 0 = [
             0 l_l_key!
             0 l_l_index!
-            t l_jfirst_N97708!
+            t l_jfirst_N97809!
             [
-                l_jfirst_N97708 not [
+                l_jfirst_N97809 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N97708!
+                f l_jfirst_N97809!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -363,13 +363,13 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
                     ] when
                 ] when
                 jx 0 = [
-                    l_this RTSPlayerGameInput__uget_inputProcessorArray l_l_key jr_aget l_l_layerManager l_l_gameKeyEvent jm_processEvent_2__hOO drop
+                    l_this RTSPlayerGameInput__uget_inputProcessorArray l_l_key jr_aget l_l_layerManager l_l_gameKeyEvent jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_this RTSPlayerGameInput__uget_removeInputProcessorArray l_l_key jr_aget l_l_layerManager l_l_gameKeyEvent jm_processEvent_2__hOO drop
+                    l_this RTSPlayerGameInput__uget_removeInputProcessorArray l_l_key jr_aget l_l_layerManager l_l_gameKeyEvent jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -415,11 +415,11 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_processMotionInput_1__pO ( l_this l_p_layerManager -- jres )
+:: RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager ( l_this l_p_layerManager -- jres )
     0 :> l_l_layerManager!
     l_p_layerManager l_l_layerManager!
     0 ;
-:: RTSPlayerGameInput__m_select_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> l_l_point!
     0 :> l_l_geographicMapCompositeInterface!
@@ -475,12 +475,12 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
     ] when
     jx 0 = [
         l_l_geographicMapCellPosition SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION number= not [
-            SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+            SecondaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this RTSPlayerGameInput__uget_layerPositionFinderInterface l_l_geographicMapCellPosition jm_getLayerInterface_1__hO l_l_layer!
+                l_this RTSPlayerGameInput__uget_layerPositionFinderInterface l_l_geographicMapCellPosition jm_getLayerInterface_1__hO__xGeographicMapCellPosition l_l_layer!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -500,7 +500,7 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
             ] when
             jx 0 = [
                 l_l_layer l_l_foundRTSLayer!
-                l_this l_l_foundRTSLayer l_l_geographicMapCellPosition jm_setSelectedRTSLayer_2__hOO drop
+                l_this l_l_foundRTSLayer l_l_geographicMapCellPosition jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -522,13 +522,13 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ( l_this l_p_rtsLayer l_p_geographicMapCellPosition -- jres )
+:: RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition ( l_this l_p_rtsLayer l_p_geographicMapCellPosition -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this jm_getSelectedBuildingPlayerGameInput_0 l_l_rtsLayer jm_setSelectedRTSLayer_1__hO drop
+    l_this jm_getSelectedBuildingPlayerGameInput_0 l_l_rtsLayer jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -536,7 +536,7 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: RTSPlayerGameInput__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_geographicMapCompositeInterface!
@@ -546,7 +546,7 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_index!
-    f :> l_jfirst_N100237!
+    f :> l_jfirst_N100338!
     0 :> l_l_rtsLayer!
     0 :> l_l_point!
     0 :> jret! 0 :> jx!
@@ -590,12 +590,12 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 l_l_height!
         l_l_list jm_size_0 0 > [
             l_l_list jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N100237!
+            t l_jfirst_N100338!
             [
-                l_jfirst_N100237 not [
+                l_jfirst_N100338 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N100237!
+                f l_jfirst_N100338!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -675,11 +675,11 @@ SYMBOL: RTSPlayerGameInput__sinit 0 RTSPlayerGameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO ( l_this l_p_selectedRtsFormInput -- jres )
+:: RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput ( l_this l_p_selectedRtsFormInput -- jres )
     0 :> l_l_selectedRtsFormInput!
     0 :> jret! 0 :> jx!
     l_p_selectedRtsFormInput l_l_selectedRtsFormInput!
-    l_this RTSPlayerGameInput__uget_logUtil StringMaker__new_0 "RTSFormInput: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_selectedRtsFormInput jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setSelectedRtsFormInput" jr_str jm_putF_3__hSOS drop
+    l_this RTSPlayerGameInput__uget_logUtil StringMaker__new_0 "RTSFormInput: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_selectedRtsFormInput jm_toString_1__hO__xRTSFormInput jm_append_1__hS jm_toString_0 l_this "setSelectedRtsFormInput" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

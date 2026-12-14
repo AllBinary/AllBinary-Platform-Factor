@@ -70,7 +70,7 @@ SYMBOL: PickupLayerCircularStaticPool__sv_SINGLETON 0 PickupLayerCircularStaticP
         0 jret! 1 jx!
     ] when
     jret ;
-:: PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII ( l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_x l_p_y l_p_z -- jres )
+:: PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int ( l_this l_p_pickedUpLayerInterfaceFactoryInterface l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_pickedUpLayerInterfaceFactoryInterface!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -92,7 +92,7 @@ SYMBOL: PickupLayerCircularStaticPool__sv_SINGLETON 0 PickupLayerCircularStaticP
         ] when
     ] when
     jx 0 = [
-        l_l_pickupLayer l_l_pickedUpLayerInterfaceFactoryInterface l_l_pickedUpLayerInterfaceFactoryInterface jm_getAnimationInterface_0 jm_init_2__hOU drop
+        l_l_pickupLayer l_l_pickedUpLayerInterfaceFactoryInterface l_l_pickedUpLayerInterfaceFactoryInterface jm_getAnimationInterface_0 jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -85,7 +85,7 @@ SYMBOL: AllBinaryVisualDebugVibration__sinit 0 AllBinaryVisualDebugVibration__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -119,13 +119,13 @@ SYMBOL: AllBinaryVisualDebugVibration__sinit 0 AllBinaryVisualDebugVibration__si
     l_p_volume l_l_volume!
     l_this AllBinaryVisualDebugVibration__uget_timeDelayHelper l_l_duration jsetf_delay drop
     0 ;
-:: AllBinaryVisualDebugVibration__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this AllBinaryVisualDebugVibration__uget_timeDelayHelper jm_isTimeTNT_0 0 number= not [
         l_this AllBinaryVisualDebugVibration__uget_timeDelayHelper Integer__sget_MAX_VALUE jsetf_delay drop
-        l_this AllBinaryVisualDebugVibration__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+        l_this AllBinaryVisualDebugVibration__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -112,19 +112,19 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
     ] when
     jx 0 = [
         l_this l_l_gameInfo HighScoresCanvas__uset_gameInfo drop
-        l_this HighScoresCanvas__uget_waitPaintable l_l_allBinaryGameLayerManager jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this HighScoresCanvas__uget_waitPaintable l_l_allBinaryGameLayerManager jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this jm_getHighScoresPaintable_0 l_l_allBinaryGameLayerManager jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this jm_getHighScoresPaintable_0 l_l_allBinaryGameLayerManager jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ HighScoresCanvas__uset_colorFillPaintable drop
+        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ__xBasicColor_boolean HighScoresCanvas__uset_colorFillPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -155,7 +155,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         ] if
     ] when
     jx 0 = [
-        SecondaryThreadPool__s_getInstance_0 l_this HighScoreRunnable__new_1 jm_runTask_1__hO drop
+        SecondaryThreadPool__s_getInstance_0 l_this HighScoreRunnable__new_1 jm_runTask_1__hO__xHighScoreRunnable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -177,7 +177,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: HighScoresCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -192,7 +192,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -233,30 +233,30 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoresCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this HighScoresCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO drop
+    l_this HighScoresCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this HighScoresCanvas__uget_paintable l_l_graphics jm_paint_1__hO drop
+        l_this HighScoresCanvas__uget_paintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_this HighScoresCanvas__uget_waitPaintable l_this HighScoresCanvas__uget_paintable number= not [
-            l_this HighScoresCanvas__uget_highScoresCanvasInputProcessor l_l_graphics jm_paint_1__hO drop
+            l_this HighScoresCanvas__uget_highScoresCanvasInputProcessor l_l_graphics jm_paint_1__hO__xGraphics drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO drop
+        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -303,7 +303,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvas__m_setHighScoresArray_1__pA ( l_this l_p_highScoresArray -- jres )
+:: HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA ( l_this l_p_highScoresArray -- jres )
     0 :> l_l_highScoresArray!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -321,7 +321,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
             ] when
         ] if
         jx 0 = [
-            l_this HighScoresCanvas__uget_highScoresHelper l_l_highScoresArray jm_setHighScoresArray_1__hA drop
+            l_this HighScoresCanvas__uget_highScoresHelper l_l_highScoresArray jm_setHighScoresArray_1__hA__xHighScoresA drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -360,7 +360,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvas__m_updateCommand_1__pO ( l_this l_p_command -- jres )
+:: HighScoresCanvas__m_updateCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> l_l_gameCommandsFactory!
     0 :> l_l_index!
@@ -368,7 +368,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
     0 :> l_l_highScoresArray!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
-    l_this HighScoresCanvas__uget_logUtil StringMaker__new_0 l_this HighScoresCanvas__uget_commonStrings jgetf_START jm_append_1__hS l_this HighScoresCanvas__uget_stringUtil l_l_command jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this HighScoresCanvas__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
+    l_this HighScoresCanvas__uget_logUtil StringMaker__new_0 l_this HighScoresCanvas__uget_commonStrings jgetf_START jm_append_1__hS l_this HighScoresCanvas__uget_stringUtil l_l_command jm_toString_1__hO__xCommand jm_append_1__hS jm_toString_0 l_this l_this HighScoresCanvas__uget_commonStrings jgetf_UPDATE jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -379,8 +379,8 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         ] when
     ] when
     jx 0 = [
-        l_this HighScoresCanvas__uget_highScoreCommandsFactory l_l_command jm_isHighScoreCommand_1__hO 0 number= not [
-            l_this HighScoresCanvas__uget_highScoreCommandsFactory l_l_command jm_getIndex_1__hO l_l_index!
+        l_this HighScoresCanvas__uget_highScoreCommandsFactory l_l_command jm_isHighScoreCommand_1__hO__xCommand 0 number= not [
+            l_this HighScoresCanvas__uget_highScoreCommandsFactory l_l_command jm_getIndex_1__hO__xCommand l_l_index!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -401,7 +401,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
                         0 jret! 1 jx!
                     ] when
                 ] [
-                    l_this jm_getHighScoresPaintable_0 NullHighScoresSingletonFactory__s_getInstance_0 jm_setHighScores_1__hU drop
+                    l_this jm_getHighScoresPaintable_0 NullHighScoresSingletonFactory__s_getInstance_0 jm_setHighScores_1__hU__xHighScores drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -465,7 +465,7 @@ SYMBOL: HighScoresCanvas__sv_NAME 0 HighScoresCanvas__sv_NAME set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresCanvas__m_setPaintable_1__pO ( l_this l_p_paintable -- jres )
+:: HighScoresCanvas__m_setPaintable_1__pO__xPaintable ( l_this l_p_paintable -- jres )
     0 :> l_l_paintable!
     0 :> jret! 0 :> jx!
     l_p_paintable l_l_paintable!

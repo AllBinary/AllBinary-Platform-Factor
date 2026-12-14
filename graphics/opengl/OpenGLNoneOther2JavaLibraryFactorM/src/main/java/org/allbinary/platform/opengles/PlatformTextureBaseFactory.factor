@@ -70,7 +70,7 @@ SYMBOL: PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY 0 Plat
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlatformTextureBaseFactory__m_load_6__pOIIOIZ ( l_this l_p_gl l_p_target l_p_level l_p_image l_p_border l_p_flip -- jres )
+:: PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean ( l_this l_p_gl l_p_target l_p_level l_p_image l_p_border l_p_flip -- jres )
     0 :> l_l_gl!
     0 :> l_l_target!
     0 :> l_l_level!

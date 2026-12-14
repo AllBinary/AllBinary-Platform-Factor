@@ -59,7 +59,7 @@ SYMBOL: ResolveCompleteMotionGestureListener__sinit 0 ResolveCompleteMotionGestu
         ] when
     ] when
     jx 0 = [
-        CompleteMotionGestureInputEventHandler__s_getInstance_0 GameKeyFromMotionGestureEventListener__new_0 jm_addListener_1__hO drop
+        CompleteMotionGestureInputEventHandler__s_getInstance_0 GameKeyFromMotionGestureEventListener__new_0 jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -81,7 +81,7 @@ SYMBOL: ResolveCompleteMotionGestureListener__sinit 0 ResolveCompleteMotionGestu
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO ( l_this l_p_list -- jres )
+:: ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_configuration!
     0 :> l_l_commandActionsList!
@@ -126,13 +126,13 @@ SYMBOL: ResolveCompleteMotionGestureListener__sinit 0 ResolveCompleteMotionGestu
                 ] when
             ] when
             jx 0 = [
-                l_l_association l_l_list jm_isMotionGestureArrayEquals_1__hO 1 number= [
+                l_l_association l_l_list jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList 1 number= [
                     l_l_association jm_getCommandAction_0 l_l_completeMotionGestureInputEvent!
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                     jx 0 = [
-                        CompleteMotionGestureInputEventHandler__s_getInstance_0 l_l_completeMotionGestureInputEvent jm_fireEvent_1__hO drop
+                        CompleteMotionGestureInputEventHandler__s_getInstance_0 l_l_completeMotionGestureInputEvent jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

@@ -102,7 +102,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureUtil__m_setDefault_1__pO ( l_this l_p_choiceGroup -- jres )
+:: GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup ( l_this l_p_choiceGroup -- jres )
     0 :> l_l_choiceGroup!
     0 :> l_l_stringBuffer!
     0 :> l_l_METHOD_NAME!
@@ -112,7 +112,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     0 :> l_l_total!
     0 :> l_l_features!
     0 :> l_l_index!
-    f :> l_jfirst_N75207!
+    f :> l_jfirst_N75258!
     0 :> l_l_isSelected!
     0 :> l_l_selectedChoiceLabel!
     0 :> l_l_gameFeature!
@@ -132,7 +132,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_choiceGroup l_l_selectedArray_return jm_getSelectedFlags_1__hA l_l_total!
+        l_l_choiceGroup l_l_selectedArray_return jm_getSelectedFlags_1__hA__xbooleanA l_l_total!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -163,12 +163,12 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N75207!
+        t l_jfirst_N75258!
         [
-            l_jfirst_N75207 not [
+            l_jfirst_N75258 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75207!
+            f l_jfirst_N75258!
             l_l_index l_l_selectedArray_return jr_alen < not [
                 2 jx!
             ] when
@@ -227,8 +227,8 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_features l_l_gameFeature jm_isDefault_1__hO 0 number= not [
-                    l_l_features l_l_gameFeature jm_add_1__hO drop
+                l_l_features l_l_gameFeature jm_isDefault_1__hO__xFeature 0 number= not [
+                    l_l_features l_l_gameFeature jm_add_1__hO__xFeature drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -239,7 +239,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
                         ] when
                     ] when
                 ] [
-                    l_l_features l_l_gameFeature jm_remove_1__hO drop
+                    l_l_features l_l_gameFeature jm_remove_1__hO__xFeature drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -261,7 +261,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureUtil__m_updateMultiple_1__pO ( l_this l_p_choiceGroup -- jres )
+:: GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup ( l_this l_p_choiceGroup -- jres )
     0 :> l_l_choiceGroup!
     0 :> l_l_stringBuffer!
     0 :> l_l_METHOD_NAME!
@@ -271,7 +271,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     0 :> l_l_total!
     0 :> l_l_features!
     0 :> l_l_index!
-    f :> l_jfirst_N76309!
+    f :> l_jfirst_N76360!
     0 :> l_l_isSelected!
     0 :> l_l_selectedChoiceLabel!
     0 :> l_l_gameFeature!
@@ -291,7 +291,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_choiceGroup l_l_selectedArray_return jm_getSelectedFlags_1__hA l_l_total!
+        l_l_choiceGroup l_l_selectedArray_return jm_getSelectedFlags_1__hA__xbooleanA l_l_total!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -322,12 +322,12 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N76309!
+        t l_jfirst_N76360!
         [
-            l_jfirst_N76309 not [
+            l_jfirst_N76360 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N76309!
+            f l_jfirst_N76360!
             l_l_index l_l_selectedArray_return jr_alen < not [
                 2 jx!
             ] when
@@ -386,14 +386,14 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_isSelected 0 number= not not [ l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not ] [ f ] if [
-                    l_l_features l_l_gameFeature jm_remove_1__hO drop
+                l_l_isSelected 0 number= not not [ l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not ] [ f ] if [
+                    l_l_features l_l_gameFeature jm_remove_1__hO__xFeature drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] [
-                    l_l_isSelected 0 number= not [ l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not not ] [ f ] if [
-                        l_l_features l_l_gameFeature jm_add_1__hO drop
+                    l_l_isSelected 0 number= not [ l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not not ] [ f ] if [
+                        l_l_features l_l_gameFeature jm_add_1__hO__xFeature drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -410,7 +410,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO ( l_this l_p_choiceGroup -- jres )
+:: GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup ( l_this l_p_choiceGroup -- jres )
     0 :> l_l_choiceGroup!
     0 :> l_l_stringBuffer!
     0 :> l_l_METHOD_NAME!
@@ -419,7 +419,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     0 :> l_l_selectedArray_return!
     0 :> l_l_total!
     0 :> l_l_index!
-    f :> l_jfirst_N77365!
+    f :> l_jfirst_N77416!
     0 :> l_l_isSelected!
     0 :> l_l_selectedChoiceLabel!
     0 :> jret! 0 :> jx!
@@ -438,7 +438,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_choiceGroup l_l_selectedArray_return jm_getSelectedFlags_1__hA l_l_total!
+        l_l_choiceGroup l_l_selectedArray_return jm_getSelectedFlags_1__hA__xbooleanA l_l_total!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -463,12 +463,12 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N77365!
+        t l_jfirst_N77416!
         [
-            l_jfirst_N77365 not [
+            l_jfirst_N77416 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77365!
+            f l_jfirst_N77416!
             l_l_index l_l_selectedArray_return jr_alen < not [
                 2 jx!
             ] when
@@ -550,8 +550,8 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_name!
-        [ jx 0 = [ l_this GameFeatureUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO 0 number= not ] [ f ] if ] [
-            l_this GameFeatureUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO l_l_name!
+        [ jx 0 = [ l_this GameFeatureUtil__uget_enumerationUtil l_l_enumeration jm_hasMoreElements_1__hO__xEnumeration 0 number= not ] [ f ] if ] [
+            l_this GameFeatureUtil__uget_enumerationUtil l_l_enumeration jm_nextElement_1__hO__xEnumeration l_l_name!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -583,7 +583,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
     0 :> l_l_anyType!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N78590!
+    f :> l_jfirst_N78641!
     0 :> jret! 0 :> jx!
     l_p_selectedChoiceLabel l_l_selectedChoiceLabel!
     l_this GameFeatureUtil__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_ITEM_LABEL jm_append_1__hS l_l_selectedChoiceLabel jm_append_1__hS jm_toString_0 l_this "updateExclusive" jr_str jm_putF_3__hSOS drop
@@ -603,7 +603,7 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        HashtableUtil__s_getInstance_0 l_l_hashtable jm_getKeysAsArray_1__hO l_l_objectArray!
+        HashtableUtil__s_getInstance_0 l_l_hashtable jm_getKeysAsArray_1__hO__xABHashtable l_l_objectArray!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -613,12 +613,12 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         0 l_l_anyType!
         l_l_objectArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N78590!
+        t l_jfirst_N78641!
         [
-            l_jfirst_N78590 not [
+            l_jfirst_N78641 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N78590!
+            f l_jfirst_N78641!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -629,13 +629,13 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_hashtable l_l_anyType jm_get_1__hO l_l_basicArrayList!
+                l_l_hashtable l_l_anyType jm_get_1__hO__xAny l_l_basicArrayList!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_gameFeature l_l_basicArrayList jm_updateExclusiveList_2__hOO drop
+                l_this l_l_gameFeature l_l_basicArrayList jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -650,24 +650,24 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureUtil__m_updateExclusiveList_2__pOO ( l_this l_p_gameFeature l_p_list -- jres )
+:: GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList ( l_this l_p_gameFeature l_p_list -- jres )
     0 :> l_l_gameFeature!
     0 :> l_l_list!
     0 :> l_l_features!
     0 :> l_l_addIndex!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79033!
+    f :> l_jfirst_N79084!
     0 :> jret! 0 :> jx!
     l_p_gameFeature l_l_gameFeature!
     l_p_list l_l_list!
-    l_l_list l_l_gameFeature jm_contains_1__hO 0 number= not [
+    l_l_list l_l_gameFeature jm_contains_1__hO__xFeature 0 number= not [
         Features__s_getInstance_0 l_l_features!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_l_list l_l_gameFeature jm_indexOf_1__hO l_l_addIndex!
+            l_l_list l_l_gameFeature jm_indexOf_1__hO__xFeature l_l_addIndex!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -680,23 +680,23 @@ SYMBOL: GameFeatureUtil__sv_instance 0 GameFeatureUtil__sv_instance set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N79033!
+            t l_jfirst_N79084!
             [
-                l_jfirst_N79033 not [
+                l_jfirst_N79084 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N79033!
+                f l_jfirst_N79084!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
                 jx 0 = [
                     l_l_addIndex l_l_index number= not [
-                        l_l_features l_l_list jgetf_objectArray l_l_index jr_aget jm_remove_1__hO drop
+                        l_l_features l_l_list jgetf_objectArray l_l_index jr_aget jm_remove_1__hO__xFeature drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] [
-                        l_l_features l_l_list jgetf_objectArray l_l_index jr_aget jm_add_1__hO drop
+                        l_l_features l_l_list jgetf_objectArray l_l_index jr_aget jm_add_1__hO__xFeature drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

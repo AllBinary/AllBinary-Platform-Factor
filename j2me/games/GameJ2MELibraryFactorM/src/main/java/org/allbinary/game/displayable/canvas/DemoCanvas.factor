@@ -307,7 +307,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     jx 0 = [
         l_this l_l_overlayPaintable DemoCanvas__uset_overlayPaintable drop
         l_this l_l_highScoresFactoryInterface DemoCanvas__uset_highScoresFactoryInterface drop
-        l_this l_l_paintable jm_setDefaultPaintableInterface_1__hO drop
+        l_this l_l_paintable jm_setDefaultPaintableInterface_1__hO__xPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -363,7 +363,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -375,7 +375,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> l_l_scrollSelectionForm!
     0 :> l_l_formType!
@@ -407,7 +407,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO drop
+                    l_l_scrollSelectionForm l_l_rectangle l_l_formType jm_init_2__hOO__xRectangle_FormType drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -488,7 +488,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_l_list jm_size_0 0 > [ l_l_inApplicationPurchaseFactory l_l_list 0 jm_get_1__hI jm_isPurchased_1__hO 0 number= not not ] [ f ] if [
+                        l_l_list jm_size_0 0 > [ l_l_inApplicationPurchaseFactory l_l_list 0 jm_get_1__hI jm_isPurchased_1__hO__xLockableFeature 0 number= not not ] [ f ] if [
                             l_l_commandList l_l_gameCommandsFactory jgetf_BUY_COMMAND jm_add_1__hU drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
@@ -570,12 +570,12 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: DemoCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> l_l_commandArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N106225!
+    f :> l_jfirst_N106765!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
     l_this jm_removeAllCommands_0 drop
@@ -591,17 +591,17 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     jx 0 = [
         l_l_commandArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N106225!
+        t l_jfirst_N106765!
         [
-            l_jfirst_N106225 not [
+            l_jfirst_N106765 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N106225!
+            f l_jfirst_N106765!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_commandArray l_l_index jr_aget jm_addCommand_1__hO drop
+                l_this l_l_commandArray l_l_index jr_aget jm_addCommand_1__hO__xCommand drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -619,7 +619,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -632,7 +632,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     0 ;
 :: DemoCanvas__m_mediaInit_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    EarlySoundsFactory__s_getInstance_0 AllBinaryMediaManager__s_init_1__hU drop
+    EarlySoundsFactory__s_getInstance_0 AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -640,7 +640,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_itemStateChanged_1__pO ( l_this l_p_item -- jres )
+:: DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem ( l_this l_p_item -- jres )
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_item l_l_item!
@@ -702,7 +702,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_scrollSelectionForm jm_setMenuForm_1__hO drop
+        l_this l_l_scrollSelectionForm jm_setMenuForm_1__hO__xScrollSelectionForm drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -720,14 +720,14 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         ] when
     ] when
     jx 0 = [
-        l_l_scrollSelectionForm l_l_rectangle2 l_l_formType2 jm_init_2__hOO drop
+        l_l_scrollSelectionForm l_l_rectangle2 l_l_formType2 jm_init_2__hOO__xRectangle_FormType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
         l_this jm_getMenuForm_0 ScrollSelectionFormNoneFactory__s_getInstance_0 number= not [
-            l_this BasicArrayListD__new_0 -1 l_this l_this jm_getMenuForm_0 CommandFormInputProcessor__new_4 jm_setMenuInputProcessor_1__hO drop
+            l_this BasicArrayListD__new_0 -1 l_this l_this jm_getMenuForm_0 CommandFormInputProcessor__new_4 jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -883,7 +883,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    DownGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    DownGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -941,7 +941,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                     2 jx!
                 ] when
                 jx 0 = [
-                    UpGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                    UpGameKeyEventHandler__s_getInstance_0 l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -1050,7 +1050,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setLoadStateHashtable_1__pO ( l_this l_p_hashtable -- jres )
+:: DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
@@ -1092,46 +1092,46 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     0 :> l_l_isNotUsed!
     l_p_isNotUsed l_l_isNotUsed!
     0 ;
-:: DemoCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: DemoCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this DemoCanvas__uget_paintableInterface l_l_graphics jm_paint_1__hO drop
+    l_this DemoCanvas__uget_paintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this DemoCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 jm_paintXY_3__hOII drop
+        l_this DemoCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this DemoCanvas__uget_highScoresPaintable l_l_graphics jm_paint_1__hO drop
+        l_this DemoCanvas__uget_highScoresPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this jm_getBasicGameDemoPaintable_0 l_l_graphics jm_paint_1__hO drop
+        l_this jm_getBasicGameDemoPaintable_0 l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this DemoCanvas__uget_overlayPaintable l_l_graphics jm_paint_1__hO drop
+        l_this DemoCanvas__uget_overlayPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this DemoCanvas__uget_fullscreenPaintable l_l_graphics jm_paint_1__hO drop
+        l_this DemoCanvas__uget_fullscreenPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this DemoCanvas__uget_progressPaintable l_l_graphics jm_paint_1__hO drop
+        l_this DemoCanvas__uget_progressPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1140,16 +1140,16 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: DemoCanvas__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this DemoCanvas__uget_paintableInterface l_l_graphics jm_paintThreed_1__hO drop
+    l_this DemoCanvas__uget_paintableInterface l_l_graphics jm_paintThreed_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this DemoCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 0 jm_paintThreedXYZ_4__hOIII drop
+        l_this DemoCanvas__uget_paintedSpecialAnimationInterface l_l_graphics 0 0 0 jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1188,7 +1188,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                     l_l_highScores NullHighScoresSingletonFactory__s_getInstance_0 number= [
                         0 l_l_newState!
                     ] [
-                        l_this jm_getRealHighScoresPaintable_0 l_l_highScores jm_setHighScores_1__hO drop
+                        l_this jm_getRealHighScoresPaintable_0 l_l_highScores jm_setHighScores_1__hO__xHighScores drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when
@@ -1376,12 +1376,12 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     0 :> l_l_gameCanvas!
     0 :> jret! 0 :> jx!
     l_this DemoCanvas__uget_gameCanvas l_l_gameCanvas!
-    StringMaker__new_0 "Game Thread in DemoCanvas: " jr_str jm_append_1__hS l_this DemoCanvas__uget_stringUtil l_l_gameCanvas jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this DemoCanvas__uget_commonStrings jgetf_START PreLogUtil__s_put_3__hSOS drop
+    StringMaker__new_0 "Game Thread in DemoCanvas: " jr_str jm_append_1__hS l_this DemoCanvas__uget_stringUtil l_l_gameCanvas jm_toString_1__hO__xAllBinaryGameCanvas jm_append_1__hS jm_toString_0 l_this l_this DemoCanvas__uget_commonStrings jgetf_START PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_this DemoCanvas__uget_threadFactoryUtil l_l_gameCanvas jm_getInstanceGameCanvasRunnable_1__hO DemoCanvas__uset_canvasThread drop
+        l_this l_this DemoCanvas__uget_threadFactoryUtil l_l_gameCanvas jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas DemoCanvas__uset_canvasThread drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -1531,13 +1531,13 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                                 ] when
                             ] when
                             jx 0 = [
-                                l_this DemoCanvas__uget_demoGameRunnable l_l_thread jm_setThread_1__hO drop
+                                l_this DemoCanvas__uget_demoGameRunnable l_l_thread jm_setThread_1__hO__xThread drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
                             ] when
                             jx 0 = [
-                                l_this DemoCanvas__uget_threadFactoryUtil l_l_thread jm_start_1__hO drop
+                                l_this DemoCanvas__uget_threadFactoryUtil l_l_thread jm_start_1__hO__xThread drop
                                 jexc get-global 0 number= not [
                                     0 jret! 1 jx!
                                 ] when
@@ -1796,7 +1796,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_currentDisplayableFactory l_l_demoGameRunnable jm_setRunnable_1__hO drop
+                        l_l_currentDisplayableFactory l_l_demoGameRunnable jm_setRunnable_1__hO__xDemoGameRunnable drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -1828,7 +1828,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_currentDisplayableFactory l_l_demoGameRunnable jm_setRunnable_1__hO drop
+                        l_l_currentDisplayableFactory l_l_demoGameRunnable jm_setRunnable_1__hO__xDemoGameRunnable drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -1840,20 +1840,9 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
                         ] when
                     ] when
                 ] [
-                    [ jx 0 = [ l_this jm_isRunning_0 0 number= not ] [ f ] if ] [
-                        l_this jm_run3_0 drop
-                        jexc get-global 0 number= not [
-                            2 jx!
-                        ] when
-                    ] while jx 2 = [ 0 jx! ] when
+                    l_this jm_runCanvasLoop_0 drop
                     jexc get-global 0 number= not [
                         2 jx!
-                    ] when
-                    jx 0 = [
-                        l_this jm_end_0 drop
-                        jexc get-global 0 number= not [
-                            2 jx!
-                        ] when
                     ] when
                 ] if
             ] when
@@ -1878,6 +1867,27 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_this DemoCanvas__uget_logUtil l_this DemoCanvas__uget_commonStrings jgetf_END_RUNNABLE l_this l_this DemoCanvas__uget_commonStrings jgetf_RUN jm_putF_3__hSOS drop
+        jexc get-global 0 number= not [
+            0 jret! 1 jx!
+        ] when
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: DemoCanvas__m_runCanvasLoop_0 ( l_this -- jres )
+    0 :> jret! 0 :> jx!
+    [ jx 0 = [ l_this jm_isRunning_0 0 number= not ] [ f ] if ] [
+        l_this jm_run3_0 drop
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+    ] while jx 2 = [ 0 jx! ] when
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this jm_end_0 drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -2040,7 +2050,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setGameState_1__pO ( l_this l_p_gameState -- jres )
+:: DemoCanvas__m_setGameState_1__pO__xGameState ( l_this l_p_gameState -- jres )
     0 :> l_l_gameState!
     l_p_gameState l_l_gameState!
     0 ;
@@ -2108,7 +2118,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setSpecialAnimationInterface_1__pO ( l_this l_p_specialAnimationInterface -- jres )
+:: DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation ( l_this l_p_specialAnimationInterface -- jres )
     0 :> l_l_specialAnimationInterface!
     0 :> jret! 0 :> jx!
     l_p_specialAnimationInterface l_l_specialAnimationInterface!
@@ -2128,7 +2138,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setPaintableInterface_1__pO ( l_this l_p_paintableInterface -- jres )
+:: DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface ( l_this l_p_paintableInterface -- jres )
     0 :> l_l_paintableInterface!
     l_p_paintableInterface l_l_paintableInterface!
     l_this l_l_paintableInterface DemoCanvas__uset_paintableInterface drop
@@ -2140,7 +2150,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setDefaultPaintableInterface_1__pO ( l_this l_p_defaultPaintableInterface -- jres )
+:: DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable ( l_this l_p_defaultPaintableInterface -- jres )
     0 :> l_l_defaultPaintableInterface!
     l_p_defaultPaintableInterface l_l_defaultPaintableInterface!
     l_this l_l_defaultPaintableInterface DemoCanvas__uset_defaultPaintableInterface drop
@@ -2159,7 +2169,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setMenuInputProcessor_1__pO ( l_this l_p_menuInputProcessor -- jres )
+:: DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ( l_this l_p_menuInputProcessor -- jres )
     0 :> l_l_menuInputProcessor!
     l_p_menuInputProcessor l_l_menuInputProcessor!
     l_this l_l_menuInputProcessor DemoCanvas__uset_menuInputProcessor drop
@@ -2178,7 +2188,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setMenuForm_1__pO ( l_this l_p_menuForm -- jres )
+:: DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm ( l_this l_p_menuForm -- jres )
     0 :> l_l_menuForm!
     l_p_menuForm l_l_menuForm!
     l_this l_l_menuForm DemoCanvas__uset_menuForm drop
@@ -2197,7 +2207,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoCanvas__m_setBasicGameDemoPaintable_1__pO ( l_this l_p_basicGameDemoPaintable -- jres )
+:: DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable ( l_this l_p_basicGameDemoPaintable -- jres )
     0 :> l_l_basicGameDemoPaintable!
     l_p_basicGameDemoPaintable l_l_basicGameDemoPaintable!
     l_this l_l_basicGameDemoPaintable DemoCanvas__uset_basicGameDemoPaintable drop

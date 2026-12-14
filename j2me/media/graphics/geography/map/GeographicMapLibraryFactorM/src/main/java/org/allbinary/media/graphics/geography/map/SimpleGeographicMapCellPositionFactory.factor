@@ -61,7 +61,7 @@ SYMBOL: SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSI
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII ( l_this l_p_geographicMapInterface l_p_i_column l_p_i_row l_p_columns l_p_rows l_p_width l_p_height -- jres )
+:: SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int ( l_this l_p_geographicMapInterface l_p_i_column l_p_i_row l_p_columns l_p_rows l_p_width l_p_height -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_i_column!
     0 :> l_l_i_row!

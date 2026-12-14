@@ -61,7 +61,7 @@ SYMBOL: BasePathFindingInfoFactory__sinit 0 BasePathFindingInfoFactory__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasePathFindingInfoFactory__m_init_3__pOOA ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
+:: BasePathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_mapArray!
@@ -70,7 +70,7 @@ SYMBOL: BasePathFindingInfoFactory__sinit 0 BasePathFindingInfoFactory__sinit se
     l_p_pathFindingInfo l_l_pathFindingInfo!
     l_p_mapArray l_l_mapArray!
     ! local class RaceTrackGeographicMapCellPositionFactoryInitVisitor
-    l_l_geographicMapInterface jm_getGeographicMapCellPositionFactory_0 l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 jm_visit_1__hO drop
+    l_l_geographicMapInterface jm_getGeographicMapCellPositionFactory_0 l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -78,13 +78,13 @@ SYMBOL: BasePathFindingInfoFactory__sinit 0 BasePathFindingInfoFactory__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO ( l_this l_p_pathFindingInfo l_p_startGeographicMapCellPosition -- jres )
+:: BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition ( l_this l_p_pathFindingInfo l_p_startGeographicMapCellPosition -- jres )
     0 :> l_l_pathFindingInfo!
     0 :> l_l_startGeographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_pathFindingInfo l_l_pathFindingInfo!
     l_p_startGeographicMapCellPosition l_l_startGeographicMapCellPosition!
-    l_l_pathFindingInfo NullUtil__s_getInstance_0 jgetf_NULL_OBJECT l_l_startGeographicMapCellPosition PathFindingNode__new_2 jm_addStartPathFindingNode_1__hO drop
+    l_l_pathFindingInfo NullUtil__s_getInstance_0 jgetf_NULL_OBJECT l_l_startGeographicMapCellPosition PathFindingNode__new_2 jm_addStartPathFindingNode_1__hO__xPathFindingNode drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -92,13 +92,13 @@ SYMBOL: BasePathFindingInfoFactory__sinit 0 BasePathFindingInfoFactory__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO ( l_this l_p_pathFindingInfo l_p_endGeographicMapCellPosition -- jres )
+:: BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition ( l_this l_p_pathFindingInfo l_p_endGeographicMapCellPosition -- jres )
     0 :> l_l_pathFindingInfo!
     0 :> l_l_endGeographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_pathFindingInfo l_l_pathFindingInfo!
     l_p_endGeographicMapCellPosition l_l_endGeographicMapCellPosition!
-    l_l_pathFindingInfo NullUtil__s_getInstance_0 jgetf_NULL_OBJECT l_l_endGeographicMapCellPosition PathFindingNode__new_2 jm_addEndPathFindingNode_1__hO drop
+    l_l_pathFindingInfo NullUtil__s_getInstance_0 jgetf_NULL_OBJECT l_l_endGeographicMapCellPosition PathFindingNode__new_2 jm_addEndPathFindingNode_1__hO__xPathFindingNode drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -106,7 +106,7 @@ SYMBOL: BasePathFindingInfoFactory__sinit 0 BasePathFindingInfoFactory__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA ( l_this l_p_geographicMapInterface l_p_graphArray -- jres )
+:: BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA ( l_this l_p_geographicMapInterface l_p_graphArray -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_graphArray!
     0 :> jret! 0 :> jx!
@@ -137,7 +137,7 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
     jret ;
 :: RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields ( l_this -- jres )
     0 ;
-:: BasePathFindingInfoFactory__init_4 ( l_this l_p_pathFindingInfoFactory l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
+:: RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4 ( l_this l_p_pathFindingInfoFactory l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
     0 :> l_l_pathFindingInfoFactory!
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
@@ -153,24 +153,24 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BasePathFindingInfoFactory__initFields drop
-        l_this l_l_pathFindingInfoFactory BasePathFindingInfoFactory__uset_pathFindingInfoFactory drop
-        l_this l_l_geographicMapInterface BasePathFindingInfoFactory__uset_geographicMapInterface drop
-        l_this l_l_pathFindingInfo BasePathFindingInfoFactory__uset_pathFindingInfo drop
-        l_this l_l_mapArray BasePathFindingInfoFactory__uset_mapArray drop
+        l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields drop
+        l_this l_l_pathFindingInfoFactory RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfoFactory drop
+        l_this l_l_geographicMapInterface RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_geographicMapInterface drop
+        l_this l_l_pathFindingInfo RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfo drop
+        l_this l_l_mapArray RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_mapArray drop
         l_l_geographicMapInterface jm_getGeographicMapCellTypeFactory_0 l_l_raceTrackGeographicMapCellTypeFactory!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_raceTrackGeographicMapCellTypeFactory jm_getStartType_0 BasePathFindingInfoFactory__uset_startLineId drop
+        l_this l_l_raceTrackGeographicMapCellTypeFactory jm_getStartType_0 RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_startLineId drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_raceTrackGeographicMapCellTypeFactory jm_getEndType_0 BasePathFindingInfoFactory__uset_finishLineId drop
+        l_this l_l_raceTrackGeographicMapCellTypeFactory jm_getEndType_0 RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_finishLineId drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -179,12 +179,12 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasePathFindingInfoFactory__new_4 ( l_p_pathFindingInfoFactory l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
+:: RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 ( l_p_pathFindingInfoFactory l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
     0 :> l_this!
     0 :> jret! 0 :> jx!
-    BasePathFindingInfoFactory__clinit drop
-    jcid_BasePathFindingInfoFactory jsize_BasePathFindingInfoFactory jnew l_this!
-    l_this l_p_pathFindingInfoFactory l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray BasePathFindingInfoFactory__init_4 drop
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit drop
+    jcid_RaceTrackGeographicMapCellPositionFactoryInitVisitor jsize_RaceTrackGeographicMapCellPositionFactoryInitVisitor jnew l_this!
+    l_this l_p_pathFindingInfoFactory l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -192,7 +192,7 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasePathFindingInfoFactory__m_visit_2__pOO ( l_this l_p_tiledLayer l_p_cellPosition -- jres )
+:: RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition ( l_this l_p_tiledLayer l_p_cellPosition -- jres )
     0 :> l_l_tiledLayer!
     0 :> l_l_cellPosition!
     0 :> l_l_row!
@@ -218,33 +218,33 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
     ] when
     jx 0 = [
         [
-            l_this BasePathFindingInfoFactory__uget_mapArray l_l_row jr_aget l_l_column jr_aget l_l_cellTypeId!
+            l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray l_l_row jr_aget l_l_column jr_aget l_l_cellTypeId!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this BasePathFindingInfoFactory__uget_geographicMapInterface l_l_cellTypeId jm_getCellTypeFromMapCellTypeInt_1__hI l_l_geographicCellType!
+                l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface l_l_cellTypeId jm_getCellTypeFromMapCellTypeInt_1__hI l_l_geographicCellType!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_geographicCellType l_this BasePathFindingInfoFactory__uget_startLineId number= [
-                    l_this BasePathFindingInfoFactory__uget_pathFindingInfoFactory l_this BasePathFindingInfoFactory__uget_pathFindingInfo l_l_cellPosition jm_addStartPathFindingNode_2__hOO drop
+                l_l_geographicCellType l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId number= [
+                    l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo l_l_cellPosition jm_addStartPathFindingNode_2__hOO drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
             ] when
             jx 0 = [
-                l_l_geographicCellType l_this BasePathFindingInfoFactory__uget_finishLineId number= [
-                    l_l_geographicCellType l_this BasePathFindingInfoFactory__uget_startLineId number= [
-                        l_this BasePathFindingInfoFactory__uget_pathFindingInfoFactory l_this BasePathFindingInfoFactory__uget_pathFindingInfo l_this BasePathFindingInfoFactory__uget_geographicMapInterface jm_getGeographicMapCellPositionFactoryInterface_0 l_this BasePathFindingInfoFactory__uget_geographicMapInterface l_l_cellPosition jm_getColumn_0 l_l_cellPosition jm_getRow_0 l_l_tiledLayer jm_getColumns_0 l_l_tiledLayer jm_getRows_0 l_l_tiledLayer jm_getCellWidth_0 l_l_tiledLayer jm_getCellHeight_0 jm_getInstance_7__hOIIIIII jm_addEndPathFindingNode_2__hOU drop
+                l_l_geographicCellType l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId number= [
+                    l_l_geographicCellType l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId number= [
+                        l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface jm_getGeographicMapCellPositionFactoryInterface_0 l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface l_l_cellPosition jm_getColumn_0 l_l_cellPosition jm_getRow_0 l_l_tiledLayer jm_getColumns_0 l_l_tiledLayer jm_getRows_0 l_l_tiledLayer jm_getCellWidth_0 l_l_tiledLayer jm_getCellHeight_0 jm_getInstance_7__hOIIIIII jm_addEndPathFindingNode_2__hOU drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] [
-                        l_this BasePathFindingInfoFactory__uget_pathFindingInfoFactory l_this BasePathFindingInfoFactory__uget_pathFindingInfo l_l_cellPosition jm_addEndPathFindingNode_2__hOO drop
+                        l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo l_l_cellPosition jm_addEndPathFindingNode_2__hOO drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -252,7 +252,7 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
                 ] when
             ] when
             jx 0 = [
-                l_this BasePathFindingInfoFactory__uget_geographicMapInterface jm_getGeographicMapCellTypeFactory_0 l_l_raceTrackGeographicMapCellTypeFactory!
+                l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface jm_getGeographicMapCellTypeFactory_0 l_l_raceTrackGeographicMapCellTypeFactory!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -264,8 +264,8 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
                 ] when
             ] when
             jx 0 = [
-                l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellTypeFactory l_l_geographicCellType jm_get_1__hI jm_isPath_1__hU 0 number= not [
-                    RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 l_l_cellPosition jm_track_1__hO drop
+                l_l_raceTrackGeographicMapCellTypeFactory l_l_geographicMapCellTypeFactory l_l_geographicCellType jm_get_1__hI jm_isPath_1__hU__xGeographicMapCellType 0 number= not [
+                    RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 l_l_cellPosition jm_track_1__hO__xGeographicMapCellPosition drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -285,7 +285,7 @@ SYMBOL: RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit 0 RaceTrackG
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this BasePathFindingInfoFactory__uget_pathFindingInfoFactory jgetf_logUtil StringMaker__new_0 l_l_commonSeps jgetf_BRACKET_OPEN jm_append_1__hS l_l_row jm_appendint_1__hI l_l_commonSeps jgetf_BRACKET_CLOSE jm_append_1__hS l_l_commonSeps jgetf_BRACKET_OPEN jm_append_1__hS l_l_column jm_appendint_1__hI "] in [" jr_str jm_append_1__hS l_this BasePathFindingInfoFactory__uget_mapArray jr_alen jm_appendint_1__hI l_l_commonSeps jgetf_BRACKET_CLOSE jm_append_1__hS l_l_commonSeps jgetf_BRACKET_OPEN jm_append_1__hS l_this BasePathFindingInfoFactory__uget_mapArray 0 jr_aget jr_alen jm_appendint_1__hI l_l_commonSeps jgetf_BRACKET_CLOSE jm_append_1__hS jm_toString_0 l_this "visit" jr_str l_l_e jm_put_4__hSOSU drop
+                l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory jgetf_logUtil StringMaker__new_0 l_l_commonSeps jgetf_BRACKET_OPEN jm_append_1__hS l_l_row jm_appendint_1__hI l_l_commonSeps jgetf_BRACKET_CLOSE jm_append_1__hS l_l_commonSeps jgetf_BRACKET_OPEN jm_append_1__hS l_l_column jm_appendint_1__hI "] in [" jr_str jm_append_1__hS l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray jr_alen jm_appendint_1__hI l_l_commonSeps jgetf_BRACKET_CLOSE jm_append_1__hS l_l_commonSeps jgetf_BRACKET_OPEN jm_append_1__hS l_this RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray 0 jr_aget jr_alen jm_appendint_1__hI l_l_commonSeps jgetf_BRACKET_CLOSE jm_append_1__hS jm_toString_0 l_this "visit" jr_str l_l_e jm_put_4__hSOSU drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

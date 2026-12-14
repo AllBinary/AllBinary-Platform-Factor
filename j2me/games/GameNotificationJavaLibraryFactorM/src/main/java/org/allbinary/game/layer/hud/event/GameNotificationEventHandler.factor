@@ -91,7 +91,7 @@ SYMBOL: GameNotificationEventHandler__sv_instance 0 GameNotificationEventHandler
     ] when
     jx 0 = [
         l_l_eventListenerInterface NullEventListener__sget_NULL_EVENT_LISTENER number= not [
-            l_this l_l_eventListenerInterface jm_addListenerInterface_1__hO drop
+            l_this l_l_eventListenerInterface jm_addListenerInterface_1__hO__xEventListenerInterface drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -109,7 +109,7 @@ SYMBOL: GameNotificationEventHandler__sv_instance 0 GameNotificationEventHandler
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameNotificationEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_gameNotificationListenerInterface!
@@ -121,7 +121,7 @@ SYMBOL: GameNotificationEventHandler__sv_instance 0 GameNotificationEventHandler
     ] when
     jx 0 = [
         l_l_eventListenerInterface l_l_gameNotificationListenerInterface!
-        l_l_gameNotificationListenerInterface l_l_eventObject jm_onGameNotificationEvent_1__hO drop
+        l_l_gameNotificationListenerInterface l_l_eventObject jm_onGameNotificationEvent_1__hO__xGameNotificationEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

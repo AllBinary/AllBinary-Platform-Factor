@@ -70,13 +70,13 @@ SYMBOL: ImageJ2MEScaleUtil__sv_instance 0 ImageJ2MEScaleUtil__sv_instance set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageJ2MEScaleUtil__m_scaleArray_3__pAII ( l_this l_p_images l_p_width l_p_height -- jres )
+:: ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int ( l_this l_p_images l_p_width l_p_height -- jres )
     0 :> l_l_images!
     0 :> l_l_width!
     0 :> l_l_height!
     0 :> l_l_scaledImages!
     0 :> l_l_index!
-    f :> l_jfirst_N71406!
+    f :> l_jfirst_N71433!
     0 :> jret! 0 :> jx!
     l_p_images l_l_images!
     l_p_width l_l_width!
@@ -87,9 +87,9 @@ SYMBOL: ImageJ2MEScaleUtil__sv_instance 0 ImageJ2MEScaleUtil__sv_instance set-gl
     ] when
     jx 0 = [
         l_l_images jr_alen l_l_index!
-        t l_jfirst_N71406!
+        t l_jfirst_N71433!
         [
-            f l_jfirst_N71406!
+            f l_jfirst_N71433!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -112,7 +112,7 @@ SYMBOL: ImageJ2MEScaleUtil__sv_instance 0 ImageJ2MEScaleUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageJ2MEScaleUtil__m_scale_3__pOII ( l_this l_p_image l_p_width l_p_height -- jres )
+:: ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int ( l_this l_p_image l_p_width l_p_height -- jres )
     0 :> l_l_image!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -121,7 +121,7 @@ SYMBOL: ImageJ2MEScaleUtil__sv_instance 0 ImageJ2MEScaleUtil__sv_instance set-gl
     l_p_image l_l_image!
     l_p_width l_l_width!
     l_p_height l_l_height!
-    ImageCopyUtil__s_getInstance_0 l_l_image l_l_width l_l_height 1 jm_createImageWH_4__hOIIZ l_l_scaledImage!
+    ImageCopyUtil__s_getInstance_0 l_l_image l_l_width l_l_height 1 jm_createImageWH_4__hOIIZ__xImage_int_int_boolean l_l_scaledImage!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

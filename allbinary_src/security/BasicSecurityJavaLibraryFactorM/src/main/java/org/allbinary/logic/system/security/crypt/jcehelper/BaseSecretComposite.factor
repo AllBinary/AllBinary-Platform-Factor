@@ -61,7 +61,7 @@ SYMBOL: BaseSecretComposite__sv_NULL_SECRET_COMPOSITE 0 BaseSecretComposite__sv_
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BaseSecretComposite__m_encrypt_1__pA ( l_this l_p_array -- jres )
+:: BaseSecretComposite__m_encrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
@@ -70,7 +70,7 @@ SYMBOL: BaseSecretComposite__sv_NULL_SECRET_COMPOSITE 0 BaseSecretComposite__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseSecretComposite__m_decrypt_1__pA ( l_this l_p_array -- jres )
+:: BaseSecretComposite__m_decrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!

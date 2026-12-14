@@ -98,7 +98,7 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA ( l_this l_p_geographicMapInterface l_p_mapArray -- jres )
+:: PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA ( l_this l_p_geographicMapInterface l_p_mapArray -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_mapArray!
     0 :> l_l_pathFindingInfo!
@@ -116,13 +116,13 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
         ] when
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray jm_init_3__hOOA drop
+        l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this PathFindingInfoFactory__uget_pathFinder l_l_geographicMapInterface jm_init_1__hO drop
+        l_this PathFindingInfoFactory__uget_pathFinder l_l_geographicMapInterface jm_init_1__hO__xBasicGeographicMap drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -140,7 +140,7 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingInfoFactory__m_init_3__pOOA ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
+:: PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_mapArray!
@@ -148,12 +148,12 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
     l_p_geographicMapInterface l_l_geographicMapInterface!
     l_p_pathFindingInfo l_l_pathFindingInfo!
     l_p_mapArray l_l_mapArray!
-    l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray BasePathFindingInfoFactory__m_init_3__hOOA drop
+    l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray jm_buildPathFindingNodes_3__hOOA drop
+        l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -162,7 +162,7 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray l_p_cellPosition -- jres )
+:: PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray l_p_cellPosition -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_mapArray!
@@ -172,7 +172,7 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
     l_p_mapArray l_l_mapArray!
     l_p_cellPosition l_l_cellPosition!
     0 ;
-:: PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
+:: PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA ( l_this l_p_geographicMapInterface l_p_pathFindingInfo l_p_mapArray -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_pathFindingInfo!
     0 :> l_l_mapArray!
@@ -233,7 +233,7 @@ SYMBOL: PathFindingInfoFactory__sv_MAX 0 PathFindingInfoFactory__sv_MAX set-glob
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray l_l_geographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_buildPathFindingNodesForCellPosition_4__hOOAU drop
+                        l_this l_l_geographicMapInterface l_l_pathFindingInfo l_l_mapArray l_l_geographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_buildPathFindingNodesForCellPosition_4__hOOAU__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

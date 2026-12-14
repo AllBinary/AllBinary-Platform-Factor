@@ -70,11 +70,11 @@ SYMBOL: GeographicMapCellPositionEventUtil__sinit 0 GeographicMapCellPositionEve
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPositionEventUtil__m_update_1__pO ( l_this l_p_geographicMapCellPositionTracking -- jres )
+:: GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking ( l_this l_p_geographicMapCellPositionTracking -- jres )
     0 :> l_l_geographicMapCellPositionTracking!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPositionTracking l_l_geographicMapCellPositionTracking!
-    l_this GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_l_geographicMapCellPositionTracking jm_getCurrentGeographicMapCellPosition_0 jm_setGeographicMapCellPosition_1__hU drop
+    l_this GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_l_geographicMapCellPositionTracking jm_getCurrentGeographicMapCellPosition_0 jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -88,11 +88,11 @@ SYMBOL: GeographicMapCellPositionEventUtil__sinit 0 GeographicMapCellPositionEve
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPositionEventUtil__m_remove_1__pO ( l_this l_p_geographicMapCellPositionTracking -- jres )
+:: GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking ( l_this l_p_geographicMapCellPositionTracking -- jres )
     0 :> l_l_geographicMapCellPositionTracking!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPositionTracking l_l_geographicMapCellPositionTracking!
-    l_this GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_l_geographicMapCellPositionTracking jm_getCurrentGeographicMapCellPosition_0 jm_setGeographicMapCellPosition_1__hU drop
+    l_this GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent l_l_geographicMapCellPositionTracking jm_getCurrentGeographicMapCellPosition_0 jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

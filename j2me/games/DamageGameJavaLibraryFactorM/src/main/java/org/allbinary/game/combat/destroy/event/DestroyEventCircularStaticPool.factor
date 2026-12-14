@@ -79,11 +79,11 @@ SYMBOL: DestroyEventCircularStaticPool__sv_instance 0 DestroyEventCircularStatic
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DestroyEventCircularStaticPool__m_init_1__pO ( l_this l_p_combatGameCanvas -- jres )
+:: DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas ( l_this l_p_combatGameCanvas -- jres )
     0 :> l_l_combatGameCanvas!
     0 :> jret! 0 :> jx!
     l_p_combatGameCanvas l_l_combatGameCanvas!
-    l_this DestroyEventCircularStaticPool__uget_EVENT_POOL l_l_combatGameCanvas DestroyEventFactory__new_1 jm_initAllBinaryEventCircularPool_1__hO drop
+    l_this DestroyEventCircularStaticPool__uget_EVENT_POOL l_l_combatGameCanvas DestroyEventFactory__new_1 jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -91,7 +91,7 @@ SYMBOL: DestroyEventCircularStaticPool__sv_instance 0 DestroyEventCircularStatic
         0 jret! 1 jx!
     ] when
     jret ;
-:: DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO ( l_this l_p_layerInterface -- jres )
+:: DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_destroyedEvent!
     0 :> jret! 0 :> jx!
@@ -101,7 +101,7 @@ SYMBOL: DestroyEventCircularStaticPool__sv_instance 0 DestroyEventCircularStatic
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_destroyedEvent l_l_layerInterface jm_setLayerInterfaceForCircularStaticPool_1__hO drop
+        l_l_destroyedEvent l_l_layerInterface jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

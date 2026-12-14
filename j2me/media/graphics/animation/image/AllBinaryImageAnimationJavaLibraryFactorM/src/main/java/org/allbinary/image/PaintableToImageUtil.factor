@@ -83,7 +83,7 @@ SYMBOL: PaintableToImageUtil__sv_instance 0 PaintableToImageUtil__sv_instance se
         ] when
     ] when
     jx 0 = [
-        l_l_paintableInterface l_l_graphics jm_paint_1__hO drop
+        l_l_paintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

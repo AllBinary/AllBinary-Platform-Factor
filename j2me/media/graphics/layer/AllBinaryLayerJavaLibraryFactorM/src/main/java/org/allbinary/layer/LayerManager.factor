@@ -87,25 +87,25 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_contains_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManager__m_contains_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this LayerManager__uget_list l_l_layerInterface jm_contains_1__hO jret! 1 jx!
+    l_this LayerManager__uget_list l_l_layerInterface jm_contains_1__hO__xAllBinaryLayer jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_update_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManager__m_update_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_had!
     0 :> l_l_nextLayerInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71513!
+    f :> l_jfirst_N71528!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this LayerManager__uget_list l_l_layerInterface jm_remove_1__hO l_l_had!
+    l_this LayerManager__uget_list l_l_layerInterface jm_remove_1__hO__xAllBinaryLayer l_l_had!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -118,12 +118,12 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N71513!
+                t l_jfirst_N71528!
                 [
-                    l_jfirst_N71513 not [
+                    l_jfirst_N71528 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N71513!
+                    f l_jfirst_N71528!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -135,7 +135,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
                     ] when
                     jx 0 = [
                         l_l_layerInterface jm_getZP_0 l_l_nextLayerInterface jm_getZP_0 > [
-                            l_this LayerManager__uget_list l_l_index l_l_layerInterface jm_addAt_2__hIO drop
+                            l_this LayerManager__uget_list l_l_index l_l_layerInterface jm_addAt_2__hIO__xint_AllBinaryLayer drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -153,7 +153,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this LayerManager__uget_list l_l_layerInterface jm_add_1__hO drop
+                l_this LayerManager__uget_list l_l_layerInterface jm_add_1__hO__xAllBinaryLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -164,12 +164,12 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_insert_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManager__m_insert_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_nextLayerInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71915!
+    f :> l_jfirst_N71930!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     0 l_l_nextLayerInterface!
@@ -179,12 +179,12 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N71915!
+        t l_jfirst_N71930!
         [
-            l_jfirst_N71915 not [
+            l_jfirst_N71930 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71915!
+            f l_jfirst_N71930!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -196,7 +196,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
             ] when
             jx 0 = [
                 l_l_layerInterface jm_getZP_0 l_l_nextLayerInterface jm_getZP_0 > [
-                    l_this l_l_layerInterface l_l_index jm_appendAt_2__hOI drop
+                    l_this l_l_layerInterface l_l_index jm_appendAt_2__hOI__xAllBinaryLayer_int drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -214,7 +214,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_layerInterface jm_append_1__hO drop
+        l_this l_l_layerInterface jm_append_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -223,16 +223,16 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_append_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManager__m_append_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this LayerManager__uget_layerManagerLogging l_l_layerInterface jm_append_1__hO drop
+    l_this LayerManager__uget_layerManagerLogging l_l_layerInterface jm_append_1__hO__xAllBinaryLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this LayerManager__uget_list l_l_layerInterface jm_add_1__hO drop
+        l_this LayerManager__uget_list l_l_layerInterface jm_add_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -241,18 +241,18 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_appendAt_2__pOI ( l_this l_p_layerInterface l_p_index -- jres )
+:: LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int ( l_this l_p_layerInterface l_p_index -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_index!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     l_p_index l_l_index!
-    l_this LayerManager__uget_layerManagerLogging l_l_layerInterface l_l_index jm_appendAt_2__hOI drop
+    l_this LayerManager__uget_layerManagerLogging l_l_layerInterface l_l_index jm_appendAt_2__hOI__xAllBinaryLayer_int drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this LayerManager__uget_list l_l_index l_l_layerInterface jm_addAt_2__hIO drop
+        l_this LayerManager__uget_list l_l_index l_l_layerInterface jm_addAt_2__hIO__xint_AllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -261,17 +261,17 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_remove_1__pO ( l_this l_p_layerInterface -- jres )
+:: LayerManager__m_remove_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> l_l_result!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this LayerManager__uget_layerManagerLogging l_l_layerInterface jm_remove_1__hO drop
+    l_this LayerManager__uget_layerManagerLogging l_l_layerInterface jm_remove_1__hO__xAllBinaryLayer drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this LayerManager__uget_list l_l_layerInterface jm_remove_1__hO l_l_result!
+        l_this LayerManager__uget_list l_l_layerInterface jm_remove_1__hO__xAllBinaryLayer l_l_result!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -330,22 +330,22 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LayerManager__m_paint_3__pOII ( l_this l_p_g l_p_x l_p_y -- jres )
+:: LayerManager__m_paint_3__pOII__xGraphics_int_int ( l_this l_p_g l_p_x l_p_y -- jres )
     0 :> l_l_g!
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_comp!
     0 :> l_l_index!
-    f :> l_jfirst_N73086!
+    f :> l_jfirst_N73101!
     0 :> jret! 0 :> jx!
     l_p_g l_l_g!
     l_p_x l_l_x!
     l_p_y l_l_y!
     0 l_l_comp!
     l_this LayerManager__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N73086!
+    t l_jfirst_N73101!
     [
-        f l_jfirst_N73086!
+        f l_jfirst_N73101!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -357,7 +357,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
         ] when
         jx 0 = [
             l_l_comp 0 number= not [ l_l_comp jm_isVisible_0 0 number= not ] [ f ] if [
-                l_l_comp l_l_g jm_paint_1__hO drop
+                l_l_comp l_l_g jm_paint_1__hO__xGraphics drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

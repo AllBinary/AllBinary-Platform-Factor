@@ -79,7 +79,7 @@ SYMBOL: AbeClientInformation__sinit 0 AbeClientInformation__sinit set-global
     0 :> l_l_logUtil!
     0 :> jret! 0 :> jx!
     [
-        l_this OperatingSystemFactory__s_getInstance_0 jm_getOperatingSystemInstance_0 jm_setOperatingSystemInterface_1__hU drop
+        l_this OperatingSystemFactory__s_getInstance_0 jm_getOperatingSystemInstance_0 jm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem drop
         jexc get-global 0 number= not [
             2 jx!
         ] when
@@ -96,7 +96,7 @@ SYMBOL: AbeClientInformation__sinit 0 AbeClientInformation__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_this l_l_licenseInitInfo jm_getServerList_0 jm_setLicenseServers_1__hU drop
+            l_this l_l_licenseInitInfo jm_getServerList_0 jm_setLicenseServers_1__hU__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

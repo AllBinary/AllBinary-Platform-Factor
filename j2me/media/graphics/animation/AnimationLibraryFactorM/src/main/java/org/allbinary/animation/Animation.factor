@@ -81,7 +81,7 @@ SYMBOL: Animation__sinit 0 Animation__sinit set-global
     0 ;
 :: Animation__m_nextFrame_0 ( l_this -- jres )
     0 ;
-:: Animation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: Animation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -97,7 +97,7 @@ SYMBOL: Animation__sinit 0 Animation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Animation__m_paintThreedXYZ_4__pOIII ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
+:: Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -121,7 +121,7 @@ SYMBOL: Animation__sinit 0 Animation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Animation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: Animation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
@@ -134,7 +134,7 @@ SYMBOL: Animation__sinit 0 Animation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Animation__m_setBackgroundBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     0 ;
@@ -145,7 +145,7 @@ SYMBOL: Animation__sinit 0 Animation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Animation__m_changeBasicColor_1__pO ( l_this l_p_basicColor -- jres )
+:: Animation__m_changeBasicColor_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
@@ -184,7 +184,7 @@ SYMBOL: Animation__sinit 0 Animation__sinit set-global
     l_p_maxScaleX l_l_maxScaleX!
     l_p_maxScaleY l_l_maxScaleY!
     0 ;
-:: Animation__m_set_1__pO ( l_this l_p_gl -- jres )
+:: Animation__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;

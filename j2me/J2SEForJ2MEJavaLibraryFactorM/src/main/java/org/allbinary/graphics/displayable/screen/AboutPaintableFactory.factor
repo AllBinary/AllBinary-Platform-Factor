@@ -72,7 +72,7 @@ SYMBOL: AboutPaintableFactory__sv_instance 0 AboutPaintableFactory__sv_instance 
     ] when
     jx 0 = [
         2 jr_avec "Developed By:" jr_str suffix! "Travis Berthelot" jr_str suffix! jr_arrayOf l_l_DEVELOPERS!
-        l_this l_l_INFO l_l_DEVELOPERS AboutPaintable__s_getInstance_2__hAA jm_getPaintableArrayInstance_0 AboutPaintableFactory__uset_paintableArray drop
+        l_this l_l_INFO l_l_DEVELOPERS AboutPaintable__s_getInstance_2__hAA__xStringA_StringA jm_getPaintableArrayInstance_0 AboutPaintableFactory__uset_paintableArray drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

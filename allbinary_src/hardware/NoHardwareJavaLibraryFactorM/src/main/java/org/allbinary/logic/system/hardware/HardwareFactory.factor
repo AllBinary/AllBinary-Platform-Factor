@@ -79,7 +79,7 @@ SYMBOL: HardwareFactory__sv_instance 0 HardwareFactory__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HardwareFactory__m_getInstance_1__pO ( l_this l_p_os -- jres )
+:: HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface ( l_this l_p_os -- jres )
     0 :> l_l_os!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!

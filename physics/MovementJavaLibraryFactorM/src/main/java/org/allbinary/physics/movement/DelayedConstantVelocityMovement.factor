@@ -66,7 +66,7 @@ SYMBOL: DelayedConstantVelocityMovement__sinit 0 DelayedConstantVelocityMovement
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DelayedConstantVelocityMovement__m_init_3__pOII ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_speedBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -74,12 +74,12 @@ SYMBOL: DelayedConstantVelocityMovement__sinit 0 DelayedConstantVelocityMovement
     l_p_angle l_l_angle!
     l_p_otherAngle l_l_otherAngle!
     0 ;
-:: DelayedConstantVelocityMovement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     0 :> jret! 0 :> jx!
     l_p_layer l_l_layer!
     l_this DelayedConstantVelocityMovement__uget_timeDelayHelper GameTickTimeDelayHelperFactory__s_getInstance_0 jgetf_startTime jm_isTime_1__hL 0 number= not [
-        l_this l_l_layer BasicConstantVelocityMovement__m_process_1__hO drop
+        l_this l_l_layer BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

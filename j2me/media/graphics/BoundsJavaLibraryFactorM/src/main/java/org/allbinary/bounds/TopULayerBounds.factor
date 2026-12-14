@@ -55,7 +55,7 @@ SYMBOL: TopULayerBounds__sinit 0 TopULayerBounds__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TopULayerBounds__m_visit_1__pO ( l_this l_p_boundsVisitorInterface -- jres )
+:: TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface ( l_this l_p_boundsVisitorInterface -- jres )
     0 :> l_l_boundsVisitorInterface!
     0 :> jret! 0 :> jx!
     l_p_boundsVisitorInterface l_l_boundsVisitorInterface!

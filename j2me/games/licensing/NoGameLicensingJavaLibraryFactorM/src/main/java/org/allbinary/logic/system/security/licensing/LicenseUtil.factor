@@ -82,7 +82,7 @@ SYMBOL: LicenseUtil__sv_instance 0 LicenseUtil__sv_instance set-global
     0 :> l_l_running!
     l_p_running l_l_running!
     0 ;
-:: LicenseUtil__m_shouldWait_1__pO ( l_this l_p_commandListener -- jres )
+:: LicenseUtil__m_shouldWait_1__pO__xCommandListener ( l_this l_p_commandListener -- jres )
     0 :> l_l_commandListener!
     0 :> jret! 0 :> jx!
     l_p_commandListener l_l_commandListener!

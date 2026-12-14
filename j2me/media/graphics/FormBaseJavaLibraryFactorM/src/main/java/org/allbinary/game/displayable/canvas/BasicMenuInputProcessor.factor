@@ -75,11 +75,11 @@ SYMBOL: BasicMenuInputProcessor__sinit 0 BasicMenuInputProcessor__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> jret! 0 :> jx!
     l_p_motionGestureEvent l_l_motionGestureEvent!
-    l_this BasicMenuInputProcessor__uget_motionGestureEventList l_l_motionGestureEvent jm_add_1__hO drop
+    l_this BasicMenuInputProcessor__uget_motionGestureEventList l_l_motionGestureEvent jm_add_1__hO__xMotionGestureEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -87,11 +87,11 @@ SYMBOL: BasicMenuInputProcessor__sinit 0 BasicMenuInputProcessor__sinit set-glob
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     l_p_motionGestureEvent l_l_motionGestureEvent!
     0 ;
-:: BasicMenuInputProcessor__m_setCanvas_1__pO ( l_this l_p_canvas -- jres )
+:: BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas ( l_this l_p_canvas -- jres )
     0 :> l_l_canvas!
     l_p_canvas l_l_canvas!
     l_this l_l_canvas BasicMenuInputProcessor__uset_canvas drop

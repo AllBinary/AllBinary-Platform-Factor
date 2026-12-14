@@ -164,7 +164,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -182,7 +182,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
     ] when
     jx 0 = [
         l_this DiveAndDirectionalTrackingAI__uget_diveP 0 number= not not [
-            l_this l_l_allBinaryLayerManager jm_target_1__hO drop
+            l_this l_l_allBinaryLayerManager jm_target_1__hO__xAllBinaryLayerManager drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -226,7 +226,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAI__m_target_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_lastTrackingEvent!
     0 :> l_l_layerInterface!
@@ -348,7 +348,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
                         0 jret! 1 jx!
                     ] when
                 ] [
-                    l_this DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface l_l_allBinaryLayerManager jm_processAI_1__hO drop
+                    l_this DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface l_l_allBinaryLayerManager jm_processAI_1__hO__xAllBinaryLayerManager drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -617,7 +617,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAI__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -629,11 +629,11 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAI__m_onMovement_1__pO ( l_this l_p_trackingEvent -- jres )
+:: DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     0 :> jret! 0 :> jx!
     l_p_trackingEvent l_l_trackingEvent!
-    l_this DiveAndDirectionalTrackingAI__uget_list l_l_trackingEvent jm_add_1__hO drop
+    l_this DiveAndDirectionalTrackingAI__uget_list l_l_trackingEvent jm_add_1__hO__xTrackingEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -641,7 +641,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO ( l_this l_p_destroyedEvent -- jres )
+:: DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent ( l_this l_p_destroyedEvent -- jres )
     0 :> l_l_destroyedEvent!
     0 :> jret! 0 :> jx!
     l_p_destroyedEvent l_l_destroyedEvent!
@@ -661,7 +661,7 @@ SYMBOL: DiveAndDirectionalTrackingAI__sinit 0 DiveAndDirectionalTrackingAI__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO ( l_this l_p_lastDirection -- jres )
+:: DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection ( l_this l_p_lastDirection -- jres )
     0 :> l_l_lastDirection!
     0 :> l_l_value!
     0 :> jret! 0 :> jx!

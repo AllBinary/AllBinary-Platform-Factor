@@ -92,7 +92,7 @@ SYMBOL: GeographicMapCellPathHistoryInfo__sinit 0 GeographicMapCellPathHistoryIn
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO ( l_this l_p_previousGeographicMapCellPosition -- jres )
+:: GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_previousGeographicMapCellPosition -- jres )
     0 :> l_l_previousGeographicMapCellPosition!
     l_p_previousGeographicMapCellPosition l_l_previousGeographicMapCellPosition!
     l_this l_l_previousGeographicMapCellPosition GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition drop
@@ -104,7 +104,7 @@ SYMBOL: GeographicMapCellPathHistoryInfo__sinit 0 GeographicMapCellPathHistoryIn
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO ( l_this l_p_previousOnPathGeographicMapCellPosition -- jres )
+:: GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_previousOnPathGeographicMapCellPosition -- jres )
     0 :> l_l_previousOnPathGeographicMapCellPosition!
     l_p_previousOnPathGeographicMapCellPosition l_l_previousOnPathGeographicMapCellPosition!
     l_this l_l_previousOnPathGeographicMapCellPosition GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition drop
@@ -116,7 +116,7 @@ SYMBOL: GeographicMapCellPathHistoryInfo__sinit 0 GeographicMapCellPathHistoryIn
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO ( l_this l_p_nextUnvisitedOnPathGeographicMapCellPosition -- jres )
+:: GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_nextUnvisitedOnPathGeographicMapCellPosition -- jres )
     0 :> l_l_nextUnvisitedOnPathGeographicMapCellPosition!
     l_p_nextUnvisitedOnPathGeographicMapCellPosition l_l_nextUnvisitedOnPathGeographicMapCellPosition!
     l_this l_l_nextUnvisitedOnPathGeographicMapCellPosition GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition drop
@@ -128,7 +128,7 @@ SYMBOL: GeographicMapCellPathHistoryInfo__sinit 0 GeographicMapCellPathHistoryIn
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO ( l_this l_p_nextOnPathGeographicMapCellPosition -- jres )
+:: GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_nextOnPathGeographicMapCellPosition -- jres )
     0 :> l_l_nextOnPathGeographicMapCellPosition!
     l_p_nextOnPathGeographicMapCellPosition l_l_nextOnPathGeographicMapCellPosition!
     l_this l_l_nextOnPathGeographicMapCellPosition GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition drop
@@ -140,7 +140,7 @@ SYMBOL: GeographicMapCellPathHistoryInfo__sinit 0 GeographicMapCellPathHistoryIn
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO ( l_this l_p_nextChosenOnPathGeographicMapCellPosition -- jres )
+:: GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_nextChosenOnPathGeographicMapCellPosition -- jres )
     0 :> l_l_nextChosenOnPathGeographicMapCellPosition!
     l_p_nextChosenOnPathGeographicMapCellPosition l_l_nextChosenOnPathGeographicMapCellPosition!
     l_this l_l_nextChosenOnPathGeographicMapCellPosition GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition drop

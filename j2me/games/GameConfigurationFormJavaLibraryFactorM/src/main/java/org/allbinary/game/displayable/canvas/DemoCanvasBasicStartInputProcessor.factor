@@ -62,7 +62,7 @@ SYMBOL: DemoCanvasBasicStartInputProcessor__sinit 0 DemoCanvasBasicStartInputPro
     0 :> l_l_size!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N76742!
+    f :> l_jfirst_N76820!
     0 :> jret! 0 :> jx!
     l_this jm_getGameKeyEventList_0 l_l_list!
     jexc get-global 0 number= not [
@@ -77,12 +77,12 @@ SYMBOL: DemoCanvasBasicStartInputProcessor__sinit 0 DemoCanvasBasicStartInputPro
     jx 0 = [
         0 l_l_gameKeyEvent!
         0 l_l_index!
-        t l_jfirst_N76742!
+        t l_jfirst_N76820!
         [
-            l_jfirst_N76742 not [
+            l_jfirst_N76820 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N76742!
+            f l_jfirst_N76820!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -93,7 +93,7 @@ SYMBOL: DemoCanvasBasicStartInputProcessor__sinit 0 DemoCanvasBasicStartInputPro
                 ] when
             ] when
             jx 0 = [
-                l_this DemoCanvasBasicStartInputProcessor__uget_logUtil StringMaker__new_0 "Start GameKey: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_gameKeyEvent jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this GameInputStrings__s_getInstance_0 jgetf_PROCESS_INPUT jm_putF_3__hSOS drop
+                l_this DemoCanvasBasicStartInputProcessor__uget_logUtil StringMaker__new_0 "Start GameKey: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_gameKeyEvent jm_toString_1__hO__xGameKeyEvent jm_append_1__hS jm_toString_0 l_this GameInputStrings__s_getInstance_0 jgetf_PROCESS_INPUT jm_putF_3__hSOS drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

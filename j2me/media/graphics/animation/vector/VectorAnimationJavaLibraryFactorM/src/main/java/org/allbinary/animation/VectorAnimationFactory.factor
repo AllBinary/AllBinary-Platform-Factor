@@ -52,7 +52,7 @@ SYMBOL: VectorAnimationFactory__sinit 0 VectorAnimationFactory__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorAnimationFactory__m_getInstance_2__pAO ( l_this l_p_points l_p_basicColor -- jres )
+:: VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor ( l_this l_p_points l_p_basicColor -- jres )
     0 :> l_l_points!
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!

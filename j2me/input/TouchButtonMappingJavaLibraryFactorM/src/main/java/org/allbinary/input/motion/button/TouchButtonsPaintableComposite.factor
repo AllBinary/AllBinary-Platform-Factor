@@ -121,7 +121,7 @@ SYMBOL: TouchButtonsPaintableComposite__sinit 0 TouchButtonsPaintableComposite__
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonsPaintableComposite__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -133,7 +133,7 @@ SYMBOL: TouchButtonsPaintableComposite__sinit 0 TouchButtonsPaintableComposite__
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO ( l_this l_p_completeMotionGestureInputEvent -- jres )
+:: TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ( l_this l_p_completeMotionGestureInputEvent -- jres )
     0 :> l_l_completeMotionGestureInputEvent!
     0 :> l_l_touchMotionGestureFactory!
     0 :> l_l_gameKeyCompleteMotionGestureInputEvent!
@@ -202,13 +202,13 @@ SYMBOL: TouchButtonsPaintableComposite__sinit 0 TouchButtonsPaintableComposite__
         ] when
         jx 0 = [
             l_this 0 TouchButtonsPaintableComposite__uset_released drop
-            l_this TouchButtonsPaintableComposite__uget_logUtil StringMaker__new_0 "GameKey: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_gameKey jm_toString_1__hO jm_append_1__hS " MotionGestureInput: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_motionGestureInput jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this TouchButtonsPaintableComposite__uget_METHOD_NAME jm_putF_3__hSOS drop
+            l_this TouchButtonsPaintableComposite__uget_logUtil StringMaker__new_0 "GameKey: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_gameKey jm_toString_1__hO__xGameKey jm_append_1__hS " MotionGestureInput: " jr_str jm_append_1__hS StringUtil__s_getInstance_0 l_l_motionGestureInput jm_toString_1__hO__xMotionGestureInput jm_append_1__hS jm_toString_0 l_this l_this TouchButtonsPaintableComposite__uget_METHOD_NAME jm_putF_3__hSOS drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this TouchButtonsPaintableComposite__uget_inputMappingInterface l_l_gameKey l_l_motionGestureInput jm_processInputMapping_2__hOO drop
+            l_this TouchButtonsPaintableComposite__uget_inputMappingInterface l_l_gameKey l_l_motionGestureInput jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

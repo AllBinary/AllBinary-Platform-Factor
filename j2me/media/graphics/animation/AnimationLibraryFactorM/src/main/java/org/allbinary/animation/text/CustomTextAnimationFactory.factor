@@ -159,7 +159,7 @@ SYMBOL: CustomTextAnimationFactory__sinit 0 CustomTextAnimationFactory__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: CustomTextAnimationFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

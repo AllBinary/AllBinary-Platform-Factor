@@ -119,13 +119,13 @@ SYMBOL: UpgradeDowngradeTouchButtonsBuilder__sinit 0 UpgradeDowngradeTouchButton
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_list l_l_UP jm_add_1__hO drop
+                    l_l_list l_l_UP jm_add_1__hO__xTouchButton drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_list l_l_DOWN jm_add_1__hO drop
+                    l_l_list l_l_DOWN jm_add_1__hO__xTouchButton drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when

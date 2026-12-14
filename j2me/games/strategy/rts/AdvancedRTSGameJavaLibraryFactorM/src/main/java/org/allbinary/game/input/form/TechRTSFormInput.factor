@@ -77,13 +77,13 @@ SYMBOL: TechRTSFormInput__sinit 0 TechRTSFormInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> l_l_geographicMapCompositeInterface!
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -95,7 +95,7 @@ SYMBOL: TechRTSFormInput__sinit 0 TechRTSFormInput__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this TechRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU drop
+        l_this TechRTSFormInput__uget_noMoneyGameNotificationEvent l_l_geographicMapInterface jm_getForegroundBasicColor_0 jm_setBasicColorP_1__hU__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -104,7 +104,7 @@ SYMBOL: TechRTSFormInput__sinit 0 TechRTSFormInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TechRTSFormInput__m_processGameSpecific_5__pOOOOI ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
+:: TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ( l_this l_p_associatedRtsLayer l_p_rtsPlayerLayerInterface l_p_layerManager l_p_item l_p_itemIndex -- jres )
     0 :> l_l_associatedRtsLayer!
     0 :> l_l_rtsPlayerLayerInterface!
     0 :> l_l_layerManager!
@@ -122,7 +122,7 @@ SYMBOL: TechRTSFormInput__sinit 0 TechRTSFormInput__sinit set-global
     l_p_layerManager l_l_layerManager!
     l_p_item l_l_item!
     l_p_itemIndex l_l_itemIndex!
-    l_this l_l_layerManager RTSFormInput__m_process_1__hO drop
+    l_this l_l_layerManager RTSFormInput__m_process_1__hO__xAllBinaryLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -177,7 +177,7 @@ SYMBOL: TechRTSFormInput__sinit 0 TechRTSFormInput__sinit set-global
             ] when
             jx 0 = [
                 l_l_cost l_l_capital jm_getTotalMoney_0 <= [
-                    l_l_rtsPlayerLayerInterface BuildingSound__s_getInstance_0 jm_add_1__hU drop
+                    l_l_rtsPlayerLayerInterface BuildingSound__s_getInstance_0 jm_add_1__hU__xSound drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -206,7 +206,7 @@ SYMBOL: TechRTSFormInput__sinit 0 TechRTSFormInput__sinit set-global
                         ] when
                     ] when
                 ] [
-                    l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU drop
+                    l_l_rtsPlayerLayerInterface ErrorSound__s_getInstance_0 jm_add_1__hU__xSound drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when

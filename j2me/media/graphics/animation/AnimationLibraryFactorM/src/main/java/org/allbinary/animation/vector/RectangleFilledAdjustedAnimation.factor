@@ -50,7 +50,7 @@ SYMBOL: RectangleFilledAdjustedAnimation__sinit 0 RectangleFilledAdjustedAnimati
         l_this RectangleFilledAdjustedAnimation__initFields drop
         l_this l_l_offsetX RectangleFilledAdjustedAnimation__uset_offsetX drop
         l_this l_l_offsetY RectangleFilledAdjustedAnimation__uset_offsetY drop
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -74,7 +74,7 @@ SYMBOL: RectangleFilledAdjustedAnimation__sinit 0 RectangleFilledAdjustedAnimati
     jret ;
 :: RectangleFilledAdjustedAnimation__m_nextFrame_0 ( l_this -- jres )
     0 ;
-:: RectangleFilledAdjustedAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -87,7 +87,7 @@ SYMBOL: RectangleFilledAdjustedAnimation__sinit 0 RectangleFilledAdjustedAnimati
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_l_x l_this RectangleFilledAdjustedAnimation__uget_offsetX + ji l_l_y l_this RectangleFilledAdjustedAnimation__uget_offsetY + ji RectangleFilledAnimation__m_paintXY_3__hOII drop
+        l_this l_l_graphics l_l_x l_this RectangleFilledAdjustedAnimation__uget_offsetX + ji l_l_y l_this RectangleFilledAdjustedAnimation__uget_offsetY + ji RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -113,11 +113,11 @@ SYMBOL: RectangleFilledAdjustedAnimation__sinit 0 RectangleFilledAdjustedAnimati
         0 jret! 1 jx!
     ] when
     jret ;
-:: RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
-    l_this l_l_basicColor RectangleFilledAnimation__m_setBasicColorP_1__hO drop
+    l_this l_l_basicColor RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

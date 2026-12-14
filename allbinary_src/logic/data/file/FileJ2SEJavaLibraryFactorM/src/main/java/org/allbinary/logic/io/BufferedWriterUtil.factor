@@ -170,7 +170,7 @@ SYMBOL: BufferedWriterUtil__sv_instance 0 BufferedWriterUtil__sv_instance set-gl
         ] if
     ] when
     jx 0 = [
-        l_this l_l_abFile l_l_data jm_write_2__hOS drop
+        l_this l_l_abFile l_l_data jm_write_2__hOS__xAbFile_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -179,7 +179,7 @@ SYMBOL: BufferedWriterUtil__sv_instance 0 BufferedWriterUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: BufferedWriterUtil__m_overwrite_2__pOS ( l_this l_p_abFile l_p_data -- jres )
+:: BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String ( l_this l_p_abFile l_p_data -- jres )
     0 :> l_l_abFile!
     0 :> l_l_data!
     0 :> l_l_name!
@@ -246,7 +246,7 @@ SYMBOL: BufferedWriterUtil__sv_instance 0 BufferedWriterUtil__sv_instance set-gl
         ] when
     ] if
     jx 0 = [
-        l_this l_l_abFile l_l_data jm_write_2__hOS drop
+        l_this l_l_abFile l_l_data jm_write_2__hOS__xAbFile_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -255,14 +255,14 @@ SYMBOL: BufferedWriterUtil__sv_instance 0 BufferedWriterUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: BufferedWriterUtil__m_write_2__pOS ( l_this l_p_abFile l_p_data -- jres )
+:: BufferedWriterUtil__m_write_2__pOS__xAbFile_String ( l_this l_p_abFile l_p_data -- jres )
     0 :> l_l_abFile!
     0 :> l_l_data!
     0 :> l_l_fileOut!
     0 :> jret! 0 :> jx!
     l_p_abFile l_l_abFile!
     l_p_data l_l_data!
-    l_l_abFile AbFileNativeUtil__s_get_1__hO FileWriter__new_1 BufferedWriter__new_1 l_l_fileOut!
+    l_l_abFile AbFileNativeUtil__s_get_1__hO__xAbFile FileWriter__new_1 BufferedWriter__new_1 l_l_fileOut!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

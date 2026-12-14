@@ -64,7 +64,7 @@ SYMBOL: WorkWaypoint__sv_ID 0 WorkWaypoint__sv_ID set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: WorkWaypoint__m_visit_1__pO ( l_this l_p_unitLayer -- jres )
+:: WorkWaypoint__m_visit_1__pO__xUnitLayer ( l_this l_p_unitLayer -- jres )
     0 :> l_l_unitLayer!
     0 :> l_l_size!
     0 :> l_l_occupyList!
@@ -72,7 +72,7 @@ SYMBOL: WorkWaypoint__sv_ID 0 WorkWaypoint__sv_ID set-global
     0 :> l_l_geologicalGeographicMapCellPosition!
     0 :> l_l_geologicalResource!
     0 :> l_l_index!
-    f :> l_jfirst_N79331!
+    f :> l_jfirst_N79346!
     0 :> l_l_maxResourceLoad!
     0 :> l_l_waypointInfoHudPaintable!
     0 :> l_l_unitWaypointBehavior!
@@ -99,9 +99,9 @@ SYMBOL: WorkWaypoint__sv_ID 0 WorkWaypoint__sv_ID set-global
                 0 l_l_geologicalGeographicMapCellPosition!
                 0 l_l_geologicalResource!
                 l_l_occupyList jm_size_0 l_l_index!
-                t l_jfirst_N79331!
+                t l_jfirst_N79346!
                 [
-                    f l_jfirst_N79331!
+                    f l_jfirst_N79346!
                     l_l_index 1 - ji dup l_l_index! 0 >= not [
                         2 jx!
                     ] when
@@ -173,12 +173,12 @@ SYMBOL: WorkWaypoint__sv_ID 0 WorkWaypoint__sv_ID set-global
                             ] when
                             jx 0 = [
                                 l_l_rtsLayer jm_isDestroyed_0 0 number= not [
-                                    l_this jm_getConnectedWaypointList_0 l_l_rtsLayer jm_remove_1__hO drop
+                                    l_this jm_getConnectedWaypointList_0 l_l_rtsLayer jm_remove_1__hO__xRTSLayer drop
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when
                                 ] [
-                                    l_l_unitWaypointBehavior 0 l_l_rtsLayer jm_insertWaypoint_2__hIO drop
+                                    l_l_unitWaypointBehavior 0 l_l_rtsLayer jm_insertWaypoint_2__hIO__xint_RTSLayer drop
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when

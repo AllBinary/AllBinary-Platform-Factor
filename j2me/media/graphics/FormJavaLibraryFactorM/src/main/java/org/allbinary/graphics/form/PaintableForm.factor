@@ -99,7 +99,7 @@ SYMBOL: PaintableForm__sv_NULL_PAINTABLE_FORM 0 PaintableForm__sv_NULL_PAINTABLE
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PaintableForm__m_init_2__pOO ( l_this l_p_rectangle l_p_formType -- jres )
+:: PaintableForm__m_init_2__pOO__xRectangle_FormType ( l_this l_p_rectangle l_p_formType -- jres )
     0 :> l_l_rectangle!
     0 :> l_l_formType!
     0 :> l_l_point!

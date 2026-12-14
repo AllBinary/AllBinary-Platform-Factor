@@ -115,16 +115,16 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImageForRotation_1__pO ( l_this l_p_originalImage -- jres )
+:: ImageCopyUtil__m_createImageForRotation_1__pO__xImage ( l_this l_p_originalImage -- jres )
     0 :> l_l_originalImage!
     0 :> jret! 0 :> jx!
     l_p_originalImage l_l_originalImage!
-    l_this l_l_originalImage jm_createImage_1__hO jret! 1 jx!
+    l_this l_l_originalImage jm_createImage_1__hO__xImage jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImage_1__pO ( l_this l_p_originalImage -- jres )
+:: ImageCopyUtil__m_createImage_1__pO__xImage ( l_this l_p_originalImage -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
@@ -146,7 +146,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
     ] when
     jx 0 = [
         l_l_image jm_isMutable_0 0 number= not [
-            l_l_image jm_getGraphics_0 l_l_originalImage 0 0 l_this ImageCopyUtil__uget_anchor jm_drawImage_4__hOIII drop
+            l_l_image jm_getGraphics_0 l_l_originalImage 0 0 l_this ImageCopyUtil__uget_anchor jm_drawImage_4__hOIII__xImage_int_int_int drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -164,7 +164,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageCopyUtil__m_createImageScale_3__pODZ ( l_this l_p_originalImage l_p_canvasScale l_p_resize -- jres )
+:: ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean ( l_this l_p_originalImage l_p_canvasScale l_p_resize -- jres )
     0 :> l_l_originalImage!
     0 :> l_l_canvasScale!
     0 :> l_l_resize!
@@ -232,7 +232,7 @@ SYMBOL: ImageCopyUtil__sv_instance 0 ImageCopyUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_graphics l_l_originalImage l_l_halfWidthDelta l_l_halfHeightDelta l_this ImageCopyUtil__uget_anchor jm_drawImage_4__hOIII drop
+                l_l_graphics l_l_originalImage l_l_halfWidthDelta l_l_halfHeightDelta l_this ImageCopyUtil__uget_anchor jm_drawImage_4__hOIII__xImage_int_int_int drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

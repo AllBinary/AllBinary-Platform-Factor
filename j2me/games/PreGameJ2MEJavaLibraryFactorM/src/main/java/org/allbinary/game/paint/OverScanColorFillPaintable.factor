@@ -55,7 +55,7 @@ SYMBOL: OverScanColorFillPaintable__sinit 0 OverScanColorFillPaintable__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OverScanColorFillPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: OverScanColorFillPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!

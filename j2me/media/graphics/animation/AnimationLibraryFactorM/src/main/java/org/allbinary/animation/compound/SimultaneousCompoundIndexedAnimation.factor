@@ -157,7 +157,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -194,7 +194,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -217,7 +217,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
             2 jx!
         ] when
         jx 0 = [
-            l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+            l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -231,7 +231,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
+:: SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -256,7 +256,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
             2 jx!
         ] when
         jx 0 = [
-            l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_graphics l_l_x l_l_y l_l_z jm_paintThreedXYZ_4__hOIII drop
+            l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_graphics l_l_x l_l_y l_l_z jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -277,7 +277,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA ( l_this l_p_animationInterfaceArray -- jres )
+:: SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA ( l_this l_p_animationInterfaceArray -- jres )
     0 :> l_l_animationInterfaceArray!
     l_p_animationInterfaceArray l_l_animationInterfaceArray!
     l_this l_l_animationInterfaceArray SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray drop

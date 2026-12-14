@@ -59,7 +59,7 @@ SYMBOL: VectorRotationAnimationInterfaceFactory__sinit 0 VectorRotationAnimation
     jx 0 = [
         l_this VectorRotationAnimationInterfaceFactory__initFields drop
         l_this l_l_currentPoints VectorRotationAnimationInterfaceFactory__uset_currentPoints drop
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -91,7 +91,7 @@ SYMBOL: VectorRotationAnimationInterfaceFactory__sinit 0 VectorRotationAnimation
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor VectorRotationAnimationInterfaceFactory__uset_basicColor drop
@@ -103,7 +103,7 @@ SYMBOL: VectorRotationAnimationInterfaceFactory__sinit 0 VectorRotationAnimation
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO ( l_this l_p_scaleProperties -- jres )
+:: VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ( l_this l_p_scaleProperties -- jres )
     0 :> l_l_scaleProperties!
     l_p_scaleProperties l_l_scaleProperties!
     0 ;

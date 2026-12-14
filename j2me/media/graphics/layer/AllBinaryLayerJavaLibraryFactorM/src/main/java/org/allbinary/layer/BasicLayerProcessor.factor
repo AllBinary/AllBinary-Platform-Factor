@@ -77,12 +77,12 @@ SYMBOL: BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR 0 BasicLayerProcessor__sv_N
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicLayerProcessor__m_add_1__pO ( l_this l_p_layerInterface -- jres )
+:: BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
-    l_this BasicLayerProcessor__uget_list l_l_layerInterface jm_contains_1__hO 0 number= not not [
-        l_this BasicLayerProcessor__uget_list l_l_layerInterface jm_add_1__hO drop
+    l_this BasicLayerProcessor__uget_list l_l_layerInterface jm_contains_1__hO__xAllBinaryLayer 0 number= not not [
+        l_this BasicLayerProcessor__uget_list l_l_layerInterface jm_add_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -91,7 +91,7 @@ SYMBOL: BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR 0 BasicLayerProcessor__sv_N
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicLayerProcessor__m_process_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!

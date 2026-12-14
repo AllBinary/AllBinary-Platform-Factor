@@ -601,7 +601,7 @@ SYMBOL: DisplayInfoSingleton__sv_SINGLETON 0 DisplayInfoSingleton__sv_SINGLETON 
         ] when
     ] when
     jx 0 = [
-        l_this DisplayInfoSingleton__uget_logUtil l_this l_l_stringMaker jm_toStringAppend_1__hO l_this l_this DisplayInfoSingleton__uget_FIRE_METHOD_NAME jm_putF_3__hOOS drop
+        l_this DisplayInfoSingleton__uget_logUtil l_this l_l_stringMaker jm_toStringAppend_1__hO__xStringMaker l_this l_this DisplayInfoSingleton__uget_FIRE_METHOD_NAME jm_putF_3__hOOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -709,7 +709,7 @@ SYMBOL: DisplayInfoSingleton__sv_SINGLETON 0 DisplayInfoSingleton__sv_SINGLETON 
         0 jret! 1 jx!
     ] when
     jret ;
-:: DisplayInfoSingleton__m_update_2__pOS ( l_this l_p_displayable l_p_reason -- jres )
+:: DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String ( l_this l_p_displayable l_p_reason -- jres )
     0 :> l_l_displayable!
     0 :> l_l_reason!
     0 :> l_l_aLastWidth!
@@ -944,13 +944,13 @@ SYMBOL: DisplayInfoSingleton__sv_SINGLETON 0 DisplayInfoSingleton__sv_SINGLETON 
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_stringBuffer jm_toStringAppend_1__hO jret! 1 jx!
+        l_this l_l_stringBuffer jm_toStringAppend_1__hO__xStringMaker jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: DisplayInfoSingleton__m_toStringAppend_1__pO ( l_this l_p_stringBuffer -- jres )
+:: DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker ( l_this l_p_stringBuffer -- jres )
     0 :> l_l_stringBuffer!
     0 :> jret! 0 :> jx!
     l_p_stringBuffer l_l_stringBuffer!
@@ -1217,7 +1217,7 @@ SYMBOL: DisplayInfoSingleton__sv_SINGLETON 0 DisplayInfoSingleton__sv_SINGLETON 
         0 jret! 1 jx!
     ] when
     jret ;
-:: DisplayInfoSingleton__m_setScalableListener_1__pO ( l_this l_p_scalableListener -- jres )
+:: DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable ( l_this l_p_scalableListener -- jres )
     0 :> l_l_scalableListener!
     l_p_scalableListener l_l_scalableListener!
     l_this l_l_scalableListener DisplayInfoSingleton__uset_scalableListener drop

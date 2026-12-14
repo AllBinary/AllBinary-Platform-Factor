@@ -77,19 +77,19 @@ SYMBOL: RTSTouchButtonsBuilder__sinit 0 RTSTouchButtonsBuilder__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_list BasicTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU drop
+            l_l_list BasicTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_l_list BuildingScrollTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU drop
+            l_l_list BuildingScrollTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_l_list UpgradeDowngradeTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU drop
+            l_l_list UpgradeDowngradeTouchButtonsBuilder__new_0 jm_getList_0 jm_addAllList_1__hU__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

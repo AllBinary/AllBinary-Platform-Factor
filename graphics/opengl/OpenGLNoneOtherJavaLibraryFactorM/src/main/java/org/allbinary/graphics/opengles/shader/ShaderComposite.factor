@@ -164,7 +164,7 @@ SYMBOL: ShaderComposite__sinit 0 ShaderComposite__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ShaderComposite__m_init_1__pO ( l_this l_p_gl -- jres )
+:: ShaderComposite__m_init_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!

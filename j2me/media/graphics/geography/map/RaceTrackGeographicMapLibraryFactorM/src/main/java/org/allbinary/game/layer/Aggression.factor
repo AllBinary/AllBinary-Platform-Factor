@@ -64,19 +64,19 @@ SYMBOL: Aggression__sinit 0 Aggression__sinit set-global
     ] when
     jx 0 = [
         l_this Aggression__initFields drop
-        l_this l_l_ram jm_setRam_1__hO drop
+        l_this l_l_ram jm_setRam_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_projectile jm_setProjectile_1__hO drop
+        l_this l_l_projectile jm_setProjectile_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_drops jm_setDrops_1__hO drop
+        l_this l_l_drops jm_setDrops_1__hO__xInteger drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -105,7 +105,7 @@ SYMBOL: Aggression__sinit 0 Aggression__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Aggression__m_setRam_1__pO ( l_this l_p_ram -- jres )
+:: Aggression__m_setRam_1__pO__xInteger ( l_this l_p_ram -- jres )
     0 :> l_l_ram!
     l_p_ram l_l_ram!
     l_this l_l_ram Aggression__uset_ram drop
@@ -117,7 +117,7 @@ SYMBOL: Aggression__sinit 0 Aggression__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Aggression__m_setProjectile_1__pO ( l_this l_p_projectile -- jres )
+:: Aggression__m_setProjectile_1__pO__xInteger ( l_this l_p_projectile -- jres )
     0 :> l_l_projectile!
     l_p_projectile l_l_projectile!
     l_this l_l_projectile Aggression__uset_projectile drop
@@ -129,7 +129,7 @@ SYMBOL: Aggression__sinit 0 Aggression__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: Aggression__m_setDrops_1__pO ( l_this l_p_drops -- jres )
+:: Aggression__m_setDrops_1__pO__xInteger ( l_this l_p_drops -- jres )
     0 :> l_l_drops!
     l_p_drops l_l_drops!
     l_this l_l_drops Aggression__uset_drops drop

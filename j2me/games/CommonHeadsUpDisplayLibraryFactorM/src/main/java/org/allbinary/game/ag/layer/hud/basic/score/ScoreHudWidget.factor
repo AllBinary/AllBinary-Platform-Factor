@@ -78,7 +78,7 @@ SYMBOL: ScoreHudWidget__sinit 0 ScoreHudWidget__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ScoreHudWidget__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -94,7 +94,7 @@ SYMBOL: ScoreHudWidget__sinit 0 ScoreHudWidget__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics NumberStringHud__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics NumberStringHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

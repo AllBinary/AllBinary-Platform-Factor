@@ -114,7 +114,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isSubmission_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isSubmission_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -128,7 +128,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isDelete_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isDelete_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -142,7 +142,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isBackSpace_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isBackSpace_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -151,7 +151,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isUp_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isUp_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -165,7 +165,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isDown_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isDown_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -179,7 +179,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isLeft_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isLeft_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -193,7 +193,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isRight_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isRight_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
@@ -207,7 +207,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: J2MEKeyFactory__m_isEnter_1__pO ( l_this l_p_input -- jres )
+:: J2MEKeyFactory__m_isEnter_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!

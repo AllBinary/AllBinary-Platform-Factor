@@ -37,7 +37,7 @@ SYMBOL: ImageAnimationSingletonInterfaceFactory__sinit 0 ImageAnimationSingleton
     l_p_animationInterface l_l_animationInterface!
     l_p_width l_l_width!
     l_p_height l_l_height!
-    l_this AnimationFrameToImageUtil__s_getInstance_0 l_l_width l_l_height l_l_animationInterface jm_getInstanceWH_3__hIIO AnimationBehavior__s_getInstance_0 ImageAnimation__new_2 SingletonAnimationInterfaceFactory__init_1 drop
+    l_this AnimationFrameToImageUtil__s_getInstance_0 l_l_width l_l_height l_l_animationInterface jm_getInstanceWH_3__hIIO__xint_int_Animation AnimationBehavior__s_getInstance_0 ImageAnimation__new_2 SingletonAnimationInterfaceFactory__init_1 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

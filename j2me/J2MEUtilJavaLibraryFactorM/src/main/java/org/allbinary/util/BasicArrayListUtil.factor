@@ -90,12 +90,12 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListUtil__m_getRandom_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_i_random!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
-    l_this l_l_list jm_getRandomIndex_1__hO l_l_i_random!
+    l_this l_l_list jm_getRandomIndex_1__hO__xBasicArrayList l_l_i_random!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -106,7 +106,7 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListUtil__m_getRandomIndex_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -115,7 +115,7 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListUtil__m_reverse_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_lastMinusOneIndex!
     0 :> l_l_temp!
@@ -151,13 +151,13 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
                 ] when
             ] when
             jx 0 = [
-                l_l_list l_l_index l_l_list l_l_secondSwapIndex jm_removeAt_1__hI jm_addAt_2__hIU drop
+                l_l_list l_l_index l_l_list l_l_secondSwapIndex jm_removeAt_1__hI jm_addAt_2__hIU__xint_Any drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_list l_l_secondSwapIndex 1 + ji l_l_temp jm_addAt_2__hIO drop
+                l_l_list l_l_secondSwapIndex 1 + ji l_l_temp jm_addAt_2__hIO__xint_Any drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -172,7 +172,7 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicArrayListUtil__m_log_1__pO ( l_this l_p_list -- jres )
+:: BasicArrayListUtil__m_log_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_S_LABEL!
     0 :> l_l_size!
@@ -326,7 +326,7 @@ SYMBOL: BasicArrayListUtil__sv_instance 0 BasicArrayListUtil__sv_instance set-gl
         ] when
     ] when
     jx 0 = [
-        BasicArrayListUtil__s_getInstance_0 l_l_list jm_reverse_1__hO drop
+        BasicArrayListUtil__s_getInstance_0 l_l_list jm_reverse_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

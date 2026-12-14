@@ -76,11 +76,11 @@ SYMBOL: PathFindingThreadPool__sv_instance 0 PathFindingThreadPool__sv_instance 
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFindingThreadPool__m_runTaskWithPriority_1__pO ( l_this l_p_task -- jres )
+:: PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
-    l_this l_l_task ThreadPool__m_runTaskWithPriority_1__hO drop
+    l_this l_l_task ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -88,11 +88,11 @@ SYMBOL: PathFindingThreadPool__sv_instance 0 PathFindingThreadPool__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingThreadPool__m_runTask_1__pO ( l_this l_p_task -- jres )
+:: PathFindingThreadPool__m_runTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
-    l_this l_l_task ThreadPool__m_runTask_1__hO drop
+    l_this l_l_task ThreadPool__m_runTask_1__hO__xRunnable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -100,11 +100,11 @@ SYMBOL: PathFindingThreadPool__sv_instance 0 PathFindingThreadPool__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingThreadPool__m_startTask_1__pO ( l_this l_p_task -- jres )
+:: PathFindingThreadPool__m_startTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     l_p_task l_l_task!
     0 ;
-:: PathFindingThreadPool__m_completedTask_1__pO ( l_this l_p_task -- jres )
+:: PathFindingThreadPool__m_completedTask_1__pO__xRunnable ( l_this l_p_task -- jres )
     0 :> l_l_task!
     l_p_task l_l_task!
     0 ;

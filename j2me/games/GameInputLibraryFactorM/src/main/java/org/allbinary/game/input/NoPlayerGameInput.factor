@@ -70,11 +70,11 @@ SYMBOL: NoPlayerGameInput__sv_SINGLETON 0 NoPlayerGameInput__sv_SINGLETON set-gl
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoPlayerGameInput__m_onDownGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;
-:: NoPlayerGameInput__m_onUpGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     0 ;

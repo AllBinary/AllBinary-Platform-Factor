@@ -69,7 +69,7 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: Waypoint2LogHelper__m_initRange_3__pOII ( l_this l_p_associatedAdvancedRTSGameLayer l_p_closeRange l_p_sensorRange -- jres )
+:: Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_closeRange l_p_sensorRange -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_closeRange!
     0 :> l_l_sensorRange!
@@ -77,7 +77,7 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_closeRange l_l_closeRange!
     l_p_sensorRange l_l_sensorRange!
     0 ;
-:: Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance l_p_isShorterThanCurrentTargetDistance l_p_isCurrentTargetDestroyed -- jres )
+:: Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance l_p_isShorterThanCurrentTargetDistance l_p_isCurrentTargetDestroyed -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_layerInterface!
@@ -91,7 +91,7 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_isShorterThanCurrentTargetDistance l_l_isShorterThanCurrentTargetDistance!
     l_p_isCurrentTargetDestroyed l_l_isCurrentTargetDestroyed!
     0 ;
-:: Waypoint2LogHelper__m_processSetTarget_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_layerInterface!
@@ -101,7 +101,7 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_layerInterface l_l_layerInterface!
     l_p_anotherTargetDistance l_l_anotherTargetDistance!
     0 ;
-:: Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_layerInterface!
@@ -111,7 +111,7 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_layerInterface l_l_layerInterface!
     l_p_anotherTargetDistance l_l_anotherTargetDistance!
     0 ;
-:: Waypoint2LogHelper__m_setTarget_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance -- jres )
+:: Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_layerInterface l_p_anotherTargetDistance -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_layerInterface!
@@ -121,17 +121,17 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_layerInterface l_l_layerInterface!
     l_p_anotherTargetDistance l_l_anotherTargetDistance!
     0 ;
-:: Waypoint2LogHelper__m_setTargetPath_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 -- jres )
+:: Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_unitWaypointBehavior2 l_l_unitWaypointBehavior2!
     0 ;
-:: Waypoint2LogHelper__m_processWaypoint_4__pOOOI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_targetLayer l_p_size -- jres )
+:: Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_targetLayer l_p_size -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_targetLayer!
@@ -141,41 +141,33 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_targetLayer l_l_targetLayer!
     l_p_size l_l_size!
     0 ;
-:: Waypoint2LogHelper__m_processWaypointTracked_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 -- jres )
+:: Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_unitWaypointBehavior2 l_l_unitWaypointBehavior2!
     0 ;
-:: Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellPosition -- jres )
+:: Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition ( l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellPosition -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_geographicMapCellPosition!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
     0 ;
-:: Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_reason -- jres )
+:: Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_reason -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_reason!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_reason l_l_reason!
     0 ;
-:: Waypoint2LogHelper__m_wander_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: Waypoint2LogHelper__m_targetDestroyed_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: Waypoint2LogHelper__m_processTargeting_3__pOII ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
-    0 :> l_l_associatedAdvancedRTSGameLayer!
-    0 :> l_l_dx!
-    0 :> l_l_dy!
-    l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
-    l_p_dx l_l_dx!
-    l_p_dy l_l_dy!
-    0 ;
-:: Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
+:: Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_dx!
     0 :> l_l_dy!
@@ -183,7 +175,15 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_dx l_l_dx!
     l_p_dy l_l_dy!
     0 ;
-:: Waypoint2LogHelper__m_removeWaypoint_4__pOOOS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_waypointLayer l_p_reason -- jres )
+:: Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy -- jres )
+    0 :> l_l_associatedAdvancedRTSGameLayer!
+    0 :> l_l_dx!
+    0 :> l_l_dy!
+    l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
+    l_p_dx l_l_dx!
+    l_p_dy l_l_dy!
+    0 ;
+:: Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_waypointLayer l_p_reason -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_waypointLayer!
@@ -193,7 +193,7 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_waypointLayer l_l_waypointLayer!
     l_p_reason l_l_reason!
     0 ;
-:: Waypoint2LogHelper__m_removeWaypointList_3__pOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_list -- jres )
+:: Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_unitWaypointBehavior2 l_p_list -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_unitWaypointBehavior2!
     0 :> l_l_list!
@@ -201,21 +201,21 @@ SYMBOL: Waypoint2LogHelper__sv_instance 0 Waypoint2LogHelper__sv_instance set-gl
     l_p_unitWaypointBehavior2 l_l_unitWaypointBehavior2!
     l_p_list l_l_list!
     0 ;
-:: Waypoint2LogHelper__m_removeWaypointClear_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: Waypoint2LogHelper__m_clearTarget_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;
-:: Waypoint2LogHelper__m_addWaypointFromUser_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer l_p_advancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_advancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     l_p_advancedRTSGameLayer l_l_advancedRTSGameLayer!
     0 ;
-:: Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
     0 ;

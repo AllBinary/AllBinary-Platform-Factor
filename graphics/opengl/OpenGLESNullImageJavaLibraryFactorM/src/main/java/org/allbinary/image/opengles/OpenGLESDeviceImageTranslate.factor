@@ -79,7 +79,7 @@ SYMBOL: OpenGLESDeviceImageTranslate__sinit 0 OpenGLESDeviceImageTranslate__sini
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESDeviceImageTranslate__m_translate_4__pOODD ( l_this l_p_gl l_p_openGLESImage l_p_x l_p_y -- jres )
+:: OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float ( l_this l_p_gl l_p_openGLESImage l_p_x l_p_y -- jres )
     0 :> l_l_gl!
     0 :> l_l_openGLESImage!
     0 :> l_l_x!
@@ -89,7 +89,7 @@ SYMBOL: OpenGLESDeviceImageTranslate__sinit 0 OpenGLESDeviceImageTranslate__sini
     l_p_openGLESImage l_l_openGLESImage!
     l_p_x l_l_x!
     l_p_y l_l_y!
-    l_l_openGLESImage jgetf_imageProcessor l_l_gl l_this OpenGLESDeviceImageTranslate__uget_translateX l_l_openGLESImage jgetf_openGLESImageProperties jgetf_scaleX l_l_x * jd2f + jd2f l_this OpenGLESDeviceImageTranslate__uget_translateY l_l_openGLESImage jgetf_openGLESImageProperties jgetf_scaleY l_l_y * jd2f + jd2f jm_translate_3__hODD drop
+    l_l_openGLESImage jgetf_imageProcessor l_l_gl l_this OpenGLESDeviceImageTranslate__uget_translateX l_l_openGLESImage jgetf_openGLESImageProperties jgetf_scaleX l_l_x * jd2f + jd2f l_this OpenGLESDeviceImageTranslate__uget_translateY l_l_openGLESImage jgetf_openGLESImageProperties jgetf_scaleY l_l_y * jd2f + jd2f jm_translate_3__hODD__xGL10_float_float drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -97,13 +97,13 @@ SYMBOL: OpenGLESDeviceImageTranslate__sinit 0 OpenGLESDeviceImageTranslate__sini
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESDeviceImageTranslate__m_translate2_2__pOO ( l_this l_p_gl l_p_openGLESImage -- jres )
+:: OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage ( l_this l_p_gl l_p_openGLESImage -- jres )
     0 :> l_l_gl!
     0 :> l_l_openGLESImage!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_p_openGLESImage l_l_openGLESImage!
-    l_l_openGLESImage jgetf_imageProcessor l_l_gl l_this OpenGLESDeviceImageTranslate__uget_translateX2 l_this OpenGLESDeviceImageTranslate__uget_translateY2 jm_translate_3__hODD drop
+    l_l_openGLESImage jgetf_imageProcessor l_l_gl l_this OpenGLESDeviceImageTranslate__uget_translateX2 l_this OpenGLESDeviceImageTranslate__uget_translateY2 jm_translate_3__hODD__xGL10_float_float drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

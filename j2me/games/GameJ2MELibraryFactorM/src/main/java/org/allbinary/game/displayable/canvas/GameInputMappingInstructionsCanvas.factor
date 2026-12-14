@@ -101,7 +101,7 @@ SYMBOL: GameInputMappingInstructionsCanvas__sv_NAME 0 GameInputMappingInstructio
         ] when
     ] when
     jx 0 = [
-        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ GameInputMappingInstructionsCanvas__uset_colorFillPaintable drop
+        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ__xBasicColor_boolean GameInputMappingInstructionsCanvas__uset_colorFillPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -123,7 +123,7 @@ SYMBOL: GameInputMappingInstructionsCanvas__sv_NAME 0 GameInputMappingInstructio
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingInstructionsCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -138,7 +138,7 @@ SYMBOL: GameInputMappingInstructionsCanvas__sv_NAME 0 GameInputMappingInstructio
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -147,18 +147,18 @@ SYMBOL: GameInputMappingInstructionsCanvas__sv_NAME 0 GameInputMappingInstructio
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingInstructionsCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_halfWidth!
     0 :> l_l_beginWidth!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this GameInputMappingInstructionsCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this GameInputMappingInstructionsCanvas__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameInputMappingInstructionsCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO drop
+        l_this GameInputMappingInstructionsCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -194,7 +194,7 @@ SYMBOL: GameInputMappingInstructionsCanvas__sv_NAME 0 GameInputMappingInstructio
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO drop
+        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

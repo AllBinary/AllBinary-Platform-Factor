@@ -52,7 +52,7 @@ SYMBOL: MotionInputMappingEventListener__sinit 0 MotionInputMappingEventListener
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MotionInputMappingEventListener__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -64,7 +64,7 @@ SYMBOL: MotionInputMappingEventListener__sinit 0 MotionInputMappingEventListener
         0 jret! 1 jx!
     ] when
     jret ;
-:: MotionInputMappingEventListener__m_onInputMappingEvent_1__pO ( l_this l_p_inputMappingEvent -- jres )
+:: MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent ( l_this l_p_inputMappingEvent -- jres )
     0 :> l_l_inputMappingEvent!
     l_p_inputMappingEvent l_l_inputMappingEvent!
     0 ;

@@ -90,7 +90,7 @@ SYMBOL: MyFormUtil__sv_instance 0 MyFormUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MyFormUtil__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: MyFormUtil__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> l_l_displayInfo!
@@ -130,7 +130,7 @@ SYMBOL: MyFormUtil__sv_instance 0 MyFormUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_font l_l_TOTAL_CHAR_WIDTH MyFontProcessor__s_defaultStringWidth_2__hOI l_l_width!
+        l_l_font l_l_TOTAL_CHAR_WIDTH MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int l_l_width!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

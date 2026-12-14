@@ -88,7 +88,7 @@ SYMBOL: DisplayPointScalar__sv_instance 0 DisplayPointScalar__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: DisplayPointScalar__m_process_1__pO ( l_this l_p_point -- jres )
+:: DisplayPointScalar__m_process_1__pO__xGPoint ( l_this l_p_point -- jres )
     0 :> l_l_point!
     0 :> jret! 0 :> jx!
     l_p_point l_l_point!

@@ -80,7 +80,7 @@ SYMBOL: PacePatrolAI__sinit 0 PacePatrolAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PacePatrolAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_direction!
     0 :> l_l_directionFactory!
@@ -157,7 +157,7 @@ SYMBOL: PacePatrolAI__sinit 0 PacePatrolAI__sinit set-global
     0 :> l_l_directionCompositeInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79276!
+    f :> l_jfirst_N79412!
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_yDistance!
@@ -187,12 +187,12 @@ SYMBOL: PacePatrolAI__sinit 0 PacePatrolAI__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N79276!
+        t l_jfirst_N79412!
         [
-            l_jfirst_N79276 not [
+            l_jfirst_N79412 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N79276!
+            f l_jfirst_N79412!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -278,7 +278,7 @@ SYMBOL: PacePatrolAI__sinit 0 PacePatrolAI__sinit set-global
     jret ;
 :: PacePatrolAI__m_disable_0 ( l_this -- jres )
     0 ;
-:: PacePatrolAI__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -290,7 +290,7 @@ SYMBOL: PacePatrolAI__sinit 0 PacePatrolAI__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PacePatrolAI__m_onMovement_1__pO ( l_this l_p_trackingEvent -- jres )
+:: PacePatrolAI__m_onMovement_1__pO__xTrackingEvent ( l_this l_p_trackingEvent -- jres )
     0 :> l_l_trackingEvent!
     0 :> jret! 0 :> jx!
     l_p_trackingEvent l_l_trackingEvent!
@@ -299,7 +299,7 @@ SYMBOL: PacePatrolAI__sinit 0 PacePatrolAI__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this PacePatrolAI__uget_trackingList l_l_trackingEvent jm_add_1__hO drop
+        l_this PacePatrolAI__uget_trackingList l_l_trackingEvent jm_add_1__hO__xTrackingEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -114,7 +114,7 @@ SYMBOL: HighScoreRunnable__sinit 0 HighScoreRunnable__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_highScoresCanvas jgetf_repaintBehavior l_l_highScoresCanvas jm_onChangeRepaint_1__hO drop
+                l_l_highScoresCanvas jgetf_repaintBehavior l_l_highScoresCanvas jm_onChangeRepaint_1__hO__xHighScoresCanvas drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

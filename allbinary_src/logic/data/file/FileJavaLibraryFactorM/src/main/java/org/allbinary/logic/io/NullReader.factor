@@ -68,7 +68,7 @@ SYMBOL: NullReader__sv_NULL_READER 0 NullReader__sv_NULL_READER set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullReader__m_read_3__pAII ( l_this l_p_cbuf l_p_off l_p_len -- jres )
+:: NullReader__m_read_3__pAII__xcharA_int_int ( l_this l_p_cbuf l_p_off l_p_len -- jres )
     0 :> l_l_cbuf!
     0 :> l_l_off!
     0 :> l_l_len!

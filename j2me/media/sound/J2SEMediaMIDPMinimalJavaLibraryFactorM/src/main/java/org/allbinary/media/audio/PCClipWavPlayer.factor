@@ -64,12 +64,12 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
     ] when
     jx 0 = [
         [
-            l_l_inputStream AudioSystem__s_getAudioInputStream_1__hO l_l_audioInputStream!
+            l_l_inputStream AudioSystem__s_getAudioInputStream_1__hO__xInputStream l_l_audioInputStream!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_l_audioInputStream jm_create_1__hO l_l_clip!
+                l_this l_l_audioInputStream jm_create_1__hO__xAudioInputStream l_l_clip!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -128,7 +128,7 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
     jret ;
 :: PCClipWavPlayer__m_close_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    MusicThreadPool__s_getInstance_0 l_this PCClipWavPlayer_1__new_1 jm_runTask_1__hO drop
+    MusicThreadPool__s_getInstance_0 l_this PCClipWavPlayer_1__new_1 jm_runTask_1__hO__xARunnable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -167,7 +167,7 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
     jret ;
 :: PCClipWavPlayer__m_start_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    MusicThreadPool__s_getInstance_0 l_this PCClipWavPlayer_2__new_1 jm_runTask_1__hO drop
+    MusicThreadPool__s_getInstance_0 l_this PCClipWavPlayer_2__new_1 jm_runTask_1__hO__xARunnable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -203,7 +203,7 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCClipWavPlayer__m_create_1__pO ( l_this l_p_audioInputStream -- jres )
+:: PCClipWavPlayer__m_create_1__pO__xAudioInputStream ( l_this l_p_audioInputStream -- jres )
     0 :> l_l_audioInputStream!
     0 :> l_l_clip!
     0 :> jret! 0 :> jx!
@@ -219,7 +219,7 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_clip l_l_audioInputStream jm_open_1__hO drop
+        l_l_clip l_l_audioInputStream jm_open_1__hO__xAudioInputStream drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -233,7 +233,7 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
     jret ;
 :: PCClipWavPlayer__m_stop_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    MusicThreadPool__s_getInstance_0 l_this PCClipWavPlayer_3__new_1 jm_runTask_1__hO drop
+    MusicThreadPool__s_getInstance_0 l_this PCClipWavPlayer_3__new_1 jm_runTask_1__hO__xARunnable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -335,11 +335,11 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PCClipWavPlayer__m_update_1__pO ( l_this l_p_event -- jres )
+:: PCClipWavPlayer__m_update_1__pO__xLineEvent ( l_this l_p_event -- jres )
     0 :> l_l_event!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N85687!
+    f :> l_jfirst_N85747!
     0 :> l_l_listener!
     0 :> jret! 0 :> jx!
     l_p_event l_l_event!
@@ -350,12 +350,12 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N85687!
+            t l_jfirst_N85747!
             [
-                l_jfirst_N85687 not [
+                l_jfirst_N85747 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N85687!
+                f l_jfirst_N85747!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

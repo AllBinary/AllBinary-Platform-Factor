@@ -143,7 +143,7 @@ SYMBOL: CancelTouchButtonInputFactory__sv_instance 0 CancelTouchButtonInputFacto
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CancelTouchButtonInputFactory__m_getCancel_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!

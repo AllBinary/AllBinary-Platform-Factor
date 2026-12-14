@@ -57,7 +57,7 @@ SYMBOL: BasicArrayListResetablePool__sinit 0 BasicArrayListResetablePool__sinit 
     jret ;
 :: BasicArrayListResetablePool__m_clear_0 ( l_this -- jres )
     0 ;
-:: BasicArrayListResetablePool__m_remove_1__pO ( l_this l_p_key -- jres )
+:: BasicArrayListResetablePool__m_remove_1__pO__xAny ( l_this l_p_key -- jres )
     0 :> l_l_key!
     0 :> l_l_size!
     0 :> jret! 0 :> jx!
@@ -70,7 +70,7 @@ SYMBOL: BasicArrayListResetablePool__sinit 0 BasicArrayListResetablePool__sinit 
         l_l_size 0 > [
             l_this BasicArrayListResetablePool__uget_buffers l_l_size 1 - ji jm_removeAt_1__hI jret! 1 jx!
         ] [
-            l_this BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface l_l_key jm_getInstance_1__hO jret! 1 jx!
+            l_this BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface l_l_key jm_getInstance_1__hO__xAny jret! 1 jx!
         ] if
     ] when
     jx 0 = [

@@ -217,7 +217,7 @@ SYMBOL: NullGameCanvas__sv_TYPE 0 NullGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullGameCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: NullGameCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -226,7 +226,7 @@ SYMBOL: NullGameCanvas__sv_TYPE 0 NullGameCanvas__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -239,7 +239,7 @@ SYMBOL: NullGameCanvas__sv_TYPE 0 NullGameCanvas__sv_TYPE set-global
     0 :> l_l_isProgress!
     l_p_isProgress l_l_isProgress!
     0 ;
-:: NullGameCanvas__m_draw_1__pO ( l_this l_p_graphics -- jres )
+:: NullGameCanvas__m_draw_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

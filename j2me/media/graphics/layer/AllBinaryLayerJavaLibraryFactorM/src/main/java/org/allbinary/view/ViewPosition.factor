@@ -118,7 +118,7 @@ SYMBOL: ViewPosition__sinit 0 ViewPosition__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ViewPosition__m_setAllbinaryLayer_1__pO ( l_this l_p_allbinaryLayer -- jres )
+:: ViewPosition__m_setAllbinaryLayer_1__pO__xAny ( l_this l_p_allbinaryLayer -- jres )
     0 :> l_l_allbinaryLayer!
     l_p_allbinaryLayer l_l_allbinaryLayer!
     l_this l_l_allbinaryLayer ViewPosition__uset_allbinaryLayer drop

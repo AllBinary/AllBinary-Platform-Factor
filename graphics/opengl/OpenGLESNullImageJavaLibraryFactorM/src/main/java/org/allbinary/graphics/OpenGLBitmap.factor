@@ -43,7 +43,7 @@ SYMBOL: OpenGLBitmap__sinit 0 OpenGLBitmap__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLBitmap__m_getPixels_7__pAIIIIII ( l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height -- jres )
+:: OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int ( l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height -- jres )
     0 :> l_l_pixels!
     0 :> l_l_offset!
     0 :> l_l_stride!
@@ -59,7 +59,7 @@ SYMBOL: OpenGLBitmap__sinit 0 OpenGLBitmap__sinit set-global
     l_p_width l_l_width!
     l_p_height l_l_height!
     0 ;
-:: OpenGLBitmap__m_setPixels_7__pAIIIIII ( l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height -- jres )
+:: OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int ( l_this l_p_pixels l_p_offset l_p_stride l_p_x l_p_y l_p_width l_p_height -- jres )
     0 :> l_l_pixels!
     0 :> l_l_offset!
     0 :> l_l_stride!

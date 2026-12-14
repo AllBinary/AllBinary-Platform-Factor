@@ -62,7 +62,7 @@ SYMBOL: GameInputMapping__sinit 0 GameInputMapping__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_gameKey jm_setGameKey_1__hO drop
+        l_this l_l_gameKey jm_setGameKey_1__hO__xGameKey drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -84,7 +84,7 @@ SYMBOL: GameInputMapping__sinit 0 GameInputMapping__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameInputMapping__m_setGameKey_1__pO ( l_this l_p_gameKey -- jres )
+:: GameInputMapping__m_setGameKey_1__pO__xGameKey ( l_this l_p_gameKey -- jres )
     0 :> l_l_gameKey!
     l_p_gameKey l_l_gameKey!
     l_this l_l_gameKey GameInputMapping__uset_gameKey drop

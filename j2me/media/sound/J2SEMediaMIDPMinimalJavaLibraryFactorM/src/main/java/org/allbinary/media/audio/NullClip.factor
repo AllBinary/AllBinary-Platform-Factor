@@ -61,7 +61,7 @@ SYMBOL: NullClip__sv_NULL_CONTROL 0 NullClip__sv_NULL_CONTROL set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullClip__m_open_4__pOAII ( l_this l_p_format l_p_data l_p_offset l_p_bufferSize -- jres )
+:: NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int ( l_this l_p_format l_p_data l_p_offset l_p_bufferSize -- jres )
     0 :> l_l_format!
     0 :> l_l_data!
     0 :> l_l_offset!
@@ -71,7 +71,7 @@ SYMBOL: NullClip__sv_NULL_CONTROL 0 NullClip__sv_NULL_CONTROL set-global
     l_p_offset l_l_offset!
     l_p_bufferSize l_l_bufferSize!
     0 ;
-:: NullClip__m_open_1__pO ( l_this l_p_stream -- jres )
+:: NullClip__m_open_1__pO__xAudioInputStream ( l_this l_p_stream -- jres )
     0 :> l_l_stream!
     l_p_stream l_l_stream!
     0 ;
@@ -203,7 +203,7 @@ SYMBOL: NullClip__sv_NULL_CONTROL 0 NullClip__sv_NULL_CONTROL set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullClip__m_isControlSupported_1__pO ( l_this l_p_control -- jres )
+:: NullClip__m_isControlSupported_1__pO__xType ( l_this l_p_control -- jres )
     0 :> l_l_control!
     0 :> jret! 0 :> jx!
     l_p_control l_l_control!
@@ -212,7 +212,7 @@ SYMBOL: NullClip__sv_NULL_CONTROL 0 NullClip__sv_NULL_CONTROL set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullClip__m_getControl_1__pO ( l_this l_p_control -- jres )
+:: NullClip__m_getControl_1__pO__xType ( l_this l_p_control -- jres )
     0 :> l_l_control!
     0 :> jret! 0 :> jx!
     l_p_control l_l_control!
@@ -221,11 +221,11 @@ SYMBOL: NullClip__sv_NULL_CONTROL 0 NullClip__sv_NULL_CONTROL set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NullClip__m_addLineListener_1__pO ( l_this l_p_listener -- jres )
+:: NullClip__m_addLineListener_1__pO__xLineListener ( l_this l_p_listener -- jres )
     0 :> l_l_listener!
     l_p_listener l_l_listener!
     0 ;
-:: NullClip__m_removeLineListener_1__pO ( l_this l_p_listener -- jres )
+:: NullClip__m_removeLineListener_1__pO__xLineListener ( l_this l_p_listener -- jres )
     0 :> l_l_listener!
     l_p_listener l_l_listener!
     0 ;

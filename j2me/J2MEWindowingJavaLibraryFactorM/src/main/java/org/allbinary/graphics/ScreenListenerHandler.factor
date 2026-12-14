@@ -78,7 +78,7 @@ SYMBOL: ScreenListenerHandler__sv_instance 0 ScreenListenerHandler__sv_instance 
         0 jret! 1 jx!
     ] when
     jret ;
-:: ScreenListenerHandler__m_setListener_1__pO ( l_this l_p_screenListenerInterface -- jres )
+:: ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface ( l_this l_p_screenListenerInterface -- jres )
     0 :> l_l_screenListenerInterface!
     l_p_screenListenerInterface l_l_screenListenerInterface!
     l_this l_l_screenListenerInterface ScreenListenerHandler__uset_screenListenerInterface drop

@@ -60,16 +60,16 @@ SYMBOL: MainGameDemoStatePaintable__sinit 0 MainGameDemoStatePaintable__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MainGameDemoStatePaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: MainGameDemoStatePaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this MainGameDemoStatePaintable__uget_menuPaintableInterface l_l_graphics jm_paint_1__hO drop
+    l_this MainGameDemoStatePaintable__uget_menuPaintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MainGameDemoStatePaintable__uget_ownershipPaintableInterface l_l_graphics jm_paint_1__hO drop
+        l_this MainGameDemoStatePaintable__uget_ownershipPaintableInterface l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

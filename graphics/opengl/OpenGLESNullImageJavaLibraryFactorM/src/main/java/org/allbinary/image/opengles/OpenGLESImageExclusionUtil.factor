@@ -78,7 +78,7 @@ SYMBOL: OpenGLESImageExclusionUtil__sv_instance 0 OpenGLESImageExclusionUtil__sv
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO ( l_this l_p_image -- jres )
+:: OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!

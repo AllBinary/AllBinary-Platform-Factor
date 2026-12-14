@@ -116,7 +116,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
         ] when
     ] when
     jx 0 = [
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -151,7 +151,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: StartIntermissionPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -176,16 +176,16 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartIntermissionPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: StartIntermissionPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_existingFont!
     0 :> l_l_displayInfo!
     0 :> l_l_beginWidth!
     0 :> l_l_index!
-    f :> l_jfirst_N83722!
+    f :> l_jfirst_N83800!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this StartIntermissionPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this StartIntermissionPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -216,12 +216,12 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
     jx 0 = [
         0 l_l_beginWidth!
         l_this StartIntermissionPaintable__uget_lineYOffsetArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N83722!
+        t l_jfirst_N83800!
         [
-            l_jfirst_N83722 not [
+            l_jfirst_N83800 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N83722!
+            f l_jfirst_N83800!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -253,7 +253,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
     ] when
     jx 0 = [
         l_this 0 StartIntermissionPaintable__uset_hasChanged drop
-        l_this StartIntermissionPaintable__uget_fontDebugFactory l_l_existingFont l_l_graphics jm_setFont_2__hOO drop
+        l_this StartIntermissionPaintable__uget_fontDebugFactory l_l_existingFont l_l_graphics jm_setFont_2__hOO__xFont_Graphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -265,7 +265,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
 :: StartIntermissionPaintable__m_update_0 ( l_this -- jres )
     0 :> l_l_level!
     0 :> l_l_index!
-    f :> l_jfirst_N84468!
+    f :> l_jfirst_N84546!
     0 :> jret! 0 :> jx!
     l_this StartIntermissionPaintable__uget_gameCanvas jm_getLayerManager_0 jm_getGameInfo_0 jm_getCurrentLevel_0 l_l_level!
     jexc get-global 0 number= not [
@@ -279,12 +279,12 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
     ] when
     jx 0 = [
         l_this StartIntermissionPaintable__uget_stringArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N84468!
+        t l_jfirst_N84546!
         [
-            l_jfirst_N84468 not [
+            l_jfirst_N84546 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N84468!
+            f l_jfirst_N84546!
             l_l_index 1 >= not [
                 2 jx!
             ] when
@@ -304,7 +304,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
         0 jret! 1 jx!
     ] when
     jret ;
-:: StartIntermissionPaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor StartIntermissionPaintable__uset_basicColor drop

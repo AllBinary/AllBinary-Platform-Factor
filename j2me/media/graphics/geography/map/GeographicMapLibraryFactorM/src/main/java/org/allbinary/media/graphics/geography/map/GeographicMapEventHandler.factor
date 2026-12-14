@@ -79,12 +79,12 @@ SYMBOL: GeographicMapEventHandler__sv_instance 0 GeographicMapEventHandler__sv_i
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapEventHandler__m_addListener_1__pO ( l_this l_p_gameLayer -- jres )
+:: GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer ( l_this l_p_gameLayer -- jres )
     0 :> l_l_gameLayer!
     0 :> jret! 0 :> jx!
     l_p_gameLayer l_l_gameLayer!
-    l_this GeographicMapEventHandler__uget_list l_l_gameLayer jm_contains_1__hO 0 number= not not [
-        l_this GeographicMapEventHandler__uget_list l_l_gameLayer jm_add_1__hO drop
+    l_this GeographicMapEventHandler__uget_list l_l_gameLayer jm_contains_1__hO__xAllBinaryGameLayer 0 number= not not [
+        l_this GeographicMapEventHandler__uget_list l_l_gameLayer jm_add_1__hO__xAllBinaryGameLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -109,16 +109,16 @@ SYMBOL: GeographicMapEventHandler__sv_instance 0 GeographicMapEventHandler__sv_i
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapEventHandler__m_removeListener_1__pO ( l_this l_p_eventListenerInterface -- jres )
+:: GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
-    l_this GeographicMapEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO drop
+    l_this GeographicMapEventHandler__uget_list l_l_eventListenerInterface jm_remove_1__hO__xEventListenerInterface drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO drop
+        l_this l_l_eventListenerInterface BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -129,14 +129,14 @@ SYMBOL: GeographicMapEventHandler__sv_instance 0 GeographicMapEventHandler__sv_i
     jret ;
 :: GeographicMapEventHandler__m_fireEvent_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N69961!
+    f :> l_jfirst_N69976!
     0 :> l_l_gameLayer!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_this GeographicMapEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N69961!
+    t l_jfirst_N69976!
     [
-        f l_jfirst_N69961!
+        f l_jfirst_N69976!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

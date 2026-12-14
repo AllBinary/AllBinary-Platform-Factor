@@ -57,7 +57,7 @@ SYMBOL: UniformTextureOpenGLProcessor__sinit 0 UniformTextureOpenGLProcessor__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: UniformTextureOpenGLProcessor__m_process_3__pOOI ( l_this l_p_gl l_p_unused l_p_index -- jres )
+:: UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int ( l_this l_p_gl l_p_unused l_p_index -- jres )
     0 :> l_l_gl!
     0 :> l_l_unused!
     0 :> l_l_index!

@@ -80,16 +80,16 @@ SYMBOL: WaypointEventHandlerFactory__sv_eventHandlerArray 0 WaypointEventHandler
     jret ;
 :: WaypointEventHandlerFactory__s_removeAll_0 ( -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67895!
+    f :> l_jfirst_N69105!
     0 :> jret! 0 :> jx!
     WaypointEventHandlerFactory__clinit drop
     WaypointEventHandlerFactory__sget_eventHandlerArray jr_alen 1 - ji l_l_index!
-    t l_jfirst_N67895!
+    t l_jfirst_N69105!
     [
-        l_jfirst_N67895 not [
+        l_jfirst_N69105 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N67895!
+        f l_jfirst_N69105!
         l_l_index 0 >= not [
             2 jx!
         ] when

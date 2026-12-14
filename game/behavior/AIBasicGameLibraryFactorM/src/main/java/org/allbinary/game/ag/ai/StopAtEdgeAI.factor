@@ -57,7 +57,7 @@ SYMBOL: StopAtEdgeAI__sinit 0 StopAtEdgeAI__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: StopAtEdgeAI__m_processAI_1__pO ( l_this l_p_allBinaryLayerManager -- jres )
+:: StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_velocityInterfaceCompositeInterface!

@@ -89,7 +89,7 @@ SYMBOL: AnalogControllerHelper__sinit 0 AnalogControllerHelper__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AnalogControllerHelper__m_right_2__pOI ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
+:: AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> l_l_xAnalogValue!
     0 :> jret! 0 :> jx!
@@ -106,7 +106,7 @@ SYMBOL: AnalogControllerHelper__sinit 0 AnalogControllerHelper__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnalogControllerHelper__m_left_2__pOI ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
+:: AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> l_l_xAnalogValue!
     0 :> jret! 0 :> jx!
@@ -123,7 +123,7 @@ SYMBOL: AnalogControllerHelper__sinit 0 AnalogControllerHelper__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnalogControllerHelper__m_up_2__pOI ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
+:: AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> l_l_xAnalogValue!
     0 :> jret! 0 :> jx!
@@ -140,7 +140,7 @@ SYMBOL: AnalogControllerHelper__sinit 0 AnalogControllerHelper__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AnalogControllerHelper__m_down_2__pOI ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
+:: AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int ( l_this l_p_collidableDestroyableDamageableLayer l_p_xAnalogValue -- jres )
     0 :> l_l_collidableDestroyableDamageableLayer!
     0 :> l_l_xAnalogValue!
     0 :> jret! 0 :> jx!

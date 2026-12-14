@@ -69,7 +69,7 @@ SYMBOL: PreResourceImageUtil__sv_instance 0 PreResourceImageUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: PreResourceImageUtil__m_encapsulate_1__pO ( l_this l_p_image -- jres )
+:: PreResourceImageUtil__m_encapsulate_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!
@@ -78,13 +78,13 @@ SYMBOL: PreResourceImageUtil__sv_instance 0 PreResourceImageUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: PreResourceImageUtil__m_updateGL_2__pOO ( l_this l_p_gl l_p_image -- jres )
+:: PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image ( l_this l_p_gl l_p_image -- jres )
     0 :> l_l_gl!
     0 :> l_l_image!
     l_p_gl l_l_gl!
     l_p_image l_l_image!
     0 ;
-:: PreResourceImageUtil__m_update_2__pOO ( l_this l_p_graphics l_p_image -- jres )
+:: PreResourceImageUtil__m_update_2__pOO__xGraphics_Image ( l_this l_p_graphics l_p_image -- jres )
     0 :> l_l_graphics!
     0 :> l_l_image!
     l_p_graphics l_l_graphics!

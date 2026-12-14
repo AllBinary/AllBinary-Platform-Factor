@@ -90,7 +90,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_createWeaponProperties_3__pOII ( l_this l_p_weaponProperties l_p_currentLevel l_p_lastLevel -- jres )
+:: RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int ( l_this l_p_weaponProperties l_p_currentLevel l_p_lastLevel -- jres )
     0 :> l_l_weaponProperties!
     0 :> l_l_currentLevel!
     0 :> l_l_lastLevel!
@@ -124,13 +124,13 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_downgrade_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerUtil__m_downgrade_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_partInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_partInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N80758!
+    f :> l_jfirst_N80816!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
     l_l_rtsLayer l_l_rtsLayer jm_getLevel_0 1 - ji jm_setLevel_1__hI drop
@@ -147,9 +147,9 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         l_l_partInterfaceArray jr_alen l_l_size!
         0 l_l_partInterface!
         l_l_size l_l_index!
-        t l_jfirst_N80758!
+        t l_jfirst_N80816!
         [
-            f l_jfirst_N80758!
+            f l_jfirst_N80816!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -160,7 +160,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_partInterface l_this l_l_partInterface jm_getWeaponProperties_0 l_l_rtsLayer jm_getLevel_0 l_l_rtsLayer jm_getLevel_0 1 + ji jm_createWeaponProperties_3__hUII jm_setWeaponProperties_1__hO drop
+                l_l_partInterface l_this l_l_partInterface jm_getWeaponProperties_0 l_l_rtsLayer jm_getLevel_0 l_l_rtsLayer jm_getLevel_0 1 + ji jm_createWeaponProperties_3__hUII__xWeaponProperties_int_int jm_setWeaponProperties_1__hO drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -181,13 +181,13 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_upgrade_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerUtil__m_upgrade_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_partInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_partInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N81212!
+    f :> l_jfirst_N81270!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
     l_l_rtsLayer l_l_rtsLayer jm_getLevel_0 1 + ji jm_setLevel_1__hI drop
@@ -204,9 +204,9 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         l_l_partInterfaceArray jr_alen l_l_size!
         0 l_l_partInterface!
         l_l_size l_l_index!
-        t l_jfirst_N81212!
+        t l_jfirst_N81270!
         [
-            f l_jfirst_N81212!
+            f l_jfirst_N81270!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -217,7 +217,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_partInterface l_this l_l_partInterface jm_getWeaponProperties_0 l_l_rtsLayer jm_getLevel_0 l_l_rtsLayer jm_getLevel_0 1 - ji jm_createWeaponProperties_3__hUII jm_setWeaponProperties_1__hO drop
+                l_l_partInterface l_this l_l_partInterface jm_getWeaponProperties_0 l_l_rtsLayer jm_getLevel_0 l_l_rtsLayer jm_getLevel_0 1 - ji jm_createWeaponProperties_3__hUII__xWeaponProperties_int_int jm_setWeaponProperties_1__hO drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -247,7 +247,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_getWeaponPropertiesCost_1__pO ( l_this l_p_weaponProperties -- jres )
+:: RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties ( l_this l_p_weaponProperties -- jres )
     0 :> l_l_weaponProperties!
     0 :> l_l_cost!
     0 :> jret! 0 :> jx!
@@ -269,7 +269,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_getCost_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerUtil__m_getCost_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_total!
     0 :> l_l_partInterfaceArray!
@@ -277,7 +277,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
     0 :> l_l_partInterface!
     0 :> l_l_weaponProperties!
     0 :> l_l_index!
-    f :> l_jfirst_N82102!
+    f :> l_jfirst_N82160!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
     0 l_l_total!
@@ -290,12 +290,12 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 l_l_partInterface!
         0 l_l_weaponProperties!
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N82102!
+        t l_jfirst_N82160!
         [
-            l_jfirst_N82102 not [
+            l_jfirst_N82160 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N82102!
+            f l_jfirst_N82160!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -312,7 +312,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_total l_this l_l_weaponProperties jm_getWeaponPropertiesCost_1__hO + ji l_l_total!
+                l_l_total l_this l_l_weaponProperties jm_getWeaponPropertiesCost_1__hO__xWeaponProperties + ji l_l_total!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -330,7 +330,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_getDowngradeCost_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_partInterfaceArray!
     0 :> l_l_size!
@@ -340,7 +340,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
     0 :> l_l_downgradeWeaponCost!
     0 :> l_l_currentWeaponCost!
     0 :> l_l_index!
-    f :> l_jfirst_N82592!
+    f :> l_jfirst_N82650!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
     l_l_rtsLayer jm_getPartInterfaceArray_0 l_l_partInterfaceArray!
@@ -355,12 +355,12 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 l_l_downgradeWeaponCost!
         0 l_l_currentWeaponCost!
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N82592!
+        t l_jfirst_N82650!
         [
-            l_jfirst_N82592 not [
+            l_jfirst_N82650 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N82592!
+            f l_jfirst_N82650!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -377,13 +377,13 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_this l_l_weaponProperties l_l_rtsLayer jm_getLevel_0 1 - ji l_l_rtsLayer jm_getLevel_0 jm_createWeaponProperties_3__hOII jm_getWeaponPropertiesCost_1__hO l_l_downgradeWeaponCost!
+                l_this l_this l_l_weaponProperties l_l_rtsLayer jm_getLevel_0 1 - ji l_l_rtsLayer jm_getLevel_0 jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int jm_getWeaponPropertiesCost_1__hO l_l_downgradeWeaponCost!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_weaponProperties jm_getWeaponPropertiesCost_1__hO l_l_currentWeaponCost!
+                l_this l_l_weaponProperties jm_getWeaponPropertiesCost_1__hO__xWeaponProperties l_l_currentWeaponCost!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -411,7 +411,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_getUpgradeCost_1__pO ( l_this l_p_rtsLayer -- jres )
+:: RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer ( l_this l_p_rtsLayer -- jres )
     0 :> l_l_rtsLayer!
     0 :> l_l_upgradeCost!
     0 :> l_l_partInterfaceArray!
@@ -421,7 +421,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
     0 :> l_l_upgradedWeaponCost!
     0 :> l_l_currentWeaponCost!
     0 :> l_l_index!
-    f :> l_jfirst_N83355!
+    f :> l_jfirst_N83413!
     0 :> jret! 0 :> jx!
     l_p_rtsLayer l_l_rtsLayer!
     0 l_l_upgradeCost!
@@ -436,12 +436,12 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 l_l_upgradedWeaponCost!
         0 l_l_currentWeaponCost!
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N83355!
+        t l_jfirst_N83413!
         [
-            l_jfirst_N83355 not [
+            l_jfirst_N83413 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N83355!
+            f l_jfirst_N83413!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -458,13 +458,13 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_this l_l_weaponProperties l_l_rtsLayer jm_getLevel_0 1 + ji l_l_rtsLayer jm_getLevel_0 jm_createWeaponProperties_3__hOII jm_getWeaponPropertiesCost_1__hO l_l_upgradedWeaponCost!
+                l_this l_this l_l_weaponProperties l_l_rtsLayer jm_getLevel_0 1 + ji l_l_rtsLayer jm_getLevel_0 jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int jm_getWeaponPropertiesCost_1__hO l_l_upgradedWeaponCost!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_weaponProperties jm_getWeaponPropertiesCost_1__hO l_l_currentWeaponCost!
+                l_this l_l_weaponProperties jm_getWeaponPropertiesCost_1__hO__xWeaponProperties l_l_currentWeaponCost!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -491,21 +491,21 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_destroyAndClear_1__pO ( l_this l_p_list -- jres )
+:: RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_rtsLayer!
     0 :> l_l_index!
-    f :> l_jfirst_N83874!
+    f :> l_jfirst_N83932!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     0 l_l_rtsLayer!
     l_l_list jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N83874!
+    t l_jfirst_N83932!
     [
-        l_jfirst_N83874 not [
+        l_jfirst_N83932 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N83874!
+        f l_jfirst_N83932!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -536,7 +536,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO ( l_this l_p_baseRaceTrackGeographicMap -- jres )
+:: RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap ( l_this l_p_baseRaceTrackGeographicMap -- jres )
     0 :> l_l_baseRaceTrackGeographicMap!
     0 :> l_l_hashtable!
     0 :> l_l_layerManager!
@@ -553,7 +553,7 @@ SYMBOL: RTSLayerUtil__sv_instance 0 RTSLayerUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_layerManager 1 jr_avec l_l_baseRaceTrackGeographicMap suffix! jr_arrayOf jm_setGeographicMapInterface_1__hA drop
+        l_l_layerManager 1 jr_avec l_l_baseRaceTrackGeographicMap suffix! jr_arrayOf jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

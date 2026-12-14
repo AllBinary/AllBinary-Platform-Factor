@@ -64,7 +64,7 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableVehicleBehavior__m_collide_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> l_l_collisionTypeFactory!
@@ -78,7 +78,7 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_collidableInterfaceCompositeInterface jm_getCollidableInferface_0 l_l_ownerLayer jm_getCollisionTypeWith_1__hO l_l_collisionType!
+        l_l_collidableInterfaceCompositeInterface jm_getCollidableInferface_0 l_l_ownerLayer jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer l_l_collisionType!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -86,18 +86,18 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
     jx 0 = [
         l_l_collisionType l_l_collisionTypeFactory jgetf_PICKUP number= [
             l_l_ownerLayer l_l_collidableDestroyableDamageableLayer!
-            l_l_collidableDestroyableDamageableLayer jm_getPickupBehavior_0 l_l_collidableInterfaceCompositeInterface jm_doPickupLayer_1__hO drop
+            l_l_collidableDestroyableDamageableLayer jm_getPickupBehavior_0 l_l_collidableInterfaceCompositeInterface jm_doPickupLayer_1__hO__xPickedUpLayerInterface drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             l_l_collisionType l_l_collisionTypeFactory jgetf_COLLISION number= [
-                l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface CollidableDestroyableDamageableBehavior__m_collide_2__hOO drop
+                l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
-                l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_collideVehicle_2__hOO drop
+                l_this l_l_ownerLayer l_l_collidableInterfaceCompositeInterface jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -108,7 +108,7 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableVehicleBehavior__m_collideInterface_2__pOO ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
+:: CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ( l_this l_p_ownerLayer l_p_collidableInterfaceCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_collidableInterfaceCompositeInterface!
     0 :> jret! 0 :> jx!
@@ -122,7 +122,7 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableVehicleBehavior__m_collideVehicle_2__pOO ( l_this l_p_ownerLayer l_p_vehiclePropertiesCompositeInterface -- jres )
+:: CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface ( l_this l_p_ownerLayer l_p_vehiclePropertiesCompositeInterface -- jres )
     0 :> l_l_ownerLayer!
     0 :> l_l_vehiclePropertiesCompositeInterface!
     0 :> l_l_ownerVehicleLayerInterface!
@@ -189,13 +189,13 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
         ] if
     ] when
     jx 0 = [
-        l_this l_l_ownerVehicleLayerInterface jm_collideFriction_1__hO drop
+        l_this l_l_ownerVehicleLayerInterface jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_vehiclePropertiesCompositeInterface jm_collideFriction_1__hO drop
+        l_this l_l_vehiclePropertiesCompositeInterface jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -205,7 +205,7 @@ SYMBOL: CollidableVehicleBehavior__sinit 0 CollidableVehicleBehavior__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableVehicleBehavior__m_collideFriction_1__pO ( l_this l_p_vehiclePropertiesCompositeInterface -- jres )
+:: CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface ( l_this l_p_vehiclePropertiesCompositeInterface -- jres )
     0 :> l_l_vehiclePropertiesCompositeInterface!
     0 :> l_l_vehicleFrictionProperties!
     0 :> jret! 0 :> jx!

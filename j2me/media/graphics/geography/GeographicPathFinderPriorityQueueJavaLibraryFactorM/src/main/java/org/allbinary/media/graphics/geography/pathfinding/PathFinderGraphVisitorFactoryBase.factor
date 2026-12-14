@@ -52,7 +52,7 @@ SYMBOL: PathFinderGraphVisitorFactoryBase__sinit 0 PathFinderGraphVisitorFactory
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO ( l_this l_p_geographicMapInterface -- jres )
+:: PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap ( l_this l_p_geographicMapInterface -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> jret! 0 :> jx!
     l_p_geographicMapInterface l_l_geographicMapInterface!

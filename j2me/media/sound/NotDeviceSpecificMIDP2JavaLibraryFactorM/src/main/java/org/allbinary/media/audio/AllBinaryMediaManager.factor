@@ -162,7 +162,7 @@ SYMBOL: AllBinaryMediaManager__sv_THIS 0 AllBinaryMediaManager__sv_THIS set-glob
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                MIDPUtil__s_getInstance_0 l_l_inputStream AudioContentTypeDataFactory__s_getInstance_0 jgetf_MIME_AUDIO_WAV jm_getName_0 jm_createPlayerFromInputStream_2__hOS jret! 1 jx!
+                MIDPUtil__s_getInstance_0 l_l_inputStream AudioContentTypeDataFactory__s_getInstance_0 jgetf_MIME_AUDIO_WAV jm_getName_0 jm_createPlayerFromInputStream_2__hOS__xInputStream_String jret! 1 jx!
             ] when
         ] if
     ] [

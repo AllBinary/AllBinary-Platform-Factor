@@ -57,7 +57,7 @@ SYMBOL: VectorExplosionAnimationFactory__sinit 0 VectorExplosionAnimationFactory
     jx 0 = [
         l_this VectorExplosionAnimationFactory__initFields drop
         l_this l_l_animationBehaviorFactory VectorExplosionAnimationFactory__uset_animationBehaviorFactory drop
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -79,7 +79,7 @@ SYMBOL: VectorExplosionAnimationFactory__sinit 0 VectorExplosionAnimationFactory
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> l_l_vectorRotationAnimationInterface!
     0 :> l_l_frame!
@@ -111,7 +111,7 @@ SYMBOL: VectorExplosionAnimationFactory__sinit 0 VectorExplosionAnimationFactory
         0 jret! 1 jx!
     ] when
     jret ;
-:: VectorExplosionAnimationFactory__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor VectorExplosionAnimationFactory__uset_basicColor drop

@@ -109,7 +109,7 @@ SYMBOL: PooledThread__sinit 0 PooledThread__sinit set-global
                 ] when
                 jx 0 = [
                     l_this PooledThread__uget_threadPool 1 jsetf_runningTask drop
-                    l_this PooledThread__uget_threadPool l_l_task2 jm_startTask_1__hO drop
+                    l_this PooledThread__uget_threadPool l_l_task2 jm_startTask_1__hO__xRunnable drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
@@ -153,7 +153,7 @@ SYMBOL: PooledThread__sinit 0 PooledThread__sinit set-global
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this PooledThread__uget_threadPool l_l_task2 jm_completedTask_1__hO drop
+                        l_this PooledThread__uget_threadPool l_l_task2 jm_completedTask_1__hO__xRunnable drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -172,7 +172,7 @@ SYMBOL: PooledThread__sinit 0 PooledThread__sinit set-global
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_logUtil StringMaker__new_0 l_this PooledThread__uget_commonStrings jgetf_EXCEPTION_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_task2 jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this PooledThread__uget_commonStrings jgetf_RUN l_l_e jm_put_4__hSOSU drop
+                        l_l_logUtil StringMaker__new_0 l_this PooledThread__uget_commonStrings jgetf_EXCEPTION_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_task2 jm_toString_1__hO__xRunnable jm_append_1__hS jm_toString_0 l_this l_this PooledThread__uget_commonStrings jgetf_RUN l_l_e jm_put_4__hSOSU drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

@@ -85,7 +85,7 @@ SYMBOL: RaceTrackInfo__sinit 0 RaceTrackInfo__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackInfo__m_setId_1__pO ( l_this l_p_id -- jres )
+:: RaceTrackInfo__m_setId_1__pO__xInteger ( l_this l_p_id -- jres )
     0 :> l_l_id!
     l_p_id l_l_id!
     l_this l_l_id RaceTrackInfo__uset_id drop
@@ -145,7 +145,7 @@ SYMBOL: RaceTrackInfo__sinit 0 RaceTrackInfo__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackInfo__m_setForegroundBasicColor_1__pO ( l_this l_p_foregroundBasicColor -- jres )
+:: RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor ( l_this l_p_foregroundBasicColor -- jres )
     0 :> l_l_foregroundBasicColor!
     l_p_foregroundBasicColor l_l_foregroundBasicColor!
     l_this l_l_foregroundBasicColor RaceTrackInfo__uset_foregroundBasicColor drop
@@ -157,7 +157,7 @@ SYMBOL: RaceTrackInfo__sinit 0 RaceTrackInfo__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackInfo__m_setBackgroundBasicColor_1__pO ( l_this l_p_backgroundBasicColor -- jres )
+:: RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor ( l_this l_p_backgroundBasicColor -- jres )
     0 :> l_l_backgroundBasicColor!
     l_p_backgroundBasicColor l_l_backgroundBasicColor!
     l_this l_l_backgroundBasicColor RaceTrackInfo__uset_backgroundBasicColor drop
@@ -169,7 +169,7 @@ SYMBOL: RaceTrackInfo__sinit 0 RaceTrackInfo__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO ( l_this l_p_raceTrackFrictionProperties -- jres )
+:: RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties ( l_this l_p_raceTrackFrictionProperties -- jres )
     0 :> l_l_raceTrackFrictionProperties!
     l_p_raceTrackFrictionProperties l_l_raceTrackFrictionProperties!
     l_this l_l_raceTrackFrictionProperties RaceTrackInfo__uset_raceTrackFrictionProperties drop

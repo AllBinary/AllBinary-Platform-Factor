@@ -127,7 +127,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         ] when
     ] when
     jx 0 = [
-        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ GameInputMappingCanvas__uset_colorFillPaintable drop
+        l_this ColorFillPaintableFactory__s_getInstance_0 l_l_allBinaryGameLayerManager jm_getBackgroundBasicColor_0 0 jm_getInstance_2__hUZ__xBasicColor_boolean GameInputMappingCanvas__uset_colorFillPaintable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -173,7 +173,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingCanvas__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
@@ -200,7 +200,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -292,7 +292,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
             ] when
         ] when
         jx 0 = [
-            l_this l_l_gameKey l_l_input jm_processInputMapping_2__hOO drop
+            l_this l_l_gameKey l_l_input jm_processInputMapping_2__hOO__xGameKey_Input drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -319,7 +319,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingCanvas__m_processInputMapping_2__pOO ( l_this l_p_gameKey l_p_input -- jres )
+:: GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input ( l_this l_p_gameKey l_p_input -- jres )
     0 :> l_l_gameKey!
     0 :> l_l_input!
     0 :> l_l_stringBuffer!
@@ -337,7 +337,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameInputMappingCanvas__uget_stringUtil l_l_gameKey jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this GameInputMappingCanvas__uget_stringUtil l_l_gameKey jm_toString_1__hO__xGameKey jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -349,7 +349,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameInputMappingCanvas__uget_stringUtil l_l_input jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_this GameInputMappingCanvas__uget_stringUtil l_l_input jm_toString_1__hO__xInput jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -362,12 +362,12 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
     ] when
     jx 0 = [
         l_this GameInputMappingCanvas__uget_selectedGameKey l_this GameInputMappingCanvas__uget_NONE number= not [
-            l_this l_l_gameKey l_l_input jm_gameActionCrud_2__hOO drop
+            l_this l_l_gameKey l_l_input jm_gameActionCrud_2__hOO__xGameKey_Input drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
-            l_this l_l_gameKey jm_setSelectedAction_1__hO drop
+            l_this l_l_gameKey jm_setSelectedAction_1__hO__xGameKey drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -377,11 +377,11 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingCanvas__m_setSelectedAction_1__pO ( l_this l_p_gameKey -- jres )
+:: GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey ( l_this l_p_gameKey -- jres )
     0 :> l_l_gameKey!
     0 :> jret! 0 :> jx!
     l_p_gameKey l_l_gameKey!
-    l_this GameInputMappingCanvas__uget_logUtil StringMaker__new_0 "Selected GameKey: " jr_str jm_append_1__hS l_this GameInputMappingCanvas__uget_stringUtil l_l_gameKey jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setSelectedAction" jr_str jm_putF_3__hSOS drop
+    l_this GameInputMappingCanvas__uget_logUtil StringMaker__new_0 "Selected GameKey: " jr_str jm_append_1__hS l_this GameInputMappingCanvas__uget_stringUtil l_l_gameKey jm_toString_1__hO__xGameKey jm_append_1__hS jm_toString_0 l_this "setSelectedAction" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -403,7 +403,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingCanvas__m_gameActionCrud_2__pOO ( l_this l_p_gameKey l_p_input -- jres )
+:: GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input ( l_this l_p_gameKey l_p_input -- jres )
     0 :> l_l_gameKey!
     0 :> l_l_input!
     0 :> l_l_stringBuffer!
@@ -453,14 +453,14 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_l_list l_l_input jm_contains_1__hO l_l_isInputAlreadyMappedToSelectedAction!
+                l_l_list l_l_input jm_contains_1__hO__xInput l_l_isInputAlreadyMappedToSelectedAction!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_isInputAlreadyMappedToSelectedAction 0 number= not [
-                    l_this GameInputMappingCanvas__uget_logUtil StringMaker__new_0 "Already Mapped Input: " jr_str jm_append_1__hS l_this GameInputMappingCanvas__uget_stringUtil l_l_input jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "gameActionCrud" jr_str jm_putF_3__hSOS drop
+                    l_this GameInputMappingCanvas__uget_logUtil StringMaker__new_0 "Already Mapped Input: " jr_str jm_append_1__hS l_this GameInputMappingCanvas__uget_stringUtil l_l_input jm_toString_1__hO__xInput jm_append_1__hS jm_toString_0 l_this "gameActionCrud" jr_str jm_putF_3__hSOS drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
@@ -478,20 +478,20 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
                         ] when
                     ] when
                 ] [
-                    l_this l_l_gameKey l_l_input jm_addNewMapping_2__hOO drop
+                    l_this l_l_gameKey l_l_input jm_addNewMapping_2__hOO__xGameKey_Input drop
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                 ] if
             ] when
         ] [
-            l_this GameInputMappingCanvas__uget_inputMapping l_l_input jm_isDelete_1__hO 0 number= not [
+            l_this GameInputMappingCanvas__uget_inputMapping l_l_input jm_isDelete_1__hO__xInput 0 number= not [
                 l_this jm_deleteCurrentMapping_0 drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] [
-                l_this l_l_gameKey jm_setSelectedAction_1__hO drop
+                l_this l_l_gameKey jm_setSelectedAction_1__hO__xGameKey drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -502,7 +502,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingCanvas__m_addNewMapping_2__pOO ( l_this l_p_gameKey l_p_input -- jres )
+:: GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input ( l_this l_p_gameKey l_p_input -- jres )
     0 :> l_l_gameKey!
     0 :> l_l_input!
     0 :> l_l_METHOD_NAME!
@@ -517,13 +517,13 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameInputMappingCanvas__uget_inputMapping jm_getInputMapping_0 l_l_input jm_isMapped_1__hO l_l_isInputAlreadyMapped!
+        l_this GameInputMappingCanvas__uget_inputMapping jm_getInputMapping_0 l_l_input jm_isMapped_1__hO__xInput l_l_isInputAlreadyMapped!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_isInputAlreadyMapped 0 number= not not [ l_this GameInputMappingCanvas__uget_inputMapping l_l_input jm_isSystemInput_1__hO 0 number= not not ] [ f ] if [
+        l_l_isInputAlreadyMapped 0 number= not not [ l_this GameInputMappingCanvas__uget_inputMapping l_l_input jm_isSystemInput_1__hO__xInput 0 number= not not ] [ f ] if [
             StringMaker__new_0 l_l_stringBuffer!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
@@ -577,7 +577,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_gameKey jm_setSelectedAction_1__hO drop
+                l_this l_l_gameKey jm_setSelectedAction_1__hO__xGameKey drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -708,28 +708,28 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInputMappingCanvas__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: GameInputMappingCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this GameInputMappingCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO drop
+    l_this GameInputMappingCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this GameInputMappingCanvas__uget_helpPaintable l_l_graphics jm_paint_1__hO drop
+        l_this GameInputMappingCanvas__uget_helpPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this GameInputMappingCanvas__uget_paintable l_l_graphics jm_paint_1__hO drop
+        l_this GameInputMappingCanvas__uget_paintable l_l_graphics jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO drop
+        l_this l_l_graphics GameCommandCanvas__m_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

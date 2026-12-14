@@ -83,7 +83,7 @@ SYMBOL: GameKeyCompleteMotionGestureInputEvent__sinit 0 GameKeyCompleteMotionGes
     jret ;
 :: GameKeyCompleteMotionGestureInputEvent__m_update_0 ( l_this -- jres )
     0 ;
-:: GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     l_p_gameKeyEvent l_l_gameKeyEvent!
     l_this l_l_gameKeyEvent GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent drop
@@ -95,7 +95,7 @@ SYMBOL: GameKeyCompleteMotionGestureInputEvent__sinit 0 GameKeyCompleteMotionGes
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO ( l_this l_p_gameKey -- jres )
+:: GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey ( l_this l_p_gameKey -- jres )
     0 :> l_l_gameKey!
     l_p_gameKey l_l_gameKey!
     l_this l_l_gameKey GameKeyCompleteMotionGestureInputEvent__uset_gameKey drop

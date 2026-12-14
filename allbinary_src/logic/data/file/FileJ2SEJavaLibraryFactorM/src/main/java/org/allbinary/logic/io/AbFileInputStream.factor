@@ -60,7 +60,7 @@ SYMBOL: AbFileInputStream__sinit 0 AbFileInputStream__sinit set-global
     0 :> jret! 0 :> jx!
     AbFileInputStream__clinit drop
     l_p_file l_l_file!
-    l_l_file AbFileNativeUtil__s_get_1__hO jm_getPath_0 AbFileInputStream__new_1 jret! 1 jx!
+    l_l_file AbFileNativeUtil__s_get_1__hO__xAbFile jm_getPath_0 AbFileInputStream__new_1 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

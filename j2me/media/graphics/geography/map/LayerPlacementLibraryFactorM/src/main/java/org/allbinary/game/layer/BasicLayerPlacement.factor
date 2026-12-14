@@ -84,7 +84,7 @@ SYMBOL: BasicLayerPlacement__sinit 0 BasicLayerPlacement__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicLayerPlacement__m_setLayerType_1__pO ( l_this l_p_layerType -- jres )
+:: BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType ( l_this l_p_layerType -- jres )
     0 :> l_l_layerType!
     l_p_layerType l_l_layerType!
     l_this l_l_layerType BasicLayerPlacement__uset_layerType drop

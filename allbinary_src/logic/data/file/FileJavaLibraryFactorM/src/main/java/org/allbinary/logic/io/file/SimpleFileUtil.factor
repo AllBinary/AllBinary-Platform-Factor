@@ -132,7 +132,7 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleFileUtil__m_loadFileAsList_3__pOIA ( l_this l_p_inputStream l_p_max l_p_byteArray1 -- jres )
+:: SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA ( l_this l_p_inputStream l_p_max l_p_byteArray1 -- jres )
     0 :> l_l_inputStream!
     0 :> l_l_max!
     0 :> l_l_byteArray1!
@@ -140,12 +140,12 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
     l_p_inputStream l_l_inputStream!
     l_p_max l_l_max!
     l_p_byteArray1 l_l_byteArray1!
-    l_this l_l_inputStream l_l_max l_l_byteArray1 0 jm_loadFileAsListReturnLine_4__hOIAI jret! 1 jx!
+    l_this l_l_inputStream l_l_max l_l_byteArray1 0 jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI ( l_this l_p_inputStream l_p_max l_p_byteArray1 l_p_includeReturnLine -- jres )
+:: SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int ( l_this l_p_inputStream l_p_max l_p_byteArray1 l_p_includeReturnLine -- jres )
     0 :> l_l_inputStream!
     0 :> l_l_max!
     0 :> l_l_byteArray1!
@@ -181,13 +181,13 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
                 2 jx!
             ] when
             jx 0 = [
-                l_this SimpleFileUtil__uget_streamUtil l_l_inputStream l_l_outputStream2 l_l_byteArray1 jm_getByteArray_3__hOOA l_l_byteArray!
+                l_this SimpleFileUtil__uget_streamUtil l_l_inputStream l_l_outputStream2 l_l_byteArray1 jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA l_l_byteArray!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this SimpleFileUtil__uget_streamUtil l_l_inputStream jm_close_1__hO drop
+                l_this SimpleFileUtil__uget_streamUtil l_l_inputStream jm_close_1__hO__xInputStream drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -200,7 +200,7 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
         jexc get-global 0 number= not [ jcid_Exception jr_catch ] [ f ] if [
             jexc get-global l_l_e!
             0 jexc set-global
-            l_this SimpleFileUtil__uget_streamUtil l_l_inputStream jm_close_1__hO drop
+            l_this SimpleFileUtil__uget_streamUtil l_l_inputStream jm_close_1__hO__xInputStream drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -269,12 +269,12 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA ( l_this l_p_stringArray -- jres )
+:: SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA ( l_this l_p_stringArray -- jres )
     0 :> l_l_stringArray!
     0 :> l_l_stringMaker!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71858!
+    f :> l_jfirst_N73413!
     0 :> jret! 0 :> jx!
     l_p_stringArray l_l_stringArray!
     StringMaker__new_0 l_l_stringMaker!
@@ -284,12 +284,12 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
     jx 0 = [
         l_l_stringArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N71858!
+        t l_jfirst_N73413!
         [
-            l_jfirst_N71858 not [
+            l_jfirst_N73413 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71858!
+            f l_jfirst_N73413!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

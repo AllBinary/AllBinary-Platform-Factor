@@ -72,11 +72,11 @@ SYMBOL: RTSLayerInfoPaintable__sinit 0 RTSLayerInfoPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerInfoPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: RTSLayerInfoPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this RTSLayerInfoPaintable__uget_initUpdatePaintable l_l_graphics jm_paint_1__hO drop
+    l_this RTSLayerInfoPaintable__uget_initUpdatePaintable l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -84,12 +84,12 @@ SYMBOL: RTSLayerInfoPaintable__sinit 0 RTSLayerInfoPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO ( l_this l_p_hudPaintable -- jres )
+:: RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable ( l_this l_p_hudPaintable -- jres )
     0 :> l_l_hudPaintable!
     l_p_hudPaintable l_l_hudPaintable!
     l_this l_l_hudPaintable RTSLayerInfoPaintable__uset_initUpdatePaintable drop
     0 ;
-:: RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO ( l_this l_p_hudPaintable -- jres )
+:: RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable ( l_this l_p_hudPaintable -- jres )
     0 :> l_l_hudPaintable!
     0 :> jret! 0 :> jx!
     l_p_hudPaintable l_l_hudPaintable!

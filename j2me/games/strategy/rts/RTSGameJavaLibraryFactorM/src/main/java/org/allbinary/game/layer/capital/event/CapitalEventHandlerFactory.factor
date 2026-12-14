@@ -26,7 +26,7 @@ SYMBOL: CapitalEventHandlerFactory__sv_capitalEventHandlerArray 0 CapitalEventHa
     l_v ;
 :: CapitalEventHandlerFactory__clinit ( -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67645!
+    f :> l_jfirst_N68855!
     0 :> jret! 0 :> jx!
     CapitalEventHandlerFactory__sinit get-global 0 number= not [
         0 jret! 1 jx!
@@ -36,12 +36,12 @@ SYMBOL: CapitalEventHandlerFactory__sv_capitalEventHandlerArray 0 CapitalEventHa
         Object__clinit drop
         10 jr_newArray CapitalEventHandlerFactory__sv_capitalEventHandlerArray set-global
         CapitalEventHandlerFactory__sget_capitalEventHandlerArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67645!
+        t l_jfirst_N68855!
         [
-            l_jfirst_N67645 not [
+            l_jfirst_N68855 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67645!
+            f l_jfirst_N68855!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -105,16 +105,16 @@ SYMBOL: CapitalEventHandlerFactory__sv_capitalEventHandlerArray 0 CapitalEventHa
     jret ;
 :: CapitalEventHandlerFactory__s_removeAll_0 ( -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67944!
+    f :> l_jfirst_N69154!
     0 :> jret! 0 :> jx!
     CapitalEventHandlerFactory__clinit drop
     CapitalEventHandlerFactory__sget_capitalEventHandlerArray jr_alen 1 - ji l_l_index!
-    t l_jfirst_N67944!
+    t l_jfirst_N69154!
     [
-        l_jfirst_N67944 not [
+        l_jfirst_N69154 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N67944!
+        f l_jfirst_N69154!
         l_l_index 0 >= not [
             2 jx!
         ] when

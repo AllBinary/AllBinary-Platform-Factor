@@ -117,7 +117,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMapping__m_remove_2__pOO ( l_this l_p_input l_p_mappedToInput -- jres )
+:: InputMapping__m_remove_2__pOO__xInput_Input ( l_this l_p_input l_p_mappedToInput -- jres )
     0 :> l_l_input!
     0 :> l_l_mappedToInput!
     0 :> l_l_stringBuffer!
@@ -143,7 +143,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_l_stringUtil l_l_input jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_l_stringUtil l_l_input jm_toString_1__hO__xInput jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -155,7 +155,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_l_stringUtil l_l_mappedToInput jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer l_l_stringUtil l_l_mappedToInput jm_toString_1__hO__xInput jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -167,19 +167,19 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_input jm_getMappedInput_1__hO l_l_list!
+        l_this l_l_input jm_getMappedInput_1__hO__xInput l_l_list!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_list l_l_mappedToInput jm_contains_1__hO 0 number= not [
-            l_l_list l_l_mappedToInput jm_remove_1__hO drop
+        l_l_list l_l_mappedToInput jm_contains_1__hO__xInput 0 number= not [
+            l_l_list l_l_mappedToInput jm_remove_1__hO__xInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this InputMapping__uget_mappedList l_l_mappedToInput jm_remove_1__hO drop
+                l_this InputMapping__uget_mappedList l_l_mappedToInput jm_remove_1__hO__xInput drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -197,7 +197,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_stringBuffer l_l_stringUtil l_l_input jm_toString_1__hO jm_append_1__hS drop
+                l_l_stringBuffer l_l_stringUtil l_l_input jm_toString_1__hO__xInput jm_append_1__hS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -209,7 +209,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_stringBuffer l_l_stringUtil l_l_mappedToInput jm_toString_1__hO jm_append_1__hS drop
+                l_l_stringBuffer l_l_stringUtil l_l_mappedToInput jm_toString_1__hO__xInput jm_append_1__hS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -232,7 +232,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_stringBuffer l_l_stringUtil l_l_input jm_toString_1__hO jm_append_1__hS drop
+                l_l_stringBuffer l_l_stringUtil l_l_input jm_toString_1__hO__xInput jm_append_1__hS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -244,7 +244,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_stringBuffer l_l_stringUtil l_l_mappedToInput jm_toString_1__hO jm_append_1__hS drop
+                l_l_stringBuffer l_l_stringUtil l_l_mappedToInput jm_toString_1__hO__xInput jm_append_1__hS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -261,7 +261,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMapping__m_addMapping_1__pO ( l_this l_p_inputToGameKeyMapping -- jres )
+:: InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> jret! 0 :> jx!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
@@ -273,25 +273,25 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMapping__m_add_2__pOO ( l_this l_p_input l_p_mappedToInput -- jres )
+:: InputMapping__m_add_2__pOO__xInput_Input ( l_this l_p_input l_p_mappedToInput -- jres )
     0 :> l_l_input!
     0 :> l_l_mappedToInput!
     0 :> l_l_list!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
     l_p_mappedToInput l_l_mappedToInput!
-    l_this l_l_input jm_getMappedInput_1__hO l_l_list!
+    l_this l_l_input jm_getMappedInput_1__hO__xInput l_l_list!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_list l_l_mappedToInput jm_contains_1__hO 0 number= not not [
-            l_l_list l_l_mappedToInput jm_add_1__hO drop
+        l_l_list l_l_mappedToInput jm_contains_1__hO__xInput 0 number= not not [
+            l_l_list l_l_mappedToInput jm_add_1__hO__xInput drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this InputMapping__uget_mappedList l_l_mappedToInput jm_add_1__hO drop
+                l_this InputMapping__uget_mappedList l_l_mappedToInput jm_add_1__hO__xInput drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -302,22 +302,22 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMapping__m_isMapped_1__pO ( l_this l_p_input -- jres )
+:: InputMapping__m_isMapped_1__pO__xInput ( l_this l_p_input -- jres )
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
-    l_this InputMapping__uget_mappedList l_l_input jm_contains_1__hO jret! 1 jx!
+    l_this InputMapping__uget_mappedList l_l_input jm_contains_1__hO__xInput jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: InputMapping__m_getMappedInput_1__pO ( l_this l_p_id -- jres )
+:: InputMapping__m_getMappedInput_1__pO__xInput ( l_this l_p_id -- jres )
     0 :> l_l_id!
     0 :> l_l_mappingInputCanBeNullList!
     0 :> l_l_list!
     0 :> jret! 0 :> jx!
     l_p_id l_l_id!
-    l_this InputMapping__uget_hashtable l_l_id jm_get_1__hO l_l_mappingInputCanBeNullList!
+    l_this InputMapping__uget_hashtable l_l_id jm_get_1__hO__xInput l_l_mappingInputCanBeNullList!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -328,7 +328,7 @@ SYMBOL: InputMapping__sinit 0 InputMapping__sinit set-global
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this InputMapping__uget_hashtable l_l_id l_l_list jm_put_2__hOO drop
+                l_this InputMapping__uget_hashtable l_l_id l_l_list jm_put_2__hOO__xInput_BasicArrayList drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

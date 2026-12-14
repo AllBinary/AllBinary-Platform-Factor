@@ -64,13 +64,13 @@ SYMBOL: TerrainPatrolAI__sinit 0 TerrainPatrolAI__sinit set-global
     ] when
     jx 0 = [
         l_this TerrainPatrolAI__initFields drop
-        l_l_ownerLayerInterface TerrainEventHandler__s_getInstance_1__hO l_this TerrainPatrolAI__uget_terrainEventListener jm_addListener_1__hO drop
+        l_l_ownerLayerInterface TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer l_this TerrainPatrolAI__uget_terrainEventListener jm_addListener_1__hO drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this TerrainPatrolAI__uget_terrainEventListener TerrainEventCircularStaticPool__s_getInstance_0 l_this TerrainPatrolAI__uget_CLIFF jm_getNext_1__hO jm_onTerrainEvent_1__hU drop
+        l_this TerrainPatrolAI__uget_terrainEventListener TerrainEventCircularStaticPool__s_getInstance_0 l_this TerrainPatrolAI__uget_CLIFF jm_getNext_1__hO jm_onTerrainEvent_1__hU__xTerrainEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -112,7 +112,7 @@ SYMBOL: TerrainPatrolAI__sinit 0 TerrainPatrolAI__sinit set-global
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71593!
+    f :> l_jfirst_N71651!
     0 :> l_l_terrainEvent!
     0 :> l_l_basicTerrainInfo!
     0 :> l_l_angle!
@@ -129,12 +129,12 @@ SYMBOL: TerrainPatrolAI__sinit 0 TerrainPatrolAI__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N71593!
+        t l_jfirst_N71651!
         [
-            l_jfirst_N71593 not [
+            l_jfirst_N71651 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71593!
+            f l_jfirst_N71651!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

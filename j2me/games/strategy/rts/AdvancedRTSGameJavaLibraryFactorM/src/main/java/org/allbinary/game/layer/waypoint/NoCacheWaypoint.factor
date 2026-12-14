@@ -59,11 +59,11 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO ( l_this l_p_allBinaryGameLayerManager -- jres )
+:: NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ( l_this l_p_allBinaryGameLayerManager -- jres )
     0 :> l_l_allBinaryGameLayerManager!
     0 :> jret! 0 :> jx!
     l_p_allBinaryGameLayerManager l_l_allBinaryGameLayerManager!
-    l_this l_l_allBinaryGameLayerManager WaypointBase__m_setAllBinaryGameLayerManager_1__hO drop
+    l_this l_l_allBinaryGameLayerManager WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -73,7 +73,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
     jret ;
 :: NoCacheWaypoint__m_releaseCachedPaths_0 ( l_this -- jres )
     0 ;
-:: NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
@@ -82,21 +82,21 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_getPathsListRunnable_1__pO ( l_this l_p_geographicMapCellPosition -- jres )
+:: NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition ( l_this l_p_geographicMapCellPosition -- jres )
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMapCellPosition l_l_geographicMapCellPosition!
-    l_this l_l_geographicMapCellPosition jm_createPaths_1__hO jret! 1 jx!
+    l_this l_l_geographicMapCellPosition jm_createPaths_1__hO__xGeographicMapCellPosition jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO ( l_this l_p_startGeographicMapCellPosition -- jres )
+:: NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ( l_this l_p_startGeographicMapCellPosition -- jres )
     0 :> l_l_startGeographicMapCellPosition!
     0 :> l_l_endList!
     0 :> l_l_endGeographicMapCellPosition!
     0 :> l_l_index!
-    f :> l_jfirst_N79718!
+    f :> l_jfirst_N79733!
     0 :> jret! 0 :> jx!
     l_p_startGeographicMapCellPosition l_l_startGeographicMapCellPosition!
     l_this NoCacheWaypoint__uget_ownerLayer jm_getEndGeographicMapCellPositionList_0 l_l_endList!
@@ -104,7 +104,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        BasicArrayListUtil__s_getInstance_0 l_l_endList jm_getRandom_1__hO l_l_endGeographicMapCellPosition!
+        BasicArrayListUtil__s_getInstance_0 l_l_endList jm_getRandom_1__hO__xBasicArrayList l_l_endGeographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -112,12 +112,12 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
     jx 0 = [
         l_l_startGeographicMapCellPosition l_l_endGeographicMapCellPosition number= [
             l_l_endList jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N79718!
+            t l_jfirst_N79733!
             [
-                l_jfirst_N79718 not [
+                l_jfirst_N79733 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N79718!
+                f l_jfirst_N79733!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -146,7 +146,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_createPaths_1__pO ( l_this l_p_startGeographicMapCellPosition -- jres )
+:: NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition ( l_this l_p_startGeographicMapCellPosition -- jres )
     0 :> l_l_startGeographicMapCellPosition!
     0 :> l_l_endGeographicMapCellPosition!
     0 :> l_l_geographicMapCompositeInterface!
@@ -159,7 +159,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
     0 :> l_l_list!
     0 :> jret! 0 :> jx!
     l_p_startGeographicMapCellPosition l_l_startGeographicMapCellPosition!
-    l_this l_l_startGeographicMapCellPosition jm_getEndGeographicMapCellPosition_1__hO l_l_endGeographicMapCellPosition!
+    l_this l_l_startGeographicMapCellPosition jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition l_l_endGeographicMapCellPosition!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -225,13 +225,13 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         ] when
     ] when
     jx 0 = [
-        PathFindingInfoFactory__s_getInstance_0 l_l_raceTrackGeographicMap l_l_customMapArray jm_getInstancePathFindingInfo_2__hOA l_l_pathFindingInfo!
+        PathFindingInfoFactory__s_getInstance_0 l_l_raceTrackGeographicMap l_l_customMapArray jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA l_l_pathFindingInfo!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        PathGenerator__s_getInstance_0 l_l_geographicMapInterface l_l_pathFindingInfo 2 jm_getInstanceNoCache_3__hOOI l_l_list!
+        PathGenerator__s_getInstance_0 l_l_geographicMapInterface l_l_pathFindingInfo 2 jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int l_l_list!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -251,7 +251,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -263,7 +263,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_onBuildingEvent_1__pO ( l_this l_p_event -- jres )
+:: NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent ( l_this l_p_event -- jres )
     0 :> l_l_event!
     l_p_event l_l_event!
     0 ;
@@ -277,7 +277,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: NoCacheWaypoint__m_visit_1__pO ( l_this l_p_unitLayer -- jres )
+:: NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface ( l_this l_p_unitLayer -- jres )
     0 :> l_l_unitLayer!
     0 :> l_l_size!
     0 :> l_l_unitWaypointBehavior!
@@ -307,7 +307,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
                     ] when
                     jx 0 = [
                         l_l_rtsLayer jm_isDestroyed_0 0 number= not [
-                            l_this jm_getConnectedWaypointList_0 l_l_rtsLayer jm_remove_1__hO drop
+                            l_this jm_getConnectedWaypointList_0 l_l_rtsLayer jm_remove_1__hO__xCollidableDestroyableDamageableLayer drop
                             jexc get-global 0 number= not [
                                 2 jx!
                             ] when
@@ -317,7 +317,7 @@ SYMBOL: NoCacheWaypoint__sinit 0 NoCacheWaypoint__sinit set-global
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_l_unitWaypointBehavior 0 l_l_rtsLayer jm_insertWaypoint_2__hIO drop
+                                l_l_unitWaypointBehavior 0 l_l_rtsLayer jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer drop
                                 jexc get-global 0 number= not [
                                     2 jx!
                                 ] when

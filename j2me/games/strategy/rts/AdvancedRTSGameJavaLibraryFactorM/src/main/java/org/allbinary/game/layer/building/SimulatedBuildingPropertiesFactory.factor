@@ -69,7 +69,7 @@ SYMBOL: SimulatedBuildingPropertiesFactory__sv_instanceC 0 SimulatedBuildingProp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO ( l_this l_p_buildingLayer -- jres )
+:: SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer ( l_this l_p_buildingLayer -- jres )
     0 :> l_l_buildingLayer!
     0 :> jret! 0 :> jx!
     l_p_buildingLayer l_l_buildingLayer!
@@ -78,7 +78,7 @@ SYMBOL: SimulatedBuildingPropertiesFactory__sv_instanceC 0 SimulatedBuildingProp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO ( l_this l_p_buildingLayer -- jres )
+:: SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer ( l_this l_p_buildingLayer -- jres )
     0 :> l_l_buildingLayer!
     0 :> l_l_damageFloaters!
     0 :> jret! 0 :> jx!
@@ -95,7 +95,7 @@ SYMBOL: SimulatedBuildingPropertiesFactory__sv_instanceC 0 SimulatedBuildingProp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO ( l_this l_p_buildingLayer -- jres )
+:: SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer ( l_this l_p_buildingLayer -- jres )
     0 :> l_l_buildingLayer!
     0 :> jret! 0 :> jx!
     l_p_buildingLayer l_l_buildingLayer!
@@ -111,7 +111,7 @@ SYMBOL: SimulatedBuildingPropertiesFactory__sv_instanceC 0 SimulatedBuildingProp
         0 jret! 1 jx!
     ] when
     jret ;
-:: SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO ( l_this l_p_buildingLayer -- jres )
+:: SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer ( l_this l_p_buildingLayer -- jres )
     0 :> l_l_buildingLayer!
     0 :> jret! 0 :> jx!
     l_p_buildingLayer l_l_buildingLayer!

@@ -95,7 +95,7 @@ SYMBOL: Feature__sv_hashtable 0 Feature__sv_hashtable set-global
     Feature__clinit drop
     l_p_name l_l_name!
     l_p_gameFeature l_l_gameFeature!
-    Feature__sget_hashtable l_l_name l_l_gameFeature jm_put_2__hSO drop
+    Feature__sget_hashtable l_l_name l_l_gameFeature jm_put_2__hSO__xString_Feature drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

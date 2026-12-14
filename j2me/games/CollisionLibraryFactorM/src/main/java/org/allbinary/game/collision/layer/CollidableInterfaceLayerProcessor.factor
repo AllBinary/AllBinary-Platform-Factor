@@ -53,7 +53,7 @@ SYMBOL: CollidableInterfaceLayerProcessor__sinit 0 CollidableInterfaceLayerProce
         l_this jret! 1 jx!
     ] when
     jret ;
-:: CollidableInterfaceLayerProcessor__m_processAt_3__pOOI ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
+:: CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int ( l_this l_p_allBinaryLayerManager l_p_layerInterface l_p_index -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
@@ -63,7 +63,7 @@ SYMBOL: CollidableInterfaceLayerProcessor__sinit 0 CollidableInterfaceLayerProce
     l_p_layerInterface l_l_layerInterface!
     l_p_index l_l_index!
     l_l_layerInterface l_l_collidableInterfaceCompositeInterface!
-    l_l_collidableInterfaceCompositeInterface jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO 0 number= not [
+    l_l_collidableInterfaceCompositeInterface jm_getCollidableInferface_0 l_l_collidableInterfaceCompositeInterface jm_isCollidable_1__hO__xCollidableCompositeLayer 0 number= not [
         AllBinaryCollisionManager__s_getInstance_0 l_this jm_getLayerManager_0 l_l_collidableInterfaceCompositeInterface l_l_index jm_process_3__hUOI drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
@@ -73,7 +73,7 @@ SYMBOL: CollidableInterfaceLayerProcessor__sinit 0 CollidableInterfaceLayerProce
         0 jret! 1 jx!
     ] when
     jret ;
-:: CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO ( l_this l_p_layerInterface -- jres )
+:: CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer ( l_this l_p_layerInterface -- jres )
     0 :> l_l_layerInterface!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!

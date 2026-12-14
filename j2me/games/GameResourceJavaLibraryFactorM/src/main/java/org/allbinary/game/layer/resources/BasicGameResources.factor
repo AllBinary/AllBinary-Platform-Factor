@@ -83,7 +83,7 @@ SYMBOL: BasicGameResources__sv_stringBuffer 0 BasicGameResources__sv_stringBuffe
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicGameResources__m_init_2__pSA ( l_this l_p_ROOT l_p_SIZE -- jres )
+:: BasicGameResources__m_init_2__pSA__xString_StringA ( l_this l_p_ROOT l_p_SIZE -- jres )
     0 :> l_l_ROOT!
     0 :> l_l_SIZE!
     0 :> l_l_scale!

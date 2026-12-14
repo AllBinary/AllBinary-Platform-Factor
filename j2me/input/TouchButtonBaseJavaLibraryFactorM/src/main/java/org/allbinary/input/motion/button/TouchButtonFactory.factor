@@ -108,7 +108,7 @@ SYMBOL: TouchButtonFactory__sv_SINGLETON 0 TouchButtonFactory__sv_SINGLETON set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: TouchButtonFactory__m_toggle_2__pZO ( l_this l_p_save l_p_list -- jres )
+:: TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList ( l_this l_p_save l_p_list -- jres )
     0 :> l_l_save!
     0 :> l_l_list!
     l_p_save l_l_save!
@@ -132,7 +132,7 @@ SYMBOL: TouchButtonFactory__sv_SINGLETON 0 TouchButtonFactory__sv_SINGLETON set-
         ] if
     ] if
     0 ;
-:: TouchButtonFactory__m_setList_1__pO ( l_this l_p_list -- jres )
+:: TouchButtonFactory__m_setList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!

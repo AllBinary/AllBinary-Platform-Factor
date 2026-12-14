@@ -53,7 +53,7 @@ SYMBOL: AllBinaryLayerCircularPool__sinit 0 AllBinaryLayerCircularPool__sinit se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI ( l_this l_p_allbinaryLayerFactoryInterface l_p_total -- jres )
+:: AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int ( l_this l_p_allbinaryLayerFactoryInterface l_p_total -- jres )
     0 :> l_l_allbinaryLayerFactoryInterface!
     0 :> l_l_total!
     0 :> l_l_localIndex!

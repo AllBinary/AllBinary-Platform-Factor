@@ -69,7 +69,7 @@ SYMBOL: ResizableListenerHandler__sv_instance 0 ResizableListenerHandler__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: ResizableListenerHandler__m_setListener_1__pO ( l_this l_p_resizableListenerInterface -- jres )
+:: ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface ( l_this l_p_resizableListenerInterface -- jres )
     0 :> l_l_resizableListenerInterface!
     l_p_resizableListenerInterface l_l_resizableListenerInterface!
     0 ;

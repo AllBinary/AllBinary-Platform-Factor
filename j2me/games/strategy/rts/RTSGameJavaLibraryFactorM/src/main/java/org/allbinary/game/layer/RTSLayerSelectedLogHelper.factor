@@ -96,7 +96,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList -- jres )
+:: RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_pathsList -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_pathsList!
     0 :> l_l_stringBuffer!
@@ -138,7 +138,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_pathsList jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_pathsList jm_toString_1__hO__xBasicArrayList jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -153,7 +153,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS ( l_this l_p_associatedAdvancedRTSGameLayer l_p_nextUnvisitedPathGeographicMapCellPosition l_p_dx l_p_dy l_p_reason -- jres )
+:: RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String ( l_this l_p_associatedAdvancedRTSGameLayer l_p_nextUnvisitedPathGeographicMapCellPosition l_p_dx l_p_dy l_p_reason -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_nextUnvisitedPathGeographicMapCellPosition!
     0 :> l_l_dx!
@@ -183,7 +183,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_nextUnvisitedPathGeographicMapCellPosition jm_toString_1__hO jm_append_1__hS drop
+        l_l_stringBuffer StringUtil__s_getInstance_0 l_l_nextUnvisitedPathGeographicMapCellPosition jm_toString_1__hO__xGeographicMapCellPosition jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -240,7 +240,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy l_p_angleInfo l_p_angle l_p_movementAngle l_p_evading l_p_targetAngle -- jres )
+:: RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int ( l_this l_p_associatedAdvancedRTSGameLayer l_p_dx l_p_dy l_p_angleInfo l_p_angle l_p_movementAngle l_p_evading l_p_targetAngle -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_dx!
     0 :> l_l_dy!
@@ -384,7 +384,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_doneMoving_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -396,7 +396,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_closeEnough_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -408,7 +408,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_movingLeft_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -420,7 +420,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_movingRight_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -432,7 +432,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_movingUp_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -444,7 +444,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_movingDown_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -456,7 +456,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -468,7 +468,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_evade_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -480,7 +480,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_rotateLeft_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -492,7 +492,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_rotateRight_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -504,7 +504,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_handle_2__pOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_movementAngle -- jres )
+:: RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle ( l_this l_p_associatedAdvancedRTSGameLayer l_p_movementAngle -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_movementAngle!
     0 :> jret! 0 :> jx!
@@ -518,7 +518,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_noRotation_1__pO ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
+:: RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface ( l_this l_p_associatedAdvancedRTSGameLayer -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> jret! 0 :> jx!
     l_p_associatedAdvancedRTSGameLayer l_l_associatedAdvancedRTSGameLayer!
@@ -530,7 +530,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jret ;
-:: RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO ( l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellHistory l_p_currentGeographicMapCellPosition l_p_pathList -- jres )
+:: RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList ( l_this l_p_associatedAdvancedRTSGameLayer l_p_geographicMapCellHistory l_p_currentGeographicMapCellPosition l_p_pathList -- jres )
     0 :> l_l_associatedAdvancedRTSGameLayer!
     0 :> l_l_geographicMapCellHistory!
     0 :> l_l_currentGeographicMapCellPosition!
@@ -546,7 +546,7 @@ SYMBOL: RTSLayerSelectedLogHelper__sv_instanceC 0 RTSLayerSelectedLogHelper__sv_
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this RTSLayerSelectedLogHelper__uget_logUtil StringMaker__new_0 l_l_associatedAdvancedRTSGameLayer jm_getName_0 jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_l_geographicMapCellHistory jm_getTotalVisited_0 jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_l_stringUtil l_l_currentGeographicMapCellPosition jm_toString_1__hO jm_append_1__hS " - trying to move but not on path: " jr_str jm_append_1__hS l_l_stringUtil l_l_pathList jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "turnTo" jr_str jm_putF_3__hSOS drop
+        l_this RTSLayerSelectedLogHelper__uget_logUtil StringMaker__new_0 l_l_associatedAdvancedRTSGameLayer jm_getName_0 jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_l_geographicMapCellHistory jm_getTotalVisited_0 jm_appendint_1__hI CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_l_stringUtil l_l_currentGeographicMapCellPosition jm_toString_1__hO__xGeographicMapCellPosition jm_append_1__hS " - trying to move but not on path: " jr_str jm_append_1__hS l_l_stringUtil l_l_pathList jm_toString_1__hO__xBasicArrayList jm_append_1__hS jm_toString_0 l_this "turnTo" jr_str jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

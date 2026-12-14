@@ -59,11 +59,11 @@ SYMBOL: DemoGameMidletEvent__sinit 0 DemoGameMidletEvent__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: DemoGameMidletEvent__m_init_1__pO ( l_this l_p_anyType -- jres )
+:: DemoGameMidletEvent__m_init_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
-    l_this l_l_anyType jm_setSource_1__hO drop
+    l_this l_l_anyType jm_setSource_1__hO__xAny drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -71,7 +71,7 @@ SYMBOL: DemoGameMidletEvent__sinit 0 DemoGameMidletEvent__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: DemoGameMidletEvent__m_setDemoGameMidletState_1__pO ( l_this l_p_demoGameMidletState -- jres )
+:: DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState ( l_this l_p_demoGameMidletState -- jres )
     0 :> l_l_demoGameMidletState!
     l_p_demoGameMidletState l_l_demoGameMidletState!
     l_this l_l_demoGameMidletState DemoGameMidletEvent__uset_demoGameMidletState drop

@@ -126,7 +126,7 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO ( l_this l_p_append l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput ( l_this l_p_append l_p_touchButtonInput -- jres )
     0 :> l_l_append!
     0 :> l_l_touchButtonInput!
     0 :> l_l_stringBuffer!
@@ -219,11 +219,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO drop
+    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -231,11 +231,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO drop
+    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -243,11 +243,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO drop
+    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -255,11 +255,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO drop
+    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -267,11 +267,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO drop
+    l_this l_this CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED l_l_touchButtonInput jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -307,12 +307,12 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> l_l_isRemoved!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_l_touchButtonInput CurrentlyPressedTouchButtonSingleton__m_remove_1__hO l_l_isRemoved!
+    l_this l_l_touchButtonInput CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput l_l_isRemoved!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -335,11 +335,11 @@ SYMBOL: CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0 CurrentlyPress
         0 jret! 1 jx!
     ] when
     jret ;
-:: CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO ( l_this l_p_touchButtonInput -- jres )
+:: CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput ( l_this l_p_touchButtonInput -- jres )
     0 :> l_l_touchButtonInput!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
-    l_this l_l_touchButtonInput CurrentlyPressedTouchButtonSingleton__m_add_1__hO drop
+    l_this l_l_touchButtonInput CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

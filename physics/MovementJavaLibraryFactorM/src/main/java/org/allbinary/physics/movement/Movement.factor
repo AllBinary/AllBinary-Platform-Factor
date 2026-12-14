@@ -53,7 +53,7 @@ SYMBOL: Movement__sinit 0 Movement__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: Movement__m_init_3__pOII ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: Movement__m_init_3__pOII__xBasicDecimal_int_int ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_speedBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -61,7 +61,7 @@ SYMBOL: Movement__sinit 0 Movement__sinit set-global
     l_p_angle l_l_angle!
     l_p_otherAngle l_l_otherAngle!
     0 ;
-:: Movement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: Movement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     l_p_layer l_l_layer!
     0 ;

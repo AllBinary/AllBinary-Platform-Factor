@@ -126,7 +126,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_basicColor jm_setBasicColorP_1__hO drop
+        l_this l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -154,7 +154,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: BasicHud_1__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
@@ -294,7 +294,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -306,7 +306,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     l_p_displayChangeEvent l_l_displayChangeEvent!
     l_this l_this BasicHud_1__uget_updateMyFontProcessor BasicHud_1__uset_myFontProcessor drop
@@ -370,7 +370,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
     l_p_x l_l_x!
     l_this l_l_x BasicHud_1__uset_x drop
     0 ;
-:: BasicHud_1__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: BasicHud_1__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor BasicHud_1__uset_basicColor drop
@@ -394,7 +394,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_paintSSO_4__pOSSI ( l_this l_p_graphics l_p_string l_p_string2 l_p_offset -- jres )
+:: BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int ( l_this l_p_graphics l_p_string l_p_string2 l_p_offset -- jres )
     0 :> l_l_graphics!
     0 :> l_l_string!
     0 :> l_l_string2!
@@ -404,7 +404,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
     l_p_string l_l_string!
     l_p_string2 l_l_string2!
     l_p_offset l_l_offset!
-    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -430,7 +430,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_paintSSOO_5__pOSSII ( l_this l_p_graphics l_p_string l_p_string2 l_p_offset l_p_offset2 -- jres )
+:: BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int ( l_this l_p_graphics l_p_string l_p_string2 l_p_offset l_p_offset2 -- jres )
     0 :> l_l_graphics!
     0 :> l_l_string!
     0 :> l_l_string2!
@@ -442,7 +442,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
     l_p_string2 l_l_string2!
     l_p_offset l_l_offset!
     l_p_offset2 l_l_offset2!
-    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -468,7 +468,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_paintDXY_9__pOAIIAIIII ( l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset l_p_xOffset2 -- jres )
+:: BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int ( l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset l_p_xOffset2 -- jres )
     0 :> l_l_graphics!
     0 :> l_l_charArray!
     0 :> l_l_offset!
@@ -489,7 +489,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
     l_p_len2 l_l_len2!
     l_p_xOffset l_l_xOffset!
     l_p_xOffset2 l_l_xOffset2!
-    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -506,13 +506,13 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray l_l_offset l_l_len l_this BasicHud_1__uget_x l_l_xOffset + ji l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray l_l_offset l_l_len l_this BasicHud_1__uget_x l_l_xOffset + ji l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 l_this BasicHud_1__uget_x l_l_xOffset2 + ji l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 l_this BasicHud_1__uget_x l_l_xOffset2 + ji l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -521,7 +521,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_paintDX_8__pOAIIAIII ( l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset -- jres )
+:: BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int ( l_this l_p_graphics l_p_charArray l_p_offset l_p_len l_p_charArray2 l_p_offset2 l_p_len2 l_p_xOffset -- jres )
     0 :> l_l_graphics!
     0 :> l_l_charArray!
     0 :> l_l_offset!
@@ -540,7 +540,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
     l_p_offset2 l_l_offset2!
     l_p_len2 l_l_len2!
     l_p_xOffset l_l_xOffset!
-    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -557,13 +557,13 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray l_l_offset l_l_len l_this BasicHud_1__uget_x l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray l_l_offset l_l_len l_this BasicHud_1__uget_x l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 l_this BasicHud_1__uget_x l_l_xOffset + ji l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray2 l_l_offset2 l_l_len2 l_this BasicHud_1__uget_x l_l_xOffset + ji l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -572,7 +572,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_paintOffsetAndLength_4__pOAII ( l_this l_p_graphics l_p_charArray l_p_offset l_p_len -- jres )
+:: BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int ( l_this l_p_graphics l_p_charArray l_p_offset l_p_len -- jres )
     0 :> l_l_graphics!
     0 :> l_l_charArray!
     0 :> l_l_offset!
@@ -583,7 +583,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
     l_p_charArray l_l_charArray!
     l_p_offset l_l_offset!
     l_p_len l_l_len!
-    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -600,7 +600,7 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_graphics l_l_charArray l_l_offset l_l_len l_this BasicHud_1__uget_x l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII drop
+        l_l_graphics l_l_charArray l_l_offset l_l_len l_this BasicHud_1__uget_x l_l_y l_this BasicHud_1__uget_hudGraphicsPosition jm_getAnchor_0 jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -609,14 +609,14 @@ SYMBOL: BasicHud_1__sinit 0 BasicHud_1__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicHud_1__m_paintString_2__pOS ( l_this l_p_graphics l_p_string -- jres )
+:: BasicHud_1__m_paintString_2__pOS__xGraphics_String ( l_this l_p_graphics l_p_string -- jres )
     0 :> l_l_graphics!
     0 :> l_l_string!
     0 :> l_l_y!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_string l_l_string!
-    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this BasicHud_1__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

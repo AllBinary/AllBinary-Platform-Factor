@@ -80,14 +80,14 @@ SYMBOL: GeographicMapCellPositionTracking__sinit 0 GeographicMapCellPositionTrac
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO ( l_this l_p_geographicMap -- jres )
+:: GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap ( l_this l_p_geographicMap -- jres )
     0 :> l_l_geographicMap!
     0 :> l_l_geographicMapCellPosition!
     0 :> jret! 0 :> jx!
     l_p_geographicMap l_l_geographicMap!
     l_this GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition l_l_geographicMapCellPosition!
     l_l_geographicMapCellPosition l_this GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition number= not [
-        l_this l_l_geographicMap l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO GeographicMapCellPositionTracking__uset_currentCellType drop
+        l_this l_l_geographicMap l_l_geographicMapCellPosition jm_getCellTypeAt_1__hO__xGeographicMapCellPosition GeographicMapCellPositionTracking__uset_currentCellType drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -99,7 +99,7 @@ SYMBOL: GeographicMapCellPositionTracking__sinit 0 GeographicMapCellPositionTrac
         0 jret! 1 jx!
     ] when
     jret ;
-:: GeographicMapCellPositionTracking__m_updateStart_2__pOO ( l_this l_p_gameCanvasInterface l_p_layer -- jres )
+:: GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer ( l_this l_p_gameCanvasInterface l_p_layer -- jres )
     0 :> l_l_gameCanvasInterface!
     0 :> l_l_layer!
     0 :> l_l_geographicMapCompositeInterface!

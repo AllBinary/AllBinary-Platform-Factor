@@ -55,7 +55,7 @@ SYMBOL: MultitouchReleaseHelper__sinit 0 MultitouchReleaseHelper__sinit set-glob
         l_this jret! 1 jx!
     ] when
     jret ;
-:: MultitouchReleaseHelper__m_release_2__pOI ( l_this l_p_touchButtonInput l_p_deviceId -- jres )
+:: MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int ( l_this l_p_touchButtonInput l_p_deviceId -- jres )
     0 :> l_l_touchButtonInput!
     0 :> l_l_deviceId!
     0 :> l_l_cancelTouchButtonInput!
@@ -66,7 +66,7 @@ SYMBOL: MultitouchReleaseHelper__sinit 0 MultitouchReleaseHelper__sinit set-glob
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
     l_p_deviceId l_l_deviceId!
-    CancelTouchButtonInputFactory__s_getInstance_0 l_l_touchButtonInput jm_getCancel_1__hO l_l_cancelTouchButtonInput!
+    CancelTouchButtonInputFactory__s_getInstance_0 l_l_touchButtonInput jm_getCancel_1__hO__xTouchButtonInput l_l_cancelTouchButtonInput!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -96,13 +96,13 @@ SYMBOL: MultitouchReleaseHelper__sinit 0 MultitouchReleaseHelper__sinit set-glob
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_this MultitouchReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                        l_this MultitouchReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_this MultitouchReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+                        l_this MultitouchReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

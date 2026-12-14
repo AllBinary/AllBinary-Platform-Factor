@@ -69,11 +69,11 @@ SYMBOL: PostGameCommandFactory__sv_instance 0 PostGameCommandFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: PostGameCommandFactory__m_addCommands_1__pO ( l_this l_p_canvas -- jres )
+:: PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas ( l_this l_p_canvas -- jres )
     0 :> l_l_canvas!
     0 :> jret! 0 :> jx!
     l_p_canvas l_l_canvas!
-    MultiPlayerGameFeatureFactory__s_getInstance_0 l_l_canvas jm_addCommands_1__hO drop
+    MultiPlayerGameFeatureFactory__s_getInstance_0 l_l_canvas jm_addCommands_1__hO__xMyCanvas drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

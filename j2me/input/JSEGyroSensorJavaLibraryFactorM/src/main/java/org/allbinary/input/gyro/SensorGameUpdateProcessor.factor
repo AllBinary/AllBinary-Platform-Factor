@@ -53,7 +53,7 @@ SYMBOL: SensorGameUpdateProcessor__sinit 0 SensorGameUpdateProcessor__sinit set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SensorGameUpdateProcessor__m_setInputSensor_1__pO ( l_this l_p_inputSensor -- jres )
+:: SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor ( l_this l_p_inputSensor -- jres )
     0 :> l_l_inputSensor!
     l_p_inputSensor l_l_inputSensor!
     l_this l_l_inputSensor SensorGameUpdateProcessor__uset_inputSensor drop
@@ -65,11 +65,11 @@ SYMBOL: SensorGameUpdateProcessor__sinit 0 SensorGameUpdateProcessor__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: SensorGameUpdateProcessor__m_process_1__pO ( l_this l_p_anyType -- jres )
+:: SensorGameUpdateProcessor__m_process_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     l_p_anyType l_l_anyType!
     0 ;
-:: SensorGameUpdateProcessor__m_sendNotifications_1__pO ( l_this l_p_anyType -- jres )
+:: SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     l_p_anyType l_l_anyType!
     0 ;
@@ -86,18 +86,18 @@ SYMBOL: SensorGameUpdateProcessor__sinit 0 SensorGameUpdateProcessor__sinit set-
     jret ;
 :: SensorGameUpdateProcessor__m_setNoSensors_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    GyroSensorFactory__s_getInstance_0 NoCompleteMotionGestureInputEventListener__s_getInstance_0 jm_setCompleteMotionGestureInputEventListener_1__hU drop
+    GyroSensorFactory__s_getInstance_0 NoCompleteMotionGestureInputEventListener__s_getInstance_0 jm_setCompleteMotionGestureInputEventListener_1__hU__xNoCompleteMotionGestureInputEventListener drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        AccelerometerSensorFactory__s_getInstance_0 NoCompleteMotionGestureInputEventListener__s_getInstance_0 jm_setCompleteMotionGestureInputEventListener_1__hU drop
+        AccelerometerSensorFactory__s_getInstance_0 NoCompleteMotionGestureInputEventListener__s_getInstance_0 jm_setCompleteMotionGestureInputEventListener_1__hU__xNoCompleteMotionGestureInputEventListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this NoAllBinarySensor__s_getInstance_0 jm_setInputSensor_1__hU drop
+        l_this NoAllBinarySensor__s_getInstance_0 jm_setInputSensor_1__hU__xNoAllBinarySensor drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

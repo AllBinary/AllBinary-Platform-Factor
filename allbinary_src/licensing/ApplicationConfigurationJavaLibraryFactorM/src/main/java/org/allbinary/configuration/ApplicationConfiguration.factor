@@ -255,7 +255,7 @@ SYMBOL: ApplicationConfiguration__sv_instance 0 ApplicationConfiguration__sv_ins
     0 :> l_l_fileOutputStream!
     0 :> l_l_dataOutputStream!
     0 :> l_l_e!
-    0 :> l_jsave_N73076!
+    0 :> l_jsave_N73196!
     0 :> jret! 0 :> jx!
     NullCloseable__sget_NULL_CLOSEABLE l_l_closeable!
     [
@@ -341,15 +341,15 @@ SYMBOL: ApplicationConfiguration__sv_instance 0 ApplicationConfiguration__sv_ins
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N73076!
+        jexc get-global l_jsave_N73196!
         0 jexc set-global
-        StreamUtil__s_getInstance_0 l_l_closeable jm_close_1__hO drop
+        StreamUtil__s_getInstance_0 l_l_closeable jm_close_1__hO__xCloseable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N73076 jexc set-global
+                l_jsave_N73196 jexc set-global
             ] when
         ] when
     ] when
@@ -362,7 +362,7 @@ SYMBOL: ApplicationConfiguration__sv_instance 0 ApplicationConfiguration__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: ApplicationConfiguration__m_update_1__pO ( l_this l_p_gameFeature -- jres )
+:: ApplicationConfiguration__m_update_1__pO__xFeature ( l_this l_p_gameFeature -- jres )
     0 :> l_l_gameFeature!
     0 :> l_l_features!
     0 :> jret! 0 :> jx!
@@ -373,7 +373,7 @@ SYMBOL: ApplicationConfiguration__sv_instance 0 ApplicationConfiguration__sv_ins
             0 jret! 1 jx!
         ] when
         jx 0 = [
-            l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+            l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                 l_this jm_isFullscreen_0 0 number= not not [
                     l_this 1 jm_setFullscreen_1__hZ drop
                     jexc get-global 0 number= not [

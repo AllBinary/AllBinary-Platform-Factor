@@ -127,7 +127,7 @@ SYMBOL: ImageSegmentAnimation__sinit 0 ImageSegmentAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSegmentAnimation__m_setSequence_1__pA ( l_this l_p_sequenceArray -- jres )
+:: ImageSegmentAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequenceArray -- jres )
     0 :> l_l_sequenceArray!
     l_p_sequenceArray l_l_sequenceArray!
     l_this l_l_sequenceArray ImageSegmentAnimation__uset_sequenceArray drop
@@ -139,7 +139,7 @@ SYMBOL: ImageSegmentAnimation__sinit 0 ImageSegmentAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSegmentAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_x l_p_y -- jres )
+:: ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_x!
     0 :> l_l_y!

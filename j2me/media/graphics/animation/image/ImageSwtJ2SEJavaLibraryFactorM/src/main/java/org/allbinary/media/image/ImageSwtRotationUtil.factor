@@ -109,7 +109,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ImageSwtRotationUtil__m_getRotatedImage_2__pOI ( l_this l_p_bufferedImage l_p_totalAngle -- jres )
+:: ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int ( l_this l_p_bufferedImage l_p_totalAngle -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_totalAngle!
     0 :> jret! 0 :> jx!
@@ -131,7 +131,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD ( l_this l_p_bufferedImage l_p_newBufferedImage l_p_gc l_p_angle -- jres )
+:: ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float ( l_this l_p_bufferedImage l_p_newBufferedImage l_p_gc l_p_angle -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_newBufferedImage!
     0 :> l_l_gc!
@@ -157,7 +157,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSwtRotationUtil__m_rotateImage_4__pOOOI ( l_this l_p_originalSwtImage l_p_newSwtImage l_p_gc l_p_totalAngle -- jres )
+:: ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ( l_this l_p_originalSwtImage l_p_newSwtImage l_p_gc l_p_totalAngle -- jres )
     0 :> l_l_originalSwtImage!
     0 :> l_l_newSwtImage!
     0 :> l_l_gc!
@@ -167,12 +167,12 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
     l_p_newSwtImage l_l_newSwtImage!
     l_p_gc l_l_gc!
     l_p_totalAngle l_l_totalAngle!
-    l_this l_l_originalSwtImage l_l_newSwtImage l_l_gc l_l_totalAngle jm_getRotatedImage2_4__hOOOI jret! 1 jx!
+    l_this l_l_originalSwtImage l_l_newSwtImage l_l_gc l_l_totalAngle jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI ( l_this l_p_bufferedImage l_p_newSwtImage l_p_gc l_p_totalAngle -- jres )
+:: ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ( l_this l_p_bufferedImage l_p_newSwtImage l_p_gc l_p_totalAngle -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_newSwtImage!
     0 :> l_l_gc!
@@ -182,12 +182,12 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
     l_p_newSwtImage l_l_newSwtImage!
     l_p_gc l_l_gc!
     l_p_totalAngle l_l_totalAngle!
-    l_this l_l_bufferedImage l_l_newSwtImage l_l_gc l_l_totalAngle jm_getRotatedImage2_4__hOOOI jret! 1 jx!
+    l_this l_l_bufferedImage l_l_newSwtImage l_l_gc l_l_totalAngle jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSwtRotationUtil__m_getRotatedImages_3__pOII ( l_this l_p_bufferedImage l_p_numberOfFrames l_p_totalAngle -- jres )
+:: ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int ( l_this l_p_bufferedImage l_p_numberOfFrames l_p_totalAngle -- jres )
     0 :> l_l_bufferedImage!
     0 :> l_l_numberOfFrames!
     0 :> l_l_totalAngle!
@@ -195,7 +195,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
     0 :> l_l_angle!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N76485!
+    f :> l_jfirst_N76648!
     0 :> jret! 0 :> jx!
     l_p_bufferedImage l_l_bufferedImage!
     l_p_numberOfFrames l_l_numberOfFrames!
@@ -208,18 +208,18 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 l_l_angle!
         l_l_bufferedImageArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N76485!
+        t l_jfirst_N76648!
         [
-            l_jfirst_N76485 not [
+            l_jfirst_N76648 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N76485!
+            f l_jfirst_N76648!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
             jx 0 = [
                 l_l_totalAngle l_l_size jidiv l_l_index * ji l_l_angle!
-                l_l_bufferedImageArray l_l_index l_this l_l_bufferedImage l_l_angle jm_getRotatedImage_2__hOI jr_aset drop
+                l_l_bufferedImageArray l_l_index l_this l_l_bufferedImage l_l_angle jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int jr_aset drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -237,7 +237,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: ImageSwtRotationUtil__m_createSpriteImage_1__pA ( l_this l_p_bufferedImageArray -- jres )
+:: ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA ( l_this l_p_bufferedImageArray -- jres )
     0 :> l_l_bufferedImageArray!
     0 :> l_l_columns!
     0 :> l_l_rows!
@@ -250,7 +250,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
     0 :> l_l_rowIndex!
     0 :> l_l_nextBufferedImage!
     0 :> l_l_index!
-    f :> l_jfirst_N77475!
+    f :> l_jfirst_N77638!
     0 :> jret! 0 :> jx!
     l_p_bufferedImageArray l_l_bufferedImageArray!
     9 l_l_columns!
@@ -302,12 +302,12 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 l_l_rowIndex!
         0 l_l_nextBufferedImage!
         0 l_l_index!
-        t l_jfirst_N77475!
+        t l_jfirst_N77638!
         [
-            l_jfirst_N77475 not [
+            l_jfirst_N77638 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77475!
+            f l_jfirst_N77638!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

@@ -179,7 +179,7 @@ SYMBOL: TitleAnimation__sinit 0 TitleAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TitleAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: TitleAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;
@@ -297,7 +297,7 @@ SYMBOL: TitleAnimation__sinit 0 TitleAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TitleAnimation__m_paintFrameXY_4__pOIII ( l_this l_p_graphics l_p_frame l_p_x l_p_y -- jres )
+:: TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int ( l_this l_p_graphics l_p_frame l_p_x l_p_y -- jres )
     0 :> l_l_graphics!
     0 :> l_l_frame!
     0 :> l_l_x!
@@ -312,7 +312,7 @@ SYMBOL: TitleAnimation__sinit 0 TitleAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII drop
+        l_this l_l_graphics l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -321,7 +321,7 @@ SYMBOL: TitleAnimation__sinit 0 TitleAnimation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: TitleAnimation__m_paintXY_3__pOII ( l_this l_p_graphics l_p_ax l_p_ay -- jres )
+:: TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_graphics l_p_ax l_p_ay -- jres )
     0 :> l_l_graphics!
     0 :> l_l_ax!
     0 :> l_l_ay!
@@ -375,7 +375,7 @@ SYMBOL: TitleAnimation__sinit 0 TitleAnimation__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this TitleAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_graphics l_l_deltaX l_l_deltaY jm_paintXY_3__hOII drop
+                l_this TitleAnimation__uget_animationInterfaceArray l_l_index jr_aget l_l_graphics l_l_deltaX l_l_deltaY jm_paintXY_3__hOII__xGraphics_int_int drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

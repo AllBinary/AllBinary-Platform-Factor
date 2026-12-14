@@ -152,7 +152,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLCapabilities__m_initCapabilities_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLCapabilities__m_initCapabilities_1__pO__xAny ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     l_p_gl l_l_gl!
     0 ;

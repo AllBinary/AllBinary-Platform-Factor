@@ -124,7 +124,7 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     l_l_key Canvas__sget_LEFT number= [ t ] [ l_l_key Canvas__sget_RIGHT number= ] if [ t ] [ l_l_key Canvas__sget_UP number= ] if [ t ] [ l_l_key Canvas__sget_DOWN number= ] if [
-        PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+        PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -139,7 +139,7 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
         ] when
     ] [
         l_l_key Canvas__sget_FIRE number= [
-            PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+            PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -191,7 +191,7 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
                 0 jret! 1 jx!
             ] when
         ] [
-            PrimaryThreadPool__s_getInstance_0 l_this l_l_command CommandRunnable__new_2 jm_runTask_1__hO drop
+            PrimaryThreadPool__s_getInstance_0 l_this l_l_command CommandRunnable__new_2 jm_runTask_1__hO__xCommandRunnable drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -215,7 +215,7 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
     0 :> l_l_key!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N83522!
+    f :> l_jfirst_N83635!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -239,12 +239,12 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
             0 l_l_key!
             0 l_l_gameKeyEvent!
             0 l_l_index!
-            t l_jfirst_N83522!
+            t l_jfirst_N83635!
             [
-                l_jfirst_N83522 not [
+                l_jfirst_N83635 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N83522!
+                f l_jfirst_N83635!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -328,7 +328,7 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this l_l_motionGestureEvent jm_processMotionInput_1__hO drop
+                l_this l_l_motionGestureEvent jm_processMotionInput_1__hO__xMotionGestureEvent drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -348,7 +348,7 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: CommandFormInputProcessor__m_processMotionInput_1__pO ( l_this l_p_motionGestureEvent -- jres )
+:: CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent ( l_this l_p_motionGestureEvent -- jres )
     0 :> l_l_motionGestureEvent!
     0 :> l_l_touchMotionGestureFactory!
     0 :> l_l_motionGestureInput!
@@ -373,14 +373,14 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this CommandFormInputProcessor__uget_form l_l_point jm_isInForm_1__hO 0 number= not [
-                    l_this CommandFormInputProcessor__uget_form l_l_point jm_getSelectedIndexForPoint_1__hO l_l_index!
+                l_this CommandFormInputProcessor__uget_form l_l_point jm_isInForm_1__hO__xGPoint 0 number= not [
+                    l_this CommandFormInputProcessor__uget_form l_l_point jm_getSelectedIndexForPoint_1__hO__xGPoint l_l_index!
                     jexc get-global 0 number= not [
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
                         l_l_index -1 number= not [
-                            PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU drop
+                            PrimaryPlayerQueueFactory__s_getInstance_0 SelectSound__s_getInstance_0 jm_add_1__hU__xSound drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when

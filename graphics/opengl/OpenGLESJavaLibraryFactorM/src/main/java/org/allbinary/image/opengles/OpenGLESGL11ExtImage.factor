@@ -80,7 +80,7 @@ SYMBOL: OpenGLESGL11ExtImage__sinit 0 OpenGLESGL11ExtImage__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO ( l_this l_p_displayChangeEvent -- jres )
+:: OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ( l_this l_p_displayChangeEvent -- jres )
     0 :> l_l_displayChangeEvent!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -118,7 +118,7 @@ SYMBOL: OpenGLESGL11ExtImage__sinit 0 OpenGLESGL11ExtImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11ExtImage__m_set_1__pO ( l_this l_p_gl -- jres )
+:: OpenGLESGL11ExtImage__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_gl11!
     0 :> jret! 0 :> jx!
@@ -129,7 +129,7 @@ SYMBOL: OpenGLESGL11ExtImage__sinit 0 OpenGLESGL11ExtImage__sinit set-global
     ] when
     jx 0 = [
         l_l_gl l_l_gl11!
-        l_this l_l_gl11 OpenGLESImage__m_initTexture_1__hO 0 number= not [
+        l_this l_l_gl11 OpenGLESImage__m_initTexture_1__hO__xGL11 0 number= not [
             l_this OpenGLESGL11ExtImage__uget_textureFactory l_l_gl11 GL10__sget_GL_TEXTURE_2D 0 l_this 0 1 jm_load_6__hOIIOIZ drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
@@ -158,7 +158,7 @@ SYMBOL: OpenGLESGL11ExtImage__sinit 0 OpenGLESGL11ExtImage__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLESGL11ExtImage__m_draw_4__pOIII ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
+:: OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int ( l_this l_p_gl l_p_x l_p_y l_p_z -- jres )
     0 :> l_l_gl!
     0 :> l_l_x!
     0 :> l_l_y!

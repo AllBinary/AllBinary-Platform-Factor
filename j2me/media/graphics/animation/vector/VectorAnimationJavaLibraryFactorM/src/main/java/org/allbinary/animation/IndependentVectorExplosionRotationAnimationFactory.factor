@@ -93,7 +93,7 @@ SYMBOL: IndependentVectorExplosionRotationAnimationFactory__sinit 0 IndependentV
         0 jret! 1 jx!
     ] when
     jret ;
-:: IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO ( l_this l_p_animationInterface -- jres )
+:: IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ( l_this l_p_animationInterface -- jres )
     0 :> l_l_animationInterface!
     0 :> l_l_frame!
     0 :> l_l_rotationAnimationInterface!

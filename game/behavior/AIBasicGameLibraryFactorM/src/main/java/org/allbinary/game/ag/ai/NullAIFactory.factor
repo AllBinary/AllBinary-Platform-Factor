@@ -61,7 +61,7 @@ SYMBOL: NullAIFactory__sv_NULL_AI 0 NullAIFactory__sv_NULL_AI set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: NullAIFactory__m_getInstance_3__pOOO ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
+:: NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput ( l_this l_p_hashtable l_p_ownerLayerInterface l_p_gameInput -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_ownerLayerInterface!
     0 :> l_l_gameInput!

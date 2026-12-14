@@ -105,7 +105,7 @@ SYMBOL: LevelHudWidget__sinit 0 LevelHudWidget__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LevelHudWidget__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: LevelHudWidget__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -127,7 +127,7 @@ SYMBOL: LevelHudWidget__sinit 0 LevelHudWidget__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -201,7 +201,7 @@ SYMBOL: LevelHudWidget__sinit 0 LevelHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LevelHudWidget__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: LevelHudWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -213,7 +213,7 @@ SYMBOL: LevelHudWidget__sinit 0 LevelHudWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: LevelHudWidget__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: LevelHudWidget__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;

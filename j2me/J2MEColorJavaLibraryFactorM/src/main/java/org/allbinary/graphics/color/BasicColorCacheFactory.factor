@@ -79,11 +79,11 @@ SYMBOL: BasicColorCacheFactory__sv_instance 0 BasicColorCacheFactory__sv_instanc
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicColorCacheFactory__m_add_1__pO ( l_this l_p_basicDefaultColor -- jres )
+:: BasicColorCacheFactory__m_add_1__pO__xBasicColor ( l_this l_p_basicDefaultColor -- jres )
     0 :> l_l_basicDefaultColor!
     0 :> jret! 0 :> jx!
     l_p_basicDefaultColor l_l_basicDefaultColor!
-    l_this BasicColorCacheFactory__uget_hashtable l_l_basicDefaultColor jm_intValue_0 Integer__new_1 l_l_basicDefaultColor jm_put_2__hOO drop
+    l_this BasicColorCacheFactory__uget_hashtable l_l_basicDefaultColor jm_intValue_0 Integer__new_1 l_l_basicDefaultColor jm_put_2__hOO__xInteger_BasicColor drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -91,12 +91,12 @@ SYMBOL: BasicColorCacheFactory__sv_instance 0 BasicColorCacheFactory__sv_instanc
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicColorCacheFactory__m_getAndOrCreate_1__pO ( l_this l_p_integer -- jres )
+:: BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger ( l_this l_p_integer -- jres )
     0 :> l_l_integer!
     0 :> l_l_basicColor!
     0 :> jret! 0 :> jx!
     l_p_integer l_l_integer!
-    l_this BasicColorCacheFactory__uget_hashtable l_l_integer jm_get_1__hO l_l_basicColor!
+    l_this BasicColorCacheFactory__uget_hashtable l_l_integer jm_get_1__hO__xInteger l_l_basicColor!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -107,7 +107,7 @@ SYMBOL: BasicColorCacheFactory__sv_instance 0 BasicColorCacheFactory__sv_instanc
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this BasicColorCacheFactory__uget_hashtable l_l_integer l_l_basicColor jm_put_2__hOO drop
+                l_this BasicColorCacheFactory__uget_hashtable l_l_integer l_l_basicColor jm_put_2__hOO__xInteger_BasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

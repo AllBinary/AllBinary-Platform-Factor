@@ -61,7 +61,7 @@ SYMBOL: PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY 0 Platfo
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PlatformBitmapBaseFactory__m_createBitmap_1__pO ( l_this l_p_image -- jres )
+:: PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage ( l_this l_p_image -- jres )
     0 :> l_l_image!
     0 :> jret! 0 :> jx!
     l_p_image l_l_image!

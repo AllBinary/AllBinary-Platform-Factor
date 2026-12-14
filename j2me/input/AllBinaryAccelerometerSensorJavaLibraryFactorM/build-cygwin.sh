@@ -17,6 +17,11 @@
 # jclinitrun: jinitall and every static initializer (an exception one leaves is reported and reset), then the count line
 # "Factor static initializers run: N (K left an exception)", which is required; a Factor error in the run fails the module.
 # The whole output is kept in <object_dir>/run.out (no game is started).
+# Integration s1 (2026-12-14): the generator also prints the to-run count N and a random key; the module passes only when
+# the generator and factor.com exit 0, "Factor checked: <n>" is there and the last two non-empty lines (CR stripped) are
+# exactly "Factor static initializers key: <key>" and "Factor static initializers run: N (K left an exception)" with K = the
+# exception report lines printed; a Factor load/stack effect/run error, an exit in an initializer, a timeout or a missing or
+# fake count line fails it.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -112,28 +117,59 @@ short_tree="$(mktemp -d /tmp/factorXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xmx2g "$generator" . jprogram.factor -clinits)" || { echo "$generated"; exit 1; }
+# Factor integration s1 (2026-12-14, Wave/Sunder/Kit run check standard): the generator's output goes to a file and its own
+# exit status is checked; it must print "Factor static initializers to run: N" and the random key line of this generation
+generator_status=0
+java -Xmx2g "$generator" . jprogram.factor -clinits > "$object_dir/generator.out" 2>&1 || generator_status=$?
+generated="$(tr -d '\r' < "$object_dir/generator.out")"
 echo "$generated"
+if [ "$generator_status" != "0" ]; then
+    echo "Factor generator failed: exit $generator_status"
+    echo "Factor build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+fi
+to_run="$(echo "$generated" | grep -E '^Factor static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$' | head -1)"
+run_key="$(echo "$generated" | grep -E '^Factor static initializers key: [0-9a-f]{32}$' | grep -o -E '[0-9a-f]{32}$' | head -1)"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^! j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.factor' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^! j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.factor' . | grep -o -E '[A-Za-z0-9_$]+$' | sort -u > "$object_dir/defined.txt"
 cp jprogram.factor "$object_dir/"
 
 # Load and check the program (jcheck.factor): exit 0 and "Factor checked:" only when it loads, every DEFER: word is
-# defined and every word's stack effect is as declared
-output="$(timeout 1800 "$compiler" "${compiler_flags[@]}" "$(cygpath -w "$checker")" "$(cygpath -w "$short_tree/jprogram.factor")" 2>&1 < /dev/null)"
+# defined and every word's stack effect is as declared; then jclinitrun runs every static initializer. The exit status is
+# factor.com's own (timeout FACTOR_CHECK_TIMEOUT, default 1800 s, for load + check + run); no retries
+timeout -k 10 "${FACTOR_CHECK_TIMEOUT:-1800}" "$compiler" "${compiler_flags[@]}" "$(cygpath -w "$checker")" "$(cygpath -w "$short_tree/jprogram.factor")" > "$object_dir/run.raw" 2>&1 < /dev/null
 status=$?
-echo "$output" > "$object_dir/run.out"
-# Every reset line, then the other lines (at most 200; the count line is one of them)
-echo "$output" | grep -E "^Factor static initializer .* left exception "
-echo "$output" | grep -v -E "^Factor static initializer .* left exception " | head -200
+tr -d '\r' < "$object_dir/run.raw" > "$object_dir/run.out"
+# Every reset line, then the other lines (at most 200)
+grep -E "^Factor static initializer .* left exception " "$object_dir/run.out"
+grep -v -E "^Factor static initializer .* left exception " "$object_dir/run.out" | head -200
 errors=0
-echo "$output" | grep -q "^Factor checked: " || errors=1
-echo "$output" | grep -q "^Factor static initializers run: " || errors=$((errors + 1))
+problem() {
+    echo "Factor $1"
+    errors=$((errors + 1))
+}
+[ -n "$to_run" ] || problem "generator printed no to-run count"
+[ -n "$run_key" ] || problem "generator printed no run key"
+grep -q -E "^Factor checked: [0-9]+$" "$object_dir/run.out" || problem "check line missing (load, DEFER or stack effect error)"
+# The reports of Java throwables the initializers left (K), and the last two non-empty lines: exactly the key line of this
+# generation and the count line with N = to-run and K = the reports printed (nothing may follow them)
+# (the first line of each report: an exception message can have line breaks, SWT UnsatisfiedLinkError "Reasons:")
+reports="$(grep -c -E '^Factor static initializer [A-Za-z0-9_$]+ left exception ' "$object_dir/run.out")"
+last_two="$(grep -v -E '^[[:space:]]*$' "$object_dir/run.out" | tail -2)"
+expected_two="Factor static initializers key: $run_key
+Factor static initializers run: $to_run ($reports left an exception)"
+if [ "$last_two" != "$expected_two" ]; then
+    problem "the last two run lines are not the key line and \"Factor static initializers run: $to_run ($reports left an exception)\""
+fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have (stubbed) or a word or global defined twice fails the module
 stubbed="$(echo "$generated" | grep -c -E '^Factor (missing class|unresolved|duplicate)')"
 errors=$((errors + stubbed))
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
+    echo "Factor run checked: $artifact $to_run ($reports left an exception)"
     echo "Factor checked: $artifact"
     exit 0
 fi

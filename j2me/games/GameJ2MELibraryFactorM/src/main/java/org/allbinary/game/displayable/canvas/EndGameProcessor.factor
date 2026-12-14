@@ -90,7 +90,7 @@ SYMBOL: EndGameProcessor__sinit 0 EndGameProcessor__sinit set-global
                             0 jret! 1 jx!
                         ] when
                         jx 0 = [
-                            l_this EndGameProcessor__uget_gameCanvas jm_getRealHighScoresPaintable_0 l_l_highScores jm_setHighScores_1__hO drop
+                            l_this EndGameProcessor__uget_gameCanvas jm_getRealHighScoresPaintable_0 l_l_highScores jm_setHighScores_1__hO__xHighScores drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -102,7 +102,7 @@ SYMBOL: EndGameProcessor__sinit 0 EndGameProcessor__sinit set-global
                             ] when
                         ] when
                         jx 0 = [
-                            l_this EndGameProcessor__uget_gameCanvas l_this EndGameProcessor__uget_gameCanvas jm_getRealHighScoresPaintable_0 jm_setHighScoresPaintable_1__hU drop
+                            l_this EndGameProcessor__uget_gameCanvas l_this EndGameProcessor__uget_gameCanvas jm_getRealHighScoresPaintable_0 jm_setHighScoresPaintable_1__hU__xHighScoresPaintable drop
                             jexc get-global 0 number= not [
                                 0 jret! 1 jx!
                             ] when
@@ -116,7 +116,7 @@ SYMBOL: EndGameProcessor__sinit 0 EndGameProcessor__sinit set-global
                         0 jret! 1 jx!
                     ] when
                     jx 0 = [
-                        l_this EndGameProcessor__uget_gameCanvas NullPaintable__s_getInstance_0 jm_setHighScoresPaintable_1__hU drop
+                        l_this EndGameProcessor__uget_gameCanvas NullPaintable__s_getInstance_0 jm_setHighScoresPaintable_1__hU__xPaintable drop
                         jexc get-global 0 number= not [
                             0 jret! 1 jx!
                         ] when

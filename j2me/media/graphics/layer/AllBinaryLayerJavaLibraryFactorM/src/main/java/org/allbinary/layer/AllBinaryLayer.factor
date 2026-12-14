@@ -219,11 +219,11 @@ SYMBOL: AllBinaryLayer__sv_TYPE 0 AllBinaryLayer__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this l_l_graphics Layer__m_paint_1__hO drop
+    l_this l_l_graphics Layer__m_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -231,11 +231,11 @@ SYMBOL: AllBinaryLayer__sv_TYPE 0 AllBinaryLayer__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryLayer__m_onChangeEvent_1__pO ( l_this l_p_layerManagerEvent -- jres )
+:: AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent ( l_this l_p_layerManagerEvent -- jres )
     0 :> l_l_layerManagerEvent!
     l_p_layerManagerEvent l_l_layerManagerEvent!
     0 ;
-:: AllBinaryLayer__m_paintThreed_1__pO ( l_this l_p_graphics -- jres )
+:: AllBinaryLayer__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     l_p_graphics l_l_graphics!
     0 ;
@@ -305,7 +305,7 @@ SYMBOL: AllBinaryLayer__sv_TYPE 0 AllBinaryLayer__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryLayer__m_setViewPosition_1__pO ( l_this l_p_viewPosition -- jres )
+:: AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase ( l_this l_p_viewPosition -- jres )
     0 :> l_l_viewPosition!
     l_p_viewPosition l_l_viewPosition!
     l_this l_l_viewPosition AllBinaryLayer__uset_viewPosition drop
@@ -366,7 +366,7 @@ SYMBOL: AllBinaryLayer__sv_TYPE 0 AllBinaryLayer__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryLayer__m_toStringAppend_1__pO ( l_this l_p_stringBuffer -- jres )
+:: AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker ( l_this l_p_stringBuffer -- jres )
     0 :> l_l_stringBuffer!
     0 :> l_l_commonSeps!
     0 :> l_l_positionStrings!
@@ -515,7 +515,7 @@ SYMBOL: AllBinaryLayer__sv_TYPE 0 AllBinaryLayer__sv_TYPE set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_stringBuffer jm_toStringAppend_1__hO drop
+        l_this l_l_stringBuffer jm_toStringAppend_1__hO__xStringMaker drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

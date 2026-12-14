@@ -53,7 +53,7 @@ SYMBOL: AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR 0 AllBi
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO ( l_this l_p_completeMotionGestureInputEventListenerInterface -- jres )
+:: AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface ( l_this l_p_completeMotionGestureInputEventListenerInterface -- jres )
     0 :> l_l_completeMotionGestureInputEventListenerInterface!
     l_p_completeMotionGestureInputEventListenerInterface l_l_completeMotionGestureInputEventListenerInterface!
     l_this l_l_completeMotionGestureInputEventListenerInterface AllBinaryOrientationSensor__uset_listener drop

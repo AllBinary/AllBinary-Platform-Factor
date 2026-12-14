@@ -97,7 +97,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_init_1__pO ( l_this l_p_geographicMapInterface -- jres )
+:: PathFinder__m_init_1__pO__xBasicGeographicMap ( l_this l_p_geographicMapInterface -- jres )
     0 :> l_l_geographicMapInterface!
     0 :> l_l_tiledLayer!
     0 :> l_l_basicGeographicMapCellPositionFactory!
@@ -160,7 +160,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_getCellTypeAt_1__hU l_l_geographicMapCellType!
+                        l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_getCellTypeAt_1__hU__xGeographicMapCellPosition l_l_geographicMapCellType!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -194,7 +194,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_searchTotalPath_3__pOOI ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths -- jres )
+:: PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths -- jres )
     0 :> l_l_startPathFindingNodeList!
     0 :> l_l_endPathFindingNodeList!
     0 :> l_l_totalPaths!
@@ -205,7 +205,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
     l_p_endPathFindingNodeList l_l_endPathFindingNodeList!
     l_p_totalPaths l_l_totalPaths!
     [
-        l_this l_l_startPathFindingNodeList 0 jm_get_1__hI l_l_endPathFindingNodeList 0 jm_get_1__hI jm_search_2__hOO jret! 1 jx!
+        l_this l_l_startPathFindingNodeList 0 jm_get_1__hI l_l_endPathFindingNodeList 0 jm_get_1__hI jm_search_2__hOO__xPathFindingNode_PathFindingNode jret! 1 jx!
         jx 0 = [
             2 jx!
         ] when
@@ -239,7 +239,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_searchTotalPathN_4__pOOIO ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths l_p_multipassState -- jres )
+:: PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ( l_this l_p_startPathFindingNodeList l_p_endPathFindingNodeList l_p_totalPaths l_p_multipassState -- jres )
     0 :> l_l_startPathFindingNodeList!
     0 :> l_l_endPathFindingNodeList!
     0 :> l_l_totalPaths!
@@ -253,13 +253,13 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         l_l_multipassState l_l_multipassState jgetf_step 1 + ji jsetf_step drop
     ] [
         l_l_multipassState jgetf_step 1 number= [
-            l_this l_l_startPathFindingNodeList 0 jm_get_1__hI l_l_endPathFindingNodeList 0 jm_get_1__hI l_l_multipassState jm_searchStart_3__hOOO drop
+            l_this l_l_startPathFindingNodeList 0 jm_get_1__hI l_l_endPathFindingNodeList 0 jm_get_1__hI l_l_multipassState jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
         ] [
             l_l_multipassState jgetf_step 2 number= [
-                l_this l_l_startPathFindingNodeList 0 jm_get_1__hI l_l_endPathFindingNodeList 0 jm_get_1__hI l_l_multipassState jm_searchN_3__hOOO jret! 1 jx!
+                l_this l_l_startPathFindingNodeList 0 jm_get_1__hI l_l_endPathFindingNodeList 0 jm_get_1__hI l_l_multipassState jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState jret! 1 jx!
             ] when
         ] if
     ] if
@@ -270,7 +270,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_search_2__pOO ( l_this l_p_startPathFindingNode l_p_endPathFindingNode -- jres )
+:: PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode ( l_this l_p_startPathFindingNode l_p_endPathFindingNode -- jres )
     0 :> l_l_startPathFindingNode!
     0 :> l_l_endPathFindingNode!
     0 :> l_l_list!
@@ -289,7 +289,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_pathList l_l_list jm_add_1__hO drop
+        l_l_pathList l_l_list jm_add_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -301,7 +301,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_searchStart_3__pOOO ( l_this l_p_startPathFindingNode l_p_endPathFindingNode l_p_multipassState -- jres )
+:: PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState ( l_this l_p_startPathFindingNode l_p_endPathFindingNode l_p_multipassState -- jres )
     0 :> l_l_startPathFindingNode!
     0 :> l_l_endPathFindingNode!
     0 :> l_l_multipassState!
@@ -317,7 +317,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_searchN_3__pOOO ( l_this l_p_startPathFindingNode l_p_endPathFindingNode l_p_multipassState -- jres )
+:: PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState ( l_this l_p_startPathFindingNode l_p_endPathFindingNode l_p_multipassState -- jres )
     0 :> l_l_startPathFindingNode!
     0 :> l_l_endPathFindingNode!
     0 :> l_l_multipassState!
@@ -343,7 +343,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_pathList l_l_list jm_add_1__hO drop
+        l_l_pathList l_l_list jm_add_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -357,7 +357,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_findPath_2__pOO ( l_this l_p_start l_p_target -- jres )
+:: PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ( l_this l_p_start l_p_target -- jres )
     0 :> l_l_start!
     0 :> l_l_target!
     0 :> l_l_discoveryCalculation!
@@ -473,7 +473,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this PathFinder__uget_openPriorityQueue l_l_startNode jm_add_1__hO drop
+        l_this PathFinder__uget_openPriorityQueue l_l_startNode jm_add_1__hO__xPathFindingNodeCost drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -512,14 +512,14 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this PathFinder__uget_closedSet l_l_current jm_add_1__hO drop
+                l_this PathFinder__uget_closedSet l_l_current jm_add_1__hO__xPathFindingNodeCost drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_current l_l_targetNode jm_equals_1__hO 0 number= not [
-                    l_this l_l_start l_l_current jm_extractPath_2__hOO jret! 1 jx!
+                l_l_current l_l_targetNode jm_equals_1__hO__xPathFindingNodeCost 0 number= not [
+                    l_this l_l_start l_l_current jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
@@ -548,25 +548,25 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_l_column 0 > [ l_l_row 0 > ] [ f ] if [ l_l_column l_l_allBinaryTiledLayer jm_getColumns_0 < ] [ f ] if [ l_l_row l_l_allBinaryTiledLayer jm_getRows_0 < ] [ f ] if [ l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_isOnMap_1__hU 0 number= not ] [ f ] if [
+                                l_l_column 0 > [ l_l_row 0 > ] [ f ] if [ l_l_column l_l_allBinaryTiledLayer jm_getColumns_0 < ] [ f ] if [ l_l_row l_l_allBinaryTiledLayer jm_getRows_0 < ] [ f ] if [ l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_isOnMap_1__hU__xGeographicMapCellPosition 0 number= not ] [ f ] if [
                                     l_this PathFinder__uget_costArray l_l_column jr_aget l_l_row jr_aget l_l_neighbor!
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when
                                     jx 0 = [
-                                        l_this PathFinder__uget_closedSet l_l_neighbor jm_contains_1__hO 0 number= not [
+                                        l_this PathFinder__uget_closedSet l_l_neighbor jm_contains_1__hO__xPathFindingNodeCost 0 number= not [
                                             3 jx!
                                         ] when
                                     ] when
                                     jx 0 = [
                                         l_l_neighbor jgetf_pathFindingNodeCostInfoP l_l_neighborInfo!
                                         l_l_neighborInfo jgetf_costToEndP l_l_neighborInfo jgetf_costFromStartP + jw l_l_current jgetf_pathFindingNodeCostInfoP jgetf_totalCostP + jw l_l_calculatedCost!
-                                        l_l_calculatedCost l_l_neighborInfo jgetf_totalCostP < [ t ] [ l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO 0 number= not not ] if [
+                                        l_l_calculatedCost l_l_neighborInfo jgetf_totalCostP < [ t ] [ l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO__xPathFindingNodeCost 0 number= not not ] if [
                                             l_l_neighborInfo l_l_calculatedCost jsetf_totalCostP drop
                                             l_l_neighbor l_l_current jsetf_parent drop
-                                            l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO 0 number= not not [
+                                            l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO__xPathFindingNodeCost 0 number= not not [
                                                 l_l_geographicMapInterface l_l_current jgetf_geographicMapCellPosition l_l_neighbor jgetf_geographicMapCellPosition jm_isOfFourDirections_2__hUU 0 number= not [
-                                                    l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_add_1__hO drop
+                                                    l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_add_1__hO__xPathFindingNodeCost drop
                                                     jexc get-global 0 number= not [
                                                         2 jx!
                                                     ] when
@@ -607,7 +607,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_findPathStart_3__pOOO ( l_this l_p_start l_p_target l_p_multipassState -- jres )
+:: PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState ( l_this l_p_start l_p_target l_p_multipassState -- jres )
     0 :> l_l_start!
     0 :> l_l_target!
     0 :> l_l_multipassState!
@@ -714,7 +714,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this PathFinder__uget_openPriorityQueue l_l_startNode jm_add_1__hO drop
+        l_this PathFinder__uget_openPriorityQueue l_l_startNode jm_add_1__hO__xPathFindingNodeCost drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -724,7 +724,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_findPathEnd_3__pOOO ( l_this l_p_start l_p_target l_p_multipassState -- jres )
+:: PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState ( l_this l_p_start l_p_target l_p_multipassState -- jres )
     0 :> l_l_start!
     0 :> l_l_target!
     0 :> l_l_multipassState!
@@ -779,14 +779,14 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this PathFinder__uget_closedSet l_l_current jm_add_1__hO drop
+                l_this PathFinder__uget_closedSet l_l_current jm_add_1__hO__xPathFindingNodeCost drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
-                l_l_current l_l_targetNode jm_equals_1__hO 0 number= not [
-                    l_this l_l_start l_l_current jm_extractPath_2__hOO jret! 1 jx!
+                l_l_current l_l_targetNode jm_equals_1__hO__xPathFindingNodeCost 0 number= not [
+                    l_this l_l_start l_l_current jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
@@ -815,25 +815,25 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
                                 2 jx!
                             ] when
                             jx 0 = [
-                                l_l_column 0 > [ l_l_row 0 > ] [ f ] if [ l_l_column l_l_allBinaryTiledLayer jm_getColumns_0 < ] [ f ] if [ l_l_row l_l_allBinaryTiledLayer jm_getRows_0 < ] [ f ] if [ l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_isOnMap_1__hU 0 number= not ] [ f ] if [
+                                l_l_column 0 > [ l_l_row 0 > ] [ f ] if [ l_l_column l_l_allBinaryTiledLayer jm_getColumns_0 < ] [ f ] if [ l_l_row l_l_allBinaryTiledLayer jm_getRows_0 < ] [ f ] if [ l_l_geographicMapInterface l_l_basicGeographicMapCellPositionFactory l_l_column l_l_row jm_getAt_2__hII jm_isOnMap_1__hU__xGeographicMapCellPosition 0 number= not ] [ f ] if [
                                     l_this PathFinder__uget_costArray l_l_column jr_aget l_l_row jr_aget l_l_neighbor!
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when
                                     jx 0 = [
-                                        l_this PathFinder__uget_closedSet l_l_neighbor jm_contains_1__hO 0 number= not [
+                                        l_this PathFinder__uget_closedSet l_l_neighbor jm_contains_1__hO__xPathFindingNodeCost 0 number= not [
                                             3 jx!
                                         ] when
                                     ] when
                                     jx 0 = [
                                         l_l_neighbor jgetf_pathFindingNodeCostInfoP l_l_neighborInfo!
                                         l_l_neighborInfo jgetf_costToEndP l_l_neighborInfo jgetf_costFromStartP + jw l_l_current jgetf_pathFindingNodeCostInfoP jgetf_totalCostP + jw l_l_calculatedCost!
-                                        l_l_calculatedCost l_l_neighborInfo jgetf_totalCostP < [ t ] [ l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO 0 number= not not ] if [
+                                        l_l_calculatedCost l_l_neighborInfo jgetf_totalCostP < [ t ] [ l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO__xPathFindingNodeCost 0 number= not not ] if [
                                             l_l_neighborInfo l_l_calculatedCost jsetf_totalCostP drop
                                             l_l_neighbor l_l_current jsetf_parent drop
-                                            l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO 0 number= not not [
+                                            l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_contains_1__hO__xPathFindingNodeCost 0 number= not not [
                                                 l_l_geographicMapInterface l_l_current jgetf_geographicMapCellPosition l_l_neighbor jgetf_geographicMapCellPosition jm_isOfFourDirections_2__hUU 0 number= not [
-                                                    l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_add_1__hO drop
+                                                    l_this PathFinder__uget_openPriorityQueue l_l_neighbor jm_add_1__hO__xPathFindingNodeCost drop
                                                     jexc get-global 0 number= not [
                                                         2 jx!
                                                     ] when
@@ -880,7 +880,7 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFinder__m_extractPath_2__pOO ( l_this l_p_start l_p_current -- jres )
+:: PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost ( l_this l_p_start l_p_current -- jres )
     0 :> l_l_start!
     0 :> l_l_current!
     0 :> l_l_path!
@@ -906,13 +906,13 @@ SYMBOL: PathFinder__sinit 0 PathFinder__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_path l_l_start jm_add_1__hO drop
+        l_l_path l_l_start jm_add_1__hO__xGeographicMapCellPosition drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this PathFinder__uget_basicArrayListUtil l_l_path jm_reverse_1__hO drop
+        l_this PathFinder__uget_basicArrayListUtil l_l_path jm_reverse_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

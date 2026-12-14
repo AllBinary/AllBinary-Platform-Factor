@@ -56,7 +56,7 @@ SYMBOL: BasicConstantVelocityMovement__sinit 0 BasicConstantVelocityMovement__si
     ] when
     jx 0 = [
         l_this BasicConstantVelocityMovement__initFields drop
-        l_this l_l_basicDecimal jm_setSpeedBasicDecimal_1__hO drop
+        l_this l_l_basicDecimal jm_setSpeedBasicDecimal_1__hO__xBasicDecimal drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -79,7 +79,7 @@ SYMBOL: BasicConstantVelocityMovement__sinit 0 BasicConstantVelocityMovement__si
         l_this jret! 1 jx!
     ] when
     jret ;
-:: BasicConstantVelocityMovement__m_init_3__pOII ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
+:: BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int ( l_this l_p_speedBasicDecimal l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_speedBasicDecimal!
     0 :> l_l_angle!
     0 :> l_l_otherAngle!
@@ -94,7 +94,7 @@ SYMBOL: BasicConstantVelocityMovement__sinit 0 BasicConstantVelocityMovement__si
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this BasicConstantVelocityMovement__uget_velocityProperties l_l_speedBasicDecimal l_l_angleFactory l_l_angle jm_getAt_1__hI l_l_angleFactory l_l_otherAngle jm_getAt_1__hI jm_setVelocityWithBigDecimal_3__hOUU drop
+        l_this BasicConstantVelocityMovement__uget_velocityProperties l_l_speedBasicDecimal l_l_angleFactory l_l_angle jm_getAt_1__hI l_l_angleFactory l_l_otherAngle jm_getAt_1__hI jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -103,7 +103,7 @@ SYMBOL: BasicConstantVelocityMovement__sinit 0 BasicConstantVelocityMovement__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII ( l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle -- jres )
+:: BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int ( l_this l_p_layer l_p_radius l_p_angle l_p_otherAngle -- jres )
     0 :> l_l_layer!
     0 :> l_l_radius!
     0 :> l_l_angle!
@@ -149,7 +149,7 @@ SYMBOL: BasicConstantVelocityMovement__sinit 0 BasicConstantVelocityMovement__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicConstantVelocityMovement__m_process_1__pO ( l_this l_p_layer -- jres )
+:: BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ( l_this l_p_layer -- jres )
     0 :> l_l_layer!
     0 :> jret! 0 :> jx!
     l_p_layer l_l_layer!
@@ -185,12 +185,12 @@ SYMBOL: BasicConstantVelocityMovement__sinit 0 BasicConstantVelocityMovement__si
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicConstantVelocityMovement__m_setVelocityProperties_1__pO ( l_this l_p_velocityProperties -- jres )
+:: BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties ( l_this l_p_velocityProperties -- jres )
     0 :> l_l_velocityProperties!
     l_p_velocityProperties l_l_velocityProperties!
     l_this l_l_velocityProperties BasicConstantVelocityMovement__uset_velocityProperties drop
     0 ;
-:: BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO ( l_this l_p_speedBasicDecimal -- jres )
+:: BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal ( l_this l_p_speedBasicDecimal -- jres )
     0 :> l_l_speedBasicDecimal!
     l_p_speedBasicDecimal l_l_speedBasicDecimal!
     l_this l_l_speedBasicDecimal BasicConstantVelocityMovement__uset_speedBasicDecimal drop

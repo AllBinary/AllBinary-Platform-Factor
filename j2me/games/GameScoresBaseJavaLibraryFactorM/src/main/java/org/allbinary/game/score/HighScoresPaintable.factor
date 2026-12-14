@@ -86,7 +86,7 @@ SYMBOL: HighScoresPaintable__sinit 0 HighScoresPaintable__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: HighScoresPaintable__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -111,7 +111,7 @@ SYMBOL: HighScoresPaintable__sinit 0 HighScoresPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresPaintable__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_colorChangeEvent!
     0 :> jret! 0 :> jx!
@@ -125,7 +125,7 @@ SYMBOL: HighScoresPaintable__sinit 0 HighScoresPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresPaintable__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: HighScoresPaintable__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_width!
     0 :> l_l_height!
@@ -143,7 +143,7 @@ SYMBOL: HighScoresPaintable__sinit 0 HighScoresPaintable__sinit set-global
     0 :> l_l_nextScoreWidth!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this HighScoresPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO drop
+    l_this HighScoresPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -279,7 +279,7 @@ SYMBOL: HighScoresPaintable__sinit 0 HighScoresPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresPaintable__m_setBasicColorP_1__pO ( l_this l_p_basicColor -- jres )
+:: HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     l_p_basicColor l_l_basicColor!
     l_this l_l_basicColor HighScoresPaintable__uset_basicColor drop
@@ -291,7 +291,7 @@ SYMBOL: HighScoresPaintable__sinit 0 HighScoresPaintable__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: HighScoresPaintable__m_setHighScores_1__pO ( l_this l_p_highScores -- jres )
+:: HighScoresPaintable__m_setHighScores_1__pO__xHighScores ( l_this l_p_highScores -- jres )
     0 :> l_l_highScores!
     l_p_highScores l_l_highScores!
     l_this l_l_highScores HighScoresPaintable__uset_highScores drop

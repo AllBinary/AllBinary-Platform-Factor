@@ -112,26 +112,26 @@ SYMBOL: BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 BaseResou
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI ( l_this l_p_imageCache l_p_level -- jres )
+:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int ( l_this l_p_imageCache l_p_level -- jres )
     0 :> l_l_imageCache!
     0 :> l_l_level!
     l_p_imageCache l_l_imageCache!
     l_p_level l_l_level!
     0 ;
-:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO ( l_this l_p_resource l_p_animationInterfaceFactoryInterface -- jres )
+:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface ( l_this l_p_resource l_p_animationInterfaceFactoryInterface -- jres )
     0 :> l_l_resource!
     0 :> l_l_animationInterfaceFactoryInterface!
     0 :> jret! 0 :> jx!
     l_p_resource l_l_resource!
     l_p_animationInterfaceFactoryInterface l_l_animationInterfaceFactoryInterface!
-    l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_l_resource jm_containsKey_1__hO 0 number= not [
+    l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_l_resource jm_containsKey_1__hO__xAny 0 number= not [
         StringMaker__new_0 "Resource Already Created: " jr_str jm_append_1__hS l_l_resource jm_append_1__hS jm_toString_0 Exception__new_1 jthrow drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_l_resource l_l_animationInterfaceFactoryInterface jm_put_2__hSO drop
+        l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable l_l_resource l_l_animationInterfaceFactoryInterface jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -182,13 +182,13 @@ SYMBOL: BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 BaseResou
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO ( l_this l_p_resource l_p_rectangle -- jres )
+:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle ( l_this l_p_resource l_p_rectangle -- jres )
     0 :> l_l_resource!
     0 :> l_l_rectangle!
     0 :> jret! 0 :> jx!
     l_p_resource l_l_resource!
     l_p_rectangle l_l_rectangle!
-    l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable l_l_resource l_l_rectangle jm_put_2__hSO drop
+    l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable l_l_resource l_l_rectangle jm_put_2__hSO__xString_Rectangle drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -218,13 +218,13 @@ SYMBOL: BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 BaseResou
         0 jret! 1 jx!
     ] when
     jret ;
-:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA ( l_this l_p_resource l_p_rectangleArrayOfArrays -- jres )
+:: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA ( l_this l_p_resource l_p_rectangleArrayOfArrays -- jres )
     0 :> l_l_resource!
     0 :> l_l_rectangleArrayOfArrays!
     0 :> jret! 0 :> jx!
     l_p_resource l_l_resource!
     l_p_rectangleArrayOfArrays l_l_rectangleArrayOfArrays!
-    l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable l_l_resource l_l_rectangleArrayOfArrays jm_put_2__hSA drop
+    l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable l_l_resource l_l_rectangleArrayOfArrays jm_put_2__hSA__xString_RectangleAA drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

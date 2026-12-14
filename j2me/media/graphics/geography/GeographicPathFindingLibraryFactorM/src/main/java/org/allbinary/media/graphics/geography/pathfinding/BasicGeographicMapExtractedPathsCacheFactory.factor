@@ -77,7 +77,7 @@ SYMBOL: BasicGeographicMapExtractedPathsCacheFactory__sv_instance 0 BasicGeograp
                 2 jx!
             ] when
             jx 0 = [
-                l_this BasicGeographicMapExtractedPathsCacheFactory__uget_list l_l_maxPaths BasicArrayListS__new_1 jm_add_1__hO drop
+                l_this BasicGeographicMapExtractedPathsCacheFactory__uget_list l_l_maxPaths BasicArrayListS__new_1 jm_add_1__hO__xBasicArrayListS drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -107,7 +107,7 @@ SYMBOL: BasicGeographicMapExtractedPathsCacheFactory__sv_instance 0 BasicGeograp
         0 jret! 1 jx!
     ] when
     jret ;
-:: BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO ( l_this l_p_list -- jres )
+:: BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_index!
     f :> l_jfirst_N67035!
@@ -124,7 +124,7 @@ SYMBOL: BasicGeographicMapExtractedPathsCacheFactory__sv_instance 0 BasicGeograp
             2 jx!
         ] when
         jx 0 = [
-            BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 l_l_list l_l_index jm_get_1__hI jm_release_1__hO drop
+            BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 l_l_list l_l_index jm_get_1__hI jm_release_1__hO__xBasicArrayList drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -141,7 +141,7 @@ SYMBOL: BasicGeographicMapExtractedPathsCacheFactory__sv_instance 0 BasicGeograp
         ] when
     ] when
     jx 0 = [
-        l_this BasicGeographicMapExtractedPathsCacheFactory__uget_list l_l_list jm_add_1__hO drop
+        l_this BasicGeographicMapExtractedPathsCacheFactory__uget_list l_l_list jm_add_1__hO__xBasicArrayList drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

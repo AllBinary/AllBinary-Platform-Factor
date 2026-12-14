@@ -190,7 +190,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameConfigurationCentral__m_load_1__pO ( l_this l_p_abeClientInformation -- jres )
+:: GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface ( l_this l_p_abeClientInformation -- jres )
     0 :> l_l_abeClientInformation!
     0 :> l_l_commonStrings!
     0 :> l_l_smallIntegerSingletonFactory!
@@ -225,7 +225,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
                 ] when
             ] when
             jx 0 = [
-                l_l_keyValuePersistance l_l_abeClientInformation jm_loadAll_1__hO drop
+                l_l_keyValuePersistance l_l_abeClientInformation jm_loadAll_1__hO__xAbeClientInformationInterface drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -249,13 +249,13 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_hashtable l_l_anyType jm_get_1__hO l_l_value!
+                        l_l_hashtable l_l_anyType jm_get_1__hO__xAny l_l_value!
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
                     ] when
                     jx 0 = [
-                        l_this GameConfigurationCentral__uget_SCALE l_l_smallIntegerSingletonFactory l_l_value Integer__s_valueOfString_1 jm_intValue_0 jm_getAt_1__hI jm_setValue_1__hU drop
+                        l_this GameConfigurationCentral__uget_SCALE l_l_smallIntegerSingletonFactory l_l_value Integer__s_valueOfString_1 jm_intValue_0 jm_getAt_1__hI jm_setValue_1__hU__xInteger drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

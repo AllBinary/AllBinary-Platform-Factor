@@ -229,7 +229,7 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_l_clientInfoHashtable l_l_abeClientInformationData jgetf_OSVERSION l_l_genericOperatingSystem jm_getVersion_0 jm_put_2__hSU drop
+        l_l_clientInfoHashtable l_l_abeClientInformationData jgetf_OSVERSION l_l_genericOperatingSystem jm_getVersion_0 jm_put_2__hSU__xString_String drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -241,7 +241,7 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
         ] when
     ] when
     jx 0 = [
-        SystemHardwareFactory__s_getInstance_0 l_l_genericOperatingSystem jm_getInstance_1__hO l_l_hardwareInterface!
+        SystemHardwareFactory__s_getInstance_0 l_l_genericOperatingSystem jm_getInstance_1__hO__xGenericOperatingSystem l_l_hardwareInterface!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -278,15 +278,15 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ClientInformation__m_isLargerOrDifferentServerList_1__pO ( l_this l_p_list -- jres )
+:: ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList ( l_this l_p_list -- jres )
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_currentSize!
     0 :> l_l_index!
-    f :> l_jfirst_N89900!
+    f :> l_jfirst_N89949!
     0 :> l_l_newServerName!
     0 :> l_l_index2!
-    f :> l_jfirst_N89982!
+    f :> l_jfirst_N90031!
     0 :> l_l_nextOldServerName!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -307,12 +307,12 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
     ] when
     jx 0 = [
         l_l_size l_l_index!
-        t l_jfirst_N89900!
+        t l_jfirst_N89949!
         [
-            l_jfirst_N89900 not [
+            l_jfirst_N89949 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N89900!
+            f l_jfirst_N89949!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -324,12 +324,12 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
             ] when
             jx 0 = [
                 l_l_currentSize l_l_index2!
-                t l_jfirst_N89982!
+                t l_jfirst_N90031!
                 [
-                    l_jfirst_N89982 not [
+                    l_jfirst_N90031 not [
                         l_l_index2 1 - ji l_l_index2!
                     ] when
-                    f l_jfirst_N89982!
+                    f l_jfirst_N90031!
                     l_l_index2 0 >= not [
                         2 jx!
                     ] when
@@ -379,7 +379,7 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: ClientInformation__m_setOperatingSystemInterface_1__pO ( l_this l_p_operatingSystemInterface -- jres )
+:: ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem ( l_this l_p_operatingSystemInterface -- jres )
     0 :> l_l_operatingSystemInterface!
     l_p_operatingSystemInterface l_l_operatingSystemInterface!
     l_this l_l_operatingSystemInterface ClientInformation__uset_operatingSystemInterface drop
@@ -389,7 +389,7 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
     l_p_licenseId l_l_licenseId!
     l_this l_l_licenseId ClientInformation__uset_licenseId drop
     0 ;
-:: ClientInformation__m_setLicenseServers_1__pO ( l_this l_p_licenseServers -- jres )
+:: ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList ( l_this l_p_licenseServers -- jres )
     0 :> l_l_licenseServers!
     l_p_licenseServers l_l_licenseServers!
     l_this l_l_licenseServers ClientInformation__uset_licenseServers drop

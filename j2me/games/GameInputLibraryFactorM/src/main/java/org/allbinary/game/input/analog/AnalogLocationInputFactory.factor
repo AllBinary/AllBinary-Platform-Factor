@@ -84,7 +84,7 @@ SYMBOL: AnalogLocationInputFactory__sv_instance 0 AnalogLocationInputFactory__sv
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this AnalogLocationInputFactory__uget_list l_l_analogLocationInput jm_add_1__hO drop
+                l_this AnalogLocationInputFactory__uget_list l_l_analogLocationInput jm_add_1__hO__xAnalogLocationInput drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

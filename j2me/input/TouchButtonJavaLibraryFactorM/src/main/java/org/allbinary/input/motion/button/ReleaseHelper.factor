@@ -57,7 +57,7 @@ SYMBOL: ReleaseHelper__sinit 0 ReleaseHelper__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: ReleaseHelper__m_release_2__pOI ( l_this l_p_touchButtonInput l_p_deviceId -- jres )
+:: ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int ( l_this l_p_touchButtonInput l_p_deviceId -- jres )
     0 :> l_l_touchButtonInput!
     0 :> l_l_deviceId!
     0 :> l_l_nextTouchButtonInput!
@@ -92,13 +92,13 @@ SYMBOL: ReleaseHelper__sinit 0 ReleaseHelper__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_this ReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO drop
+            l_this ReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_this ReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO drop
+            l_this ReleaseHelper__uget_touchButtonRecognizer jgetf_upGameKeyEventHandler l_l_deviceId jm_getInstanceForDevice_1__hI l_l_gameKeyEvent jm_fireEvent_1__hO__xGameKeyEvent drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

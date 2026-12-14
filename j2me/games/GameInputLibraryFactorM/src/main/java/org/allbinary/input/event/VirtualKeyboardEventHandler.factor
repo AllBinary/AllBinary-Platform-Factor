@@ -85,7 +85,7 @@ SYMBOL: VirtualKeyboardEventHandler__sv_gameKeyEventHandler 0 VirtualKeyboardEve
         0 jret! 1 jx!
     ] when
     jret ;
-:: VirtualKeyboardEventHandler__m_process_2__pOO ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
+:: VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ( l_this l_p_eventObject l_p_eventListenerInterface -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_eventListenerInterface!
     0 :> l_l_virtualKeyboardEventListenerInterface!
@@ -93,7 +93,7 @@ SYMBOL: VirtualKeyboardEventHandler__sv_gameKeyEventHandler 0 VirtualKeyboardEve
     l_p_eventObject l_l_eventObject!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_l_eventListenerInterface l_l_virtualKeyboardEventListenerInterface!
-    l_l_virtualKeyboardEventListenerInterface l_l_eventObject jm_onVirtualKeyboardEvent_1__hO drop
+    l_l_virtualKeyboardEventListenerInterface l_l_eventObject jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

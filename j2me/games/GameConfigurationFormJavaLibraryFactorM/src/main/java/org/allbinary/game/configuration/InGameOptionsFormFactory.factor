@@ -92,7 +92,7 @@ SYMBOL: InGameOptionsFormFactory__sv_instance 0 InGameOptionsFormFactory__sv_ins
         0 jret! 1 jx!
     ] when
     jret ;
-:: InGameOptionsFormFactory__m_init_5__pOOSOO ( l_this l_p_commandListener l_p_initInterface l_p_title l_p_backgrounBasicColor l_p_foregroundBasicColor -- jres )
+:: InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor ( l_this l_p_commandListener l_p_initInterface l_p_title l_p_backgrounBasicColor l_p_foregroundBasicColor -- jres )
     0 :> l_l_commandListener!
     0 :> l_l_initInterface!
     0 :> l_l_title!

@@ -58,7 +58,7 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
     0 :> l_l_array!
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N67942!
+    f :> l_jfirst_N69125!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -72,12 +72,12 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N67942!
+            t l_jfirst_N69125!
             [
-                l_jfirst_N67942 not [
+                l_jfirst_N69125 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N67942!
+                f l_jfirst_N69125!
                 l_l_index l_l_array jr_alen < not [
                     2 jx!
                 ] when
@@ -145,7 +145,7 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
     0 :> l_l_decode!
     0 :> l_l_byteOfData!
     0 :> l_l_index!
-    f :> l_jfirst_N68725!
+    f :> l_jfirst_N69908!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -157,7 +157,7 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
             2 jx!
         ] when
         jx 0 = [
-            l_l_tokenizer l_l_value BasicArrayListD__new_0 jm_getTokensFromString_2__hSO l_l_vector!
+            l_l_tokenizer l_l_value BasicArrayListD__new_0 jm_getTokensFromString_2__hSO__xString_BasicArrayListD l_l_vector!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -177,12 +177,12 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
         jx 0 = [
             0 l_l_byteOfData!
             0 l_l_index!
-            t l_jfirst_N68725!
+            t l_jfirst_N69908!
             [
-                l_jfirst_N68725 not [
+                l_jfirst_N69908 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N68725!
+                f l_jfirst_N69908!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

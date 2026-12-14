@@ -101,7 +101,7 @@ SYMBOL: LicenseInitInfoUtil__sv_instance 0 LicenseInitInfoUtil__sv_instance set-
         l_this jret! 1 jx!
     ] when
     jret ;
-:: LicenseInitInfoUtil__m_write_1__pO ( l_this l_p_initData -- jres )
+:: LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo ( l_this l_p_initData -- jres )
     0 :> l_l_initData!
     l_p_initData l_l_initData!
     0 ;

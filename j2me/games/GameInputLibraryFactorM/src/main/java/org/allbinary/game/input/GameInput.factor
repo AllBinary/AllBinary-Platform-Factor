@@ -80,16 +80,16 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: GameInput__m_add_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: GameInput__m_add_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this GameInput__uget_isRemoveDuplicateKeyPresses 0 number= not [ l_this GameInput__uget_gameKeyEventList l_l_gameKeyEvent jm_contains_1__hO 0 number= not ] [ f ] if [
+    l_this GameInput__uget_isRemoveDuplicateKeyPresses 0 number= not [ l_this GameInput__uget_gameKeyEventList l_l_gameKeyEvent jm_contains_1__hO__xGameKeyEvent 0 number= not ] [ f ] if [
         0 jret! 1 jx!
     ] when
     jx 0 = [
         l_l_gameKeyEvent 0 number= not [
-            l_this GameInput__uget_gameKeyEventList l_l_gameKeyEvent jm_add_1__hO drop
+            l_this GameInput__uget_gameKeyEventList l_l_gameKeyEvent jm_add_1__hO__xGameKeyEvent drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -104,11 +104,11 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInput__m_addForRemoval_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: GameInput__m_addForRemoval_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this GameInput__uget_removalGameKeyEventList l_l_gameKeyEvent jm_add_1__hO drop
+    l_this GameInput__uget_removalGameKeyEventList l_l_gameKeyEvent jm_add_1__hO__xGameKeyEvent drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -116,11 +116,11 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameInput__m_isForRemoval_1__pO ( l_this l_p_gameKeyEvent -- jres )
+:: GameInput__m_isForRemoval_1__pO__xGameKeyEvent ( l_this l_p_gameKeyEvent -- jres )
     0 :> l_l_gameKeyEvent!
     0 :> jret! 0 :> jx!
     l_p_gameKeyEvent l_l_gameKeyEvent!
-    l_this GameInput__uget_removalGameKeyEventList l_l_gameKeyEvent jm_contains_1__hO jret! 1 jx!
+    l_this GameInput__uget_removalGameKeyEventList l_l_gameKeyEvent jm_contains_1__hO__xGameKeyEvent jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

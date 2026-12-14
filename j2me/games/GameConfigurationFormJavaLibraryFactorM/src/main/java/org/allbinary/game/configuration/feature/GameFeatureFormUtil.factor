@@ -84,7 +84,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ( l_this l_p_hashtable l_p_name l_p_option -- jres )
+:: GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int ( l_this l_p_hashtable l_p_name l_p_option -- jres )
     0 :> l_l_hashtable!
     0 :> l_l_name!
     0 :> l_l_option!
@@ -96,7 +96,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     0 :> l_l_GET_CHOICE_GROUP!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80676!
+    f :> l_jfirst_N81198!
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
@@ -113,7 +113,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
         ] when
     ] when
     jx 0 = [
-        l_l_hashtable l_l_name jm_get_1__hO l_l_list!
+        l_l_hashtable l_l_name jm_get_1__hO__xAny l_l_list!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -134,12 +134,12 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N80676!
+        t l_jfirst_N81198!
         [
-            l_jfirst_N80676 not [
+            l_jfirst_N81198 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80676!
+            f l_jfirst_N81198!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -168,7 +168,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
                 ] when
             ] when
             jx 0 = [
-                l_l_features l_l_gameFeature jm_isFeature_1__hO 0 number= not [
+                l_l_features l_l_gameFeature jm_isFeature_1__hO__xFeature 0 number= not [
                     l_l_choiceGroup l_l_index 1 jm_setSelectedIndex_2__hIZ drop
                     jexc get-global 0 number= not [
                         2 jx!
@@ -188,7 +188,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureFormUtil__m_addChoiceGroup_3__pOOI ( l_this l_p_form l_p_hashtable l_p_option -- jres )
+:: GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int ( l_this l_p_form l_p_hashtable l_p_option -- jres )
     0 :> l_l_form!
     0 :> l_l_hashtable!
     0 :> l_l_option!
@@ -199,7 +199,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     0 :> l_l_objectArray!
     0 :> l_l_name!
     0 :> l_l_index!
-    f :> l_jfirst_N81493!
+    f :> l_jfirst_N82015!
     0 :> jret! 0 :> jx!
     l_p_form l_l_form!
     l_p_hashtable l_l_hashtable!
@@ -217,7 +217,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
         ] when
     ] when
     jx 0 = [
-        HashtableUtil__s_getInstance_0 l_l_hashtable jm_getKeysAsArray_1__hO l_l_objectArray!
+        HashtableUtil__s_getInstance_0 l_l_hashtable jm_getKeysAsArray_1__hO__xABHashtable l_l_objectArray!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -225,12 +225,12 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     jx 0 = [
         0 l_l_name!
         0 l_l_index!
-        t l_jfirst_N81493!
+        t l_jfirst_N82015!
         [
-            l_jfirst_N81493 not [
+            l_jfirst_N82015 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N81493!
+            f l_jfirst_N82015!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -253,7 +253,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
                 ] when
             ] when
             jx 0 = [
-                l_this GameFeatureFormUtil__uget_meUtil l_l_form l_this l_l_hashtable l_l_name l_l_option jm_getChoiceGroup_3__hOSI jm_appendItem_2__hOO drop
+                l_this GameFeatureFormUtil__uget_meUtil l_l_form l_this l_l_hashtable l_l_name l_l_option jm_getChoiceGroup_3__hOSI__xABHashtable_String_int jm_appendItem_2__hOO drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -268,11 +268,11 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameFeatureFormUtil__m_setDefault_1__pO ( l_this l_p_form -- jres )
+:: GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm ( l_this l_p_form -- jres )
     0 :> l_l_form!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N81983!
+    f :> l_jfirst_N82505!
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_form l_l_form!
@@ -282,12 +282,12 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N81983!
+        t l_jfirst_N82505!
         [
-            l_jfirst_N81983 not [
+            l_jfirst_N82505 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N81983!
+            f l_jfirst_N82505!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -299,13 +299,13 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
             ] when
             jx 0 = [
                 l_l_item jclass jcid_GameConfigurationGauge jisa [
-                    GameConfigurationUtil__s_getInstance_0 l_l_item jm_setDefault_1__hO drop
+                    GameConfigurationUtil__s_getInstance_0 l_l_item jm_setDefault_1__hO__xGameConfigurationGauge drop
                     jexc get-global 0 number= not [
                         2 jx!
                     ] when
                 ] [
                     l_l_item jclass jcid_ChoiceGroup jisa [
-                        GameFeatureUtil__s_getInstance_0 l_l_item jm_setDefault_1__hO drop
+                        GameFeatureUtil__s_getInstance_0 l_l_item jm_setDefault_1__hO__xChoiceGroup drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

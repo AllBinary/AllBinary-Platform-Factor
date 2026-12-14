@@ -68,12 +68,12 @@ SYMBOL: AdvancedRTSLayerUtil__sv_instance 0 AdvancedRTSLayerUtil__sv_instance se
         0 jret! 1 jx!
     ] when
     jret ;
-:: AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO ( l_this l_p_baseRaceTrackGeographicMap -- jres )
+:: AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap ( l_this l_p_baseRaceTrackGeographicMap -- jres )
     0 :> l_l_baseRaceTrackGeographicMap!
     0 :> l_l_hashtable!
     0 :> jret! 0 :> jx!
     l_p_baseRaceTrackGeographicMap l_l_baseRaceTrackGeographicMap!
-    RTSLayerUtil__s_getInstance_0 l_l_baseRaceTrackGeographicMap jm_createFakeRTSLayerHashtable_1__hO l_l_hashtable!
+    RTSLayerUtil__s_getInstance_0 l_l_baseRaceTrackGeographicMap jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap l_l_hashtable!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

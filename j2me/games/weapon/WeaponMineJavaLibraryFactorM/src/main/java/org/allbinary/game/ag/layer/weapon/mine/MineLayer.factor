@@ -86,13 +86,13 @@ SYMBOL: MineLayer__sv_NAME 0 MineLayer__sv_NAME set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MineLayer__uget_viewPositionEventHandler l_this jm_addListener_1__hO drop
+        l_this MineLayer__uget_viewPositionEventHandler l_this jm_addListener_1__hO__xAllBinaryLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        SecondaryPlayerQueueFactory__s_getInstance_0 DropWeaponSound__s_getInstance_0 jm_add_1__hU drop
+        SecondaryPlayerQueueFactory__s_getInstance_0 DropWeaponSound__s_getInstance_0 jm_add_1__hU__xSound drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

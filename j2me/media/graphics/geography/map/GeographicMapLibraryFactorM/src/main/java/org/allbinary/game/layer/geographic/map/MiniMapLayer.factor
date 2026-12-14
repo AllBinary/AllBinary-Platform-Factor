@@ -116,7 +116,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MiniMapLayer__m_onEvent_1__pO ( l_this l_p_eventObject -- jres )
+:: MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
@@ -128,7 +128,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO ( l_this l_p_geographicMapCellPositionEvent -- jres )
+:: MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent ( l_this l_p_geographicMapCellPositionEvent -- jres )
     0 :> l_l_geographicMapCellPositionEvent!
     0 :> l_l_colorCompositeInterface!
     0 :> l_l_index!
@@ -139,7 +139,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this MiniMapLayer__uget_list l_l_colorCompositeInterface jm_indexOf_1__hO l_l_index!
+        l_this MiniMapLayer__uget_list l_l_colorCompositeInterface jm_indexOf_1__hO__xColorCompositeInterface l_l_index!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -168,14 +168,14 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO ( l_this l_p_geographicMapCellPositionEvent -- jres )
+:: MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent ( l_this l_p_geographicMapCellPositionEvent -- jres )
     0 :> l_l_geographicMapCellPositionEvent!
     0 :> l_l_colorCompositeInterface!
     0 :> l_l_layerIndex!
     0 :> l_l_size!
     0 :> l_l_nextColorCompositeInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N73839!
+    f :> l_jfirst_N73866!
     0 :> l_l_geographicMapCellPosition!
     0 :> l_l_point!
     0 :> l_l_basicColor!
@@ -195,12 +195,12 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
     jx 0 = [
         0 l_l_nextColorCompositeInterface!
         0 l_l_index!
-        t l_jfirst_N73839!
+        t l_jfirst_N73866!
         [
-            l_jfirst_N73839 not [
+            l_jfirst_N73866 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73839!
+            f l_jfirst_N73866!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -223,7 +223,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this MiniMapLayer__uget_geographicMapCellPositionFactory l_l_geographicMapCellPositionEvent jm_getGeographicMapCellPosition_0 jm_getInstance_1__hU l_l_geographicMapCellPosition!
+        l_this MiniMapLayer__uget_geographicMapCellPositionFactory l_l_geographicMapCellPositionEvent jm_getGeographicMapCellPosition_0 jm_getInstance_1__hU__xGeographicMapCellPosition l_l_geographicMapCellPosition!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -236,7 +236,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
     ] when
     jx 0 = [
         l_l_layerIndex -1 number= [
-            l_this MiniMapLayer__uget_list l_l_colorCompositeInterface jm_add_1__hO drop
+            l_this MiniMapLayer__uget_list l_l_colorCompositeInterface jm_add_1__hO__xColorCompositeInterface drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -247,13 +247,13 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this MiniMapLayer__uget_basicColorList l_l_basicColor jm_add_1__hO drop
+                l_this MiniMapLayer__uget_basicColorList l_l_basicColor jm_add_1__hO__xBasicColor drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
             ] when
             jx 0 = [
-                l_this MiniMapLayer__uget_positionList l_l_point jm_add_1__hO drop
+                l_this MiniMapLayer__uget_positionList l_l_point jm_add_1__hO__xGPoint drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -265,7 +265,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
                 ] when
             ] when
         ] [
-            l_this MiniMapLayer__uget_positionList l_l_layerIndex l_l_point jm_set_2__hIO drop
+            l_this MiniMapLayer__uget_positionList l_l_layerIndex l_l_point jm_set_2__hIO__xint_GPoint drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -275,7 +275,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MiniMapLayer__m_paintDots_1__pO ( l_this l_p_graphics -- jres )
+:: MiniMapLayer__m_paintDots_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_localPositionList!
     0 :> l_l_localBasicColorList!
@@ -283,7 +283,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
     0 :> l_l_point!
     0 :> l_l_basicColor!
     0 :> l_l_index!
-    f :> l_jfirst_N74695!
+    f :> l_jfirst_N74722!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this MiniMapLayer__uget_positionList l_l_localPositionList!
@@ -296,9 +296,9 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 l_l_point!
         0 l_l_basicColor!
         l_l_length l_l_index!
-        t l_jfirst_N74695!
+        t l_jfirst_N74722!
         [
-            f l_jfirst_N74695!
+            f l_jfirst_N74722!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -321,7 +321,7 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this MiniMapLayer__uget_animationInterface l_l_basicColor jm_setBasicColorP_1__hO drop
+                l_this MiniMapLayer__uget_animationInterface l_l_basicColor jm_setBasicColorP_1__hO__xBasicColor drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -342,16 +342,16 @@ SYMBOL: MiniMapLayer__sinit 0 MiniMapLayer__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: MiniMapLayer__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: MiniMapLayer__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
-    l_this MiniMapLayer__uget_allBinaryTiledLayer l_l_graphics jm_paint_1__hO drop
+    l_this MiniMapLayer__uget_allBinaryTiledLayer l_l_graphics jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_graphics jm_paintDots_1__hO drop
+        l_this l_l_graphics jm_paintDots_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

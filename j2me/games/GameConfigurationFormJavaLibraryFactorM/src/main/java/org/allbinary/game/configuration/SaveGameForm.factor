@@ -112,7 +112,7 @@ SYMBOL: SaveGameForm__sv_FORM 0 SaveGameForm__sv_FORM set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_commandListener jm_initCommands_1__hO drop
+        l_this l_l_commandListener jm_initCommands_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -134,7 +134,7 @@ SYMBOL: SaveGameForm__sv_FORM 0 SaveGameForm__sv_FORM set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: SaveGameForm__m_initCommands_1__pO ( l_this l_p_cmdListener -- jres )
+:: SaveGameForm__m_initCommands_1__pO__xCommandListener ( l_this l_p_cmdListener -- jres )
     0 :> l_l_cmdListener!
     0 :> l_l_gameCommandsFactory!
     0 :> jret! 0 :> jx!
@@ -162,7 +162,7 @@ SYMBOL: SaveGameForm__sv_FORM 0 SaveGameForm__sv_FORM set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_cmdListener jm_setCommandListener_1__hO drop
+        l_this l_l_cmdListener jm_setCommandListener_1__hO__xCommandListener drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

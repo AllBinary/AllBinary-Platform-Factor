@@ -101,12 +101,12 @@ SYMBOL: PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY 0 PathFi
         0 jret! 1 jx!
     ] when
     jret ;
-:: PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO ( l_this l_p_pathFindingNodeCostInfo -- jres )
+:: PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo ( l_this l_p_pathFindingNodeCostInfo -- jres )
     0 :> l_l_pathFindingNodeCostInfo!
     l_p_pathFindingNodeCostInfo l_l_pathFindingNodeCostInfo!
     l_this l_l_pathFindingNodeCostInfo PathFindingNodeCost__uset_pathFindingNodeCostInfoP drop
     0 ;
-:: PathFindingNodeCost__m_compareTo_1__pO ( l_this l_p_pathFindingNodeCost -- jres )
+:: PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost ( l_this l_p_pathFindingNodeCost -- jres )
     0 :> l_l_pathFindingNodeCost!
     0 :> jret! 0 :> jx!
     l_p_pathFindingNodeCost l_l_pathFindingNodeCost!

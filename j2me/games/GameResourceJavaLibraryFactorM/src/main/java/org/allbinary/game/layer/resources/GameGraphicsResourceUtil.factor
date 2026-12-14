@@ -170,13 +170,13 @@ SYMBOL: GameGraphicsResourceUtil__sv_instance 0 GameGraphicsResourceUtil__sv_ins
                 ] if
             ] if
         ] if
-        l_this l_l_graphicsFeature jm_getStringForFeature_1__hO jret! 1 jx!
+        l_this l_l_graphicsFeature jm_getStringForFeature_1__hO__xGraphicsFeature jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
     ] when
     jret ;
-:: GameGraphicsResourceUtil__m_getStringForFeature_1__pO ( l_this l_p_graphicsFeature -- jres )
+:: GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature ( l_this l_p_graphicsFeature -- jres )
     0 :> l_l_graphicsFeature!
     0 :> l_l_stringBuffer!
     0 :> l_l_graphicsFeatureFactory!

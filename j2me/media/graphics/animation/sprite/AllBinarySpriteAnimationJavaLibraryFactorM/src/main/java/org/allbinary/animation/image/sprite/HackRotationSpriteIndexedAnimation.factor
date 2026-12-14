@@ -71,7 +71,7 @@ SYMBOL: HackRotationSpriteIndexedAnimation__sinit 0 HackRotationSpriteIndexedAni
         0 jret! 1 jx!
     ] when
     jret ;
-:: HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII ( l_this l_p_g l_p_frame l_p_x l_p_y -- jres )
+:: HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int ( l_this l_p_g l_p_frame l_p_x l_p_y -- jres )
     0 :> l_l_g!
     0 :> l_l_frame!
     0 :> l_l_x!
@@ -86,7 +86,7 @@ SYMBOL: HackRotationSpriteIndexedAnimation__sinit 0 HackRotationSpriteIndexedAni
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_g l_l_x l_l_y jm_paintXY_3__hOII drop
+        l_this l_l_g l_l_x l_l_y jm_paintXY_3__hOII__xGraphics_int_int drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -95,7 +95,7 @@ SYMBOL: HackRotationSpriteIndexedAnimation__sinit 0 HackRotationSpriteIndexedAni
         0 jret! 1 jx!
     ] when
     jret ;
-:: HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII ( l_this l_p_g l_p_x l_p_y -- jres )
+:: HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ( l_this l_p_g l_p_x l_p_y -- jres )
     0 :> l_l_g!
     0 :> l_l_x!
     0 :> l_l_y!
@@ -108,7 +108,7 @@ SYMBOL: HackRotationSpriteIndexedAnimation__sinit 0 HackRotationSpriteIndexedAni
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_l_g jm_paint_1__hO drop
+        l_this l_l_g jm_paint_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -117,11 +117,11 @@ SYMBOL: HackRotationSpriteIndexedAnimation__sinit 0 HackRotationSpriteIndexedAni
         0 jret! 1 jx!
     ] when
     jret ;
-:: HackRotationSpriteIndexedAnimation__m_paint_1__pO ( l_this l_p_g -- jres )
+:: HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics ( l_this l_p_g -- jres )
     0 :> l_l_g!
     0 :> jret! 0 :> jx!
     l_p_g l_l_g!
-    l_this HackRotationSpriteIndexedAnimation__uget_sprite l_l_g jm_paint_1__hO drop
+    l_this HackRotationSpriteIndexedAnimation__uget_sprite l_l_g jm_paint_1__hO__xGraphics drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -175,7 +175,7 @@ SYMBOL: HackRotationSpriteIndexedAnimation__sinit 0 HackRotationSpriteIndexedAni
         0 jret! 1 jx!
     ] when
     jret ;
-:: HackRotationSpriteIndexedAnimation__m_setSequence_1__pA ( l_this l_p_sequence -- jres )
+:: HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA ( l_this l_p_sequence -- jres )
     0 :> l_l_sequence!
     l_p_sequence l_l_sequence!
     0 ;

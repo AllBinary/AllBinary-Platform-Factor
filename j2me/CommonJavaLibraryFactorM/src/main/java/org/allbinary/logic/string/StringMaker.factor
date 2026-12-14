@@ -96,7 +96,7 @@ SYMBOL: StringMaker__sinit 0 StringMaker__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: StringMaker__m_appendCharArray_3__pAII ( l_this l_p_charArray l_p_start l_p_end -- jres )
+:: StringMaker__m_appendCharArray_3__pAII__xcharA_int_int ( l_this l_p_charArray l_p_start l_p_end -- jres )
     0 :> l_l_charArray!
     0 :> l_l_start!
     0 :> l_l_end!

@@ -129,7 +129,7 @@ SYMBOL: AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET 0 AllBinaryMidlet__sv_NULL_ALL
         l_this jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryMidlet__m_setDisplay_1__pO ( l_this l_p_newDisplay -- jres )
+:: AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable ( l_this l_p_newDisplay -- jres )
     0 :> l_l_newDisplay!
     0 :> l_l_title!
     0 :> l_l_display!
@@ -146,7 +146,7 @@ SYMBOL: AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET 0 AllBinaryMidlet__sv_NULL_ALL
                 0 jret! 1 jx!
             ] when
             jx 0 = [
-                l_this AllBinaryMidlet__uget_logUtil StringMaker__new_0 l_this AllBinaryMidlet__uget_SETTING_ jm_append_1__hS l_l_title jm_append_1__hS l_this AllBinaryMidlet__uget__DISPLAY_ jm_append_1__hS StringUtil__s_getInstance_0 l_l_newDisplay jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this l_this AllBinaryMidlet__uget_SET_DISPLAY jm_putF_3__hSOS drop
+                l_this AllBinaryMidlet__uget_logUtil StringMaker__new_0 l_this AllBinaryMidlet__uget_SETTING_ jm_append_1__hS l_l_title jm_append_1__hS l_this AllBinaryMidlet__uget__DISPLAY_ jm_append_1__hS StringUtil__s_getInstance_0 l_l_newDisplay jm_toString_1__hO__xDisplayable jm_append_1__hS jm_toString_0 l_this l_this AllBinaryMidlet__uget_SET_DISPLAY jm_putF_3__hSOS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when
@@ -160,7 +160,7 @@ SYMBOL: AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET 0 AllBinaryMidlet__sv_NULL_ALL
         ] when
     ] when
     jx 0 = [
-        l_l_display l_l_newDisplay jm_setCurrent_1__hO drop
+        l_l_display l_l_newDisplay jm_setCurrent_1__hO__xDisplayable drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -267,11 +267,11 @@ SYMBOL: AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET 0 AllBinaryMidlet__sv_NULL_ALL
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryMidlet__m_setStartStateHashtable_1__pO ( l_this l_p_hashtable -- jres )
+:: AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable ( l_this l_p_hashtable -- jres )
     0 :> l_l_hashtable!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
-    l_this AllBinaryMidlet__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "setStartStateHashtable" jr_str jm_putF_3__hSOS drop
+    l_this AllBinaryMidlet__uget_logUtil StringMaker__new_0 CommonLabels__s_getInstance_0 jgetf_START_LABEL jm_append_1__hS StringUtil__s_getInstance_0 l_l_hashtable jm_toString_1__hO__xABHashtable jm_append_1__hS jm_toString_0 l_this "setStartStateHashtable" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -306,7 +306,7 @@ SYMBOL: AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET 0 AllBinaryMidlet__sv_NULL_ALL
         0 jret! 1 jx!
     ] when
     jret ;
-:: AllBinaryMidlet__m_commandAction_2__pOO ( l_this l_p_command l_p_displayable -- jres )
+:: AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable ( l_this l_p_command l_p_displayable -- jres )
     0 :> l_l_command!
     0 :> l_l_displayable!
     l_p_command l_l_command!

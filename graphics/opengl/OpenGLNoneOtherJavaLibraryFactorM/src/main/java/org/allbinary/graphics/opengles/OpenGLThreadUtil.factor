@@ -55,7 +55,7 @@ SYMBOL: OpenGLThreadUtil__sv_instance 0 OpenGLThreadUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: OpenGLThreadUtil__m_set_1__pO ( l_this l_p_glSurfaceView -- jres )
+:: OpenGLThreadUtil__m_set_1__pO__xAny ( l_this l_p_glSurfaceView -- jres )
     0 :> l_l_glSurfaceView!
     l_p_glSurfaceView l_l_glSurfaceView!
     0 ;

@@ -110,7 +110,7 @@ SYMBOL: VelocityWidget__sinit 0 VelocityWidget__sinit set-global
         l_this jret! 1 jx!
     ] when
     jret ;
-:: VelocityWidget__m_updateMeasurement_1__pO ( l_this l_p_graphics -- jres )
+:: VelocityWidget__m_updateMeasurement_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_font!
     0 :> jret! 0 :> jx!
@@ -126,19 +126,19 @@ SYMBOL: VelocityWidget__sinit 0 VelocityWidget__sinit set-global
         ] when
     ] when
     jx 0 = [
-        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO drop
+        l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO__xGraphics drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_l_font l_this VelocityWidget__uget_primitiveLongUtil jm_getMaxDigits_0 MyFontProcessor__s_defaultStringWidth_2__hOI l_l_font 2 MyFontProcessor__s_defaultStringWidth_2__hOI + ji VelocityWidget__uset_offset drop
+        l_this l_l_font l_this VelocityWidget__uget_primitiveLongUtil jm_getMaxDigits_0 MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int l_l_font 2 MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int + ji VelocityWidget__uset_offset drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_this l_this VelocityWidget__uget_offset l_l_font l_this VelocityWidget__uget_totalDigits MyFontProcessor__s_defaultStringWidth_2__hOI - ji l_l_font 2 MyFontProcessor__s_defaultStringWidth_2__hOI - ji VelocityWidget__uset_offset2 drop
+        l_this l_this VelocityWidget__uget_offset l_l_font l_this VelocityWidget__uget_totalDigits MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int - ji l_l_font 2 MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int - ji VelocityWidget__uset_offset2 drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -214,7 +214,7 @@ SYMBOL: VelocityWidget__sinit 0 VelocityWidget__sinit set-global
         0 jret! 1 jx!
     ] when
     jret ;
-:: VelocityWidget__m_paint_1__pO ( l_this l_p_graphics -- jres )
+:: VelocityWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
