@@ -97,9 +97,9 @@ SYMBOL: CellPositionFactory__sv_SINGLETON 0 CellPositionFactory__sv_SINGLETON se
     0 :> l_l_commonStrings!
     0 :> l_l_stringBuffer!
     0 :> l_l_column!
-    f :> l_jfirst_N68153!
+    f :> l_jfirst_N67145!
     0 :> l_l_row!
-    f :> l_jfirst_N68161!
+    f :> l_jfirst_N67153!
     0 :> jret! 0 :> jx!
     l_p_columns l_l_columns!
     l_p_rows l_l_rows!
@@ -153,23 +153,23 @@ SYMBOL: CellPositionFactory__sv_SINGLETON 0 CellPositionFactory__sv_SINGLETON se
         l_this l_l_columns CellPositionFactory__uset_columns drop
         l_this l_l_rows CellPositionFactory__uset_rows drop
         0 l_l_column!
-        t l_jfirst_N68153!
+        t l_jfirst_N67145!
         [
-            l_jfirst_N68153 not [
+            l_jfirst_N67145 not [
                 l_l_column 1 + ji l_l_column!
             ] when
-            f l_jfirst_N68153!
+            f l_jfirst_N67145!
             l_l_column l_l_columns < not [
                 2 jx!
             ] when
             jx 0 = [
                 0 l_l_row!
-                t l_jfirst_N68161!
+                t l_jfirst_N67153!
                 [
-                    l_jfirst_N68161 not [
+                    l_jfirst_N67153 not [
                         l_l_row 1 + ji l_l_row!
                     ] when
-                    f l_jfirst_N68161!
+                    f l_jfirst_N67153!
                     l_l_row l_l_rows < not [
                         2 jx!
                     ] when
@@ -198,13 +198,20 @@ SYMBOL: CellPositionFactory__sv_SINGLETON 0 CellPositionFactory__sv_SINGLETON se
 :: CellPositionFactory__m_getInstanceColRow_2__pII ( l_this l_p_i_column l_p_i_row -- jres )
     0 :> l_l_i_column!
     0 :> l_l_i_row!
+    0 :> l_jreturn_N67397!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
     l_p_i_column l_l_i_column!
     l_p_i_row l_l_i_row!
     [
-        l_this CellPositionFactory__uget_cellPositionArray l_l_i_column jr_aget l_l_i_row jr_aget jret! 1 jx!
+        l_this CellPositionFactory__uget_cellPositionArray l_l_i_column jr_aget l_l_i_row jr_aget l_jreturn_N67397!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N67397 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

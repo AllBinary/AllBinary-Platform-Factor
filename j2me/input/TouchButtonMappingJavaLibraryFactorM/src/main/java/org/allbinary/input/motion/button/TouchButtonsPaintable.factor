@@ -82,8 +82,8 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
     0 :> l_l_list!
     0 :> l_l_touchButton!
     0 :> l_l_index!
-    f :> l_jfirst_N68982!
-    f :> l_jfirst_N69141!
+    f :> l_jfirst_N68514!
+    f :> l_jfirst_N68673!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this TouchButtonsPaintable__uget_touchButtonFactory jm_getList_0 l_l_list!
@@ -99,9 +99,9 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
     jx 0 = [
         0 l_l_touchButton!
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N68982!
+        t l_jfirst_N68514!
         [
-            f l_jfirst_N68982!
+            f l_jfirst_N68514!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -125,9 +125,9 @@ SYMBOL: TouchButtonsPaintable__sinit 0 TouchButtonsPaintable__sinit set-global
     ] when
     jx 0 = [
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N69141!
+        t l_jfirst_N68673!
         [
-            f l_jfirst_N69141!
+            f l_jfirst_N68673!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

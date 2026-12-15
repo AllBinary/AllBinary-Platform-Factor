@@ -70,6 +70,7 @@ SYMBOL: KeylessBasicArrayListCache__sinit 0 KeylessBasicArrayListCache__sinit se
     jret ;
 :: KeylessBasicArrayListCache__m_get_0 ( l_this -- jres )
     0 :> l_l_list!
+    0 :> l_jreturn_N67174!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -86,7 +87,13 @@ SYMBOL: KeylessBasicArrayListCache__sinit 0 KeylessBasicArrayListCache__sinit se
             ] when
         ] when
         jx 0 = [
-            l_l_list jret! 1 jx!
+            l_l_list l_jreturn_N67174!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N67174 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!
@@ -118,7 +125,7 @@ SYMBOL: KeylessBasicArrayListCache__sinit 0 KeylessBasicArrayListCache__sinit se
 :: KeylessBasicArrayListCache__m_clear_0 ( l_this -- jres )
     0 :> l_l_basicArrayList!
     0 :> l_l_index!
-    f :> l_jfirst_N68422!
+    f :> l_jfirst_N67390!
     0 :> jret! 0 :> jx!
     l_this IndexedBasicArrayListCache__m_clear_0 drop
     jexc get-global 0 number= not [
@@ -127,12 +134,12 @@ SYMBOL: KeylessBasicArrayListCache__sinit 0 KeylessBasicArrayListCache__sinit se
     jx 0 = [
         0 l_l_basicArrayList!
         l_this KeylessBasicArrayListCache__uget_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N68422!
+        t l_jfirst_N67390!
         [
-            l_jfirst_N68422 not [
+            l_jfirst_N67390 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N68422!
+            f l_jfirst_N67390!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -163,7 +170,7 @@ SYMBOL: KeylessBasicArrayListCache__sinit 0 KeylessBasicArrayListCache__sinit se
     0 :> l_l_S_LABEL!
     0 :> l_l_basicArrayList!
     0 :> l_l_index!
-    f :> l_jfirst_N68816!
+    f :> l_jfirst_N67784!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_l_stringBuffer!
     jexc get-global 0 number= not [
@@ -185,12 +192,12 @@ SYMBOL: KeylessBasicArrayListCache__sinit 0 KeylessBasicArrayListCache__sinit se
         " s: " jr_str l_l_S_LABEL!
         0 l_l_basicArrayList!
         l_this KeylessBasicArrayListCache__uget_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N68816!
+        t l_jfirst_N67784!
         [
-            l_jfirst_N68816 not [
+            l_jfirst_N67784 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N68816!
+            f l_jfirst_N67784!
             l_l_index 0 >= not [
                 2 jx!
             ] when

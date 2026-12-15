@@ -183,7 +183,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     0 :> l_l_gameConfigurationTextInput!
     0 :> l_l_textField!
     0 :> l_l_index!
-    f :> l_jfirst_N83527!
+    f :> l_jfirst_N79774!
     0 :> jret! 0 :> jx!
     GameConfigurationTextInput__s_getHashtable_0 l_l_hashtable!
     jexc get-global 0 number= not [
@@ -205,12 +205,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 l_l_gameConfigurationTextInput!
         0 l_l_textField!
         0 l_l_index!
-        t l_jfirst_N83527!
+        t l_jfirst_N79774!
         [
-            l_jfirst_N83527 not [
+            l_jfirst_N79774 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N83527!
+            f l_jfirst_N79774!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -252,7 +252,7 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     0 :> l_l_gameConfiguration!
     0 :> l_l_gauge!
     0 :> l_l_index!
-    f :> l_jfirst_N84165!
+    f :> l_jfirst_N80412!
     0 :> jret! 0 :> jx!
     "addConfiguration" jr_str l_l_METHOD_NAME!
     "Name: " jr_str l_l_NAME!
@@ -282,12 +282,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
         0 l_l_gameConfiguration!
         0 l_l_gauge!
         0 l_l_index!
-        t l_jfirst_N84165!
+        t l_jfirst_N80412!
         [
-            l_jfirst_N84165 not [
+            l_jfirst_N80412 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N84165!
+            f l_jfirst_N80412!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -385,14 +385,14 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     0 :> l_l_size!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N84906!
+    f :> l_jfirst_N81153!
     0 :> l_l_hashtable!
     0 :> l_l_SCALE!
     0 :> l_l_keyValuePersistance!
     0 :> l_l_list!
     0 :> l_l_size2!
     0 :> l_l_integer!
-    f :> l_jfirst_N85683!
+    f :> l_jfirst_N81930!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_this jm_size_0 l_l_size!
@@ -402,12 +402,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     jx 0 = [
         0 l_l_item!
         0 l_l_index!
-        t l_jfirst_N84906!
+        t l_jfirst_N81153!
         [
-            l_jfirst_N84906 not [
+            l_jfirst_N81153 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N84906!
+            f l_jfirst_N81153!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -501,12 +501,12 @@ SYMBOL: GameOptionsForm__sinit 0 GameOptionsForm__sinit set-global
     jx 0 = [
         0 l_l_integer!
         0 l_l_index!
-        t l_jfirst_N85683!
+        t l_jfirst_N81930!
         [
-            l_jfirst_N85683 not [
+            l_jfirst_N81930 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N85683!
+            f l_jfirst_N81930!
             l_l_index l_l_size2 < not [
                 2 jx!
             ] when

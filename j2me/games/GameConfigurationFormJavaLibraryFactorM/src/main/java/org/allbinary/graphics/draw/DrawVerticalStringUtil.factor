@@ -99,7 +99,7 @@ SYMBOL: DrawVerticalStringUtil__sv_instance 0 DrawVerticalStringUtil__sv_instanc
     0 :> l_l_aChar!
     0 :> l_l_offsetXArray!
     0 :> l_l_index!
-    f :> l_jfirst_N69181!
+    f :> l_jfirst_N68277!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_string l_l_string!
@@ -146,12 +146,12 @@ SYMBOL: DrawVerticalStringUtil__sv_instance 0 DrawVerticalStringUtil__sv_instanc
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N69181!
+        t l_jfirst_N68277!
         [
-            l_jfirst_N69181 not [
+            l_jfirst_N68277 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N69181!
+            f l_jfirst_N68277!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -189,7 +189,7 @@ SYMBOL: DrawVerticalStringUtil__sv_instance 0 DrawVerticalStringUtil__sv_instanc
     0 :> l_l_size!
     0 :> l_l_aChar!
     0 :> l_l_index!
-    f :> l_jfirst_N69573!
+    f :> l_jfirst_N68669!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_string l_l_string!
@@ -203,12 +203,12 @@ SYMBOL: DrawVerticalStringUtil__sv_instance 0 DrawVerticalStringUtil__sv_instanc
     jx 0 = [
         0 l_l_aChar!
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N69573!
+        t l_jfirst_N68669!
         [
-            l_jfirst_N69573 not [
+            l_jfirst_N68669 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N69573!
+            f l_jfirst_N68669!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -291,7 +291,7 @@ SYMBOL: DrawVerticalStringUtil__sv_instance 0 DrawVerticalStringUtil__sv_instanc
     0 :> l_l_y!
     0 :> l_l_extraLines!
     0 :> l_l_index!
-    f :> l_jfirst_N70517!
+    f :> l_jfirst_N69613!
     0 :> l_l_string!
     0 :> l_l_width!
     0 :> l_l_minTotalLines!
@@ -307,12 +307,12 @@ SYMBOL: DrawVerticalStringUtil__sv_instance 0 DrawVerticalStringUtil__sv_instanc
     l_p_y l_l_y!
     0 l_l_extraLines!
     0 l_l_index!
-    t l_jfirst_N70517!
+    t l_jfirst_N69613!
     [
-        l_jfirst_N70517 not [
+        l_jfirst_N69613 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N70517!
+        f l_jfirst_N69613!
         l_l_index l_l_stringArray jr_alen < not [
             2 jx!
         ] when

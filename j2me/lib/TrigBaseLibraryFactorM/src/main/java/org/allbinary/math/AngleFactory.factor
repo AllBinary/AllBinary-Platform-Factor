@@ -95,10 +95,10 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     0 :> l_l_commonPhoneStrings!
     0 :> l_l_total!
     0 :> l_l_index!
-    f :> l_jfirst_N68529!
-    f :> l_jfirst_N68764!
-    f :> l_jfirst_N68999!
-    f :> l_jfirst_N69234!
+    f :> l_jfirst_N67656!
+    f :> l_jfirst_N67891!
+    f :> l_jfirst_N68126!
+    f :> l_jfirst_N68361!
     0 :> jret! 0 :> jx!
     l_this Object__init_0 drop
     jexc get-global 0 number= not [
@@ -126,12 +126,12 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     ] when
     jx 0 = [
         1 l_l_index!
-        t l_jfirst_N68529!
+        t l_jfirst_N67656!
         [
-            l_jfirst_N68529 not [
+            l_jfirst_N67656 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68529!
+            f l_jfirst_N67656!
             l_l_index 90 < not [
                 2 jx!
             ] when
@@ -161,12 +161,12 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     ] when
     jx 0 = [
         91 l_l_index!
-        t l_jfirst_N68764!
+        t l_jfirst_N67891!
         [
-            l_jfirst_N68764 not [
+            l_jfirst_N67891 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68764!
+            f l_jfirst_N67891!
             l_l_index 180 < not [
                 2 jx!
             ] when
@@ -196,12 +196,12 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     ] when
     jx 0 = [
         181 l_l_index!
-        t l_jfirst_N68999!
+        t l_jfirst_N68126!
         [
-            l_jfirst_N68999 not [
+            l_jfirst_N68126 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68999!
+            f l_jfirst_N68126!
             l_l_index 270 < not [
                 2 jx!
             ] when
@@ -231,12 +231,12 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     ] when
     jx 0 = [
         271 l_l_index!
-        t l_jfirst_N69234!
+        t l_jfirst_N68361!
         [
-            l_jfirst_N69234 not [
+            l_jfirst_N68361 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69234!
+            f l_jfirst_N68361!
             l_l_index l_l_total < not [
                 2 jx!
             ] when
@@ -326,7 +326,7 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     0 :> l_l_stringMaker!
     0 :> l_l_angleFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N70150!
+    f :> l_jfirst_N69277!
     0 :> jret! 0 :> jx!
     AngleFactory__clinit drop
     l_p_args l_l_args!
@@ -342,12 +342,12 @@ SYMBOL: AngleFactory__sv_instance 0 AngleFactory__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N70150!
+        t l_jfirst_N69277!
         [
-            l_jfirst_N70150 not [
+            l_jfirst_N69277 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70150!
+            f l_jfirst_N69277!
             l_l_index 360 < not [
                 2 jx!
             ] when

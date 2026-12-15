@@ -86,7 +86,7 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
     0 :> l_l_indexString!
     0 :> l_l_stringBuffer!
     0 :> l_l_i!
-    f :> l_jfirst_N82586!
+    f :> l_jfirst_N84822!
     0 :> l_l_soundInterface!
     0 :> jret! 0 :> jx!
     l_this Sounds__uget_logUtil l_this Sounds__uget_commonStrings jgetf_START l_this l_this Sounds__uget_commonStrings jgetf_INIT jm_putF_3__hSOS drop
@@ -133,12 +133,12 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
     ] when
     jx 0 = [
         0 l_l_i!
-        t l_jfirst_N82586!
+        t l_jfirst_N84822!
         [
-            l_jfirst_N82586 not [
+            l_jfirst_N84822 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N82586!
+            f l_jfirst_N84822!
             l_l_i l_l_soundInterfaceArray jr_alen < not [
                 2 jx!
             ] when
@@ -185,7 +185,7 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
                         ] when
                     ] when
                     jx 0 = [
-                        l_l_stringBuffer l_l_soundInterface jr_classNameOf jm_append_1__hS drop
+                        l_l_stringBuffer l_l_soundInterface jr_classOfObject jm_getName_0 jm_append_1__hS drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -237,7 +237,7 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
     0 :> l_l_progressCanvas!
     0 :> l_l_player!
     0 :> l_l_index!
-    f :> l_jfirst_N83543!
+    f :> l_jfirst_N85779!
     0 :> jret! 0 :> jx!
     l_this Sounds__uget_logUtil l_this Sounds__uget_commonStrings jgetf_START l_this l_this Sounds__uget_soundStrings jgetf_STOP_ALL jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
@@ -258,12 +258,12 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
     jx 0 = [
         0 l_l_player!
         0 l_l_index!
-        t l_jfirst_N83543!
+        t l_jfirst_N85779!
         [
-            l_jfirst_N83543 not [
+            l_jfirst_N85779 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N83543!
+            f l_jfirst_N85779!
             l_l_index l_l_soundInterfaceArray jr_alen < not [
                 2 jx!
             ] when
@@ -304,7 +304,7 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
     0 :> l_l_progressCanvas!
     0 :> l_l_player!
     0 :> l_l_index!
-    f :> l_jfirst_N84048!
+    f :> l_jfirst_N86284!
     0 :> jret! 0 :> jx!
     l_this Sounds__uget_logUtil l_this Sounds__uget_commonStrings jgetf_START l_this l_this Sounds__uget_soundStrings jgetf_CLOSE_ALL jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
@@ -325,12 +325,12 @@ SYMBOL: Sounds__sinit 0 Sounds__sinit set-global
     jx 0 = [
         0 l_l_player!
         0 l_l_index!
-        t l_jfirst_N84048!
+        t l_jfirst_N86284!
         [
-            l_jfirst_N84048 not [
+            l_jfirst_N86284 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N84048!
+            f l_jfirst_N86284!
             l_l_index l_l_soundInterfaceArray jr_alen < not [
                 2 jx!
             ] when

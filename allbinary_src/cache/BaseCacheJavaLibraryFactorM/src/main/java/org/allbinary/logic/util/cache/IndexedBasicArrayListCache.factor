@@ -100,7 +100,7 @@ SYMBOL: IndexedBasicArrayListCache__sinit 0 IndexedBasicArrayListCache__sinit se
 :: IndexedBasicArrayListCache__m_init_1__pI ( l_this l_p_size -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N67157!
+    f :> l_jfirst_N66729!
     0 :> jret! 0 :> jx!
     l_p_size l_l_size!
     l_this IndexedBasicArrayListCache__uget_size l_l_size < [
@@ -110,12 +110,12 @@ SYMBOL: IndexedBasicArrayListCache__sinit 0 IndexedBasicArrayListCache__sinit se
         ] when
         jx 0 = [
             l_l_size 1 - ji l_l_index!
-            t l_jfirst_N67157!
+            t l_jfirst_N66729!
             [
-                l_jfirst_N67157 not [
+                l_jfirst_N66729 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N67157!
+                f l_jfirst_N66729!
                 l_l_index l_this IndexedBasicArrayListCache__uget_size >= not [
                     2 jx!
                 ] when

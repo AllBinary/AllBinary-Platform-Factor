@@ -105,7 +105,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     0 :> l_l_size!
     0 :> l_l_points!
     0 :> l_l_index!
-    f :> l_jfirst_N67412!
+    f :> l_jfirst_N67013!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_p_howMuch l_l_howMuch!
@@ -123,12 +123,12 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N67412!
+        t l_jfirst_N67013!
         [
-            l_jfirst_N67412 not [
+            l_jfirst_N67013 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N67412!
+            f l_jfirst_N67013!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -206,6 +206,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     0 :> l_l_frameIndex!
     0 :> l_l_tempBasicArrayList!
     0 :> l_l_pointBasicArrayList!
+    0 :> l_jreturn_N68236!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_points l_l_points!
@@ -261,7 +262,13 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
             ] when
         ] when
         jx 0 = [
-            l_l_pointsBasicArrayList jret! 1 jx!
+            l_l_pointsBasicArrayList l_jreturn_N68236!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N68236 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!
@@ -297,7 +304,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     0 :> l_l_sectionBasicArrayList!
     0 :> l_l_size!
     0 :> l_l_index2!
-    f :> l_jfirst_N69374!
+    f :> l_jfirst_N68975!
     0 :> jret! 0 :> jx!
     l_p_tempBasicArrayList l_l_tempBasicArrayList!
     l_p_points l_l_points!
@@ -354,12 +361,12 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N69374!
+                t l_jfirst_N68975!
                 [
-                    l_jfirst_N69374 not [
+                    l_jfirst_N68975 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N69374!
+                    f l_jfirst_N68975!
                     l_l_index2 l_l_size < not [
                         2 jx!
                     ] when
@@ -407,7 +414,7 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     0 :> l_l_firstPointBasicArrayList!
     0 :> l_l_pointFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N70022!
+    f :> l_jfirst_N69623!
     0 :> jret! 0 :> jx!
     l_p_points l_l_points!
     l_l_points jr_alen 0 number= [
@@ -430,12 +437,12 @@ SYMBOL: VectorExplosionGenerator__sv_instance 0 VectorExplosionGenerator__sv_ins
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N70022!
+        t l_jfirst_N69623!
         [
-            l_jfirst_N70022 not [
+            l_jfirst_N69623 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70022!
+            f l_jfirst_N69623!
             l_l_index l_l_points jr_alen < not [
                 2 jx!
             ] when

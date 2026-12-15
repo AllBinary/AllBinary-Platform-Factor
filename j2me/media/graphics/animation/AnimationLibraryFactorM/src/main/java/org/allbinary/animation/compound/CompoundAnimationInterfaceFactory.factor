@@ -65,7 +65,7 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
     0 :> l_l_size!
     0 :> l_l_animationInterfaceArray!
     0 :> l_l_index!
-    f :> l_jfirst_N67160!
+    f :> l_jfirst_N66682!
     0 :> jret! 0 :> jx!
     l_p_instanceId l_l_instanceId!
     l_this CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP jr_alen l_l_size!
@@ -75,12 +75,12 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N67160!
+        t l_jfirst_N66682!
         [
-            l_jfirst_N67160 not [
+            l_jfirst_N66682 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N67160!
+            f l_jfirst_N66682!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -132,17 +132,17 @@ SYMBOL: CompoundAnimationInterfaceFactory__sinit 0 CompoundAnimationInterfaceFac
     0 :> l_l_scaleProperties!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N67688!
+    f :> l_jfirst_N67210!
     0 :> jret! 0 :> jx!
     l_p_scaleProperties l_l_scaleProperties!
     l_this CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N67688!
+    t l_jfirst_N67210!
     [
-        l_jfirst_N67688 not [
+        l_jfirst_N67210 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N67688!
+        f l_jfirst_N67210!
         l_l_index l_l_size < not [
             2 jx!
         ] when

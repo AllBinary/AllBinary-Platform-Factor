@@ -195,7 +195,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
     0 :> l_l_angle!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N76648!
+    f :> l_jfirst_N78339!
     0 :> jret! 0 :> jx!
     l_p_bufferedImage l_l_bufferedImage!
     l_p_numberOfFrames l_l_numberOfFrames!
@@ -208,12 +208,12 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 l_l_angle!
         l_l_bufferedImageArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N76648!
+        t l_jfirst_N78339!
         [
-            l_jfirst_N76648 not [
+            l_jfirst_N78339 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N76648!
+            f l_jfirst_N78339!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -250,7 +250,7 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
     0 :> l_l_rowIndex!
     0 :> l_l_nextBufferedImage!
     0 :> l_l_index!
-    f :> l_jfirst_N77638!
+    f :> l_jfirst_N79329!
     0 :> jret! 0 :> jx!
     l_p_bufferedImageArray l_l_bufferedImageArray!
     9 l_l_columns!
@@ -302,12 +302,12 @@ SYMBOL: ImageSwtRotationUtil__sv_instance 0 ImageSwtRotationUtil__sv_instance se
         0 l_l_rowIndex!
         0 l_l_nextBufferedImage!
         0 l_l_index!
-        t l_jfirst_N77638!
+        t l_jfirst_N79329!
         [
-            l_jfirst_N77638 not [
+            l_jfirst_N79329 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77638!
+            f l_jfirst_N79329!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

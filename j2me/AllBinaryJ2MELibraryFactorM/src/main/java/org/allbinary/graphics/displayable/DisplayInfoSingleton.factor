@@ -244,7 +244,7 @@ SYMBOL: DisplayInfoSingleton__sv_SINGLETON 0 DisplayInfoSingleton__sv_SINGLETON 
 :: DisplayInfoSingleton__init_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N78942!
+    f :> l_jfirst_N73227!
     0 :> jret! 0 :> jx!
     l_this Object__init_0 drop
     jexc get-global 0 number= not [
@@ -254,12 +254,12 @@ SYMBOL: DisplayInfoSingleton__sv_SINGLETON 0 DisplayInfoSingleton__sv_SINGLETON 
         l_this DisplayInfoSingleton__initFields drop
         l_this DisplayInfoSingleton__uget_last jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N78942!
+        t l_jfirst_N73227!
         [
-            l_jfirst_N78942 not [
+            l_jfirst_N73227 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N78942!
+            f l_jfirst_N73227!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

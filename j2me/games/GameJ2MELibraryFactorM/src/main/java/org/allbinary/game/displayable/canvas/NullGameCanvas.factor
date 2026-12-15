@@ -66,11 +66,18 @@ SYMBOL: NullGameCanvas__sv_TYPE 0 NullGameCanvas__sv_TYPE set-global
     ] when
     jret ;
 :: NullGameCanvas__s_createNull_0 ( -- jres )
+    0 :> l_jreturn_N88555!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     NullGameCanvas__clinit drop
     [
-        AllBinaryGameLayerManager__s_getNullInstance_0 NullGameCanvas__new_1 jret! 1 jx!
+        AllBinaryGameLayerManager__s_getNullInstance_0 NullGameCanvas__new_1 l_jreturn_N88555!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N88555 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

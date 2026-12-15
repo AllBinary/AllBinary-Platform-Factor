@@ -81,7 +81,7 @@ SYMBOL: AnimationFrameToImageUtil__sv_instance 0 AnimationFrameToImageUtil__sv_i
     l_p_width l_l_width!
     l_p_height l_l_height!
     l_p_animationInterface l_l_animationInterface!
-    GameFeatureImageCacheFactory__s_getInstance_0 AnimationFrameToImageUtil__sget_instance jr_classNameOf l_l_width 3 * ji 1 jishr l_l_height 3 * ji 1 jishr jm_get_3__hSII l_l_image!
+    GameFeatureImageCacheFactory__s_getInstance_0 AnimationFrameToImageUtil__sget_instance jr_classOfObject jm_getName_0 l_l_width 3 * ji 1 jishr l_l_height 3 * ji 1 jishr jm_get_3__hSII l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -128,7 +128,7 @@ SYMBOL: AnimationFrameToImageUtil__sv_instance 0 AnimationFrameToImageUtil__sv_i
     l_p_width l_l_width!
     l_p_height l_l_height!
     l_p_animationInterface l_l_animationInterface!
-    GameFeatureImageCacheFactory__s_getInstance_0 AnimationFrameToImageUtil__sget_instance jr_classNameOf l_l_width l_l_height jm_get_3__hSII l_l_image!
+    GameFeatureImageCacheFactory__s_getInstance_0 AnimationFrameToImageUtil__sget_instance jr_classOfObject jm_getName_0 l_l_width l_l_height jm_get_3__hSII l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

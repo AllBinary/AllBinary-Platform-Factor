@@ -225,7 +225,7 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
     0 :> l_l_mappedToInput!
     0 :> l_l_gameActionInput!
     0 :> l_l_index!
-    f :> l_jfirst_N72094!
+    f :> l_jfirst_N70370!
     0 :> l_l_stringBuffer!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -295,12 +295,12 @@ SYMBOL: PersistentInputMapping__sv_instance 0 PersistentInputMapping__sv_instanc
         0 l_l_mappedToInput!
         0 l_l_gameActionInput!
         0 l_l_index!
-        t l_jfirst_N72094!
+        t l_jfirst_N70370!
         [
-            l_jfirst_N72094 not [
+            l_jfirst_N70370 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72094!
+            f l_jfirst_N70370!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

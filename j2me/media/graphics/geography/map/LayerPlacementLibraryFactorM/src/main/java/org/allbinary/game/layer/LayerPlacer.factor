@@ -73,7 +73,7 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
     0 :> l_l_size!
     0 :> l_l_layerPlacementInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N70066!
+    f :> l_jfirst_N71334!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_l_list jm_size_0 l_l_size!
@@ -83,12 +83,12 @@ SYMBOL: LayerPlacer__sinit 0 LayerPlacer__sinit set-global
     jx 0 = [
         0 l_l_layerPlacementInterface!
         0 l_l_index!
-        t l_jfirst_N70066!
+        t l_jfirst_N71334!
         [
-            l_jfirst_N70066 not [
+            l_jfirst_N71334 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70066!
+            f l_jfirst_N71334!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

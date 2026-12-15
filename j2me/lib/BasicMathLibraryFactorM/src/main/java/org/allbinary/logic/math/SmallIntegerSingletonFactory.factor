@@ -181,18 +181,18 @@ SYMBOL: SmallIntegerSingletonFactory__sv_instance 0 SmallIntegerSingletonFactory
     0 :> l_l_value!
     0 :> l_l_negativeValue!
     0 :> l_l_index!
-    f :> l_jfirst_N68466!
-    f :> l_jfirst_N68627!
+    f :> l_jfirst_N67319!
+    f :> l_jfirst_N67480!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
     l_p_negativeValue l_l_negativeValue!
     l_l_value 1 - ji l_l_index!
-    t l_jfirst_N68466!
+    t l_jfirst_N67319!
     [
-        l_jfirst_N68466 not [
+        l_jfirst_N67319 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N68466!
+        f l_jfirst_N67319!
         l_l_index l_this SmallIntegerSingletonFactory__uget_lastMin >= not [
             2 jx!
         ] when
@@ -209,12 +209,12 @@ SYMBOL: SmallIntegerSingletonFactory__sv_instance 0 SmallIntegerSingletonFactory
     ] when
     jx 0 = [
         l_l_negativeValue 1 - ji l_l_index!
-        t l_jfirst_N68627!
+        t l_jfirst_N67480!
         [
-            l_jfirst_N68627 not [
+            l_jfirst_N67480 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N68627!
+            f l_jfirst_N67480!
             l_l_index l_this SmallIntegerSingletonFactory__uget_lastNegativeMin >= not [
                 2 jx!
             ] when
@@ -243,17 +243,17 @@ SYMBOL: SmallIntegerSingletonFactory__sv_instance 0 SmallIntegerSingletonFactory
     jret ;
 :: SmallIntegerSingletonFactory__m_init_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N69052!
-    f :> l_jfirst_N69216!
+    f :> l_jfirst_N67905!
+    f :> l_jfirst_N68069!
     0 :> jret! 0 :> jx!
     l_this SmallIntegerSingletonFactory__uget_lastMin l_this SmallIntegerSingletonFactory__uget_POSITIVE_MAX < [ t ] [ l_this SmallIntegerSingletonFactory__uget_lastNegativeMin l_this SmallIntegerSingletonFactory__uget_NEGATIVE_MAX < ] if [
         l_this SmallIntegerSingletonFactory__uget_POSITIVE_MAX 1 - ji l_l_index!
-        t l_jfirst_N69052!
+        t l_jfirst_N67905!
         [
-            l_jfirst_N69052 not [
+            l_jfirst_N67905 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N69052!
+            f l_jfirst_N67905!
             l_l_index l_this SmallIntegerSingletonFactory__uget_lastMin >= not [
                 2 jx!
             ] when
@@ -270,12 +270,12 @@ SYMBOL: SmallIntegerSingletonFactory__sv_instance 0 SmallIntegerSingletonFactory
         ] when
         jx 0 = [
             l_this SmallIntegerSingletonFactory__uget_NEGATIVE_MAX 1 - ji l_l_index!
-            t l_jfirst_N69216!
+            t l_jfirst_N68069!
             [
-                l_jfirst_N69216 not [
+                l_jfirst_N68069 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N69216!
+                f l_jfirst_N68069!
                 l_l_index l_this SmallIntegerSingletonFactory__uget_lastNegativeMin >= not [
                     2 jx!
                 ] when

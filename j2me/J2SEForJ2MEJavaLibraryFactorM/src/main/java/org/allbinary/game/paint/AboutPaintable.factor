@@ -121,9 +121,9 @@ SYMBOL: AboutPaintable__sinit 0 AboutPaintable__sinit set-global
     0 :> l_l_font!
     0 :> l_l_infoSize!
     0 :> l_l_index!
-    f :> l_jfirst_N70383!
+    f :> l_jfirst_N69576!
     0 :> l_l_size!
-    f :> l_jfirst_N70593!
+    f :> l_jfirst_N69786!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_l_graphics jm_getFont_0 l_l_font!
@@ -145,12 +145,12 @@ SYMBOL: AboutPaintable__sinit 0 AboutPaintable__sinit set-global
     jx 0 = [
         l_this AboutPaintable__uget_info jr_alen l_l_infoSize!
         0 l_l_index!
-        t l_jfirst_N70383!
+        t l_jfirst_N69576!
         [
-            l_jfirst_N70383 not [
+            l_jfirst_N69576 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70383!
+            f l_jfirst_N69576!
             l_l_index l_l_infoSize < not [
                 2 jx!
             ] when
@@ -169,12 +169,12 @@ SYMBOL: AboutPaintable__sinit 0 AboutPaintable__sinit set-global
     jx 0 = [
         l_this AboutPaintable__uget_developers jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N70593!
+        t l_jfirst_N69786!
         [
-            l_jfirst_N70593 not [
+            l_jfirst_N69786 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70593!
+            f l_jfirst_N69786!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -212,9 +212,9 @@ SYMBOL: AboutPaintable__sinit 0 AboutPaintable__sinit set-global
     0 :> l_l_halfWidth!
     0 :> l_l_infoSize!
     0 :> l_l_index!
-    f :> l_jfirst_N71124!
+    f :> l_jfirst_N70317!
     0 :> l_l_size!
-    f :> l_jfirst_N71377!
+    f :> l_jfirst_N70570!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this AboutPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -236,12 +236,12 @@ SYMBOL: AboutPaintable__sinit 0 AboutPaintable__sinit set-global
     jx 0 = [
         l_this AboutPaintable__uget_info jr_alen l_l_infoSize!
         0 l_l_index!
-        t l_jfirst_N71124!
+        t l_jfirst_N70317!
         [
-            l_jfirst_N71124 not [
+            l_jfirst_N70317 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71124!
+            f l_jfirst_N70317!
             l_l_index l_l_infoSize < not [
                 2 jx!
             ] when
@@ -260,12 +260,12 @@ SYMBOL: AboutPaintable__sinit 0 AboutPaintable__sinit set-global
     jx 0 = [
         l_this AboutPaintable__uget_developers jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N71377!
+        t l_jfirst_N70570!
         [
-            l_jfirst_N71377 not [
+            l_jfirst_N70570 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71377!
+            f l_jfirst_N70570!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

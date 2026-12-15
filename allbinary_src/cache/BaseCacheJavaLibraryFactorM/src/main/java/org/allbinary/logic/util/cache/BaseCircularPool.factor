@@ -91,7 +91,7 @@ SYMBOL: BaseCircularPool__sinit 0 BaseCircularPool__sinit set-global
     0 :> l_l_allBinaryObjectFactoryInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N66710!
+    f :> l_jfirst_N66300!
     0 :> jret! 0 :> jx!
     l_p_allBinaryObjectFactoryInterface l_l_allBinaryObjectFactoryInterface!
     l_this BaseCircularPool__uget_circularIndexUtil 0 jm_setIndex_1__hI drop
@@ -106,12 +106,12 @@ SYMBOL: BaseCircularPool__sinit 0 BaseCircularPool__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N66710!
+        t l_jfirst_N66300!
         [
-            l_jfirst_N66710 not [
+            l_jfirst_N66300 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N66710!
+            f l_jfirst_N66300!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

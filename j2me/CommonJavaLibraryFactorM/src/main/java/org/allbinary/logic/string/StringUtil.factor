@@ -131,7 +131,7 @@ SYMBOL: StringUtil__sv_instance 0 StringUtil__sv_instance set-global
     0 :> l_l_count!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N66891!
+    f :> l_jfirst_N66515!
     0 :> jret! 0 :> jx!
     l_p_string l_l_string!
     l_p_aChar l_l_aChar!
@@ -142,12 +142,12 @@ SYMBOL: StringUtil__sv_instance 0 StringUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N66891!
+        t l_jfirst_N66515!
         [
-            l_jfirst_N66891 not [
+            l_jfirst_N66515 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N66891!
+            f l_jfirst_N66515!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

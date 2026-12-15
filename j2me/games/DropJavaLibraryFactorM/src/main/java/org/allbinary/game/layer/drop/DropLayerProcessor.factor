@@ -77,7 +77,7 @@ SYMBOL: DropLayerProcessor__sv_LAYER_PROCESSOR 0 DropLayerProcessor__sv_LAYER_PR
     0 :> l_l_layerInterface!
     0 :> l_l_dropLayerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N70146!
+    f :> l_jfirst_N66017!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this jm_getList_0 l_l_list!
@@ -94,12 +94,12 @@ SYMBOL: DropLayerProcessor__sv_LAYER_PROCESSOR 0 DropLayerProcessor__sv_LAYER_PR
         0 l_l_layerInterface!
         0 l_l_dropLayerInterface!
         0 l_l_index!
-        t l_jfirst_N70146!
+        t l_jfirst_N66017!
         [
-            l_jfirst_N70146 not [
+            l_jfirst_N66017 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70146!
+            f l_jfirst_N66017!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -117,7 +117,7 @@ SYMBOL: DropLayerProcessor__sv_LAYER_PROCESSOR 0 DropLayerProcessor__sv_LAYER_PR
                 ] when
             ] when
             jx 0 = [
-                l_l_allBinaryLayerManager l_l_layerInterface jr_strOf jm_append_1 drop
+                l_l_allBinaryLayerManager l_l_layerInterface jm_append_1__hO__xAllBinaryLayer drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

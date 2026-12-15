@@ -214,36 +214,36 @@ SYMBOL: TimeUtil__sv_calendar 0 TimeUtil__sv_calendar set-global
     l_p_hoursString l_l_hoursString!
     l_p_minutesString l_l_minutesString!
     l_p_secondsString l_l_secondsString!
-    l_l_calendar Calendar__sget_YEAR jm_get_1__hI l_l_yearsString Integer__new_1 jm_intValue_0 + ji l_l_year!
+    l_l_calendar Calendar__sget_YEAR jm_get_1__hU l_l_yearsString Integer__new_1 jm_intValue_0 + jw l_l_year!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_calendar Calendar__sget_MONTH jm_get_1__hI l_l_monthsString Integer__new_1 jm_intValue_0 + ji l_l_month!
+        l_l_calendar Calendar__sget_MONTH jm_get_1__hU l_l_monthsString Integer__new_1 jm_intValue_0 + jw l_l_month!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_calendar Calendar__sget_DAY_OF_MONTH jm_get_1__hI l_l_daysString Integer__new_1 jm_intValue_0 + ji l_l_day!
+        l_l_calendar Calendar__sget_DAY_OF_MONTH jm_get_1__hU l_l_daysString Integer__new_1 jm_intValue_0 + jw l_l_day!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_calendar Calendar__sget_HOUR jm_get_1__hI l_l_hoursString Integer__new_1 jm_intValue_0 + ji l_l_hour!
+        l_l_calendar Calendar__sget_HOUR jm_get_1__hU l_l_hoursString Integer__new_1 jm_intValue_0 + jw l_l_hour!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_calendar Calendar__sget_MINUTE jm_get_1__hI l_l_minutesString Integer__new_1 jm_intValue_0 + ji l_l_minute!
+        l_l_calendar Calendar__sget_MINUTE jm_get_1__hU l_l_minutesString Integer__new_1 jm_intValue_0 + jw l_l_minute!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
     ] when
     jx 0 = [
-        l_l_calendar Calendar__sget_SECOND jm_get_1__hI l_l_secondsString Integer__new_1 jm_intValue_0 + ji l_l_second!
+        l_l_calendar Calendar__sget_SECOND jm_get_1__hU l_l_secondsString Integer__new_1 jm_intValue_0 + jw l_l_second!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

@@ -107,11 +107,18 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
     jret ;
 :: BasicCrypt__m_encrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
+    0 :> l_jreturn_N66872!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     [
-        l_this l_l_array jm_mutilate_1__hA__xbyteA jret! 1 jx!
+        l_this l_l_array jm_mutilate_1__hA__xbyteA l_jreturn_N66872!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N66872 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when
@@ -141,11 +148,18 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
     jret ;
 :: BasicCrypt__m_decrypt_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
+    0 :> l_jreturn_N67088!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     [
-        l_this l_l_array jm_mutilate_1__hA__xbyteA jret! 1 jx!
+        l_this l_l_array jm_mutilate_1__hA__xbyteA l_jreturn_N67088!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N67088 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when
@@ -177,17 +191,17 @@ SYMBOL: BasicCrypt__sinit 0 BasicCrypt__sinit set-global
     0 :> l_l_array!
     0 :> l_l_value!
     0 :> l_l_index!
-    f :> l_jfirst_N67760!
+    f :> l_jfirst_N67319!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     0 l_l_value!
     0 l_l_index!
-    t l_jfirst_N67760!
+    t l_jfirst_N67319!
     [
-        l_jfirst_N67760 not [
+        l_jfirst_N67319 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N67760!
+        f l_jfirst_N67319!
         l_l_index l_this BasicCrypt__uget_key jr_alen < not [
             2 jx!
         ] when

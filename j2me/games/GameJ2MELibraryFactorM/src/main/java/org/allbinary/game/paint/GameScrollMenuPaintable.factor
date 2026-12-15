@@ -97,7 +97,7 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
     0 :> l_l_item!
     0 :> l_l_stringComponent!
     0 :> l_l_index!
-    f :> l_jfirst_N74595!
+    f :> l_jfirst_N77423!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
     l_this jm_getMainDemoStatePaintable_0 l_l_mainGameDemoStatePaintable!
@@ -132,12 +132,12 @@ SYMBOL: GameScrollMenuPaintable__sinit 0 GameScrollMenuPaintable__sinit set-glob
         0 l_l_item!
         0 l_l_stringComponent!
         l_l_scrollSelectionForm jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N74595!
+        t l_jfirst_N77423!
         [
-            l_jfirst_N74595 not [
+            l_jfirst_N77423 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N74595!
+            f l_jfirst_N77423!
             l_l_index 0 >= not [
                 2 jx!
             ] when

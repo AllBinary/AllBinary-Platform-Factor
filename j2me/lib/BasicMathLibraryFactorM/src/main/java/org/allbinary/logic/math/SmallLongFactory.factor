@@ -95,18 +95,18 @@ SYMBOL: SmallLongFactory__sv_instance 0 SmallLongFactory__sv_instance set-global
     0 :> l_l_value!
     0 :> l_l_negativeValue!
     0 :> l_l_index!
-    f :> l_jfirst_N66454!
-    f :> l_jfirst_N66615!
+    f :> l_jfirst_N66110!
+    f :> l_jfirst_N66271!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
     l_p_negativeValue l_l_negativeValue!
     l_l_value 1 - ji l_l_index!
-    t l_jfirst_N66454!
+    t l_jfirst_N66110!
     [
-        l_jfirst_N66454 not [
+        l_jfirst_N66110 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N66454!
+        f l_jfirst_N66110!
         l_l_index l_this SmallLongFactory__uget_lastMin >= not [
             2 jx!
         ] when
@@ -123,12 +123,12 @@ SYMBOL: SmallLongFactory__sv_instance 0 SmallLongFactory__sv_instance set-global
     ] when
     jx 0 = [
         l_l_negativeValue 1 - ji l_l_index!
-        t l_jfirst_N66615!
+        t l_jfirst_N66271!
         [
-            l_jfirst_N66615 not [
+            l_jfirst_N66271 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N66615!
+            f l_jfirst_N66271!
             l_l_index l_this SmallLongFactory__uget_lastNegativeMin >= not [
                 2 jx!
             ] when
@@ -157,18 +157,18 @@ SYMBOL: SmallLongFactory__sv_instance 0 SmallLongFactory__sv_instance set-global
     jret ;
 :: SmallLongFactory__m_init_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67075!
-    f :> l_jfirst_N67239!
+    f :> l_jfirst_N66731!
+    f :> l_jfirst_N66895!
     0 :> jret! 0 :> jx!
     l_this SmallLongFactory__uget_INTEGER_ARRAY 0 jr_aget 0 number= [
         l_this SmallLongFactory__uget_lastMin l_this SmallLongFactory__uget_POSITIVE_MAX < [ t ] [ l_this SmallLongFactory__uget_lastNegativeMin l_this SmallLongFactory__uget_NEGATIVE_MAX < ] if [
             l_this SmallLongFactory__uget_POSITIVE_MAX 1 - ji l_l_index!
-            t l_jfirst_N67075!
+            t l_jfirst_N66731!
             [
-                l_jfirst_N67075 not [
+                l_jfirst_N66731 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N67075!
+                f l_jfirst_N66731!
                 l_l_index l_this SmallLongFactory__uget_lastMin >= not [
                     2 jx!
                 ] when
@@ -185,12 +185,12 @@ SYMBOL: SmallLongFactory__sv_instance 0 SmallLongFactory__sv_instance set-global
             ] when
             jx 0 = [
                 l_this SmallLongFactory__uget_NEGATIVE_MAX 1 - ji l_l_index!
-                t l_jfirst_N67239!
+                t l_jfirst_N66895!
                 [
-                    l_jfirst_N67239 not [
+                    l_jfirst_N66895 not [
                         l_l_index 1 - ji l_l_index!
                     ] when
-                    f l_jfirst_N67239!
+                    f l_jfirst_N66895!
                     l_l_index l_this SmallLongFactory__uget_lastNegativeMin >= not [
                         2 jx!
                     ] when

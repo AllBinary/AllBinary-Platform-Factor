@@ -97,6 +97,7 @@ SYMBOL: AbPath__sv_NETWORK_SEP 0 AbPath__sv_NETWORK_SEP set-global
     jret ;
 :: AbPath__s_createAbPath_0 ( -- jres )
     0 :> l_l_EMPTY_STRING!
+    0 :> l_jreturn_N66720!
     0 :> l_l_ex!
     0 :> jret! 0 :> jx!
     AbPath__clinit drop
@@ -106,7 +107,13 @@ SYMBOL: AbPath__sv_NETWORK_SEP 0 AbPath__sv_NETWORK_SEP set-global
             2 jx!
         ] when
         jx 0 = [
-            l_l_EMPTY_STRING l_l_EMPTY_STRING AbPath__new_2 jret! 1 jx!
+            l_l_EMPTY_STRING l_l_EMPTY_STRING AbPath__new_2 l_jreturn_N66720!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N66720 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

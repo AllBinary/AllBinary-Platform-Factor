@@ -120,18 +120,18 @@ SYMBOL: SmallBasicColorCacheFactory__sv_instance 0 SmallBasicColorCacheFactory__
     0 :> l_l_colorAsInt!
     0 :> l_l_basicColor!
     0 :> l_l_index!
-    f :> l_jfirst_N66862!
+    f :> l_jfirst_N66581!
     0 :> l_l_ALPHA_MASK!
     0 :> jret! 0 :> jx!
     l_p_colorAsInt l_l_colorAsInt!
     0 l_l_basicColor!
     0 l_l_index!
-    t l_jfirst_N66862!
+    t l_jfirst_N66581!
     [
-        l_jfirst_N66862 not [
+        l_jfirst_N66581 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N66862!
+        f l_jfirst_N66581!
         l_l_index l_this SmallBasicColorCacheFactory__uget_SIZE < not [
             2 jx!
         ] when

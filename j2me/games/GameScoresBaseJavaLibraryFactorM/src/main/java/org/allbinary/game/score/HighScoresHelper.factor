@@ -131,7 +131,7 @@ SYMBOL: HighScoresHelper__sinit 0 HighScoresHelper__sinit set-global
     0 :> l_l_anyScores!
     0 :> l_l_highScores!
     0 :> l_l_index!
-    f :> l_jfirst_N67266!
+    f :> l_jfirst_N66933!
     0 :> jret! 0 :> jx!
     l_this HighScoresHelper__uget_highScoresArrayP jr_alen 1 < [
         0 jret! 1 jx!
@@ -140,12 +140,12 @@ SYMBOL: HighScoresHelper__sinit 0 HighScoresHelper__sinit set-global
         0 l_l_anyScores!
         0 l_l_highScores!
         l_this HighScoresHelper__uget_highScoresArrayP jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67266!
+        t l_jfirst_N66933!
         [
-            l_jfirst_N67266 not [
+            l_jfirst_N66933 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67266!
+            f l_jfirst_N66933!
             l_l_index 0 >= not [
                 2 jx!
             ] when

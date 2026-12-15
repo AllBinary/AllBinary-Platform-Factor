@@ -142,7 +142,7 @@ SYMBOL: DrawStringUtil__sv_instance 0 DrawStringUtil__sv_instance set-global
     0 :> l_l_y!
     0 :> l_l_extraLines!
     0 :> l_l_index!
-    f :> l_jfirst_N69122!
+    f :> l_jfirst_N68218!
     0 :> l_l_string!
     0 :> l_l_width!
     0 :> l_l_minTotalLines!
@@ -159,12 +159,12 @@ SYMBOL: DrawStringUtil__sv_instance 0 DrawStringUtil__sv_instance set-global
     l_p_y l_l_y!
     0 l_l_extraLines!
     0 l_l_index!
-    t l_jfirst_N69122!
+    t l_jfirst_N68218!
     [
-        l_jfirst_N69122 not [
+        l_jfirst_N68218 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N69122!
+        f l_jfirst_N68218!
         l_l_index l_l_stringArray jr_alen < not [
             2 jx!
         ] when

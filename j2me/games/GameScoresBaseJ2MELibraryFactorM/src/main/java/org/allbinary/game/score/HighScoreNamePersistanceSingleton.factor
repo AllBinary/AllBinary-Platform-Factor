@@ -129,7 +129,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     0 :> l_l_gameInfo!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N72793!
+    f :> l_jfirst_N69098!
     0 :> l_l_integer!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -140,12 +140,12 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N72793!
+        t l_jfirst_N69098!
         [
-            l_jfirst_N72793 not [
+            l_jfirst_N69098 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72793!
+            f l_jfirst_N69098!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -156,7 +156,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation l_l_gameInfo l_l_integer jm_intValue_0 jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int drop
+                l_this l_l_abeClientInformation l_l_gameInfo l_l_integer jm_intValue_0 jm_delete_3__hOOU drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -192,7 +192,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     0 :> l_l_deleteId!
     0 :> l_l_recordStore!
     0 :> l_l_e!
-    0 :> l_jsave_N73241!
+    0 :> l_jsave_N69546!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_gameInfo l_l_gameInfo!
@@ -229,7 +229,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N73241!
+        jexc get-global l_jsave_N69546!
         0 jexc set-global
         l_l_recordStore 0 number= not [
             "Closing RecordStore" jr_str l_this l_this HighScoreNamePersistanceSingleton__uget_commonStrings jgetf_delete PreLogUtil__s_put_3__hSOS drop
@@ -245,7 +245,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N73241 jexc set-global
+                l_jsave_N69546 jexc set-global
             ] when
         ] when
     ] when
@@ -277,7 +277,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     0 :> l_l_inputStream!
     0 :> l_l_id!
     0 :> l_l_e!
-    0 :> l_jsave_N73788!
+    0 :> l_jsave_N70093!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_gameInfo l_l_gameInfo!
@@ -377,7 +377,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N73788!
+        jexc get-global l_jsave_N70093!
         0 jexc set-global
         [
             l_l_recordStore 0 number= not [
@@ -412,7 +412,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N73788 jexc set-global
+                l_jsave_N70093 jexc set-global
             ] when
         ] when
     ] when
@@ -437,7 +437,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
     0 :> l_l_outputStream!
     0 :> l_l_savedGameBytes!
     0 :> l_l_e!
-    0 :> l_jsave_N75197!
+    0 :> l_jsave_N71502!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_gameInfo l_l_gameInfo!
@@ -499,7 +499,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N75197!
+        jexc get-global l_jsave_N71502!
         0 jexc set-global
         [
             l_l_recordStore 0 number= not [
@@ -534,7 +534,7 @@ SYMBOL: HighScoreNamePersistanceSingleton__sv_SINGLETON 0 HighScoreNamePersistan
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N75197 jexc set-global
+                l_jsave_N71502 jexc set-global
             ] when
         ] when
     ] when

@@ -76,7 +76,7 @@ SYMBOL: ImageJ2MEScaleUtil__sv_instance 0 ImageJ2MEScaleUtil__sv_instance set-gl
     0 :> l_l_height!
     0 :> l_l_scaledImages!
     0 :> l_l_index!
-    f :> l_jfirst_N71433!
+    f :> l_jfirst_N69601!
     0 :> jret! 0 :> jx!
     l_p_images l_l_images!
     l_p_width l_l_width!
@@ -87,9 +87,9 @@ SYMBOL: ImageJ2MEScaleUtil__sv_instance 0 ImageJ2MEScaleUtil__sv_instance set-gl
     ] when
     jx 0 = [
         l_l_images jr_alen l_l_index!
-        t l_jfirst_N71433!
+        t l_jfirst_N69601!
         [
-            f l_jfirst_N71433!
+            f l_jfirst_N69601!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

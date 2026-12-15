@@ -140,8 +140,8 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_anyType jr_classNameOf 0 number= not [
-            StringMaker__new_0 l_l_anyType jr_classNameOf jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny Integer__s_toHexString_1__hI jm_append_1__hS jm_toString_0 jr_newString1 l_l_className!
+        l_l_anyType jr_classOfObject jm_getName_0 0 number= not [
+            StringMaker__new_0 l_l_anyType jr_classOfObject jm_getName_0 jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny Integer__s_toHexString_1__hI jm_append_1__hU jm_toString_0 jr_newString1 l_l_className!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -217,7 +217,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_anyType jr_classNameOf 0 number= not [
+        l_l_anyType jr_classOfObject jm_getName_0 0 number= not [
             TsUtil__s_getInstance_0 l_l_anyType jm_hashCode_1__hO__xAny l_l_hashCodeValue!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
@@ -229,7 +229,7 @@ SYMBOL: LogUtil__sv_instance 0 LogUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                StringMaker__new_0 l_l_anyType jr_classNameOf jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS l_l_hexString jm_append_1__hS jm_toString_0 jr_newString1 l_l_className!
+                StringMaker__new_0 l_l_anyType jr_classOfObject jm_getName_0 jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS l_l_hexString jm_append_1__hS jm_toString_0 jr_newString1 l_l_className!
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!
                 ] when

@@ -60,16 +60,16 @@ SYMBOL: PaintableComposite__sinit 0 PaintableComposite__sinit set-global
 :: PaintableComposite__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N66519!
+    f :> l_jfirst_N66464!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this PaintableComposite__uget_paintableArray jr_alen 1 - ji l_l_index!
-    t l_jfirst_N66519!
+    t l_jfirst_N66464!
     [
-        l_jfirst_N66519 not [
+        l_jfirst_N66464 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N66519!
+        f l_jfirst_N66464!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -91,16 +91,16 @@ SYMBOL: PaintableComposite__sinit 0 PaintableComposite__sinit set-global
 :: PaintableComposite__m_paintThreed_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N66722!
+    f :> l_jfirst_N66667!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this PaintableComposite__uget_paintableArray jr_alen 1 - ji l_l_index!
-    t l_jfirst_N66722!
+    t l_jfirst_N66667!
     [
-        l_jfirst_N66722 not [
+        l_jfirst_N66667 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N66722!
+        f l_jfirst_N66667!
         l_l_index 0 >= not [
             2 jx!
         ] when

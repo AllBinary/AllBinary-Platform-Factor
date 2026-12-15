@@ -151,7 +151,7 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
     0 :> l_l_gameKeyEvent!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N79235!
+    f :> l_jfirst_N84374!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_list l_l_list!
@@ -163,12 +163,12 @@ SYMBOL: TestingInputSingleton__sv_instance 0 TestingInputSingleton__sv_instance 
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N79235!
+        t l_jfirst_N84374!
         [
-            l_jfirst_N79235 not [
+            l_jfirst_N84374 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N79235!
+            f l_jfirst_N84374!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

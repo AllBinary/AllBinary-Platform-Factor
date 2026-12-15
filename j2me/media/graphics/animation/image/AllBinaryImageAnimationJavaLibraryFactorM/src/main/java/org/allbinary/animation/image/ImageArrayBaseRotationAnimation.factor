@@ -267,9 +267,9 @@ SYMBOL: ImageArrayBaseRotationAnimation__sinit 0 ImageArrayBaseRotationAnimation
     0 :> l_l_disposalUtil!
     0 :> l_l_size2!
     0 :> l_l_index!
-    f :> l_jfirst_N75182!
+    f :> l_jfirst_N73015!
     0 :> l_l_size!
-    f :> l_jfirst_N75351!
+    f :> l_jfirst_N73184!
     0 :> jret! 0 :> jx!
     DisposalUtil__s_getInstance_0 l_l_disposalUtil!
     jexc get-global 0 number= not [
@@ -278,12 +278,12 @@ SYMBOL: ImageArrayBaseRotationAnimation__sinit 0 ImageArrayBaseRotationAnimation
     jx 0 = [
         l_this ImageArrayBaseRotationAnimation__uget_imageArray jr_alen l_l_size2!
         0 l_l_index!
-        t l_jfirst_N75182!
+        t l_jfirst_N73015!
         [
-            l_jfirst_N75182 not [
+            l_jfirst_N73015 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75182!
+            f l_jfirst_N73015!
             l_l_index l_l_size2 < not [
                 2 jx!
             ] when
@@ -302,12 +302,12 @@ SYMBOL: ImageArrayBaseRotationAnimation__sinit 0 ImageArrayBaseRotationAnimation
     jx 0 = [
         l_this ImageArrayBaseRotationAnimation__uget_originalImageArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N75351!
+        t l_jfirst_N73184!
         [
-            l_jfirst_N75351 not [
+            l_jfirst_N73184 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75351!
+            f l_jfirst_N73184!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -337,9 +337,9 @@ SYMBOL: ImageArrayBaseRotationAnimation__sinit 0 ImageArrayBaseRotationAnimation
     0 :> l_l_disposalUtil!
     0 :> l_l_size2!
     0 :> l_l_index!
-    f :> l_jfirst_N75640!
+    f :> l_jfirst_N73473!
     0 :> l_l_size!
-    f :> l_jfirst_N75809!
+    f :> l_jfirst_N73642!
     0 :> jret! 0 :> jx!
     DisposalUtil__s_getInstance_0 l_l_disposalUtil!
     jexc get-global 0 number= not [
@@ -348,12 +348,12 @@ SYMBOL: ImageArrayBaseRotationAnimation__sinit 0 ImageArrayBaseRotationAnimation
     jx 0 = [
         l_this ImageArrayBaseRotationAnimation__uget_imageArray jr_alen l_l_size2!
         0 l_l_index!
-        t l_jfirst_N75640!
+        t l_jfirst_N73473!
         [
-            l_jfirst_N75640 not [
+            l_jfirst_N73473 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75640!
+            f l_jfirst_N73473!
             l_l_index l_l_size2 < not [
                 2 jx!
             ] when
@@ -372,12 +372,12 @@ SYMBOL: ImageArrayBaseRotationAnimation__sinit 0 ImageArrayBaseRotationAnimation
     jx 0 = [
         l_this ImageArrayBaseRotationAnimation__uget_originalImageArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N75809!
+        t l_jfirst_N73642!
         [
-            l_jfirst_N75809 not [
+            l_jfirst_N73642 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75809!
+            f l_jfirst_N73642!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

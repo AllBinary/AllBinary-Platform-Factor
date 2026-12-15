@@ -57,7 +57,7 @@ SYMBOL: GameInputProcessorUtil__sinit 0 GameInputProcessorUtil__sinit set-global
     0 :> l_l_noInputProcessor!
     0 :> l_l_total!
     0 :> l_l_index!
-    f :> l_jfirst_N66597!
+    f :> l_jfirst_N66252!
     0 :> l_l_inputProcessorCanBeNull!
     0 :> jret! 0 :> jx!
     GameInputProcessorUtil__clinit drop
@@ -74,12 +74,12 @@ SYMBOL: GameInputProcessorUtil__sinit 0 GameInputProcessorUtil__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N66597!
+        t l_jfirst_N66252!
         [
-            l_jfirst_N66597 not [
+            l_jfirst_N66252 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N66597!
+            f l_jfirst_N66252!
             l_l_index l_l_total < not [
                 2 jx!
             ] when

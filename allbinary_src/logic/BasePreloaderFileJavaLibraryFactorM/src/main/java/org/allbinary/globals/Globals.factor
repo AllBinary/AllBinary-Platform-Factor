@@ -142,7 +142,7 @@ SYMBOL: Globals__sv_instance 0 Globals__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_l_classLoader jr_classNameOf jm_append_1__hS drop
+        l_l_stringBuffer l_l_classLoader jr_classOfObject jm_getName_0 jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

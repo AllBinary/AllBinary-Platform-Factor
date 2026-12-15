@@ -156,7 +156,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     0 :> l_l_bufferedImage!
     0 :> l_l_imageData!
     0 :> l_l_index!
-    f :> l_jfirst_N96644!
+    f :> l_jfirst_N91879!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
     0 :> jret! 0 :> jx!
@@ -172,12 +172,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 l_l_bufferedImage!
         0 l_l_imageData!
         0 l_l_index!
-        t l_jfirst_N96644!
+        t l_jfirst_N91879!
         [
-            l_jfirst_N96644 not [
+            l_jfirst_N91879 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N96644!
+            f l_jfirst_N91879!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -223,7 +223,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     0 :> l_l_bufferedImage!
     0 :> l_l_imageData!
     0 :> l_l_index!
-    f :> l_jfirst_N97319!
+    f :> l_jfirst_N92554!
     0 :> l_l_newWidth!
     0 :> l_l_newHeight!
     0 :> jret! 0 :> jx!
@@ -239,12 +239,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
         0 l_l_bufferedImage!
         0 l_l_imageData!
         0 l_l_index!
-        t l_jfirst_N97319!
+        t l_jfirst_N92554!
         [
-            l_jfirst_N97319 not [
+            l_jfirst_N92554 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N97319!
+            f l_jfirst_N92554!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -289,7 +289,7 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     0 :> l_l_size!
     0 :> l_l_scaledBufferedImageArray!
     0 :> l_l_index!
-    f :> l_jfirst_N97922!
+    f :> l_jfirst_N93157!
     0 :> jret! 0 :> jx!
     l_p_bufferedImageArray l_l_bufferedImageArray!
     l_p_width l_l_width!
@@ -302,12 +302,12 @@ SYMBOL: ImageUtil__sv_instance 0 ImageUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N97922!
+        t l_jfirst_N93157!
         [
-            l_jfirst_N97922 not [
+            l_jfirst_N93157 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N97922!
+            f l_jfirst_N93157!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

@@ -95,17 +95,17 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
 :: AllBinaryLayerManager__m_log_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70023!
+    f :> l_jfirst_N71944!
     0 :> l_l_layerProcessorInterface!
     0 :> jret! 0 :> jx!
     l_this AllBinaryLayerManager__uget_basicLayerProcessorArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N70023!
+    t l_jfirst_N71944!
     [
-        l_jfirst_N70023 not [
+        l_jfirst_N71944 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N70023!
+        f l_jfirst_N71944!
         l_l_index l_l_size < not [
             2 jx!
         ] when
@@ -170,7 +170,7 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
     0 :> l_l_layerInterface!
     0 :> l_l_layerProcessorInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N70634!
+    f :> l_jfirst_N72555!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     l_this AllBinaryLayerManager__uget_createLayerManagerEvent l_l_layerInterface jm_setLayerInterface_1__hO__xAllBinaryLayer drop
@@ -186,9 +186,9 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
     jx 0 = [
         0 l_l_layerProcessorInterface!
         l_this AllBinaryLayerManager__uget_basicLayerProcessorArray jr_alen l_l_index!
-        t l_jfirst_N70634!
+        t l_jfirst_N72555!
         [
-            f l_jfirst_N70634!
+            f l_jfirst_N72555!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -220,7 +220,7 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
     0 :> l_l_layerInterface!
     0 :> l_l_layerProcessorInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N71002!
+    f :> l_jfirst_N72923!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     l_this AllBinaryLayerManager__uget_deleteLayerManagerEvent l_l_layerInterface jm_setLayerInterface_1__hO__xAllBinaryLayer drop
@@ -236,9 +236,9 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
     jx 0 = [
         0 l_l_layerProcessorInterface!
         l_this AllBinaryLayerManager__uget_basicLayerProcessorArray jr_alen l_l_index!
-        t l_jfirst_N71002!
+        t l_jfirst_N72923!
         [
-            f l_jfirst_N71002!
+            f l_jfirst_N72923!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -274,17 +274,17 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
     0 :> l_l_layerProcessorInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71332!
+    f :> l_jfirst_N73253!
     0 :> jret! 0 :> jx!
     0 l_l_layerProcessorInterface!
     l_this AllBinaryLayerManager__uget_basicLayerProcessorArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N71332!
+    t l_jfirst_N73253!
     [
-        l_jfirst_N71332 not [
+        l_jfirst_N73253 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N71332!
+        f l_jfirst_N73253!
         l_l_index l_l_size < not [
             2 jx!
         ] when
@@ -313,17 +313,17 @@ SYMBOL: AllBinaryLayerManager__sinit 0 AllBinaryLayerManager__sinit set-global
     0 :> l_l_layerProcessorInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71589!
+    f :> l_jfirst_N73510!
     0 :> jret! 0 :> jx!
     0 l_l_layerProcessorInterface!
     l_this AllBinaryLayerManager__uget_basicLayerProcessorArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N71589!
+    t l_jfirst_N73510!
     [
-        l_jfirst_N71589 not [
+        l_jfirst_N73510 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N71589!
+        f l_jfirst_N73510!
         l_l_index l_l_size < not [
             2 jx!
         ] when

@@ -60,13 +60,13 @@ SYMBOL: PaintableLayerComposite__sinit 0 PaintableLayerComposite__sinit set-glob
 :: PaintableLayerComposite__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N67620!
+    f :> l_jfirst_N66746!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this PaintableLayerComposite__uget_paintableArray jr_alen l_l_index!
-    t l_jfirst_N67620!
+    t l_jfirst_N66746!
     [
-        f l_jfirst_N67620!
+        f l_jfirst_N66746!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -89,14 +89,14 @@ SYMBOL: PaintableLayerComposite__sinit 0 PaintableLayerComposite__sinit set-glob
     0 :> l_l_graphics!
     0 :> l_l_paintableInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N67830!
+    f :> l_jfirst_N66956!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     0 l_l_paintableInterface!
     l_this PaintableLayerComposite__uget_paintableArray jr_alen l_l_index!
-    t l_jfirst_N67830!
+    t l_jfirst_N66956!
     [
-        f l_jfirst_N67830!
+        f l_jfirst_N66956!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

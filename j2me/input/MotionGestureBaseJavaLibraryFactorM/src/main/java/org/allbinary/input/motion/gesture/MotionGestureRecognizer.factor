@@ -278,7 +278,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_j2seMath l_this MotionGestureRecognizer__uget_line jm_getDeltaX_0 jd2f jm_abs_1__hD l_l_minimumMotionGesture < [ l_this MotionGestureRecognizer__uget_j2seMath l_this MotionGestureRecognizer__uget_line jm_getDeltaY_0 jd2f jm_abs_1__hD l_l_minimumMotionGesture < ] [ f ] if [
+        l_this MotionGestureRecognizer__uget_j2seMath l_this MotionGestureRecognizer__uget_line jm_getDeltaX_0 jd2f jm_abs_1__hD l_l_minimumMotionGesture >float jd2f < [ l_this MotionGestureRecognizer__uget_j2seMath l_this MotionGestureRecognizer__uget_line jm_getDeltaY_0 jd2f jm_abs_1__hD l_l_minimumMotionGesture >float jd2f < ] [ f ] if [
             l_this l_l_current MotionGestureRecognizer__uset_intermediate drop
             0 jret! 1 jx!
         ] when
@@ -290,7 +290,7 @@ SYMBOL: MotionGestureRecognizer__sinit 0 MotionGestureRecognizer__sinit set-glob
         ] when
     ] when
     jx 0 = [
-        l_this MotionGestureRecognizer__uget_j2seMath l_l_gradient jd2f jm_abs_1__hD >float l_l_absGradient!
+        l_this MotionGestureRecognizer__uget_j2seMath l_l_gradient jd2f jm_abs_1__hD l_l_absGradient!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

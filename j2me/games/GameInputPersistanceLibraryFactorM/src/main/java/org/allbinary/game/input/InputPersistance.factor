@@ -91,7 +91,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
     0 :> l_l_value!
     0 :> l_l_gameActionInputIdAsString!
     0 :> l_l_e!
-    0 :> l_jsave_N72892!
+    0 :> l_jsave_N68808!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     NullRecordStore__sget_NULL_RECORD_STORE l_l_recordStore!
@@ -207,7 +207,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
                                     ] when
                                 ] when
                                 jx 0 = [
-                                    l_l_inputStream jm_readUTF_0 Integer__s_parseInt_1__hS l_l_value!
+                                    l_l_inputStream jm_readUTF_0 Integer__s_parseInt_1__hU l_l_value!
                                     jexc get-global 0 number= not [
                                         2 jx!
                                     ] when
@@ -349,7 +349,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N72892!
+        jexc get-global l_jsave_N68808!
         0 jexc set-global
         l_l_recordStore 0 number= not [
             l_this InputPersistance__uget_persistanceStrings jgetf_CLOSING_RECORDSTORE l_this l_this InputPersistance__uget_persistanceStrings jgetf_LOAD_ALL PreLogUtil__s_put_3__hSOS drop
@@ -365,7 +365,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N72892 jexc set-global
+                l_jsave_N68808 jexc set-global
             ] when
         ] when
     ] when
@@ -394,13 +394,13 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
     0 :> l_l_inputObjectArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N76198!
+    f :> l_jfirst_N72114!
     0 :> l_l_index2!
-    f :> l_jfirst_N76335!
+    f :> l_jfirst_N72251!
     0 :> l_l_gameActionInputIdAsString!
     0 :> l_l_inputIdAsString!
     0 :> l_l_e!
-    0 :> l_jsave_N75410!
+    0 :> l_jsave_N71326!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_hashtable l_l_hashtable!
@@ -459,12 +459,12 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         jx 0 = [
             l_l_inputObjectArray jr_alen l_l_size!
             0 l_l_index!
-            t l_jfirst_N76198!
+            t l_jfirst_N72114!
             [
-                l_jfirst_N76198 not [
+                l_jfirst_N72114 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N76198!
+                f l_jfirst_N72114!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -482,12 +482,12 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
                 ] when
                 jx 0 = [
                     0 l_l_index2!
-                    t l_jfirst_N76335!
+                    t l_jfirst_N72251!
                     [
-                        l_jfirst_N76335 not [
+                        l_jfirst_N72251 not [
                             l_l_index2 1 + ji l_l_index2!
                         ] when
-                        f l_jfirst_N76335!
+                        f l_jfirst_N72251!
                         l_l_index2 l_l_list jm_size_0 < not [
                             2 jx!
                         ] when
@@ -565,7 +565,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N75410!
+        jexc get-global l_jsave_N71326!
         0 jexc set-global
         l_l_recordStore 0 number= not [
             l_this InputPersistance__uget_persistanceStrings jgetf_CLOSING_RECORDSTORE l_this l_this InputPersistance__uget_commonStrings jgetf_SAVE PreLogUtil__s_put_3__hSOS drop
@@ -581,7 +581,7 @@ SYMBOL: InputPersistance__sinit 0 InputPersistance__sinit set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N75410 jexc set-global
+                l_jsave_N71326 jexc set-global
             ] when
         ] when
     ] when

@@ -183,7 +183,7 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
     0 :> l_l_y!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N77363!
+    f :> l_jfirst_N69981!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
@@ -195,12 +195,12 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
     jx 0 = [
         l_this TextAnimation__uget_textArrayP jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N77363!
+        t l_jfirst_N69981!
         [
-            l_jfirst_N77363 not [
+            l_jfirst_N69981 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77363!
+            f l_jfirst_N69981!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -243,7 +243,7 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
     0 :> l_l_endIndex!
     0 :> l_l_textArray!
     0 :> l_l_size!
-    f :> l_jfirst_N78436!
+    f :> l_jfirst_N71054!
     0 :> jret! 0 :> jx!
     l_p_text l_l_text!
     BasicArrayListD__new_0 l_l_list!
@@ -304,12 +304,12 @@ SYMBOL: TextAnimation__sinit 0 TextAnimation__sinit set-global
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N78436!
+                t l_jfirst_N71054!
                 [
-                    l_jfirst_N78436 not [
+                    l_jfirst_N71054 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N78436!
+                    f l_jfirst_N71054!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

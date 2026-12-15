@@ -83,16 +83,16 @@ SYMBOL: SpriteIndexedAnimation__sinit 0 SpriteIndexedAnimation__sinit set-global
 :: SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor ( l_this l_p_basicColor -- jres )
     0 :> l_l_basicColor!
     0 :> l_l_index!
-    f :> l_jfirst_N73789!
+    f :> l_jfirst_N71474!
     0 :> jret! 0 :> jx!
     l_p_basicColor l_l_basicColor!
     0 l_l_index!
-    t l_jfirst_N73789!
+    t l_jfirst_N71474!
     [
-        l_jfirst_N73789 not [
+        l_jfirst_N71474 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N73789!
+        f l_jfirst_N71474!
         l_l_index l_this SpriteIndexedAnimation__uget_basicColorArray jr_alen < not [
             2 jx!
         ] when

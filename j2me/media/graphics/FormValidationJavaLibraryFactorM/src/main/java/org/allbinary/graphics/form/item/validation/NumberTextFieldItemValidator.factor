@@ -208,7 +208,7 @@ SYMBOL: NumberTextFieldItemValidator__sinit 0 NumberTextFieldItemValidator__sini
     jx 0 = [
         l_l_textLength 0 > [ l_l_textLength l_this NumberTextFieldItemValidator__uget_maxChars < ] [ f ] if [
             [
-                l_l_smallIntegerSingletonFactory l_this NumberTextFieldItemValidator__uget_textFieldItem jm_getString_0 Integer__s_parseInt_1__hS jm_createInstance_1__hI l_l_number!
+                l_l_smallIntegerSingletonFactory l_this NumberTextFieldItemValidator__uget_textFieldItem jm_getString_0 Integer__s_parseInt_1__hS jm_createInstance_1__hU l_l_number!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

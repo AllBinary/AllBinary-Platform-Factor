@@ -56,7 +56,8 @@ SYMBOL: FileWrapperUtil__sinit 0 FileWrapperUtil__sinit set-global
     0 :> l_l_files!
     0 :> l_l_abFileArray!
     0 :> l_l_index!
-    f :> l_jfirst_N67319!
+    f :> l_jfirst_N66317!
+    0 :> l_jreturn_N66484!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     FileWrapperUtil__clinit drop
@@ -68,12 +69,12 @@ SYMBOL: FileWrapperUtil__sinit 0 FileWrapperUtil__sinit set-global
         ] when
         jx 0 = [
             l_l_files jr_alen 1 - ji l_l_index!
-            t l_jfirst_N67319!
+            t l_jfirst_N66317!
             [
-                l_jfirst_N67319 not [
+                l_jfirst_N66317 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N67319!
+                f l_jfirst_N66317!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -90,7 +91,13 @@ SYMBOL: FileWrapperUtil__sinit 0 FileWrapperUtil__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_abFileArray jret! 1 jx!
+            l_l_abFileArray l_jreturn_N66484!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N66484 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!
@@ -121,12 +128,19 @@ SYMBOL: FileWrapperUtil__sinit 0 FileWrapperUtil__sinit set-global
     jret ;
 :: FileWrapperUtil__s_wrapFile_1__pO ( l_p_file -- jres )
     0 :> l_l_file!
+    0 :> l_jreturn_N66676!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     FileWrapperUtil__clinit drop
     l_p_file l_l_file!
     [
-        l_l_file AbFile__new_1 jret! 1 jx!
+        l_l_file AbFile__new_1 l_jreturn_N66676!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N66676 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

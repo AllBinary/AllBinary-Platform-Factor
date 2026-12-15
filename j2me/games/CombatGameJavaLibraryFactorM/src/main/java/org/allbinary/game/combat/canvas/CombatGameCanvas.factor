@@ -171,7 +171,7 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     jret ;
 :: CombatGameCanvas__m_processPlayingGame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N84503!
+    f :> l_jfirst_N90463!
     0 :> jret! 0 :> jx!
     l_this AllBinaryGameCanvas__m_processPlayingGame_0 drop
     jexc get-global 0 number= not [
@@ -179,9 +179,9 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     ] when
     jx 0 = [
         CombatGameCanvas__sget_basicLayerProcessor jr_alen l_l_index!
-        t l_jfirst_N84503!
+        t l_jfirst_N90463!
         [
-            f l_jfirst_N84503!
+            f l_jfirst_N90463!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -203,7 +203,7 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     jret ;
 :: CombatGameCanvas__m_cleanupGame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N84698!
+    f :> l_jfirst_N90658!
     0 :> jret! 0 :> jx!
     l_this AllBinaryGameCanvas__m_cleanupGame_0 drop
     jexc get-global 0 number= not [
@@ -211,9 +211,9 @@ SYMBOL: CombatGameCanvas__sv_basicLayerProcessor 0 CombatGameCanvas__sv_basicLay
     ] when
     jx 0 = [
         CombatGameCanvas__sget_basicLayerProcessor jr_alen l_l_index!
-        t l_jfirst_N84698!
+        t l_jfirst_N90658!
         [
-            f l_jfirst_N84698!
+            f l_jfirst_N90658!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

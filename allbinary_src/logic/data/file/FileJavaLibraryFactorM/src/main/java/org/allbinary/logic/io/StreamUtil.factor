@@ -122,8 +122,9 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
     0 :> l_l_outputStream2!
     0 :> l_l_byteArray!
     0 :> l_l_outputStream!
+    0 :> l_jreturn_N67967!
     0 :> l_l_e!
-    0 :> l_jsave_N69233!
+    0 :> l_jsave_N67884!
     0 :> jret! 0 :> jx!
     l_p_inputStream l_l_inputStream!
     l_p_outputStream2 l_l_outputStream2!
@@ -135,7 +136,13 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
             2 jx!
         ] when
         jx 0 = [
-            l_l_outputStream jm_toByteArray_0 jret! 1 jx!
+            l_l_outputStream jm_toByteArray_0 l_jreturn_N67967!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N67967 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!
@@ -153,7 +160,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N69233!
+        jexc get-global l_jsave_N67884!
         0 jexc set-global
         l_this l_l_outputStream jm_close_1__hO__xByteArrayOutputStream drop
         jexc get-global 0 number= not [
@@ -161,7 +168,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N69233 jexc set-global
+                l_jsave_N67884 jexc set-global
             ] when
         ] when
     ] when
@@ -176,6 +183,7 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
     jret ;
 :: StreamUtil__m_close_1__pO__xCloseable ( l_this l_p_closeable -- jres )
     0 :> l_l_closeable!
+    0 :> l_jreturn_N68214!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -188,7 +196,13 @@ SYMBOL: StreamUtil__sv_instance 0 StreamUtil__sv_instance set-global
             ] when
         ] when
         jx 0 = [
-            1 jret! 1 jx!
+            1 l_jreturn_N68214!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N68214 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

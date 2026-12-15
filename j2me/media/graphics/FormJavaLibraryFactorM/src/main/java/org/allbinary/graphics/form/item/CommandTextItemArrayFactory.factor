@@ -77,11 +77,11 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
     0 :> l_l_isLargeEnoughDisplayForBigMenu!
     0 :> l_l_command!
     0 :> l_l_index!
-    f :> l_jfirst_N73899!
+    f :> l_jfirst_N75966!
     0 :> l_l_aBoolean!
     0 :> l_l_textItemArray!
     0 :> l_l_size2!
-    f :> l_jfirst_N74434!
+    f :> l_jfirst_N76501!
     0 :> jret! 0 :> jx!
     l_p_vector l_l_vector!
     l_p_backgroundBasicColor l_l_backgroundBasicColor!
@@ -122,12 +122,12 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
         ] when
         0 l_l_command!
         0 l_l_index!
-        t l_jfirst_N73899!
+        t l_jfirst_N75966!
         [
-            l_jfirst_N73899 not [
+            l_jfirst_N75966 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73899!
+            f l_jfirst_N75966!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -174,12 +174,12 @@ SYMBOL: CommandTextItemArrayFactory__sinit 0 CommandTextItemArrayFactory__sinit 
     jx 0 = [
         l_l_textItemArray jr_alen l_l_size2!
         0 l_l_index!
-        t l_jfirst_N74434!
+        t l_jfirst_N76501!
         [
-            l_jfirst_N74434 not [
+            l_jfirst_N76501 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74434!
+            f l_jfirst_N76501!
             l_l_index l_l_size2 < not [
                 2 jx!
             ] when

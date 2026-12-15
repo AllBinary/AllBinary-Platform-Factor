@@ -339,7 +339,7 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
     0 :> l_l_event!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N85747!
+    f :> l_jfirst_N82677!
     0 :> l_l_listener!
     0 :> jret! 0 :> jx!
     l_p_event l_l_event!
@@ -350,12 +350,12 @@ SYMBOL: PCClipWavPlayer__sinit 0 PCClipWavPlayer__sinit set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N85747!
+            t l_jfirst_N82677!
             [
-                l_jfirst_N85747 not [
+                l_jfirst_N82677 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N85747!
+                f l_jfirst_N82677!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

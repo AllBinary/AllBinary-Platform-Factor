@@ -154,7 +154,7 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
     0 :> l_l_point!
     0 :> l_l_touchButton!
     0 :> l_l_index!
-    f :> l_jfirst_N70825!
+    f :> l_jfirst_N69660!
     0 :> jret! 0 :> jx!
     l_p_x l_l_x!
     l_p_y l_l_y!
@@ -184,12 +184,12 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
             0 l_l_point!
             0 l_l_touchButton!
             l_l_list jm_size_0 1 - ji l_l_index!
-            t l_jfirst_N70825!
+            t l_jfirst_N69660!
             [
-                l_jfirst_N70825 not [
+                l_jfirst_N69660 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N70825!
+                f l_jfirst_N69660!
                 l_l_index 0 >= not [
                     2 jx!
                 ] when
@@ -255,7 +255,7 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
     0 :> l_l_touchButtonInput!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N71623!
+    f :> l_jfirst_N70458!
     0 :> jret! 0 :> jx!
     l_p_x l_l_x!
     l_p_y l_l_y!
@@ -271,12 +271,12 @@ SYMBOL: TouchButtonRecognizer__sinit 0 TouchButtonRecognizer__sinit set-global
         0 l_l_touchButtonInput!
         0 l_l_gameKeyEvent!
         l_l_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N71623!
+        t l_jfirst_N70458!
         [
-            l_jfirst_N71623 not [
+            l_jfirst_N70458 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N71623!
+            f l_jfirst_N70458!
             l_l_index 0 >= not [
                 2 jx!
             ] when

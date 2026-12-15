@@ -63,14 +63,14 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
     0 :> l_l_frameIndex!
     0 :> l_l_indexedAnimation!
     0 :> l_l_index!
-    f :> l_jfirst_N68138!
+    f :> l_jfirst_N67547!
     0 :> jret! 0 :> jx!
     l_p_frameIndex l_l_frameIndex!
     0 l_l_indexedAnimation!
     l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N68138!
+    t l_jfirst_N67547!
     [
-        f l_jfirst_N68138!
+        f l_jfirst_N67547!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -126,13 +126,13 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
 :: SimultaneousCompoundIndexedAnimation__m_previousFrame_0 ( l_this -- jres )
     0 :> l_l_indexedAnimation!
     0 :> l_l_index!
-    f :> l_jfirst_N68625!
+    f :> l_jfirst_N68034!
     0 :> jret! 0 :> jx!
     0 l_l_indexedAnimation!
     l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N68625!
+    t l_jfirst_N68034!
     [
-        f l_jfirst_N68625!
+        f l_jfirst_N68034!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -170,12 +170,12 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
     jret ;
 :: SimultaneousCompoundIndexedAnimation__m_nextFrame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N68929!
+    f :> l_jfirst_N68338!
     0 :> jret! 0 :> jx!
     l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N68929!
+    t l_jfirst_N68338!
     [
-        f l_jfirst_N68929!
+        f l_jfirst_N68338!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -200,19 +200,19 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
     0 :> l_l_y!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69127!
+    f :> l_jfirst_N68536!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N69127!
+    t l_jfirst_N68536!
     [
-        l_jfirst_N69127 not [
+        l_jfirst_N68536 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N69127!
+        f l_jfirst_N68536!
         l_l_index l_l_size < not [
             2 jx!
         ] when
@@ -238,7 +238,7 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
     0 :> l_l_z!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69408!
+    f :> l_jfirst_N68817!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
@@ -246,12 +246,12 @@ SYMBOL: SimultaneousCompoundIndexedAnimation__sinit 0 SimultaneousCompoundIndexe
     l_p_z l_l_z!
     l_this SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N69408!
+    t l_jfirst_N68817!
     [
-        l_jfirst_N69408 not [
+        l_jfirst_N68817 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N69408!
+        f l_jfirst_N68817!
         l_l_index l_l_size < not [
             2 jx!
         ] when

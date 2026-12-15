@@ -95,7 +95,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
     0 :> l_l_eventListenerInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68515!
+    f :> l_jfirst_N67478!
     0 :> jret! 0 :> jx!
     l_p_vector l_l_vector!
     0 l_l_eventListenerInterface!
@@ -105,12 +105,12 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N68515!
+        t l_jfirst_N67478!
         [
-            l_jfirst_N68515 not [
+            l_jfirst_N67478 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68515!
+            f l_jfirst_N67478!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -141,7 +141,7 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
     0 :> l_l_eventListenerInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68815!
+    f :> l_jfirst_N67778!
     0 :> jret! 0 :> jx!
     l_p_vector l_l_vector!
     0 l_l_eventListenerInterface!
@@ -151,12 +151,12 @@ SYMBOL: BasicEventHandler__sinit 0 BasicEventHandler__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N68815!
+        t l_jfirst_N67778!
         [
-            l_jfirst_N68815 not [
+            l_jfirst_N67778 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68815!
+            f l_jfirst_N67778!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

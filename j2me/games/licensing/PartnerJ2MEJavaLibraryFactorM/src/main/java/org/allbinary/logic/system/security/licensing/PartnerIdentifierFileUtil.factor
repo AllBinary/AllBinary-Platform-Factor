@@ -91,6 +91,7 @@ SYMBOL: PartnerIdentifierFileUtil__sv_instance 0 PartnerIdentifierFileUtil__sv_i
     0 :> l_l_chars!
     0 :> l_l_size!
     0 :> l_l_partnerString!
+    0 :> l_jreturn_N68191!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -144,7 +145,13 @@ SYMBOL: PartnerIdentifierFileUtil__sv_instance 0 PartnerIdentifierFileUtil__sv_i
             ] when
         ] when
         jx 0 = [
-            l_l_partnerString jret! 1 jx!
+            l_l_partnerString l_jreturn_N68191!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N68191 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

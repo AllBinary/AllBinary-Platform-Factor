@@ -100,18 +100,18 @@ SYMBOL: OpenGLImageCache__sinit 0 OpenGLImageCache__sinit set-global
 :: OpenGLImageCache__m_update_1__pO__xGL10 ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_index!
-    f :> l_jfirst_N77576!
+    f :> l_jfirst_N74097!
     0 :> l_l_openGLESImage!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_this l_l_gl OpenGLImageCache__uset_gl drop
     l_this OpenGLImageCache__uget_list jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N77576!
+    t l_jfirst_N74097!
     [
-        l_jfirst_N77576 not [
+        l_jfirst_N74097 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N77576!
+        f l_jfirst_N74097!
         l_l_index 0 >= not [
             2 jx!
         ] when

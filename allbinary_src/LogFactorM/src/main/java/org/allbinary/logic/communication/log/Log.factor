@@ -111,7 +111,7 @@ SYMBOL: Log__sinit 0 Log__sinit set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this Log__uget_anyType jr_classNameOf l_l_clazz!
+        l_this Log__uget_anyType jr_classOfObject l_l_clazz!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

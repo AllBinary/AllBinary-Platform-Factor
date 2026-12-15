@@ -45,7 +45,7 @@ SYMBOL: KeyPressesAI__sinit 0 KeyPressesAI__sinit set-global
     0 :> l_l_objectArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71192!
+    f :> l_jfirst_N72327!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
     l_p_ownerLayerInterface l_l_ownerLayerInterface!
@@ -70,12 +70,12 @@ SYMBOL: KeyPressesAI__sinit 0 KeyPressesAI__sinit set-global
     jx 0 = [
         l_l_objectArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N71192!
+        t l_jfirst_N72327!
         [
-            l_jfirst_N71192 not [
+            l_jfirst_N72327 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71192!
+            f l_jfirst_N72327!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -111,22 +111,22 @@ SYMBOL: KeyPressesAI__sinit 0 KeyPressesAI__sinit set-global
 :: KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager ( l_this l_p_allBinaryLayerManager -- jres )
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_index!
-    f :> l_jfirst_N71475!
+    f :> l_jfirst_N72610!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this KeyPressesAI__uget_on 0 number= not [
         0 l_l_index!
-        t l_jfirst_N71475!
+        t l_jfirst_N72610!
         [
-            l_jfirst_N71475 not [
+            l_jfirst_N72610 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71475!
+            f l_jfirst_N72610!
             l_l_index l_this KeyPressesAI__uget_keys jr_alen < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this l_this KeyPressesAI__uget_keys l_l_index jr_aget jm_intValue_0 BasicAI__m_processKeyAI_1__hI drop
+                l_this l_this KeyPressesAI__uget_keys l_l_index jr_aget jm_intValue_0 BasicAI__m_processKeyAI_1__hU drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

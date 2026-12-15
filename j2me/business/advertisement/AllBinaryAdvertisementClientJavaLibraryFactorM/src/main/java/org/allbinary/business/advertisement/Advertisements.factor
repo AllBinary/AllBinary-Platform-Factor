@@ -157,13 +157,13 @@ SYMBOL: Advertisements__sinit 0 Advertisements__sinit set-global
     jret ;
 :: Advertisements__m_stopAllPage_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67521!
+    f :> l_jfirst_N67133!
     0 :> l_l_advertisementProcessorInterface!
     0 :> jret! 0 :> jx!
     l_this Advertisements__uget_pageList jm_size_0 l_l_index!
-    t l_jfirst_N67521!
+    t l_jfirst_N67133!
     [
-        f l_jfirst_N67521!
+        f l_jfirst_N67133!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -204,13 +204,13 @@ SYMBOL: Advertisements__sinit 0 Advertisements__sinit set-global
     jret ;
 :: Advertisements__m_startAll_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67835!
+    f :> l_jfirst_N67447!
     0 :> l_l_advertisementProcessorInterface!
     0 :> jret! 0 :> jx!
     l_this Advertisements__uget_bannerList jm_size_0 l_l_index!
-    t l_jfirst_N67835!
+    t l_jfirst_N67447!
     [
-        f l_jfirst_N67835!
+        f l_jfirst_N67447!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -237,13 +237,13 @@ SYMBOL: Advertisements__sinit 0 Advertisements__sinit set-global
     jret ;
 :: Advertisements__m_stopAllBanner_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N68024!
+    f :> l_jfirst_N67636!
     0 :> l_l_advertisementProcessorInterface!
     0 :> jret! 0 :> jx!
     l_this Advertisements__uget_bannerList jm_size_0 l_l_index!
-    t l_jfirst_N68024!
+    t l_jfirst_N67636!
     [
-        f l_jfirst_N68024!
+        f l_jfirst_N67636!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

@@ -87,12 +87,19 @@ SYMBOL: NumberStringHudFactory__sv_instance 0 NumberStringHudFactory__sv_instanc
     ] when
     jret ;
 :: NumberStringHudFactory__m_createHud_0 ( l_this -- jres )
+    0 :> l_jreturn_N68218!
     0 :> l_l_e!
     0 :> l_l_logUtil!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
     [
-        StringUtil__s_getInstance_0 jgetf_EMPTY_STRING 9 BasicHudFactory__s_getInstance_0 jgetf_ABSOLUTE 1 0 BasicColorFactory__s_getInstance_0 jgetf_NULL_COLOR NumberStringHud__new_6 jret! 1 jx!
+        StringUtil__s_getInstance_0 jgetf_EMPTY_STRING 9 BasicHudFactory__s_getInstance_0 jgetf_ABSOLUTE 1 0 BasicColorFactory__s_getInstance_0 jgetf_NULL_COLOR NumberStringHud__new_6 l_jreturn_N68218!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N68218 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

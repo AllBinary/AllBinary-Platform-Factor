@@ -92,7 +92,7 @@ SYMBOL: BasicRandomAI__sinit 0 BasicRandomAI__sinit set-global
     0 :> l_l_size!
     0 :> l_l_likelyhoodIntegerKeyArray!
     0 :> l_l_index!
-    f :> l_jfirst_N78309!
+    f :> l_jfirst_N83368!
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
@@ -127,12 +127,12 @@ SYMBOL: BasicRandomAI__sinit 0 BasicRandomAI__sinit set-global
                     l_this BasicRandomAI__uget_keyArray jr_alen l_l_size!
                     0 l_l_likelyhoodIntegerKeyArray!
                     0 l_l_index!
-                    t l_jfirst_N78309!
+                    t l_jfirst_N83368!
                     [
-                        l_jfirst_N78309 not [
+                        l_jfirst_N83368 not [
                             l_l_index 1 + ji l_l_index!
                         ] when
-                        f l_jfirst_N78309!
+                        f l_jfirst_N83368!
                         l_l_index l_l_size < not [
                             2 jx!
                         ] when

@@ -101,7 +101,7 @@ SYMBOL: StringMaker__sinit 0 StringMaker__sinit set-global
     0 :> l_l_start!
     0 :> l_l_end!
     0 :> l_l_index!
-    f :> l_jfirst_N67312!
+    f :> l_jfirst_N66354!
     0 :> jret! 0 :> jx!
     l_p_charArray l_l_charArray!
     l_p_start l_l_start!
@@ -112,12 +112,12 @@ SYMBOL: StringMaker__sinit 0 StringMaker__sinit set-global
     ] when
     jx 0 = [
         l_l_start l_l_index!
-        t l_jfirst_N67312!
+        t l_jfirst_N66354!
         [
-            l_jfirst_N67312 not [
+            l_jfirst_N66354 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N67312!
+            f l_jfirst_N66354!
             l_l_index l_l_end < not [
                 2 jx!
             ] when

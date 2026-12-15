@@ -91,7 +91,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer BasicArrayList__sget_SIZE jm_append_1__hS drop
+            l_l_stringBuffer BasicArrayList__sget_SIZE jr_strOf jm_append_1 drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -178,7 +178,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer BasicArrayList__sget_SIZE jm_append_1__hS drop
+            l_l_stringBuffer BasicArrayList__sget_SIZE jr_strOf jm_append_1 drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -227,19 +227,19 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
 :: BasicArrayList__m_remove_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_index!
-    f :> l_jfirst_N69308!
+    f :> l_jfirst_N68532!
     0 :> l_l_numMoved!
-    f :> l_jfirst_N68906!
+    f :> l_jfirst_N68130!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
     l_l_anyType 0 number= [
         0 l_l_index!
-        t l_jfirst_N69308!
+        t l_jfirst_N68532!
         [
-            l_jfirst_N69308 not [
+            l_jfirst_N68532 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69308!
+            f l_jfirst_N68532!
             l_l_index l_this BasicArrayList__uget_currentIndex < not [
                 2 jx!
             ] when
@@ -272,12 +272,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         ] when
     ] [
         0 l_l_index!
-        t l_jfirst_N68906!
+        t l_jfirst_N68130!
         [
-            l_jfirst_N68906 not [
+            l_jfirst_N68130 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68906!
+            f l_jfirst_N68130!
             l_l_index l_this BasicArrayList__uget_currentIndex < not [
                 2 jx!
             ] when
@@ -321,7 +321,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     0 :> l_l_result!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69795!
+    f :> l_jfirst_N69019!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     1 l_l_result!
@@ -331,12 +331,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69795!
+        t l_jfirst_N69019!
         [
-            l_jfirst_N69795 not [
+            l_jfirst_N69019 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69795!
+            f l_jfirst_N69019!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -363,7 +363,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     0 :> l_l_list!
     0 :> l_l_listSize!
     0 :> l_l_index!
-    f :> l_jfirst_N70110!
+    f :> l_jfirst_N69334!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_this l_this BasicArrayList__uget_currentIndex l_l_list jgetf_currentIndex + ji jm_ensureCapacity_1__hU drop
@@ -373,12 +373,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     jx 0 = [
         l_l_list jgetf_currentIndex l_l_listSize!
         0 l_l_index!
-        t l_jfirst_N70110!
+        t l_jfirst_N69334!
         [
-            l_jfirst_N70110 not [
+            l_jfirst_N69334 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70110!
+            f l_jfirst_N69334!
             l_l_index l_l_listSize < not [
                 2 jx!
             ] when
@@ -479,18 +479,18 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
 :: BasicArrayList__m_indexOf_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_i!
-    f :> l_jfirst_N71421!
-    f :> l_jfirst_N71272!
+    f :> l_jfirst_N70645!
+    f :> l_jfirst_N70496!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
     l_l_anyType 0 number= [
         0 l_l_i!
-        t l_jfirst_N71421!
+        t l_jfirst_N70645!
         [
-            l_jfirst_N71421 not [
+            l_jfirst_N70645 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N71421!
+            f l_jfirst_N70645!
             l_l_i l_this BasicArrayList__uget_currentIndex < not [
                 2 jx!
             ] when
@@ -508,12 +508,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         ] when
     ] [
         0 l_l_i!
-        t l_jfirst_N71272!
+        t l_jfirst_N70496!
         [
-            l_jfirst_N71272 not [
+            l_jfirst_N70496 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N71272!
+            f l_jfirst_N70496!
             l_l_i l_this BasicArrayList__uget_currentIndex < not [
                 2 jx!
             ] when
@@ -540,18 +540,18 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
 :: BasicArrayList__m_lastIndexOf_1__pO__xAny ( l_this l_p_anyType -- jres )
     0 :> l_l_anyType!
     0 :> l_l_i!
-    f :> l_jfirst_N71814!
-    f :> l_jfirst_N71656!
+    f :> l_jfirst_N71038!
+    f :> l_jfirst_N70880!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
     l_l_anyType 0 number= [
         l_this BasicArrayList__uget_currentIndex 1 - ji l_l_i!
-        t l_jfirst_N71814!
+        t l_jfirst_N71038!
         [
-            l_jfirst_N71814 not [
+            l_jfirst_N71038 not [
                 l_l_i 1 - ji l_l_i!
             ] when
-            f l_jfirst_N71814!
+            f l_jfirst_N71038!
             l_l_i 0 >= not [
                 2 jx!
             ] when
@@ -569,12 +569,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
         ] when
     ] [
         l_this BasicArrayList__uget_currentIndex 1 - ji l_l_i!
-        t l_jfirst_N71656!
+        t l_jfirst_N70880!
         [
-            l_jfirst_N71656 not [
+            l_jfirst_N70880 not [
                 l_l_i 1 - ji l_l_i!
             ] when
-            f l_jfirst_N71656!
+            f l_jfirst_N70880!
             l_l_i 0 >= not [
                 2 jx!
             ] when
@@ -621,7 +621,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer BasicArrayList__sget_SIZE jm_append_1__hS drop
+            l_l_stringBuffer BasicArrayList__sget_SIZE jr_strOf jm_append_1 drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -672,7 +672,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer BasicArrayList__sget_SIZE jm_append_1__hS drop
+            l_l_stringBuffer BasicArrayList__sget_SIZE jr_strOf jm_append_1 drop
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when
@@ -711,15 +711,15 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     jret ;
 :: BasicArrayList__m_clear_0 ( l_this -- jres )
     0 :> l_l_i!
-    f :> l_jfirst_N72856!
+    f :> l_jfirst_N72080!
     0 :> jret! 0 :> jx!
     0 l_l_i!
-    t l_jfirst_N72856!
+    t l_jfirst_N72080!
     [
-        l_jfirst_N72856 not [
+        l_jfirst_N72080 not [
             l_l_i 1 + ji l_l_i!
         ] when
-        f l_jfirst_N72856!
+        f l_jfirst_N72080!
         l_l_i l_this BasicArrayList__uget_currentIndex < not [
             2 jx!
         ] when
@@ -774,7 +774,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     0 :> jret! 0 :> jx!
     l_p_objectArray l_l_objectArray!
     l_l_objectArray jr_alen l_this BasicArrayList__uget_currentIndex < [
-        l_this BasicArrayList__uget_arrayUtil l_this BasicArrayList__uget_objectArray l_this BasicArrayList__uget_currentIndex l_l_objectArray jr_classNameOf jm_copyOfType_3__hAIU jret! 1 jx!
+        l_this BasicArrayList__uget_arrayUtil l_this BasicArrayList__uget_objectArray l_this BasicArrayList__uget_currentIndex l_l_objectArray jr_classOfObject jm_copyOfType_3__hAIU jret! 1 jx!
     ] when
     jx 0 = [
         l_this BasicArrayList__uget_objectArray 0 l_l_objectArray 0 l_this BasicArrayList__uget_currentIndex jr_arraycopy drop
@@ -802,7 +802,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     0 :> l_l_list!
     0 :> l_l_anyType!
     0 :> l_l_index!
-    f :> l_jfirst_N73795!
+    f :> l_jfirst_N73019!
     0 :> jret! 0 :> jx!
     l_this jm_size_0 l_l_size!
     jexc get-global 0 number= not [
@@ -817,12 +817,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     jx 0 = [
         0 l_l_anyType!
         0 l_l_index!
-        t l_jfirst_N73795!
+        t l_jfirst_N73019!
         [
-            l_jfirst_N73795 not [
+            l_jfirst_N73019 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73795!
+            f l_jfirst_N73019!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -855,7 +855,7 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     0 :> l_l_COMMA_SEP!
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N74097!
+    f :> l_jfirst_N73321!
     0 :> jret! 0 :> jx!
     CommonSeps__s_getInstance_0 jgetf_COMMA_SEP l_l_COMMA_SEP!
     jexc get-global 0 number= not [
@@ -869,12 +869,12 @@ SYMBOL: BasicArrayList__sv_SIZE 0 BasicArrayList__sv_SIZE set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N74097!
+        t l_jfirst_N73321!
         [
-            l_jfirst_N74097 not [
+            l_jfirst_N73321 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74097!
+            f l_jfirst_N73321!
             l_l_index l_this BasicArrayList__uget_currentIndex < not [
                 2 jx!
             ] when

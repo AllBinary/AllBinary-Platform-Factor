@@ -134,7 +134,7 @@ SYMBOL: MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFacto
     ] when
     jx 0 = [
         l_l_sourceLayerInterface l_l_scoreableInterface!
-        l_this MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool l_l_sourceLayerInterface l_l_x l_l_y l_l_z l_l_angle jm_intValue_0 0 l_this MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hOIIIIIOO jret! 1 jx!
+        l_this MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool l_l_sourceLayerInterface l_l_x l_l_y l_l_z l_l_angle jm_intValue_0 ji 0 l_this MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hOIIIIIOO jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

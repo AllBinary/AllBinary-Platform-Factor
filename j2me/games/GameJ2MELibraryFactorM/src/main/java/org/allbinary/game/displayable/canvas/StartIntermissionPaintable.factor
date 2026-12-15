@@ -182,7 +182,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
     0 :> l_l_displayInfo!
     0 :> l_l_beginWidth!
     0 :> l_l_index!
-    f :> l_jfirst_N83800!
+    f :> l_jfirst_N89673!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this StartIntermissionPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -216,12 +216,12 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
     jx 0 = [
         0 l_l_beginWidth!
         l_this StartIntermissionPaintable__uget_lineYOffsetArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N83800!
+        t l_jfirst_N89673!
         [
-            l_jfirst_N83800 not [
+            l_jfirst_N89673 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N83800!
+            f l_jfirst_N89673!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -265,7 +265,7 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
 :: StartIntermissionPaintable__m_update_0 ( l_this -- jres )
     0 :> l_l_level!
     0 :> l_l_index!
-    f :> l_jfirst_N84546!
+    f :> l_jfirst_N90419!
     0 :> jret! 0 :> jx!
     l_this StartIntermissionPaintable__uget_gameCanvas jm_getLayerManager_0 jm_getGameInfo_0 jm_getCurrentLevel_0 l_l_level!
     jexc get-global 0 number= not [
@@ -279,12 +279,12 @@ SYMBOL: StartIntermissionPaintable__sinit 0 StartIntermissionPaintable__sinit se
     ] when
     jx 0 = [
         l_this StartIntermissionPaintable__uget_stringArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N84546!
+        t l_jfirst_N90419!
         [
-            l_jfirst_N84546 not [
+            l_jfirst_N90419 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N84546!
+            f l_jfirst_N90419!
             l_l_index 1 >= not [
                 2 jx!
             ] when

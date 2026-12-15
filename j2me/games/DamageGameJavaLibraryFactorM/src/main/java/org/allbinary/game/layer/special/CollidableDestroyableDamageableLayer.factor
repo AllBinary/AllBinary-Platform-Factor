@@ -402,7 +402,7 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     0 :> l_l_groupInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N82082!
+    f :> l_jfirst_N90759!
     0 :> l_l_pickupBehavior!
     0 :> jret! 0 :> jx!
     l_p_stringBuffer l_l_stringBuffer!
@@ -437,12 +437,12 @@ SYMBOL: CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION 0 CollidableD
     jx 0 = [
         l_l_groupInterfaceArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N82082!
+        t l_jfirst_N90759!
         [
-            l_jfirst_N82082 not [
+            l_jfirst_N90759 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N82082!
+            f l_jfirst_N90759!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

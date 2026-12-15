@@ -88,7 +88,7 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
     0 :> l_l_graphics!
     0 :> l_l_maxLives!
     0 :> l_l_index!
-    f :> l_jfirst_N69809!
+    f :> l_jfirst_N69194!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this l_l_graphics BasicHud__m_updateMeasurement_1__hO__xGraphics drop
@@ -103,12 +103,12 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69809!
+        t l_jfirst_N69194!
         [
-            l_jfirst_N69809 not [
+            l_jfirst_N69194 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69809!
+            f l_jfirst_N69194!
             l_l_index l_l_maxLives < not [
                 2 jx!
             ] when
@@ -157,7 +157,7 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
 :: LivesHudWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N70275!
+    f :> l_jfirst_N69660!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this LivesHudWidget__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -166,9 +166,9 @@ SYMBOL: LivesHudWidget__sinit 0 LivesHudWidget__sinit set-global
     ] when
     jx 0 = [
         l_this jm_getLifeInterface_0 jm_get_0 l_l_index!
-        t l_jfirst_N70275!
+        t l_jfirst_N69660!
         [
-            f l_jfirst_N70275!
+            f l_jfirst_N69660!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

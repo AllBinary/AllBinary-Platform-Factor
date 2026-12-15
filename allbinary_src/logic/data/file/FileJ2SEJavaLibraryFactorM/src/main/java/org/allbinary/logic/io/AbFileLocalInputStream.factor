@@ -33,7 +33,7 @@ SYMBOL: AbFileLocalInputStream__sinit 0 AbFileLocalInputStream__sinit set-global
     0 :> l_l_file!
     0 :> jret! 0 :> jx!
     l_p_file l_l_file!
-    l_this l_l_file AbFileNativeUtil__s_get_1__hO__xAbFile jm_getPath_0 AbFileInputStream__init_b_1 drop
+    l_this l_l_file AbFileNativeUtil__s_get_1__hO__xAbFile jm_getPath_0 AbFileInputStream__init_1 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -62,7 +62,7 @@ SYMBOL: RectangleCollisionPointUtil__sinit 0 RectangleCollisionPointUtil__sinit 
     0 :> l_l_rectangleCollisionUtil!
     0 :> l_l_point!
     0 :> l_l_index!
-    f :> l_jfirst_N66480!
+    f :> l_jfirst_N66193!
     0 :> jret! 0 :> jx!
     RectangleCollisionPointUtil__clinit drop
     l_p_rectX1 l_l_rectX1!
@@ -77,9 +77,9 @@ SYMBOL: RectangleCollisionPointUtil__sinit 0 RectangleCollisionPointUtil__sinit 
     jx 0 = [
         0 l_l_point!
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N66480!
+        t l_jfirst_N66193!
         [
-            f l_jfirst_N66480!
+            f l_jfirst_N66193!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -120,7 +120,7 @@ SYMBOL: RectangleCollisionPointUtil__sinit 0 RectangleCollisionPointUtil__sinit 
     0 :> l_l_rectangleCollisionUtil!
     0 :> l_l_point!
     0 :> l_l_index!
-    f :> l_jfirst_N66902!
+    f :> l_jfirst_N66615!
     0 :> jret! 0 :> jx!
     RectangleCollisionPointUtil__clinit drop
     l_p_rectX1 l_l_rectX1!
@@ -137,9 +137,9 @@ SYMBOL: RectangleCollisionPointUtil__sinit 0 RectangleCollisionPointUtil__sinit 
     jx 0 = [
         0 l_l_point!
         l_l_list jm_size_0 l_l_index!
-        t l_jfirst_N66902!
+        t l_jfirst_N66615!
         [
-            f l_jfirst_N66902!
+            f l_jfirst_N66615!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

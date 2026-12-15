@@ -72,7 +72,7 @@ SYMBOL: PaintableToImageUtil__sv_instance 0 PaintableToImageUtil__sv_instance se
     l_p_paintableInterface l_l_paintableInterface!
     l_p_width l_l_width!
     l_p_height l_l_height!
-    GameFeatureImageCacheFactory__s_getInstance_0 PaintableToImageUtil__sget_instance jr_classNameOf l_l_width l_l_height jm_get_3__hSII l_l_image!
+    GameFeatureImageCacheFactory__s_getInstance_0 PaintableToImageUtil__sget_instance jr_classOfObject jm_getName_0 l_l_width l_l_height jm_get_3__hSII l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

@@ -89,7 +89,7 @@ SYMBOL: ArcedMultiBeamWeaponPart__sinit 0 ArcedMultiBeamWeaponPart__sinit set-gl
     0 :> l_l_next!
     0 :> l_l_weaponLayer!
     0 :> l_l_index!
-    f :> l_jfirst_N73862!
+    f :> l_jfirst_N66692!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_angle l_l_angle!
@@ -101,23 +101,23 @@ SYMBOL: ArcedMultiBeamWeaponPart__sinit 0 ArcedMultiBeamWeaponPart__sinit set-gl
     0 l_l_next!
     0 l_l_weaponLayer!
     0 l_l_index!
-    t l_jfirst_N73862!
+    t l_jfirst_N66692!
     [
-        l_jfirst_N73862 not [
+        l_jfirst_N66692 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N73862!
+        f l_jfirst_N66692!
         l_l_index l_this ArcedMultiBeamWeaponPart__uget_total < not [
             2 jx!
         ] when
         jx 0 = [
-            l_this ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool l_this jm_getOwnerLayerInterface_0 l_this ArcedMultiBeamWeaponPart__uget_relativeRelationship jm_getX_0 l_this ArcedMultiBeamWeaponPart__uget_relativeRelationship jm_getY_0 0 l_l_minAngle l_l_increment + ji l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hUIIIIIOO l_l_weaponLayer!
+            l_this ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool l_this jm_getOwnerLayerInterface_0 l_this ArcedMultiBeamWeaponPart__uget_relativeRelationship jm_getX_0 l_this ArcedMultiBeamWeaponPart__uget_relativeRelationship jm_getY_0 0 l_l_minAngle l_l_increment + ji l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hUUUIIIOO l_l_weaponLayer!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
         ] when
         jx 0 = [
-            l_l_allbinaryLayerManager l_l_weaponLayer jr_strOf jm_append_1 drop
+            l_l_allbinaryLayerManager l_l_weaponLayer jm_append_1__hO__xWeaponLayer drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when

@@ -77,7 +77,7 @@ SYMBOL: ImageCreationUtil__sv_instance 0 ImageCreationUtil__sv_instance set-glob
     0 :> jret! 0 :> jx!
     l_p_width l_l_width!
     l_p_height l_l_height!
-    GameFeatureImageCacheFactory__s_getInstance_0 l_this jr_classNameOf l_l_width l_l_height jm_get_3__hSII l_l_image!
+    GameFeatureImageCacheFactory__s_getInstance_0 l_this jr_classOfObject jm_getName_0 l_l_width l_l_height jm_get_3__hSII l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -99,7 +99,7 @@ SYMBOL: ImageCreationUtil__sv_instance 0 ImageCreationUtil__sv_instance set-glob
     l_p_height l_l_height!
     l_p_maxScaleX l_l_maxScaleX!
     l_p_maxScaleY l_l_maxScaleY!
-    GameFeatureImageCacheFactory__s_getInstance_0 l_this jr_classNameOf l_l_width >float jd2f l_l_maxScaleX * jd2f jr_d2i 1 + ji l_l_height >float jd2f l_l_maxScaleY * jd2f jr_d2i 1 + ji jm_get_3__hSII l_l_image!
+    GameFeatureImageCacheFactory__s_getInstance_0 l_this jr_classOfObject jm_getName_0 l_l_width >float jd2f l_l_maxScaleX * jd2f jr_d2i 1 + ji l_l_height >float jd2f l_l_maxScaleY * jd2f jr_d2i 1 + ji jm_get_3__hSII l_l_image!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

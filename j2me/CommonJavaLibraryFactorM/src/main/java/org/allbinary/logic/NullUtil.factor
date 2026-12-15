@@ -44,7 +44,7 @@ SYMBOL: NullUtil__sv_instance 0 NullUtil__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this l_this NullUtil__uget_NULL_OBJECT jr_classNameOf NullUtil__uset_NULL_CLASS drop
+        l_this l_this NullUtil__uget_NULL_OBJECT jr_classOfObject NullUtil__uset_NULL_CLASS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

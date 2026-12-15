@@ -90,7 +90,7 @@ SYMBOL: DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR 0 DestroyedLayerPr
     0 :> l_l_destroyedEvent!
     0 :> l_l_layerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N74061!
+    f :> l_jfirst_N75432!
     0 :> l_l_layerInterfaceCanBeNull!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -121,12 +121,12 @@ SYMBOL: DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR 0 DestroyedLayerPr
         0 l_l_destroyedEvent!
         0 l_l_layerInterface!
         0 l_l_index!
-        t l_jfirst_N74061!
+        t l_jfirst_N75432!
         [
-            l_jfirst_N74061 not [
+            l_jfirst_N75432 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74061!
+            f l_jfirst_N75432!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

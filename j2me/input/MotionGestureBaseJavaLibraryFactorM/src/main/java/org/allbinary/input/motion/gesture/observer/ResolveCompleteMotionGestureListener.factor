@@ -87,7 +87,7 @@ SYMBOL: ResolveCompleteMotionGestureListener__sinit 0 ResolveCompleteMotionGestu
     0 :> l_l_commandActionsList!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69522!
+    f :> l_jfirst_N68375!
     0 :> l_l_association!
     0 :> l_l_completeMotionGestureInputEvent!
     0 :> jret! 0 :> jx!
@@ -110,12 +110,12 @@ SYMBOL: ResolveCompleteMotionGestureListener__sinit 0 ResolveCompleteMotionGestu
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N69522!
+        t l_jfirst_N68375!
         [
-            l_jfirst_N69522 not [
+            l_jfirst_N68375 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N69522!
+            f l_jfirst_N68375!
             l_l_index 0 >= not [
                 2 jx!
             ] when

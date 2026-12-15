@@ -85,7 +85,7 @@ SYMBOL: LocalPlayerInputIdFactory__sv_instance 0 LocalPlayerInputIdFactory__sv_i
     jret ;
 :: LocalPlayerInputIdFactory__init_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67697!
+    f :> l_jfirst_N66741!
     0 :> jret! 0 :> jx!
     l_this Object__init_0 drop
     jexc get-global 0 number= not [
@@ -94,12 +94,12 @@ SYMBOL: LocalPlayerInputIdFactory__sv_instance 0 LocalPlayerInputIdFactory__sv_i
     jx 0 = [
         l_this LocalPlayerInputIdFactory__initFields drop
         l_this LocalPlayerInputIdFactory__uget_deviceIdToplayerId jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67697!
+        t l_jfirst_N66741!
         [
-            l_jfirst_N67697 not [
+            l_jfirst_N66741 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67697!
+            f l_jfirst_N66741!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -153,7 +153,7 @@ SYMBOL: LocalPlayerInputIdFactory__sv_instance 0 LocalPlayerInputIdFactory__sv_i
     0 :> l_l_deviceId!
     0 :> l_l_index!
     0 :> l_l_playerInputId!
-    f :> l_jfirst_N68032!
+    f :> l_jfirst_N67076!
     0 :> jret! 0 :> jx!
     l_p_deviceId l_l_deviceId!
     0 l_l_index!
@@ -169,12 +169,12 @@ SYMBOL: LocalPlayerInputIdFactory__sv_instance 0 LocalPlayerInputIdFactory__sv_i
         ] when
     ] [
         l_this LocalPlayerInputIdFactory__uget_totalDevicesMapped 1 - ji l_l_index!
-        t l_jfirst_N68032!
+        t l_jfirst_N67076!
         [
-            l_jfirst_N68032 not [
+            l_jfirst_N67076 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N68032!
+            f l_jfirst_N67076!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -234,16 +234,16 @@ SYMBOL: LocalPlayerInputIdFactory__sv_instance 0 LocalPlayerInputIdFactory__sv_i
 :: LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0 ( l_this -- jres )
     0 :> l_l_total!
     0 :> l_l_index!
-    f :> l_jfirst_N68841!
+    f :> l_jfirst_N67885!
     0 :> jret! 0 :> jx!
     0 l_l_total!
     l_this LocalPlayerInputIdFactory__uget_totalDevicesMapped 1 - ji l_l_index!
-    t l_jfirst_N68841!
+    t l_jfirst_N67885!
     [
-        l_jfirst_N68841 not [
+        l_jfirst_N67885 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N68841!
+        f l_jfirst_N67885!
         l_l_index 0 >= not [
             2 jx!
         ] when

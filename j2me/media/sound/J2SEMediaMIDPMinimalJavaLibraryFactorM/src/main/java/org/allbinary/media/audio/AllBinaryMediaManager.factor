@@ -160,6 +160,7 @@ SYMBOL: AllBinaryMediaManager__sv_CREATE_PLAYER 0 AllBinaryMediaManager__sv_CREA
     0 :> l_l_resource!
     0 :> l_l_inputStream!
     0 :> l_l_bufferedInputStream!
+    0 :> l_jreturn_N75066!
     0 :> l_l_e!
     0 :> l_l_logUtil!
     0 :> l_l_commonString!
@@ -182,7 +183,13 @@ SYMBOL: AllBinaryMediaManager__sv_CREATE_PLAYER 0 AllBinaryMediaManager__sv_CREA
                     ] when
                 ] when
                 jx 0 = [
-                    l_l_bufferedInputStream PCClipWavPlayer__new_1 jret! 1 jx!
+                    l_l_bufferedInputStream PCClipWavPlayer__new_1 l_jreturn_N75066!
+                    jexc get-global 0 number= not [
+                        2 jx!
+                    ] when
+                ] when
+                jx 0 = [
+                    l_jreturn_N75066 jret! 1 jx!
                 ] when
                 jx 0 = [
                     2 jx!

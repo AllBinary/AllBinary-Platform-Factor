@@ -575,7 +575,7 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     0 :> l_l_commandArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N106765!
+    f :> l_jfirst_N106842!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
     l_this jm_removeAllCommands_0 drop
@@ -591,12 +591,12 @@ SYMBOL: DemoCanvas__sv_TYPE 0 DemoCanvas__sv_TYPE set-global
     jx 0 = [
         l_l_commandArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N106765!
+        t l_jfirst_N106842!
         [
-            l_jfirst_N106765 not [
+            l_jfirst_N106842 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N106765!
+            f l_jfirst_N106842!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

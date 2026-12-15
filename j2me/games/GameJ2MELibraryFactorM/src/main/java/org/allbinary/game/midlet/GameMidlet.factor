@@ -1793,7 +1793,7 @@ SYMBOL: GameMidlet__sinit 0 GameMidlet__sinit set-global
                         2 jx!
                     ] when
                     jx 0 = [
-                        l_l_hashtable l_l_key l_l_currentHashtable l_l_key jm_get_1__hO__xAny jm_put_2__hOU__xAny_V drop
+                        l_l_hashtable l_l_key l_l_currentHashtable l_l_key jm_get_1__hO__xAny jm_put_2__hOU drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when

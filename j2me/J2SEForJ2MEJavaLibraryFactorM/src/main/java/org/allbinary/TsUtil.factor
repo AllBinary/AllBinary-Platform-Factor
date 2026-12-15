@@ -176,7 +176,7 @@ SYMBOL: TsUtil__sv_instance 0 TsUtil__sv_instance set-global
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_anyType l_l_anyType!
-    l_l_anyType jr_classNameOf jm_getClassLoader_0 jret! 1 jx!
+    l_l_anyType jr_classOfObject jm_getClassLoader_0 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

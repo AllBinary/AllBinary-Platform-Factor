@@ -68,16 +68,16 @@ SYMBOL: HighScoreCommandsBaseFactory__sinit 0 HighScoreCommandsBaseFactory__sini
 :: HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> l_l_index!
-    f :> l_jfirst_N69178!
+    f :> l_jfirst_N67521!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
     l_this HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS jr_alen 1 - ji l_l_index!
-    t l_jfirst_N69178!
+    t l_jfirst_N67521!
     [
-        l_jfirst_N69178 not [
+        l_jfirst_N67521 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N69178!
+        f l_jfirst_N67521!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -103,16 +103,16 @@ SYMBOL: HighScoreCommandsBaseFactory__sinit 0 HighScoreCommandsBaseFactory__sini
 :: HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand ( l_this l_p_command -- jres )
     0 :> l_l_command!
     0 :> l_l_index!
-    f :> l_jfirst_N69381!
+    f :> l_jfirst_N67724!
     0 :> jret! 0 :> jx!
     l_p_command l_l_command!
     l_this HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS jr_alen 1 - ji l_l_index!
-    t l_jfirst_N69381!
+    t l_jfirst_N67724!
     [
-        l_jfirst_N69381 not [
+        l_jfirst_N67724 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N69381!
+        f l_jfirst_N67724!
         l_l_index 0 >= not [
             2 jx!
         ] when

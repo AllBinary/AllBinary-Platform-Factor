@@ -57,7 +57,7 @@ SYMBOL: AllBinaryLayerCircularPool__sinit 0 AllBinaryLayerCircularPool__sinit se
     0 :> l_l_allbinaryLayerFactoryInterface!
     0 :> l_l_total!
     0 :> l_l_localIndex!
-    f :> l_jfirst_N66933!
+    f :> l_jfirst_N66523!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerFactoryInterface l_l_allbinaryLayerFactoryInterface!
     l_p_total l_l_total!
@@ -73,12 +73,12 @@ SYMBOL: AllBinaryLayerCircularPool__sinit 0 AllBinaryLayerCircularPool__sinit se
     ] when
     jx 0 = [
         0 l_l_localIndex!
-        t l_jfirst_N66933!
+        t l_jfirst_N66523!
         [
-            l_jfirst_N66933 not [
+            l_jfirst_N66523 not [
                 l_l_localIndex 1 + ji l_l_localIndex!
             ] when
-            f l_jfirst_N66933!
+            f l_jfirst_N66523!
             l_l_localIndex l_l_total < not [
                 2 jx!
             ] when

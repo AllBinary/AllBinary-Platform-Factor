@@ -120,7 +120,7 @@ SYMBOL: LevelLayersFinder__sv_instance 0 LevelLayersFinder__sv_instance set-glob
                 ] when
             ] when
             jx 0 = [
-                l_l_smallIntegerSingletonFactory l_l_integerCanBeNull jm_intValue_0 jm_getAt_1__hI l_l_cachedIntegerCanBeNull!
+                l_l_smallIntegerSingletonFactory l_l_integerCanBeNull jm_intValue_0 jm_getAt_1__hU l_l_cachedIntegerCanBeNull!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

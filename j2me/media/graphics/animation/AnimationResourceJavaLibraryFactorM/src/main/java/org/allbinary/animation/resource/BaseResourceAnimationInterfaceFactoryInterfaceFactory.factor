@@ -261,7 +261,7 @@ SYMBOL: BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit 0 BaseResou
     jret ;
 :: BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    StringMaker__new_0 l_this jr_classNameOf jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_SEMICOLON jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name jm_append_1__hS jm_toString_0 jret! 1 jx!
+    StringMaker__new_0 l_this jr_classOfObject jm_getName_0 jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_SEMICOLON jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_SPACE jm_append_1__hS l_this BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name jm_append_1__hS jm_toString_0 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

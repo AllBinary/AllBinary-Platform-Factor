@@ -105,7 +105,7 @@ SYMBOL: HelpPaintable__sinit 0 HelpPaintable__sinit set-global
     0 :> l_l_font!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70491!
+    f :> l_jfirst_N69596!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_l_graphics jm_getFont_0 l_l_font!
@@ -127,12 +127,12 @@ SYMBOL: HelpPaintable__sinit 0 HelpPaintable__sinit set-global
     jx 0 = [
         l_this HelpPaintable__uget_inputInfo jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N70491!
+        t l_jfirst_N69596!
         [
-            l_jfirst_N70491 not [
+            l_jfirst_N69596 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70491!
+            f l_jfirst_N69596!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -177,7 +177,7 @@ SYMBOL: HelpPaintable__sinit 0 HelpPaintable__sinit set-global
     0 :> l_l_halfWidth!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71179!
+    f :> l_jfirst_N70284!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this HelpPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -205,12 +205,12 @@ SYMBOL: HelpPaintable__sinit 0 HelpPaintable__sinit set-global
     jx 0 = [
         l_this HelpPaintable__uget_inputInfo jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N71179!
+        t l_jfirst_N70284!
         [
-            l_jfirst_N71179 not [
+            l_jfirst_N70284 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71179!
+            f l_jfirst_N70284!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

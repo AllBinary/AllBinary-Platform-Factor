@@ -79,7 +79,7 @@ SYMBOL: AllBinaryLayer__sv_TYPE 0 AllBinaryLayer__sv_TYPE set-global
     jx 0 = [
         l_this AllBinaryLayer__initFields drop
         0 l_l_localName!
-        StringMaker__new_0 l_l_name jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS TsUtil__s_getInstance_0 l_this jm_hashCode_1__hO Integer__s_toHexString_1__hI jm_append_1__hS jm_toString_0 l_l_localName!
+        StringMaker__new_0 l_l_name jm_append_1__hS CommonSeps__s_getInstance_0 jgetf_COLON jm_append_1__hS TsUtil__s_getInstance_0 l_this jm_hashCode_1__hO Integer__s_toHexString_1__hI jm_append_1__hU jm_toString_0 l_l_localName!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

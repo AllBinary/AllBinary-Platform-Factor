@@ -87,7 +87,7 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
     0 :> l_l_size!
     0 :> l_l_word!
     0 :> l_l_i!
-    f :> l_jfirst_N69269!
+    f :> l_jfirst_N67233!
     0 :> jret! 0 :> jx!
     l_p_string l_l_string!
     l_p_stringBuilder l_l_stringBuilder!
@@ -128,12 +128,12 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
     jx 0 = [
         0 l_l_word!
         0 l_l_i!
-        t l_jfirst_N69269!
+        t l_jfirst_N67233!
         [
-            l_jfirst_N69269 not [
+            l_jfirst_N67233 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N69269!
+            f l_jfirst_N67233!
             l_l_i l_l_size < not [
                 2 jx!
             ] when
@@ -144,7 +144,7 @@ SYMBOL: CamelCaseUtil__sv_instance 0 CamelCaseUtil__sv_instance set-global
                 ] when
             ] when
             jx 0 = [
-                l_l_stringValidationUtil l_l_word jm_isEmpty_1__hS 0 number= not [ l_l_word ] [ StringMaker__new_0 l_l_word 0 jm_charAt_1__hI Character__s_toUpperCase_1__hC jm_appendchar_1__hS l_l_word 1 jm_substring_1__hI jm_toLowerCase_0 jm_append_1__hS jm_toString_0 ] if l_l_word!
+                l_l_stringValidationUtil l_l_word jm_isEmpty_1__hS 0 number= not [ l_l_word ] [ StringMaker__new_0 l_l_word 0 jm_charAt_1__hI Character__s_toUpperCase_1__hU jm_appendchar_1__hS l_l_word 1 jm_substring_1__hI jm_toLowerCase_0 jm_append_1__hS jm_toString_0 ] if l_l_word!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

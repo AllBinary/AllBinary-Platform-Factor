@@ -87,7 +87,7 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
     0 :> l_l_resourceStringArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N75556!
+    f :> l_jfirst_N71432!
     0 :> jret! 0 :> jx!
     l_p_key l_l_key!
     GDResources__s_getInstance_0 l_l_gdResources!
@@ -98,12 +98,12 @@ SYMBOL: ImageCache__sv_NULL_IMAGE_CACHE 0 ImageCache__sv_NULL_IMAGE_CACHE set-gl
         l_l_gdResources jgetf_resourceStringArray l_l_resourceStringArray!
         l_l_resourceStringArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N75556!
+        t l_jfirst_N71432!
         [
-            l_jfirst_N75556 not [
+            l_jfirst_N71432 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75556!
+            f l_jfirst_N71432!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

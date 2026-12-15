@@ -83,7 +83,7 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
     0 :> l_l_gameKeyArray!
     0 :> l_l_inputFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N67387!
+    f :> l_jfirst_N67042!
     0 :> jret! 0 :> jx!
     24 jr_avec l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_DOWN suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_FIRE suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_GAME_A suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_GAME_B suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_GAME_C suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_GAME_D suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM0 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM1 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM2 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM3 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM4 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM5 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM6 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM7 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM8 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_NUM9 suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_POUND suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_KEY_STAR suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_LEFT suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_LEVEL_DOWN suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_LEVEL_UP suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_NONE suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_RIGHT suffix! l_this J2MEKeyFactory__uget_gameKeyFactory jgetf_UP suffix! jr_arrayOf l_l_gameKeyArray!
     InputFactory__s_getInstance_0 l_l_inputFactory!
@@ -92,9 +92,9 @@ SYMBOL: J2MEKeyFactory__sv_instance 0 J2MEKeyFactory__sv_instance set-global
     ] when
     jx 0 = [
         l_l_gameKeyArray jr_alen l_l_index!
-        t l_jfirst_N67387!
+        t l_jfirst_N67042!
         [
-            f l_jfirst_N67387!
+            f l_jfirst_N67042!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

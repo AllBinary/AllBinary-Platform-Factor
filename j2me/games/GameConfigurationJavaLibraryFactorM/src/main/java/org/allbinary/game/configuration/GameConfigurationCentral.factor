@@ -255,7 +255,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
                         ] when
                     ] when
                     jx 0 = [
-                        l_this GameConfigurationCentral__uget_SCALE l_l_smallIntegerSingletonFactory l_l_value Integer__s_valueOfString_1 jm_intValue_0 jm_getAt_1__hI jm_setValue_1__hU__xInteger drop
+                        l_this GameConfigurationCentral__uget_SCALE l_l_smallIntegerSingletonFactory l_l_value Integer__s_valueOfString_1 jm_intValue_0 jm_getAt_1__hU jm_setValue_1__hU__xInteger drop
                         jexc get-global 0 number= not [
                             2 jx!
                         ] when
@@ -335,7 +335,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_SCALE jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_SCALE jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -359,7 +359,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_ORIENTATION jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_ORIENTATION jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -383,7 +383,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_SENSOR_UPDATE_RATE jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_SENSOR_UPDATE_RATE jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -407,7 +407,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_VIBRATION jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_VIBRATION jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -431,7 +431,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -455,7 +455,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_COLLIDE_DAMAGE jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_COLLIDE_DAMAGE jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -479,7 +479,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -503,7 +503,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -527,7 +527,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -551,7 +551,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_CONTROL_LEVEL jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_CONTROL_LEVEL jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -575,7 +575,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_SPEED jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_SPEED jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -599,7 +599,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_MAX_GAME_OBJECTS jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_MAX_GAME_OBJECTS jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -623,7 +623,7 @@ SYMBOL: GameConfigurationCentral__sv_SINGLETON 0 GameConfigurationCentral__sv_SI
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this GameConfigurationCentral__uget_MAX_LAYERS jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this GameConfigurationCentral__uget_MAX_LAYERS jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

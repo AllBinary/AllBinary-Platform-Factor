@@ -117,16 +117,16 @@ SYMBOL: ResourceLoadingLevelFactory__sv_instance 0 ResourceLoadingLevelFactory__
 :: ResourceLoadingLevelFactory__m_getLevelString_1__pI ( l_this l_p_level -- jres )
     0 :> l_l_level!
     0 :> l_l_index!
-    f :> l_jfirst_N66737!
+    f :> l_jfirst_N66345!
     0 :> jret! 0 :> jx!
     l_p_level l_l_level!
     0 l_l_index!
-    t l_jfirst_N66737!
+    t l_jfirst_N66345!
     [
-        l_jfirst_N66737 not [
+        l_jfirst_N66345 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N66737!
+        f l_jfirst_N66345!
         l_l_index l_this ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY jr_alen < not [
             2 jx!
         ] when

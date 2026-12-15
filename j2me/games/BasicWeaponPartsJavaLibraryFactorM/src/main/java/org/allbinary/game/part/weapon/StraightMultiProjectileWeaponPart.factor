@@ -109,7 +109,7 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
     0 :> l_l_increment!
     0 :> l_l_next!
     0 :> l_l_index!
-    f :> l_jfirst_N74369!
+    f :> l_jfirst_N67156!
     0 :> jret! 0 :> jx!
     l_p_allbinaryLayerManager l_l_allbinaryLayerManager!
     l_p_angle l_l_angle!
@@ -148,24 +148,24 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
         l_l_reducedWidth l_this StraightMultiProjectileWeaponPart__uget_total 1 - ji jidiv l_l_increment!
         0 l_l_halfWidth - ji l_l_next!
         0 l_l_index!
-        t l_jfirst_N74369!
+        t l_jfirst_N67156!
         [
-            l_jfirst_N74369 not [
+            l_jfirst_N67156 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N74369!
+            f l_jfirst_N67156!
             l_l_index l_this StraightMultiProjectileWeaponPart__uget_total < not [
                 2 jx!
             ] when
             jx 0 = [
-                l_l_next l_this StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable l_l_angle jm_sin_1__hI * jw l_l_sine!
+                l_l_next l_this StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable l_l_angle jm_sin_1__hI * ji l_l_sine!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
             ] when
             jx 0 = [
                 l_l_sine l_this StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable jgetf_SCALE jldiv ji l_l_beamX!
-                l_l_next l_this StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable l_l_angle jm_cos_1__hI * jw l_l_cosine!
+                l_l_next l_this StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable l_l_angle jm_cos_1__hI * ji l_l_cosine!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -178,7 +178,7 @@ SYMBOL: StraightMultiProjectileWeaponPart__sinit 0 StraightMultiProjectileWeapon
                 ] when
             ] when
             jx 0 = [
-                l_l_allbinaryLayerManager l_l_weaponLayer jr_strOf jm_append_1 drop
+                l_l_allbinaryLayerManager l_l_weaponLayer jm_append_1__hO__xWeaponLayer drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

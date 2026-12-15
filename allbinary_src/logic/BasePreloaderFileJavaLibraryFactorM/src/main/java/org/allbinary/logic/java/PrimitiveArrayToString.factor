@@ -56,7 +56,7 @@ SYMBOL: PrimitiveArrayToString__sinit 0 PrimitiveArrayToString__sinit set-global
     0 :> l_l_floats!
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N66068!
+    f :> l_jfirst_N65787!
     0 :> jret! 0 :> jx!
     PrimitiveArrayToString__clinit drop
     l_p_floats l_l_floats!
@@ -66,12 +66,12 @@ SYMBOL: PrimitiveArrayToString__sinit 0 PrimitiveArrayToString__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N66068!
+        t l_jfirst_N65787!
         [
-            l_jfirst_N66068 not [
+            l_jfirst_N65787 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N66068!
+            f l_jfirst_N65787!
             l_l_index l_l_floats jr_alen < not [
                 2 jx!
             ] when

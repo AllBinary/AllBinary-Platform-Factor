@@ -88,7 +88,7 @@ SYMBOL: MotionGestureToMotionGestureActionAssociation__sinit 0 MotionGestureToMo
     0 :> l_l_aList!
     0 :> l_l_size!
     0 :> l_l_i!
-    f :> l_jfirst_N67100!
+    f :> l_jfirst_N66750!
     0 :> jret! 0 :> jx!
     l_p_aList l_l_aList!
     l_l_aList jm_size_0 l_l_size!
@@ -102,12 +102,12 @@ SYMBOL: MotionGestureToMotionGestureActionAssociation__sinit 0 MotionGestureToMo
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_i!
-        t l_jfirst_N67100!
+        t l_jfirst_N66750!
         [
-            l_jfirst_N67100 not [
+            l_jfirst_N66750 not [
                 l_l_i 1 - ji l_l_i!
             ] when
-            f l_jfirst_N67100!
+            f l_jfirst_N66750!
             l_l_i 0 >= not [
                 2 jx!
             ] when

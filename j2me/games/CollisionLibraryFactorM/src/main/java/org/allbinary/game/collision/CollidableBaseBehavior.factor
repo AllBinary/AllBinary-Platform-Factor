@@ -87,7 +87,7 @@ SYMBOL: CollidableBaseBehavior__sinit 0 CollidableBaseBehavior__sinit set-global
     0 ;
 :: CollidableBaseBehavior__m_getName_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this jr_classNameOf jret! 1 jx!
+    l_this jr_classOfObject jm_getName_0 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -112,7 +112,7 @@ SYMBOL: CollidableBaseBehavior__sinit 0 CollidableBaseBehavior__sinit set-global
     0 :> jret! 0 :> jx!
     l_p_ownerLayer l_l_ownerLayer!
     l_p_allbinaryCollidableLayer l_l_allbinaryCollidableLayer!
-    StringMaker__new_0 l_this CollidableBaseBehavior__uget_commonStrings jgetf_NOT_IMPLEMENTED jm_append_1__hS CommonLabels__s_getInstance_0 jgetf_COLON_SEP jm_append_1__hS l_this jr_classNameOf jm_append_1__hS jm_toString_0 Exception__new_1 jthrow drop
+    StringMaker__new_0 l_this CollidableBaseBehavior__uget_commonStrings jgetf_NOT_IMPLEMENTED jm_append_1__hS CommonLabels__s_getInstance_0 jgetf_COLON_SEP jm_append_1__hS l_this jr_classOfObject jm_getName_0 jm_append_1__hS jm_toString_0 Exception__new_1 jthrow drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

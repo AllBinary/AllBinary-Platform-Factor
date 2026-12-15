@@ -274,7 +274,7 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
     0 :> l_l_stringMaker!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N73413!
+    f :> l_jfirst_N70357!
     0 :> jret! 0 :> jx!
     l_p_stringArray l_l_stringArray!
     StringMaker__new_0 l_l_stringMaker!
@@ -284,12 +284,12 @@ SYMBOL: SimpleFileUtil__sv_instance 0 SimpleFileUtil__sv_instance set-global
     jx 0 = [
         l_l_stringArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N73413!
+        t l_jfirst_N70357!
         [
-            l_jfirst_N73413 not [
+            l_jfirst_N70357 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73413!
+            f l_jfirst_N70357!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

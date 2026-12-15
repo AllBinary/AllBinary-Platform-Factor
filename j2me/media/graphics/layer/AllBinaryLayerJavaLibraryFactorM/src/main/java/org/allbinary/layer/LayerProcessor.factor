@@ -105,7 +105,7 @@ SYMBOL: LayerProcessor__sinit 0 LayerProcessor__sinit set-global
     0 :> l_l_layerManager!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69940!
+    f :> l_jfirst_N71867!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this jm_getLayerManager_0 l_l_layerManager!
@@ -120,12 +120,12 @@ SYMBOL: LayerProcessor__sinit 0 LayerProcessor__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69940!
+        t l_jfirst_N71867!
         [
-            l_jfirst_N69940 not [
+            l_jfirst_N71867 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69940!
+            f l_jfirst_N71867!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

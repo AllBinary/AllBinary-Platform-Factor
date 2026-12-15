@@ -277,13 +277,13 @@ SYMBOL: CompoundIndexedAnimation__sinit 0 CompoundIndexedAnimation__sinit set-gl
 :: CompoundIndexedAnimation__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_index!
-    f :> l_jfirst_N70214!
+    f :> l_jfirst_N69623!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_this CompoundIndexedAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N70214!
+    t l_jfirst_N69623!
     [
-        f l_jfirst_N70214!
+        f l_jfirst_N69623!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

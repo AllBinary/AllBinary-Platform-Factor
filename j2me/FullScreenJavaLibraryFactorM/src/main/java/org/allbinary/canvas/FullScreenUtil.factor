@@ -156,7 +156,7 @@ SYMBOL: FullScreenUtil__sv_instance 0 FullScreenUtil__sv_instance set-global
     0 :> l_l_fullScreenInterface!
     0 :> jret! 0 :> jx!
     l_p_fullScreenInterface l_l_fullScreenInterface!
-    l_this l_l_fullScreenInterface jm_isFullScreenMode_0 jm_isScreenChange_1__hZ jret! 1 jx!
+    l_this l_l_fullScreenInterface jm_isFullScreenMode_0 jm_isScreenChange_1__hU jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

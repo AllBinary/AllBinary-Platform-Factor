@@ -180,9 +180,9 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     0 :> l_l_input!
     0 :> l_l_size2!
     0 :> l_l_index!
-    f :> l_jfirst_N73813!
+    f :> l_jfirst_N72412!
     0 :> l_l_index2!
-    f :> l_jfirst_N74608!
+    f :> l_jfirst_N73207!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_l_graphics jm_getFont_0 l_l_font!
@@ -252,12 +252,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 l_l_input!
         0 l_l_size2!
         0 l_l_index!
-        t l_jfirst_N73813!
+        t l_jfirst_N72412!
         [
-            l_jfirst_N73813 not [
+            l_jfirst_N72412 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73813!
+            f l_jfirst_N72412!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -335,12 +335,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N74608!
+                t l_jfirst_N73207!
                 [
-                    l_jfirst_N74608 not [
+                    l_jfirst_N73207 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N74608!
+                    f l_jfirst_N73207!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when
@@ -429,10 +429,10 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     0 :> l_l_gameKey!
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N76295!
+    f :> l_jfirst_N74894!
     0 :> l_l_size2!
     0 :> l_l_index2!
-    f :> l_jfirst_N76523!
+    f :> l_jfirst_N75122!
     0 :> l_l_indexOfSelectedInput!
     0 :> jret! 0 :> jx!
     l_p_selectedGameKey l_l_selectedGameKey!
@@ -483,12 +483,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 l_l_gameKey!
         0 l_l_list!
         0 l_l_index!
-        t l_jfirst_N76295!
+        t l_jfirst_N74894!
         [
-            l_jfirst_N76295 not [
+            l_jfirst_N74894 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N76295!
+            f l_jfirst_N74894!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -524,12 +524,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N76523!
+                t l_jfirst_N75122!
                 [
-                    l_jfirst_N76523 not [
+                    l_jfirst_N75122 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N76523!
+                    f l_jfirst_N75122!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when
@@ -634,7 +634,7 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     0 :> l_l_key!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N77712!
+    f :> l_jfirst_N76311!
     0 :> jret! 0 :> jx!
     l_p_keyList l_l_keyList!
     StringMaker__new_0 l_l_stringBuffer!
@@ -650,12 +650,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N77712!
+        t l_jfirst_N76311!
         [
-            l_jfirst_N77712 not [
+            l_jfirst_N76311 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77712!
+            f l_jfirst_N76311!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -720,9 +720,9 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
     0 :> l_l_sep!
     0 :> l_l_beginWidth!
     0 :> l_l_index!
-    f :> l_jfirst_N78746!
+    f :> l_jfirst_N77345!
     0 :> l_l_index2!
-    f :> l_jfirst_N79208!
+    f :> l_jfirst_N77807!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this InputMappingHelpPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -759,12 +759,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
         0 l_l_sep!
         0 l_l_beginWidth!
         0 l_l_index!
-        t l_jfirst_N78746!
+        t l_jfirst_N77345!
         [
-            l_jfirst_N78746 not [
+            l_jfirst_N77345 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N78746!
+            f l_jfirst_N77345!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -814,12 +814,12 @@ SYMBOL: InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND 0 InputMappingHe
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N79208!
+                t l_jfirst_N77807!
                 [
-                    l_jfirst_N79208 not [
+                    l_jfirst_N77807 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N79208!
+                    f l_jfirst_N77807!
                     l_l_index2 l_l_size2 < not [
                         2 jx!
                     ] when

@@ -84,6 +84,7 @@ SYMBOL: GameOptionsFormFactory__sv_instance 0 GameOptionsFormFactory__sv_instanc
     0 :> l_l_title!
     0 :> l_l_backgrounBasicColor!
     0 :> l_l_foregroundBasicColor!
+    0 :> l_jreturn_N71873!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -92,7 +93,13 @@ SYMBOL: GameOptionsFormFactory__sv_instance 0 GameOptionsFormFactory__sv_instanc
     l_p_backgrounBasicColor l_l_backgrounBasicColor!
     l_p_foregroundBasicColor l_l_foregroundBasicColor!
     [
-        l_l_commandListener l_l_title l_l_backgrounBasicColor l_l_foregroundBasicColor GameOptionsForm__new_4 jret! 1 jx!
+        l_l_commandListener l_l_title l_l_backgrounBasicColor l_l_foregroundBasicColor GameOptionsForm__new_4 l_jreturn_N71873!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N71873 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

@@ -106,17 +106,17 @@ SYMBOL: PrimitiveLongSingleton__sv_instance 0 PrimitiveLongSingleton__sv_instanc
     0 :> l_l_numberAsChar!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N66717!
+    f :> l_jfirst_N66384!
     0 :> jret! 0 :> jx!
     l_p_numberAsChar l_l_numberAsChar!
     l_this PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N66717!
+    t l_jfirst_N66384!
     [
-        l_jfirst_N66717 not [
+        l_jfirst_N66384 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N66717!
+        f l_jfirst_N66384!
         l_l_index l_l_size < not [
             2 jx!
         ] when

@@ -132,7 +132,7 @@ SYMBOL: FeaturedResourceFactory__sinit 0 FeaturedResourceFactory__sinit set-glob
     0 :> l_l_level!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68986!
+    f :> l_jfirst_N68103!
     0 :> l_l_featureInterface!
     0 :> l_l_isLoadingLevel!
     0 :> l_l_isFeature!
@@ -147,12 +147,12 @@ SYMBOL: FeaturedResourceFactory__sinit 0 FeaturedResourceFactory__sinit set-glob
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N68986!
+        t l_jfirst_N68103!
         [
-            l_jfirst_N68986 not [
+            l_jfirst_N68103 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68986!
+            f l_jfirst_N68103!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

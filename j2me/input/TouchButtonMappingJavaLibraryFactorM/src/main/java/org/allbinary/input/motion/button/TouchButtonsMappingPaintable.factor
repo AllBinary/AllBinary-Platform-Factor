@@ -132,9 +132,9 @@ SYMBOL: TouchButtonsMappingPaintable__sinit 0 TouchButtonsMappingPaintable__sini
     0 :> l_l_cellPositionFactory!
     0 :> l_l_commonButtons!
     0 :> l_l_index!
-    f :> l_jfirst_N70404!
+    f :> l_jfirst_N69144!
     0 :> l_l_rowIndex!
-    f :> l_jfirst_N70412!
+    f :> l_jfirst_N69152!
     0 :> jret! 0 :> jx!
     l_this TouchButtonsMappingPaintable__uget_touchButtonLocationHelper jm_getTotalColumns_0 l_l_totalColumns!
     jexc get-global 0 number= not [
@@ -166,23 +166,23 @@ SYMBOL: TouchButtonsMappingPaintable__sinit 0 TouchButtonsMappingPaintable__sini
     ] when
     jx 0 = [
         l_l_totalColumns 1 - ji l_l_index!
-        t l_jfirst_N70404!
+        t l_jfirst_N69144!
         [
-            l_jfirst_N70404 not [
+            l_jfirst_N69144 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N70404!
+            f l_jfirst_N69144!
             l_l_index 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
                 l_l_totalRows 1 - ji l_l_rowIndex!
-                t l_jfirst_N70412!
+                t l_jfirst_N69152!
                 [
-                    l_jfirst_N70412 not [
+                    l_jfirst_N69152 not [
                         l_l_rowIndex 1 - ji l_l_rowIndex!
                     ] when
-                    f l_jfirst_N70412!
+                    f l_jfirst_N69152!
                     l_l_rowIndex 0 >= not [
                         2 jx!
                     ] when
@@ -216,9 +216,9 @@ SYMBOL: TouchButtonsMappingPaintable__sinit 0 TouchButtonsMappingPaintable__sini
     0 :> l_l_totalColumns!
     0 :> l_l_totalRows!
     0 :> l_l_index!
-    f :> l_jfirst_N70909!
+    f :> l_jfirst_N69649!
     0 :> l_l_rowIndex!
-    f :> l_jfirst_N70917!
+    f :> l_jfirst_N69657!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this TouchButtonsMappingPaintable__uget_touchButtonLocationHelper jm_getTotalColumns_0 l_l_totalColumns!
@@ -233,23 +233,23 @@ SYMBOL: TouchButtonsMappingPaintable__sinit 0 TouchButtonsMappingPaintable__sini
     ] when
     jx 0 = [
         l_l_totalColumns 1 - ji l_l_index!
-        t l_jfirst_N70909!
+        t l_jfirst_N69649!
         [
-            l_jfirst_N70909 not [
+            l_jfirst_N69649 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N70909!
+            f l_jfirst_N69649!
             l_l_index 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
                 l_l_totalRows 1 - ji l_l_rowIndex!
-                t l_jfirst_N70917!
+                t l_jfirst_N69657!
                 [
-                    l_jfirst_N70917 not [
+                    l_jfirst_N69657 not [
                         l_l_rowIndex 1 - ji l_l_rowIndex!
                     ] when
-                    f l_jfirst_N70917!
+                    f l_jfirst_N69657!
                     l_l_rowIndex 0 >= not [
                         2 jx!
                     ] when

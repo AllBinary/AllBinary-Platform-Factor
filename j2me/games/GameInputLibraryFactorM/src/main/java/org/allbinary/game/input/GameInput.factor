@@ -139,14 +139,14 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
     0 :> l_l_list!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N69046!
+    f :> l_jfirst_N67890!
     0 :> jret! 0 :> jx!
     l_this GameInput__uget_gameKeyEventList l_l_list!
     0 l_l_gameKeyEvent!
     l_l_list jm_size_0 l_l_index!
-    t l_jfirst_N69046!
+    t l_jfirst_N67890!
     [
-        f l_jfirst_N69046!
+        f l_jfirst_N67890!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -178,10 +178,10 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69389!
+    f :> l_jfirst_N68233!
     0 :> l_l_anyType!
     0 :> l_l_index2!
-    f :> l_jfirst_N69452!
+    f :> l_jfirst_N68296!
     0 :> jret! 0 :> jx!
     l_this GameInput__uget_removalGameKeyEventList l_l_removeList!
     l_this GameInput__uget_gameKeyEventList l_l_list!
@@ -191,12 +191,12 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69389!
+        t l_jfirst_N68233!
         [
-            l_jfirst_N69389 not [
+            l_jfirst_N68233 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69389!
+            f l_jfirst_N68233!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -208,9 +208,9 @@ SYMBOL: GameInput__sinit 0 GameInput__sinit set-global
             ] when
             jx 0 = [
                 l_l_list jm_size_0 l_l_index2!
-                t l_jfirst_N69452!
+                t l_jfirst_N68296!
                 [
-                    f l_jfirst_N69452!
+                    f l_jfirst_N68296!
                     l_l_index2 1 - ji dup l_l_index2! 0 >= not [
                         2 jx!
                     ] when

@@ -71,6 +71,7 @@ SYMBOL: BasicNeededTouchButtonsBuilder__sinit 0 BasicNeededTouchButtonsBuilder__
     0 :> l_l_DOWN!
     0 :> l_l_LEFT!
     0 :> l_l_RIGHT!
+    0 :> l_jreturn_N69284!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -157,7 +158,13 @@ SYMBOL: BasicNeededTouchButtonsBuilder__sinit 0 BasicNeededTouchButtonsBuilder__
             ] when
         ] when
         jx 0 = [
-            l_l_list jret! 1 jx!
+            l_l_list l_jreturn_N69284!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N69284 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

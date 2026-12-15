@@ -97,8 +97,8 @@ SYMBOL: PreLogUtil__sv_LOG_SUCCESS 0 PreLogUtil__sv_LOG_SUCCESS set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_anyType jr_classNameOf 0 number= not [
-            l_l_anyType jr_classNameOf jr_newString1 l_l_className!
+        l_l_anyType jr_classOfObject jm_getName_0 0 number= not [
+            l_l_anyType jr_classOfObject jm_getName_0 jr_newString1 l_l_className!
             jexc get-global 0 number= not [
                 0 jret! 1 jx!
             ] when

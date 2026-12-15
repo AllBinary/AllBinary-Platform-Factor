@@ -85,7 +85,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
     0 :> l_l_gameKey!
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N69665!
+    f :> l_jfirst_N69264!
     0 :> jret! 0 :> jx!
     l_p_selectedGameKey l_l_selectedGameKey!
     l_p_selectedInput l_l_selectedInput!
@@ -112,12 +112,12 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
         0 l_l_gameKey!
         0 l_l_list!
         0 l_l_index!
-        t l_jfirst_N69665!
+        t l_jfirst_N69264!
         [
-            l_jfirst_N69665 not [
+            l_jfirst_N69264 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69665!
+            f l_jfirst_N69264!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -175,7 +175,7 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
     0 :> l_l_key!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70340!
+    f :> l_jfirst_N69939!
     0 :> jret! 0 :> jx!
     l_p_keyList l_l_keyList!
     CommonSeps__s_getInstance_0 l_l_commonSeps!
@@ -198,12 +198,12 @@ SYMBOL: BasicInputMappingHelpPaintable__sinit 0 BasicInputMappingHelpPaintable__
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N70340!
+        t l_jfirst_N69939!
         [
-            l_jfirst_N70340 not [
+            l_jfirst_N69939 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70340!
+            f l_jfirst_N69939!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

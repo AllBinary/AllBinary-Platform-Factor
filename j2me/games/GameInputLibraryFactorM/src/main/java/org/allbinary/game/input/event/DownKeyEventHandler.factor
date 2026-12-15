@@ -115,7 +115,7 @@ SYMBOL: DownKeyEventHandler__sv_instanceArray 0 DownKeyEventHandler__sv_instance
     jret ;
 :: DownKeyEventHandler__m_removeAllListeners_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67451!
+    f :> l_jfirst_N67125!
     0 :> jret! 0 :> jx!
     l_this DownKeyEventHandlerBase__m_removeAllListeners_0 drop
     jexc get-global 0 number= not [
@@ -123,12 +123,12 @@ SYMBOL: DownKeyEventHandler__sv_instanceArray 0 DownKeyEventHandler__sv_instance
     ] when
     jx 0 = [
         DownKeyEventHandler__sget_instanceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67451!
+        t l_jfirst_N67125!
         [
-            l_jfirst_N67451 not [
+            l_jfirst_N67125 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67451!
+            f l_jfirst_N67125!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -151,7 +151,7 @@ SYMBOL: DownKeyEventHandler__sv_instanceArray 0 DownKeyEventHandler__sv_instance
 :: DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N67652!
+    f :> l_jfirst_N67326!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_this l_l_eventListenerInterface DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
@@ -160,12 +160,12 @@ SYMBOL: DownKeyEventHandler__sv_instanceArray 0 DownKeyEventHandler__sv_instance
     ] when
     jx 0 = [
         DownKeyEventHandler__sget_instanceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67652!
+        t l_jfirst_N67326!
         [
-            l_jfirst_N67652 not [
+            l_jfirst_N67326 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67652!
+            f l_jfirst_N67326!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -188,7 +188,7 @@ SYMBOL: DownKeyEventHandler__sv_instanceArray 0 DownKeyEventHandler__sv_instance
 :: DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N67884!
+    f :> l_jfirst_N67558!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_this l_l_eventListenerInterface DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface drop
@@ -197,12 +197,12 @@ SYMBOL: DownKeyEventHandler__sv_instanceArray 0 DownKeyEventHandler__sv_instance
     ] when
     jx 0 = [
         DownKeyEventHandler__sget_instanceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67884!
+        t l_jfirst_N67558!
         [
-            l_jfirst_N67884 not [
+            l_jfirst_N67558 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67884!
+            f l_jfirst_N67558!
             l_l_index 0 >= not [
                 2 jx!
             ] when

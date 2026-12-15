@@ -128,7 +128,7 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
 :: ThreadPool__m_init_0 ( l_this -- jres )
     0 :> l_l_pooledThread!
     0 :> l_l_i!
-    f :> l_jfirst_N70721!
+    f :> l_jfirst_N68003!
     0 :> jret! 0 :> jx!
     l_this ThreadPool__uget_isAlive 0 number= not not [
         l_this 1 ThreadPool__uset_isAlive drop
@@ -139,12 +139,12 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
         jx 0 = [
             0 l_l_pooledThread!
             0 l_l_i!
-            t l_jfirst_N70721!
+            t l_jfirst_N68003!
             [
-                l_jfirst_N70721 not [
+                l_jfirst_N68003 not [
                     l_l_i 1 + ji l_l_i!
                 ] when
-                f l_jfirst_N70721!
+                f l_jfirst_N68003!
                 l_l_i l_this ThreadPool__uget_numThreads < not [
                     2 jx!
                 ] when
@@ -193,7 +193,7 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
     0 :> l_l_runnable!
     0 :> l_l_lowerPriorityRunnable!
     0 :> l_l_index!
-    f :> l_jfirst_N71167!
+    f :> l_jfirst_N68449!
     0 :> jret! 0 :> jx!
     l_p_task l_l_task!
     l_this ThreadPool__uget_isAlive 0 number= not not [
@@ -212,12 +212,12 @@ SYMBOL: ThreadPool__sv_NORMAL_PRIORITY 0 ThreadPool__sv_NORMAL_PRIORITY set-glob
                 0 l_l_runnable!
                 l_this ThreadPool__uget_threadObjectUtil jgetf_NULL_PRIORITY_RUNNABLE l_l_lowerPriorityRunnable!
                 0 l_l_index!
-                t l_jfirst_N71167!
+                t l_jfirst_N68449!
                 [
-                    l_jfirst_N71167 not [
+                    l_jfirst_N68449 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N71167!
+                    f l_jfirst_N68449!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

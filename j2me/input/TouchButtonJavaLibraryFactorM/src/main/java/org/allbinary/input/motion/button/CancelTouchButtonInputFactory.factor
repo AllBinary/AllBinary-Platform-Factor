@@ -66,7 +66,7 @@ SYMBOL: CancelTouchButtonInputFactory__sv_instance 0 CancelTouchButtonInputFacto
 :: CancelTouchButtonInputFactory__init_0 ( l_this -- jres )
     0 :> l_l_basicTouchInputFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N67580!
+    f :> l_jfirst_N67159!
     0 :> jret! 0 :> jx!
     l_this Object__init_0 drop
     jexc get-global 0 number= not [
@@ -81,12 +81,12 @@ SYMBOL: CancelTouchButtonInputFactory__sv_instance 0 CancelTouchButtonInputFacto
     ] when
     jx 0 = [
         l_this CancelTouchButtonInputFactory__uget_cancelInputArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67580!
+        t l_jfirst_N67159!
         [
-            l_jfirst_N67580 not [
+            l_jfirst_N67159 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67580!
+            f l_jfirst_N67159!
             l_l_index 0 >= not [
                 2 jx!
             ] when

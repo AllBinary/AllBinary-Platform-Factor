@@ -72,7 +72,7 @@ SYMBOL: BasicPaintablesCanvas__sinit 0 BasicPaintablesCanvas__sinit set-global
 :: BasicPaintablesCanvas__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N79104!
+    f :> l_jfirst_N85173!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this BasicPaintablesCanvas__uget_colorFillPaintable l_l_graphics jm_paint_1__hO__xGraphics drop
@@ -87,12 +87,12 @@ SYMBOL: BasicPaintablesCanvas__sinit 0 BasicPaintablesCanvas__sinit set-global
     ] when
     jx 0 = [
         l_this BasicPaintablesCanvas__uget_paintableArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N79104!
+        t l_jfirst_N85173!
         [
-            l_jfirst_N79104 not [
+            l_jfirst_N85173 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N79104!
+            f l_jfirst_N85173!
             l_l_index 0 >= not [
                 2 jx!
             ] when

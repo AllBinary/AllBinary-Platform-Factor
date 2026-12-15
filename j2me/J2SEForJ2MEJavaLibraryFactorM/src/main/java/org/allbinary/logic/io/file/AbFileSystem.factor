@@ -151,8 +151,9 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
     0 :> l_l_closeable!
     0 :> l_l_idFile!
     0 :> l_l_size!
+    0 :> l_jreturn_N68642!
     0 :> l_l_e!
-    0 :> l_jsave_N70581!
+    0 :> l_jsave_N68437!
     0 :> jret! 0 :> jx!
     l_p_fileName l_l_fileName!
     l_p_bytes l_l_bytes!
@@ -175,7 +176,13 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
             ] when
             jx 0 = [
                 l_l_size 0 > [
-                    l_l_bytes 0 l_l_size jr_newString3 jret! 1 jx!
+                    l_l_bytes 0 l_l_size jr_newString3 l_jreturn_N68642!
+                    jexc get-global 0 number= not [
+                        2 jx!
+                    ] when
+                    jx 0 = [
+                        l_jreturn_N68642 jret! 1 jx!
+                    ] when
                 ] when
             ] when
             jx 0 = [
@@ -195,7 +202,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N70581!
+        jexc get-global l_jsave_N68437!
         0 jexc set-global
         l_this l_l_closeable jm_close_1__hO__xAny drop
         jexc get-global 0 number= not [
@@ -203,7 +210,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N70581 jexc set-global
+                l_jsave_N68437 jexc set-global
             ] when
         ] when
     ] when
@@ -222,6 +229,7 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
 :: AbFileSystem__m_close_1__pO__xAny ( l_this l_p_closeable -- jres )
     0 :> l_l_closeable!
     0 :> l_l_inputStream!
+    0 :> l_jreturn_N69009!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_closeable l_l_closeable!
@@ -234,7 +242,13 @@ SYMBOL: AbFileSystem__sv_instance 0 AbFileSystem__sv_instance set-global
             ] when
         ] when
         jx 0 = [
-            1 jret! 1 jx!
+            1 l_jreturn_N69009!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N69009 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

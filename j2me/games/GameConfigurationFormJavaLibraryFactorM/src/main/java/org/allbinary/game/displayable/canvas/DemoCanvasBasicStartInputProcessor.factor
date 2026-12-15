@@ -62,7 +62,7 @@ SYMBOL: DemoCanvasBasicStartInputProcessor__sinit 0 DemoCanvasBasicStartInputPro
     0 :> l_l_size!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N76820!
+    f :> l_jfirst_N82994!
     0 :> jret! 0 :> jx!
     l_this jm_getGameKeyEventList_0 l_l_list!
     jexc get-global 0 number= not [
@@ -77,12 +77,12 @@ SYMBOL: DemoCanvasBasicStartInputProcessor__sinit 0 DemoCanvasBasicStartInputPro
     jx 0 = [
         0 l_l_gameKeyEvent!
         0 l_l_index!
-        t l_jfirst_N76820!
+        t l_jfirst_N82994!
         [
-            l_jfirst_N76820 not [
+            l_jfirst_N82994 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N76820!
+            f l_jfirst_N82994!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

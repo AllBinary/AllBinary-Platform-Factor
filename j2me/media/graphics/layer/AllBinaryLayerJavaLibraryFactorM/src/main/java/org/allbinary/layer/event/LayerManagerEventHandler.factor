@@ -142,15 +142,15 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
 :: LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N68378!
+    f :> l_jfirst_N67938!
     0 :> l_l_layerManagerEventListener!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this LayerManagerEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N68378!
+    t l_jfirst_N67938!
     [
-        f l_jfirst_N68378!
+        f l_jfirst_N67938!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -203,7 +203,7 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
 :: LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N68870!
+    f :> l_jfirst_N68430!
     0 :> l_l_layerManagerEventListener!
     0 :> l_l_e!
     0 :> l_l_eventListenerInterfaceList!
@@ -213,9 +213,9 @@ SYMBOL: LayerManagerEventHandler__sv_instance 0 LayerManagerEventHandler__sv_ins
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this LayerManagerEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N68870!
+    t l_jfirst_N68430!
     [
-        f l_jfirst_N68870!
+        f l_jfirst_N68430!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

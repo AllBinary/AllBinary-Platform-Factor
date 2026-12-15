@@ -112,8 +112,9 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
     0 :> l_l_pointFactory!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69311!
+    f :> l_jfirst_N68043!
     0 :> l_l_newPoints!
+    0 :> l_jreturn_N68474!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -143,12 +144,12 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
         jx 0 = [
             l_l_points jr_alen l_l_size!
             0 l_l_index!
-            t l_jfirst_N69311!
+            t l_jfirst_N68043!
             [
-                l_jfirst_N69311 not [
+                l_jfirst_N68043 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N69311!
+                f l_jfirst_N68043!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -186,7 +187,13 @@ SYMBOL: VectorRotationGenerator__sv_instance 0 VectorRotationGenerator__sv_insta
             ] when
         ] when
         jx 0 = [
-            l_l_newPoints jret! 1 jx!
+            l_l_newPoints l_jreturn_N68474!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N68474 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

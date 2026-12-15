@@ -119,15 +119,15 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
     jret ;
 :: InputToGameKeyMapping__m_clear_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N75587!
+    f :> l_jfirst_N81598!
     0 :> jret! 0 :> jx!
     l_this InputToGameKeyMapping__uget_platformToGameKeyMapping jr_alen 1 - ji l_l_index!
-    t l_jfirst_N75587!
+    t l_jfirst_N81598!
     [
-        l_jfirst_N75587 not [
+        l_jfirst_N81598 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N75587!
+        f l_jfirst_N81598!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -165,17 +165,17 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
 :: InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping ( l_this l_p_inputToGameKeyMapping -- jres )
     0 :> l_l_inputToGameKeyMapping!
     0 :> l_l_index!
-    f :> l_jfirst_N75823!
+    f :> l_jfirst_N81834!
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
     l_l_inputToGameKeyMapping jm_getMaxMappable_0 1 - ji l_l_index!
-    t l_jfirst_N75823!
+    t l_jfirst_N81834!
     [
-        l_jfirst_N75823 not [
+        l_jfirst_N81834 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N75823!
+        f l_jfirst_N81834!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -206,18 +206,18 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
     0 :> l_l_input!
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N76142!
+    f :> l_jfirst_N82153!
     0 :> l_l_mappedToInput!
     0 :> jret! 0 :> jx!
     l_p_input l_l_input!
     l_p_list l_l_list!
     l_l_list jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N76142!
+    t l_jfirst_N82153!
     [
-        l_jfirst_N76142 not [
+        l_jfirst_N82153 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N76142!
+        f l_jfirst_N82153!
         l_l_index 0 >= not [
             2 jx!
         ] when
@@ -323,7 +323,7 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
     0 :> l_l_list!
     0 :> l_l_inputFactory!
     0 :> l_l_index!
-    f :> l_jfirst_N77256!
+    f :> l_jfirst_N83267!
     0 :> l_l_input!
     0 :> jret! 0 :> jx!
     l_p_id l_l_id!
@@ -339,12 +339,12 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N77256!
+        t l_jfirst_N83267!
         [
-            l_jfirst_N77256 not [
+            l_jfirst_N83267 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N77256!
+            f l_jfirst_N83267!
             l_l_index l_this InputToGameKeyMapping__uget_platformToGameKeyMapping jr_alen < not [
                 2 jx!
             ] when
@@ -419,15 +419,15 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
     0 :> l_l_nextKey!
     0 :> l_l_smallestKey!
     0 :> l_l_index!
-    f :> l_jfirst_N78165!
+    f :> l_jfirst_N84176!
     0 :> jret! 0 :> jx!
     l_p_canvas l_l_canvas!
     0 l_l_nextKey!
     0 l_l_smallestKey!
     l_this InputToGameKeyMapping__uget_mappedGameKeys jr_alen l_l_index!
-    t l_jfirst_N78165!
+    t l_jfirst_N84176!
     [
-        f l_jfirst_N78165!
+        f l_jfirst_N84176!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -459,8 +459,8 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
     0 :> l_l_negativePlatformToGameKeyMapping!
     0 :> l_l_smallestKey!
     0 :> l_l_index!
-    f :> l_jfirst_N78690!
-    f :> l_jfirst_N78840!
+    f :> l_jfirst_N84701!
+    f :> l_jfirst_N84851!
     0 :> l_l_t!
     0 :> jret! 0 :> jx!
     l_p_canvas l_l_canvas!
@@ -487,9 +487,9 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
                 ] when
                 jx 0 = [
                     l_l_negativePlatformToGameKeyMapping jr_alen l_l_index!
-                    t l_jfirst_N78690!
+                    t l_jfirst_N84701!
                     [
-                        f l_jfirst_N78690!
+                        f l_jfirst_N84701!
                         l_l_index 1 - ji dup l_l_index! 0 >= not [
                             2 jx!
                         ] when
@@ -512,9 +512,9 @@ SYMBOL: InputToGameKeyMapping__sv_instance 0 InputToGameKeyMapping__sv_instance 
         ] when
         jx 0 = [
             l_this InputToGameKeyMapping__uget_mappedGameKeys jr_alen l_l_index!
-            t l_jfirst_N78840!
+            t l_jfirst_N84851!
             [
-                f l_jfirst_N78840!
+                f l_jfirst_N84851!
                 l_l_index 1 - ji dup l_l_index! 0 >= not [
                     2 jx!
                 ] when

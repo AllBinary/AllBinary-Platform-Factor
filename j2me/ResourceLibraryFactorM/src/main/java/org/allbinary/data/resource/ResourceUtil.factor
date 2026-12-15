@@ -106,7 +106,7 @@ SYMBOL: ResourceUtil__sv_instance 0 ResourceUtil__sv_instance set-global
     0 :> l_l_classLoader!
     0 :> jret! 0 :> jx!
     l_p_classLoader l_l_classLoader!
-    l_this ResourceUtil__uget_logUtil StringMaker__new_0 "Resource Loader: " jr_str jm_append_1__hS l_l_classLoader jr_classNameOf jm_append_1__hS jm_toString_0 l_this "setClassLoader" jr_str jm_putF_3__hSOS drop
+    l_this ResourceUtil__uget_logUtil StringMaker__new_0 "Resource Loader: " jr_str jm_append_1__hS l_l_classLoader jr_classOfObject jm_getName_0 jm_append_1__hS jm_toString_0 l_this "setClassLoader" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
@@ -175,7 +175,7 @@ SYMBOL: ResourceUtil__sv_instance 0 ResourceUtil__sv_instance set-global
         ] when
     ] when
     jx 0 = [
-        l_l_resource jr_classNameOf l_l_resourcePath jm_getResourceAsStream_1__hS l_l_inputStream!
+        l_l_resource jr_classOfObject l_l_resourcePath jm_getResourceAsStream_1__hS l_l_inputStream!
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

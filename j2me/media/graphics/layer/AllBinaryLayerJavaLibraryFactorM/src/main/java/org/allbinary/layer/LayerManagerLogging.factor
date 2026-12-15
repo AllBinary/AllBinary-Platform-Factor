@@ -269,7 +269,7 @@ SYMBOL: LayerManagerLogging__sv_removeFailed 0 LayerManagerLogging__sv_removeFai
     0 :> l_l_commonSeps!
     0 :> l_l_allBinaryLayer!
     0 :> l_l_index!
-    f :> l_jfirst_N72946!
+    f :> l_jfirst_N74402!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
     l_this LayerManagerLogging__uget_stringBuilder 0 l_this LayerManagerLogging__uget_stringBuilder jm_length_0 jm_delete_2__hII drop
@@ -289,7 +289,7 @@ SYMBOL: LayerManagerLogging__sv_removeFailed 0 LayerManagerLogging__sv_removeFai
         ] when
     ] when
     jx 0 = [
-        l_this LayerManagerLogging__uget_stringBuilder TsUtil__s_getInstance_0 l_l_layerManager jm_hashCode_1__hO__xLayerManager Integer__s_toHexString_1__hI jm_append_1__hS l_l_commonSeps jgetf_COLON_SEP jm_append_1__hS drop
+        l_this LayerManagerLogging__uget_stringBuilder TsUtil__s_getInstance_0 l_l_layerManager jm_hashCode_1__hO__xLayerManager Integer__s_toHexString_1__hI jm_append_1__hU l_l_commonSeps jgetf_COLON_SEP jm_append_1__hS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -303,12 +303,12 @@ SYMBOL: LayerManagerLogging__sv_removeFailed 0 LayerManagerLogging__sv_removeFai
     jx 0 = [
         0 l_l_allBinaryLayer!
         0 l_l_index!
-        t l_jfirst_N72946!
+        t l_jfirst_N74402!
         [
-            l_jfirst_N72946 not [
+            l_jfirst_N74402 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72946!
+            f l_jfirst_N74402!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

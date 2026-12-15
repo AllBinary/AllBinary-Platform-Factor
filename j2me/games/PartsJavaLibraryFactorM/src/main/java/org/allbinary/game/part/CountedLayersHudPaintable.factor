@@ -142,7 +142,7 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
     0 :> l_l_layerInterface!
     0 :> l_l_charArray!
     0 :> l_l_index!
-    f :> l_jfirst_N73085!
+    f :> l_jfirst_N74799!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this CountedLayersHudPaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -165,12 +165,12 @@ SYMBOL: CountedLayersHudPaintable__sv_XXStringWidth 0 CountedLayersHudPaintable_
         0 l_l_layerInterface!
         0 l_l_charArray!
         l_this CountedLayersHudPaintable__uget_startIndex l_l_index!
-        t l_jfirst_N73085!
+        t l_jfirst_N74799!
         [
-            l_jfirst_N73085 not [
+            l_jfirst_N74799 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N73085!
+            f l_jfirst_N74799!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

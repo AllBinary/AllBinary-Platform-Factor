@@ -43,7 +43,7 @@ SYMBOL: AllBinarySpriteRotationAnimation__sinit 0 AllBinarySpriteRotationAnimati
     ] when
     jx 0 = [
         l_this AllBinarySpriteRotationAnimation__initFields drop
-        l_this AllBinarySpriteRotationAnimation__uget_angleInfo l_this AllBinarySpriteRotationAnimation__uget_sprite jm_getFrame_0 jm_adjustAngle_1__hU drop
+        l_this AllBinarySpriteRotationAnimation__uget_angleInfo l_this AllBinarySpriteRotationAnimation__uget_sprite jm_getFrame_0 jm_adjustAngle_1__hI drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -72,7 +72,7 @@ SYMBOL: AllBinarySpriteRotationAnimation__sinit 0 AllBinarySpriteRotationAnimati
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AllBinarySpriteRotationAnimation__uget_angleInfo l_this AllBinarySpriteRotationAnimation__uget_sprite jm_getFrame_0 jm_adjustAngle_1__hU drop
+        l_this AllBinarySpriteRotationAnimation__uget_angleInfo l_this AllBinarySpriteRotationAnimation__uget_sprite jm_getFrame_0 jm_adjustAngle_1__hI drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -88,7 +88,7 @@ SYMBOL: AllBinarySpriteRotationAnimation__sinit 0 AllBinarySpriteRotationAnimati
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_this AllBinarySpriteRotationAnimation__uget_angleInfo l_this AllBinarySpriteRotationAnimation__uget_sprite jm_getFrame_0 jm_adjustAngle_1__hU drop
+        l_this AllBinarySpriteRotationAnimation__uget_angleInfo l_this AllBinarySpriteRotationAnimation__uget_sprite jm_getFrame_0 jm_adjustAngle_1__hI drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

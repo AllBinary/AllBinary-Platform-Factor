@@ -91,9 +91,9 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
     0 :> l_l_inputStream!
     0 :> l_l_id!
     0 :> l_l_index!
-    f :> l_jfirst_N72872!
+    f :> l_jfirst_N69264!
     0 :> l_l_e!
-    0 :> l_jsave_N71900!
+    0 :> l_jsave_N68292!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_size l_l_size!
@@ -171,12 +171,12 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
                         ] when
                         jx 0 = [
                             0 l_l_index!
-                            t l_jfirst_N72872!
+                            t l_jfirst_N69264!
                             [
-                                l_jfirst_N72872 not [
+                                l_jfirst_N69264 not [
                                     l_l_index 1 + ji l_l_index!
                                 ] when
-                                f l_jfirst_N72872!
+                                f l_jfirst_N69264!
                                 l_l_index l_l_size < not [
                                     2 jx!
                                 ] when
@@ -243,7 +243,7 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N71900!
+        jexc get-global l_jsave_N68292!
         0 jexc set-global
         l_l_recordStore 0 number= not [
             l_this KeyValuePersistance__uget_persistanceStrings jgetf_CLOSING_RECORDSTORE l_this l_this KeyValuePersistance__uget_persistanceStrings jgetf_LOAD_ALL PreLogUtil__s_put_3__hSOS drop
@@ -259,7 +259,7 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N71900 jexc set-global
+                l_jsave_N68292 jexc set-global
             ] when
         ] when
     ] when
@@ -284,11 +284,11 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
     0 :> l_l_anyType!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N74004!
+    f :> l_jfirst_N70396!
     0 :> l_l_tsUtil!
     0 :> l_l_savedGameBytes!
     0 :> l_l_e!
-    0 :> l_jsave_N73345!
+    0 :> l_jsave_N69737!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_hashtable l_l_hashtable!
@@ -333,12 +333,12 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
             0 l_l_anyType!
             l_l_objectArray jr_alen l_l_size!
             0 l_l_index!
-            t l_jfirst_N74004!
+            t l_jfirst_N70396!
             [
-                l_jfirst_N74004 not [
+                l_jfirst_N70396 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N74004!
+                f l_jfirst_N70396!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -410,7 +410,7 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N73345!
+        jexc get-global l_jsave_N69737!
         0 jexc set-global
         l_l_recordStore 0 number= not [
             l_this KeyValuePersistance__uget_persistanceStrings jgetf_CLOSING_RECORDSTORE l_this l_this KeyValuePersistance__uget_commonStrings jgetf_SAVE PreLogUtil__s_put_3__hSOS drop
@@ -426,7 +426,7 @@ SYMBOL: KeyValuePersistance__sinit 0 KeyValuePersistance__sinit set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N73345 jexc set-global
+                l_jsave_N69737 jexc set-global
             ] when
         ] when
     ] when

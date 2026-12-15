@@ -89,9 +89,9 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
     0 :> l_l_keys!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71843!
+    f :> l_jfirst_N72978!
     0 :> l_l_key!
-    f :> l_jfirst_N71622!
+    f :> l_jfirst_N72757!
     0 :> jret! 0 :> jx!
     l_this jm_getGameInput_0 l_l_gameInput!
     jexc get-global 0 number= not [
@@ -102,12 +102,12 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
         l_l_keys jr_alen l_l_size!
         l_this jm_isOn_0 0 number= not [
             0 l_l_index!
-            t l_jfirst_N71843!
+            t l_jfirst_N72978!
             [
-                l_jfirst_N71843 not [
+                l_jfirst_N72978 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N71843!
+                f l_jfirst_N72978!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -132,12 +132,12 @@ SYMBOL: MultiKeyPressesAI__sinit 0 MultiKeyPressesAI__sinit set-global
             ] when
         ] [
             0 l_l_index!
-            t l_jfirst_N71622!
+            t l_jfirst_N72757!
             [
-                l_jfirst_N71622 not [
+                l_jfirst_N72757 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N71622!
+                f l_jfirst_N72757!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

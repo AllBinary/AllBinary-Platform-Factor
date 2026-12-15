@@ -283,7 +283,7 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
     0 :> l_l_cosA!
     0 :> l_l_sinA!
     0 :> l_l_i!
-    f :> l_jfirst_N67646!
+    f :> l_jfirst_N67505!
     0 :> l_l_u!
     0 :> l_l_v!
     0 :> l_l_du!
@@ -313,12 +313,12 @@ SYMBOL: GLUtil__sv_instance 0 GLUtil__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_i!
-        t l_jfirst_N67646!
+        t l_jfirst_N67505!
         [
-            l_jfirst_N67646 not [
+            l_jfirst_N67505 not [
                 l_l_i 2 + ji l_l_i!
             ] when
-            f l_jfirst_N67646!
+            f l_jfirst_N67505!
             l_l_i l_l_uvs jr_alen < not [
                 2 jx!
             ] when

@@ -102,7 +102,7 @@ SYMBOL: InputFactory__sv_instance 0 InputFactory__sv_instance set-global
 :: InputFactory__init_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68488!
+    f :> l_jfirst_N67265!
     0 :> jret! 0 :> jx!
     l_this Object__init_0 drop
     jexc get-global 0 number= not [
@@ -112,12 +112,12 @@ SYMBOL: InputFactory__sv_instance 0 InputFactory__sv_instance set-global
         l_this InputFactory__initFields drop
         l_this InputFactory__uget_inputIntegerArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N68488!
+        t l_jfirst_N67265!
         [
-            l_jfirst_N68488 not [
+            l_jfirst_N67265 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68488!
+            f l_jfirst_N67265!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

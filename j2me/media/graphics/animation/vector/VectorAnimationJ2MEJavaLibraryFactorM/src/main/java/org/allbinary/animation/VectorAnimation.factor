@@ -51,7 +51,7 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
     0 :> l_l_currentPoints!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69151!
+    f :> l_jfirst_N68303!
     0 :> jret! 0 :> jx!
     VectorAnimation__clinit drop
     l_p_currentPoints2 l_l_currentPoints2!
@@ -64,12 +64,12 @@ SYMBOL: VectorAnimation__sinit 0 VectorAnimation__sinit set-global
     jx 0 = [
         l_l_currentPoints2 jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N69151!
+        t l_jfirst_N68303!
         [
-            l_jfirst_N69151 not [
+            l_jfirst_N68303 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69151!
+            f l_jfirst_N68303!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

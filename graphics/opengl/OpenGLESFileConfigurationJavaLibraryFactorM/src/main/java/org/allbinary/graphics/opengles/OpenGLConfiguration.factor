@@ -361,7 +361,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
     0 :> l_l_fileOutputStream!
     0 :> l_l_dataOutputStream!
     0 :> l_l_e!
-    0 :> l_jsave_N75197!
+    0 :> l_jsave_N72125!
     0 :> jret! 0 :> jx!
     NullCloseable__sget_NULL_CLOSEABLE l_l_closeable!
     [
@@ -445,7 +445,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N75197!
+        jexc get-global l_jsave_N72125!
         0 jexc set-global
         StreamUtil__s_getInstance_0 l_l_closeable jm_close_1__hO__xCloseable drop
         jexc get-global 0 number= not [
@@ -453,7 +453,7 @@ SYMBOL: OpenGLConfiguration__sv_instance 0 OpenGLConfiguration__sv_instance set-
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N75197 jexc set-global
+                l_jsave_N72125 jexc set-global
             ] when
         ] when
     ] when

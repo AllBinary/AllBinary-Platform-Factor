@@ -115,7 +115,7 @@ SYMBOL: UpKeyEventHandler__sv_instanceArray 0 UpKeyEventHandler__sv_instanceArra
     jret ;
 :: UpKeyEventHandler__m_removeAllListeners_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N67439!
+    f :> l_jfirst_N67113!
     0 :> jret! 0 :> jx!
     l_this UpKeyEventHandlerBase__m_removeAllListeners_0 drop
     jexc get-global 0 number= not [
@@ -123,12 +123,12 @@ SYMBOL: UpKeyEventHandler__sv_instanceArray 0 UpKeyEventHandler__sv_instanceArra
     ] when
     jx 0 = [
         UpKeyEventHandler__sget_instanceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67439!
+        t l_jfirst_N67113!
         [
-            l_jfirst_N67439 not [
+            l_jfirst_N67113 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67439!
+            f l_jfirst_N67113!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -151,7 +151,7 @@ SYMBOL: UpKeyEventHandler__sv_instanceArray 0 UpKeyEventHandler__sv_instanceArra
 :: UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N67640!
+    f :> l_jfirst_N67314!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_this l_l_eventListenerInterface UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface drop
@@ -160,12 +160,12 @@ SYMBOL: UpKeyEventHandler__sv_instanceArray 0 UpKeyEventHandler__sv_instanceArra
     ] when
     jx 0 = [
         UpKeyEventHandler__sget_instanceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67640!
+        t l_jfirst_N67314!
         [
-            l_jfirst_N67640 not [
+            l_jfirst_N67314 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67640!
+            f l_jfirst_N67314!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -188,7 +188,7 @@ SYMBOL: UpKeyEventHandler__sv_instanceArray 0 UpKeyEventHandler__sv_instanceArra
 :: UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ( l_this l_p_eventListenerInterface -- jres )
     0 :> l_l_eventListenerInterface!
     0 :> l_l_index!
-    f :> l_jfirst_N67872!
+    f :> l_jfirst_N67546!
     0 :> jret! 0 :> jx!
     l_p_eventListenerInterface l_l_eventListenerInterface!
     l_this l_l_eventListenerInterface UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface drop
@@ -197,12 +197,12 @@ SYMBOL: UpKeyEventHandler__sv_instanceArray 0 UpKeyEventHandler__sv_instanceArra
     ] when
     jx 0 = [
         UpKeyEventHandler__sget_instanceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N67872!
+        t l_jfirst_N67546!
         [
-            l_jfirst_N67872 not [
+            l_jfirst_N67546 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67872!
+            f l_jfirst_N67546!
             l_l_index 0 >= not [
                 2 jx!
             ] when

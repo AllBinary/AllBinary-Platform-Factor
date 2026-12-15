@@ -96,7 +96,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     0 :> l_l_GET_CHOICE_GROUP!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N81198!
+    f :> l_jfirst_N80009!
     0 :> l_l_gameFeature!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
@@ -134,12 +134,12 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N81198!
+        t l_jfirst_N80009!
         [
-            l_jfirst_N81198 not [
+            l_jfirst_N80009 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N81198!
+            f l_jfirst_N80009!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -199,7 +199,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     0 :> l_l_objectArray!
     0 :> l_l_name!
     0 :> l_l_index!
-    f :> l_jfirst_N82015!
+    f :> l_jfirst_N80826!
     0 :> jret! 0 :> jx!
     l_p_form l_l_form!
     l_p_hashtable l_l_hashtable!
@@ -225,12 +225,12 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     jx 0 = [
         0 l_l_name!
         0 l_l_index!
-        t l_jfirst_N82015!
+        t l_jfirst_N80826!
         [
-            l_jfirst_N82015 not [
+            l_jfirst_N80826 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N82015!
+            f l_jfirst_N80826!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -272,7 +272,7 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     0 :> l_l_form!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N82505!
+    f :> l_jfirst_N81316!
     0 :> l_l_item!
     0 :> jret! 0 :> jx!
     l_p_form l_l_form!
@@ -282,12 +282,12 @@ SYMBOL: GameFeatureFormUtil__sv_instance 0 GameFeatureFormUtil__sv_instance set-
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N82505!
+        t l_jfirst_N81316!
         [
-            l_jfirst_N82505 not [
+            l_jfirst_N81316 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N82505!
+            f l_jfirst_N81316!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

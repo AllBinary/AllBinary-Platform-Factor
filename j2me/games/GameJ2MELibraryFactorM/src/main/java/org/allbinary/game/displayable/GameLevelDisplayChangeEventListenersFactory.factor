@@ -100,7 +100,7 @@ SYMBOL: GameLevelDisplayChangeEventListenersFactory__sv_instance 0 GameLevelDisp
     0 :> l_l_displayChangeEventHandler!
     0 :> l_l_displayChangeEventListener!
     0 :> l_l_index!
-    f :> l_jfirst_N67390!
+    f :> l_jfirst_N67040!
     0 :> jret! 0 :> jx!
     DisplayChangeEventHandler__s_getInstance_0 l_l_displayChangeEventHandler!
     jexc get-global 0 number= not [
@@ -109,9 +109,9 @@ SYMBOL: GameLevelDisplayChangeEventListenersFactory__sv_instance 0 GameLevelDisp
     jx 0 = [
         0 l_l_displayChangeEventListener!
         l_this GameLevelDisplayChangeEventListenersFactory__uget_list jm_size_0 l_l_index!
-        t l_jfirst_N67390!
+        t l_jfirst_N67040!
         [
-            f l_jfirst_N67390!
+            f l_jfirst_N67040!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when

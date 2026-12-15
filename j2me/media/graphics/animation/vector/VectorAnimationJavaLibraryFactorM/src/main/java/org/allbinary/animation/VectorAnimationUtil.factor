@@ -78,9 +78,9 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
     0 :> l_l_nextBasicArrayList!
     0 :> l_l_framePoints!
     0 :> l_l_index!
-    f :> l_jfirst_N66680!
+    f :> l_jfirst_N66393!
     0 :> l_l_pointIndex!
-    f :> l_jfirst_N66784!
+    f :> l_jfirst_N66497!
     0 :> jret! 0 :> jx!
     l_p_vector l_l_vector!
     l_p_pointsPerFrame l_l_pointsPerFrame!
@@ -98,12 +98,12 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
         0 l_l_nextBasicArrayList!
         0 l_l_framePoints!
         0 l_l_index!
-        t l_jfirst_N66680!
+        t l_jfirst_N66393!
         [
-            l_jfirst_N66680 not [
+            l_jfirst_N66393 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N66680!
+            f l_jfirst_N66393!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -121,12 +121,12 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
             ] when
             jx 0 = [
                 0 l_l_pointIndex!
-                t l_jfirst_N66784!
+                t l_jfirst_N66497!
                 [
-                    l_jfirst_N66784 not [
+                    l_jfirst_N66497 not [
                         l_l_pointIndex 1 + ji l_l_pointIndex!
                     ] when
-                    f l_jfirst_N66784!
+                    f l_jfirst_N66497!
                     l_l_pointIndex l_l_framePoints jr_alen < not [
                         2 jx!
                     ] when
@@ -168,9 +168,9 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
     0 :> l_l_nextBasicArrayList!
     0 :> l_l_framePoints!
     0 :> l_l_index!
-    f :> l_jfirst_N67376!
+    f :> l_jfirst_N67089!
     0 :> l_l_pointIndex!
-    f :> l_jfirst_N67548!
+    f :> l_jfirst_N67261!
     0 :> jret! 0 :> jx!
     l_p_vector l_l_vector!
     l_l_vector jm_size_0 l_l_size!
@@ -187,12 +187,12 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
         0 l_l_nextBasicArrayList!
         0 l_l_framePoints!
         0 l_l_index!
-        t l_jfirst_N67376!
+        t l_jfirst_N67089!
         [
-            l_jfirst_N67376 not [
+            l_jfirst_N67089 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N67376!
+            f l_jfirst_N67089!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -216,12 +216,12 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
             ] when
             jx 0 = [
                 0 l_l_pointIndex!
-                t l_jfirst_N67548!
+                t l_jfirst_N67261!
                 [
-                    l_jfirst_N67548 not [
+                    l_jfirst_N67261 not [
                         l_l_pointIndex 1 + ji l_l_pointIndex!
                     ] when
-                    f l_jfirst_N67548!
+                    f l_jfirst_N67261!
                     l_l_pointIndex l_l_framePoints jr_alen < not [
                         2 jx!
                     ] when
@@ -261,7 +261,7 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
     0 :> l_l_points!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68045!
+    f :> l_jfirst_N67758!
     0 :> l_l_nextPoint!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -277,12 +277,12 @@ SYMBOL: VectorAnimationUtil__sv_instance 0 VectorAnimationUtil__sv_instance set-
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N68045!
+        t l_jfirst_N67758!
         [
-            l_jfirst_N68045 not [
+            l_jfirst_N67758 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N68045!
+            f l_jfirst_N67758!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

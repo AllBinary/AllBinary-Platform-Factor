@@ -241,7 +241,7 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
     0 :> l_l_size!
     0 :> l_l_anyType!
     0 :> l_l_index!
-    f :> l_jfirst_N80178!
+    f :> l_jfirst_N80101!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_p_name l_l_name!
@@ -261,12 +261,12 @@ SYMBOL: GameDifficultyOptions__sinit 0 GameDifficultyOptions__sinit set-global
     jx 0 = [
         0 l_l_anyType!
         0 l_l_index!
-        t l_jfirst_N80178!
+        t l_jfirst_N80101!
         [
-            l_jfirst_N80178 not [
+            l_jfirst_N80101 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80178!
+            f l_jfirst_N80101!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

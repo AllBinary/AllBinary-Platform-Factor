@@ -83,7 +83,7 @@ SYMBOL: BasicUserRoles__sv_instance 0 BasicUserRoles__sv_instance set-global
     0 :> l_l_roleVector!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N66691!
+    f :> l_jfirst_N66344!
     0 :> l_l_userRole!
     0 :> jret! 0 :> jx!
     l_p_role l_l_role!
@@ -99,12 +99,12 @@ SYMBOL: BasicUserRoles__sv_instance 0 BasicUserRoles__sv_instance set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N66691!
+        t l_jfirst_N66344!
         [
-            l_jfirst_N66691 not [
+            l_jfirst_N66344 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N66691!
+            f l_jfirst_N66344!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

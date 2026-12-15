@@ -63,6 +63,7 @@ SYMBOL: NoButtonsBuilder__sinit 0 NoButtonsBuilder__sinit set-global
     jret ;
 :: NoButtonsBuilder__m_getList_0 ( l_this -- jres )
     0 :> l_l_list!
+    0 :> l_jreturn_N66845!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -77,7 +78,13 @@ SYMBOL: NoButtonsBuilder__sinit 0 NoButtonsBuilder__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_list jret! 1 jx!
+            l_l_list l_jreturn_N66845!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N66845 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

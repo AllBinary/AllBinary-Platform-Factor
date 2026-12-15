@@ -63,19 +63,19 @@ SYMBOL: ReleaseHelper__sinit 0 ReleaseHelper__sinit set-global
     0 :> l_l_nextTouchButtonInput!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N67207!
+    f :> l_jfirst_N66788!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
     l_p_deviceId l_l_deviceId!
     0 l_l_nextTouchButtonInput!
     0 l_l_gameKeyEvent!
     l_this ReleaseHelper__uget_touchButtonRecognizer jgetf_currentlyPressedTouchButtonSingleton jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N67207!
+    t l_jfirst_N66788!
     [
-        l_jfirst_N67207 not [
+        l_jfirst_N66788 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N67207!
+        f l_jfirst_N66788!
         l_l_index 0 >= not [
             2 jx!
         ] when

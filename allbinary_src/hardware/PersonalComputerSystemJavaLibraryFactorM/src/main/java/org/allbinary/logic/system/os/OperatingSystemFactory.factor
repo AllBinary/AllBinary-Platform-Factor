@@ -104,6 +104,7 @@ SYMBOL: OperatingSystemFactory__sv_instance 0 OperatingSystemFactory__sv_instanc
     0 :> l_l_osArch!
     0 :> l_l_osVersion!
     0 :> l_l_log!
+    0 :> l_jreturn_N69158!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -214,7 +215,13 @@ SYMBOL: OperatingSystemFactory__sv_instance 0 OperatingSystemFactory__sv_instanc
             ] when
         ] when
         jx 0 = [
-            l_this OperatingSystemFactory__uget_genericOperatingSystem jret! 1 jx!
+            l_this OperatingSystemFactory__uget_genericOperatingSystem l_jreturn_N69158!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N69158 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

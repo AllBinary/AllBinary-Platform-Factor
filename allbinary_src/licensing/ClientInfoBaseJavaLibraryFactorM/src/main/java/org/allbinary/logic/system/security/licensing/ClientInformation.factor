@@ -283,10 +283,10 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
     0 :> l_l_size!
     0 :> l_l_currentSize!
     0 :> l_l_index!
-    f :> l_jfirst_N89949!
+    f :> l_jfirst_N88327!
     0 :> l_l_newServerName!
     0 :> l_l_index2!
-    f :> l_jfirst_N90031!
+    f :> l_jfirst_N88409!
     0 :> l_l_nextOldServerName!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -307,12 +307,12 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
     ] when
     jx 0 = [
         l_l_size l_l_index!
-        t l_jfirst_N89949!
+        t l_jfirst_N88327!
         [
-            l_jfirst_N89949 not [
+            l_jfirst_N88327 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N89949!
+            f l_jfirst_N88327!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -324,12 +324,12 @@ SYMBOL: ClientInformation__sinit 0 ClientInformation__sinit set-global
             ] when
             jx 0 = [
                 l_l_currentSize l_l_index2!
-                t l_jfirst_N90031!
+                t l_jfirst_N88409!
                 [
-                    l_jfirst_N90031 not [
+                    l_jfirst_N88409 not [
                         l_l_index2 1 - ji l_l_index2!
                     ] when
-                    f l_jfirst_N90031!
+                    f l_jfirst_N88409!
                     l_l_index2 0 >= not [
                         2 jx!
                     ] when

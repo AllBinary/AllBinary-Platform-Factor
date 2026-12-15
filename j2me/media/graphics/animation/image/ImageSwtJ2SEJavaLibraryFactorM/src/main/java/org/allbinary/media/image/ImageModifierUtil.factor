@@ -112,9 +112,9 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     0 :> l_l_bx!
     0 :> l_l_index3!
     0 :> l_l_index!
-    f :> l_jfirst_N75051!
+    f :> l_jfirst_N72318!
     0 :> l_l_index2!
-    f :> l_jfirst_N75059!
+    f :> l_jfirst_N72326!
     0 :> jret! 0 :> jx!
     l_p_unusedOriginalImage l_l_unusedOriginalImage!
     l_p_image l_l_image!
@@ -162,23 +162,23 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
             0 l_l_bx!
             0 l_l_index3!
             0 l_l_index!
-            t l_jfirst_N75051!
+            t l_jfirst_N72318!
             [
-                l_jfirst_N75051 not [
+                l_jfirst_N72318 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N75051!
+                f l_jfirst_N72318!
                 l_l_index l_l_width < not [
                     2 jx!
                 ] when
                 jx 0 = [
                     0 l_l_index2!
-                    t l_jfirst_N75059!
+                    t l_jfirst_N72326!
                     [
-                        l_jfirst_N75059 not [
+                        l_jfirst_N72326 not [
                             l_l_index2 1 + ji l_l_index2!
                         ] when
-                        f l_jfirst_N75059!
+                        f l_jfirst_N72326!
                         l_l_index2 l_l_height < not [
                             2 jx!
                         ] when
@@ -256,7 +256,7 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     0 :> l_l_imageData!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N77046!
+    f :> l_jfirst_N74313!
     0 :> jret! 0 :> jx!
     l_p_unusedOriginalImage l_l_unusedOriginalImage!
     l_p_image l_l_image!
@@ -330,12 +330,12 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
         l_l_imageData jgetf_depth 24 number= [
             l_l_imageData jgetf_data jr_alen l_l_size!
             0 l_l_index!
-            t l_jfirst_N77046!
+            t l_jfirst_N74313!
             [
-                l_jfirst_N77046 not [
+                l_jfirst_N74313 not [
                     l_l_index 4 + ji l_l_index!
                 ] when
-                f l_jfirst_N77046!
+                f l_jfirst_N74313!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -468,8 +468,9 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
     0 :> l_l_size!
     0 :> l_l_originalImage!
     0 :> l_l_index!
-    f :> l_jfirst_N78809!
+    f :> l_jfirst_N76076!
     0 :> l_l_image!
+    0 :> l_jreturn_N76292!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -483,12 +484,12 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
             l_l_newImageArray jr_alen l_l_size!
             0 l_l_originalImage!
             0 l_l_index!
-            t l_jfirst_N78809!
+            t l_jfirst_N76076!
             [
-                l_jfirst_N78809 not [
+                l_jfirst_N76076 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N78809!
+                f l_jfirst_N76076!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -517,7 +518,13 @@ SYMBOL: ImageModifierUtil__sv_instance 0 ImageModifierUtil__sv_instance set-glob
             ] when
         ] when
         jx 0 = [
-            l_l_newImageArray jret! 1 jx!
+            l_l_newImageArray l_jreturn_N76292!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N76292 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

@@ -153,7 +153,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
     l_this GameConfiguration__uget_value l_l_value number= not [
         l_this GameConfiguration__uget_value l_l_oldValue!
         l_this l_l_value GameConfiguration__uset_value drop
-        GameFeatureEventHandler__s_getInstance_0 l_this StringMaker__new_0 l_this GameConfiguration__uget_name jm_append_1__hS " value: from: " jr_str jm_append_1__hS l_l_oldValue jm_intValue_0 jm_appendint_1__hI " to " jr_str jm_append_1__hS l_this GameConfiguration__uget_value jm_intValue_0 jm_appendint_1__hI jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO__xGameFeatureEvent drop
+        GameFeatureEventHandler__s_getInstance_0 l_this StringMaker__new_0 l_this GameConfiguration__uget_name jm_append_1__hS " value: from: " jr_str jm_append_1__hS l_l_oldValue jm_intValue_0 ji jm_appendint_1__hU " to " jr_str jm_append_1__hS l_this GameConfiguration__uget_value jm_intValue_0 ji jm_appendint_1__hU jm_toString_0 GameFeatureEvent__new_2 jm_fireEvent_1__hO__xGameFeatureEvent drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -253,7 +253,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this jm_getMinValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this jm_getMinValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -265,7 +265,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this jm_getMaxValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this jm_getMaxValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -277,7 +277,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this jm_getValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this jm_getValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -289,7 +289,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this jm_getDefaultValue_0 jm_intValue_0 jm_appendint_1__hI drop
+        l_l_stringBuffer l_this jm_getDefaultValue_0 jm_intValue_0 ji jm_appendint_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -301,7 +301,7 @@ SYMBOL: GameConfiguration__sv_MIN_VALUE 0 GameConfiguration__sv_MIN_VALUE set-gl
         ] when
     ] when
     jx 0 = [
-        l_l_stringBuffer l_this jm_isModifiable_0 jm_booleanValue_0 jm_appendboolean_1__hZ drop
+        l_l_stringBuffer l_this jm_isModifiable_0 jm_booleanValue_0 jm_appendboolean_1__hU drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

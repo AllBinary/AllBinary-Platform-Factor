@@ -62,7 +62,7 @@ SYMBOL: MultitouchReleaseHelper__sinit 0 MultitouchReleaseHelper__sinit set-glob
     0 :> l_l_nextTouchButtonInput!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N67291!
+    f :> l_jfirst_N66872!
     0 :> jret! 0 :> jx!
     l_p_touchButtonInput l_l_touchButtonInput!
     l_p_deviceId l_l_deviceId!
@@ -74,12 +74,12 @@ SYMBOL: MultitouchReleaseHelper__sinit 0 MultitouchReleaseHelper__sinit set-glob
         0 l_l_nextTouchButtonInput!
         0 l_l_gameKeyEvent!
         l_this MultitouchReleaseHelper__uget_touchButtonRecognizer jgetf_currentlyPressedTouchButtonSingleton jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N67291!
+        t l_jfirst_N66872!
         [
-            l_jfirst_N67291 not [
+            l_jfirst_N66872 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N67291!
+            f l_jfirst_N66872!
             l_l_index 0 >= not [
                 2 jx!
             ] when

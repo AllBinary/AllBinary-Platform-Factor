@@ -32,7 +32,7 @@ SYMBOL: GPointCircularPool__sinit 0 GPointCircularPool__sinit set-global
 :: GPointCircularPool__init_1 ( l_this l_p_size -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N66444!
+    f :> l_jfirst_N66086!
     0 :> jret! 0 :> jx!
     l_p_size l_l_size!
     l_this BaseCircularPool__init_0 drop
@@ -54,12 +54,12 @@ SYMBOL: GPointCircularPool__sinit 0 GPointCircularPool__sinit set-global
     ] when
     jx 0 = [
         l_l_size 1 - ji l_l_index!
-        t l_jfirst_N66444!
+        t l_jfirst_N66086!
         [
-            l_jfirst_N66444 not [
+            l_jfirst_N66086 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N66444!
+            f l_jfirst_N66086!
             l_l_index 0 >= not [
                 2 jx!
             ] when

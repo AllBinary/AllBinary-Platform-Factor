@@ -130,15 +130,15 @@ SYMBOL: ViewPositionEventHandler__sv_SINGLETON 0 ViewPositionEventHandler__sv_SI
 :: ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N69701!
+    f :> l_jfirst_N71754!
     0 :> l_l_layerInterface!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this ViewPositionEventHandler__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N69701!
+    t l_jfirst_N71754!
     [
-        f l_jfirst_N69701!
+        f l_jfirst_N71754!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

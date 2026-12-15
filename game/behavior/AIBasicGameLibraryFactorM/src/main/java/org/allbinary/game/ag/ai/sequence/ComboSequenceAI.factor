@@ -64,7 +64,7 @@ SYMBOL: ComboSequenceAI__sinit 0 ComboSequenceAI__sinit set-global
     0 :> l_l_artificialIntelligenceInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70259!
+    f :> l_jfirst_N72156!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this jm_getArtificialIntelligenceInterface_0 l_l_artificialIntelligenceInterfaceArray!
@@ -74,12 +74,12 @@ SYMBOL: ComboSequenceAI__sinit 0 ComboSequenceAI__sinit set-global
     jx 0 = [
         l_l_artificialIntelligenceInterfaceArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N70259!
+        t l_jfirst_N72156!
         [
-            l_jfirst_N70259 not [
+            l_jfirst_N72156 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70259!
+            f l_jfirst_N72156!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

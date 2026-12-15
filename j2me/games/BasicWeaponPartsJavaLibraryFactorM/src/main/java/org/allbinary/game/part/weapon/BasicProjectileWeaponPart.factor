@@ -92,12 +92,12 @@ SYMBOL: BasicProjectileWeaponPart__sinit 0 BasicProjectileWeaponPart__sinit set-
     l_p_otherAngle l_l_otherAngle!
     l_p_weaponProperties l_l_weaponProperties!
     l_p_scoreableInterface l_l_scoreableInterface!
-    l_this BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool l_this jm_getOwnerLayerInterface_0 l_this BasicProjectileWeaponPart__uget_relativeRelationship jm_getX_0 l_this BasicProjectileWeaponPart__uget_relativeRelationship jm_getY_0 l_this BasicProjectileWeaponPart__uget_relativeRelationship jm_getZ_0 l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hUIIIIIOO l_l_weaponLayer!
+    l_this BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool l_this jm_getOwnerLayerInterface_0 l_this BasicProjectileWeaponPart__uget_relativeRelationship jm_getX_0 l_this BasicProjectileWeaponPart__uget_relativeRelationship jm_getY_0 l_this BasicProjectileWeaponPart__uget_relativeRelationship jm_getZ_0 l_l_angle l_l_otherAngle l_l_weaponProperties l_l_scoreableInterface jm_getInstanceWeaponLayer_8__hUUUUIIOO l_l_weaponLayer!
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_allbinaryLayerManager l_l_weaponLayer jr_strOf jm_append_1 drop
+        l_l_allbinaryLayerManager l_l_weaponLayer jm_append_1__hO__xWeaponLayer drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when

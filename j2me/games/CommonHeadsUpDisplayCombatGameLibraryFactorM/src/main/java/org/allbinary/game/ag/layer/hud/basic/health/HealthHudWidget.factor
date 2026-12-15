@@ -135,16 +135,16 @@ SYMBOL: HealthHudWidget__sinit 0 HealthHudWidget__sinit set-global
     jret ;
 :: HealthHudWidget__m_update_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N70183!
+    f :> l_jfirst_N69592!
     0 :> jret! 0 :> jx!
     l_this HealthHudWidget__uget_xArray 0 number= not [
         0 l_l_index!
-        t l_jfirst_N70183!
+        t l_jfirst_N69592!
         [
-            l_jfirst_N70183 not [
+            l_jfirst_N69592 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70183!
+            f l_jfirst_N69592!
             l_l_index l_this HealthHudWidget__uget_xArray jr_alen < not [
                 2 jx!
             ] when
@@ -208,7 +208,7 @@ SYMBOL: HealthHudWidget__sinit 0 HealthHudWidget__sinit set-global
 :: HealthHudWidget__m_paint_1__pO__xGraphics ( l_this l_p_graphics -- jres )
     0 :> l_l_graphics!
     0 :> l_l_index!
-    f :> l_jfirst_N71174!
+    f :> l_jfirst_N70583!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this HealthHudWidget__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -217,12 +217,12 @@ SYMBOL: HealthHudWidget__sinit 0 HealthHudWidget__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N71174!
+        t l_jfirst_N70583!
         [
-            l_jfirst_N71174 not [
+            l_jfirst_N70583 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71174!
+            f l_jfirst_N70583!
             l_l_index l_this HealthHudWidget__uget_max < not [
                 2 jx!
             ] when

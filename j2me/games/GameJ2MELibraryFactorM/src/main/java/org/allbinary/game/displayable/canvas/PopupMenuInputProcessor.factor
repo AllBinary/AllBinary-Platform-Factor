@@ -122,7 +122,9 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
     0 :> l_l_key!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N82909!
+    f :> l_jfirst_N88769!
+    0 :> l_jreturn_N89087!
+    0 :> l_jreturn_N89067!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -146,12 +148,12 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
             0 l_l_key!
             0 l_l_gameKeyEvent!
             0 l_l_index!
-            t l_jfirst_N82909!
+            t l_jfirst_N88769!
             [
-                l_jfirst_N82909 not [
+                l_jfirst_N88769 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N82909!
+                f l_jfirst_N88769!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -188,9 +190,21 @@ SYMBOL: PopupMenuInputProcessor__sinit 0 PopupMenuInputProcessor__sinit set-glob
         ] when
         jx 0 = [
             l_l_size 0 > [ t ] [ l_l_motionInputsIndex 0 >= ] if [
-                1 jret! 1 jx!
+                1 l_jreturn_N89087!
+                jexc get-global 0 number= not [
+                    2 jx!
+                ] when
+                jx 0 = [
+                    l_jreturn_N89087 jret! 1 jx!
+                ] when
             ] [
-                -1 jret! 1 jx!
+                -1 l_jreturn_N89067!
+                jexc get-global 0 number= not [
+                    2 jx!
+                ] when
+                jx 0 = [
+                    l_jreturn_N89067 jret! 1 jx!
+                ] when
             ] if
         ] when
         jx 0 = [

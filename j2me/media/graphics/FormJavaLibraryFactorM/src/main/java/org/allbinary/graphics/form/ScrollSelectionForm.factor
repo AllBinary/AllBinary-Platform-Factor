@@ -108,8 +108,10 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
     0 :> l_l_border!
     0 :> l_l_backgroundBasicColor!
     0 :> l_l_foregroundBasicColor!
+    0 :> l_jreturn_N84621!
     0 :> l_l_commonStrings!
     0 :> l_l_logUtil!
+    0 :> l_jreturn_N84590!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     ScrollSelectionForm__clinit drop
@@ -121,7 +123,13 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
     l_p_foregroundBasicColor l_l_foregroundBasicColor!
     [
         l_l_formPaintableFactory ItemPaintableFactory__s_getInstance_0 number= [
-            l_l_title l_l_items l_l_formPaintableFactory l_l_border -3 l_l_backgroundBasicColor l_l_foregroundBasicColor ScrollSelectionForm__new_7 jret! 1 jx!
+            l_l_title l_l_items l_l_formPaintableFactory l_l_border -3 l_l_backgroundBasicColor l_l_foregroundBasicColor ScrollSelectionForm__new_7 l_jreturn_N84621!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+            jx 0 = [
+                l_jreturn_N84621 jret! 1 jx!
+            ] when
         ] [
             CommonStrings__s_getInstance_0 l_l_commonStrings!
             jexc get-global 0 number= not [
@@ -140,7 +148,13 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
                 ] when
             ] when
             jx 0 = [
-                PaintableForm__s_getNullPaintableForm_0 jret! 1 jx!
+                PaintableForm__s_getNullPaintableForm_0 l_jreturn_N84590!
+                jexc get-global 0 number= not [
+                    2 jx!
+                ] when
+            ] when
+            jx 0 = [
+                l_jreturn_N84590 jret! 1 jx!
             ] when
         ] if
         jx 0 = [
@@ -475,7 +489,7 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
     0 :> l_l_nextItem!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N84507!
+    f :> l_jfirst_N88583!
     0 :> jret! 0 :> jx!
     l_p_item l_l_item!
     0 l_l_nextItem!
@@ -485,12 +499,12 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N84507!
+        t l_jfirst_N88583!
         [
-            l_jfirst_N84507 not [
+            l_jfirst_N88583 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N84507!
+            f l_jfirst_N88583!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -541,7 +555,7 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
     0 :> l_l_height!
     0 :> l_l_diffX!
     0 :> l_l_index!
-    f :> l_jfirst_N85469!
+    f :> l_jfirst_N89545!
     0 :> jret! 0 :> jx!
     l_p_point l_l_point!
     l_this jm_getStartIndex_0 l_l_start!
@@ -626,12 +640,12 @@ SYMBOL: ScrollSelectionForm__sv_GET_SELECTED_INDEX 0 ScrollSelectionForm__sv_GET
         0 l_l_height!
         0 l_l_diffX!
         l_l_start l_l_index!
-        t l_jfirst_N85469!
+        t l_jfirst_N89545!
         [
-            l_jfirst_N85469 not [
+            l_jfirst_N89545 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N85469!
+            f l_jfirst_N89545!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

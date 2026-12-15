@@ -103,18 +103,18 @@ SYMBOL: StringValidationUtil__sv_instance 0 StringValidationUtil__sv_instance se
     0 :> l_l_value!
     0 :> l_l_numberOfDecimalPoints!
     0 :> l_l_index!
-    f :> l_jfirst_N66526!
+    f :> l_jfirst_N66237!
     0 :> l_l_digit!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
     0 l_l_numberOfDecimalPoints!
     0 l_l_index!
-    t l_jfirst_N66526!
+    t l_jfirst_N66237!
     [
-        l_jfirst_N66526 not [
+        l_jfirst_N66237 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N66526!
+        f l_jfirst_N66237!
         l_l_index l_l_value jm_length_0 < not [
             2 jx!
         ] when

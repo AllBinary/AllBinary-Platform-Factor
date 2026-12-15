@@ -294,7 +294,7 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
     0 :> l_l_inputToGameKeyMapping!
     0 :> l_l_touchButtonInput!
     0 :> l_l_index!
-    f :> l_jfirst_N71622!
+    f :> l_jfirst_N70232!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_p_inputToGameKeyMapping l_l_inputToGameKeyMapping!
@@ -305,12 +305,12 @@ SYMBOL: BasicTouchInputFactory__sv_instance 0 BasicTouchInputFactory__sv_instanc
     jx 0 = [
         0 l_l_touchButtonInput!
         l_l_list jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N71622!
+        t l_jfirst_N70232!
         [
-            l_jfirst_N71622 not [
+            l_jfirst_N70232 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N71622!
+            f l_jfirst_N70232!
             l_l_index 0 >= not [
                 2 jx!
             ] when

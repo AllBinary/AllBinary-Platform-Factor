@@ -110,17 +110,17 @@ SYMBOL: SecretComposite__sinit 0 SecretComposite__sinit set-global
 :: SecretComposite__m_mutilate_1__pA__xbyteA ( l_this l_p_array -- jres )
     0 :> l_l_array!
     0 :> l_l_index!
-    f :> l_jfirst_N66844!
+    f :> l_jfirst_N66529!
     0 :> l_l_value!
     0 :> jret! 0 :> jx!
     l_p_array l_l_array!
     0 l_l_index!
-    t l_jfirst_N66844!
+    t l_jfirst_N66529!
     [
-        l_jfirst_N66844 not [
+        l_jfirst_N66529 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N66844!
+        f l_jfirst_N66529!
         l_l_index l_this SecretComposite__uget_key jr_alen < not [
             2 jx!
         ] when

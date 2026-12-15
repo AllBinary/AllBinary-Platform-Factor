@@ -124,6 +124,7 @@ SYMBOL: WeakCrypt__sv_KEYMAX 0 WeakCrypt__sv_KEYMAX set-global
 :: WeakCrypt__m_encrypt_1__pS ( l_this l_p_value -- jres )
     0 :> l_l_value!
     0 :> l_l_crypted!
+    0 :> l_jreturn_N67172!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
@@ -133,7 +134,13 @@ SYMBOL: WeakCrypt__sv_KEYMAX 0 WeakCrypt__sv_KEYMAX set-global
             2 jx!
         ] when
         jx 0 = [
-            l_l_crypted DatabaseEncoder__s_encode_1__hA__xbyteA jret! 1 jx!
+            l_l_crypted DatabaseEncoder__s_encode_1__hA__xbyteA l_jreturn_N67172!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N67172 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!
@@ -165,6 +172,7 @@ SYMBOL: WeakCrypt__sv_KEYMAX 0 WeakCrypt__sv_KEYMAX set-global
 :: WeakCrypt__m_decrypt_1__pS ( l_this l_p_value -- jres )
     0 :> l_l_value!
     0 :> l_l_decrypted!
+    0 :> l_jreturn_N67465!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_value l_l_value!
@@ -174,7 +182,13 @@ SYMBOL: WeakCrypt__sv_KEYMAX 0 WeakCrypt__sv_KEYMAX set-global
             2 jx!
         ] when
         jx 0 = [
-            l_l_decrypted jr_newString1 jret! 1 jx!
+            l_l_decrypted jr_newString1 l_jreturn_N67465!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N67465 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

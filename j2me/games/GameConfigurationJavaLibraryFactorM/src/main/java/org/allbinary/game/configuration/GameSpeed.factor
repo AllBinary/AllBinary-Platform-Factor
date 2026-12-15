@@ -69,7 +69,7 @@ SYMBOL: GameSpeed__sv_instance 0 GameSpeed__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        l_l_speedGameConfiguration jm_getMaxValue_0 jm_intValue_0 l_l_speedGameConfiguration jm_getValue_0 jm_intValue_0 - ji 1 + ji jret! 1 jx!
+        l_l_speedGameConfiguration jm_getMaxValue_0 jm_intValue_0 l_l_speedGameConfiguration jm_getValue_0 jm_intValue_0 - jw 1 + ji jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!
@@ -83,7 +83,7 @@ SYMBOL: GameSpeed__sv_instance 0 GameSpeed__sv_instance set-global
         0 jret! 1 jx!
     ] when
     jx 0 = [
-        19 l_l_speedGameConfiguration jm_getMaxValue_0 jm_intValue_0 l_l_speedGameConfiguration jm_getValue_0 jm_intValue_0 - ji * ji jret! 1 jx!
+        19 l_l_speedGameConfiguration jm_getMaxValue_0 jm_intValue_0 l_l_speedGameConfiguration jm_getValue_0 jm_intValue_0 - jw * ji jret! 1 jx!
     ] when
     jx 0 = [
         0 jret! 1 jx!

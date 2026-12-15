@@ -6633,10 +6633,10 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
     0 :> l_l_ratio!
     0 :> l_l_dxl!
     0 :> l_l_index!
-    f :> l_jfirst_N106635!
-    f :> l_jfirst_N106432!
-    f :> l_jfirst_N106089!
-    f :> l_jfirst_N105886!
+    f :> l_jfirst_N106110!
+    f :> l_jfirst_N105907!
+    f :> l_jfirst_N105564!
+    f :> l_jfirst_N105361!
     0 :> l_l_stringBuffer!
     0 :> jret! 0 :> jx!
     l_p_dx l_l_dx!
@@ -6657,12 +6657,12 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
     jx 0 = [
         l_l_dx 0 >= [ l_l_dy 0 < ] [ f ] if [
             180 l_l_index!
-            t l_jfirst_N106635!
+            t l_jfirst_N106110!
             [
-                l_jfirst_N106635 not [
+                l_jfirst_N106110 not [
                     l_l_index 1 - ji l_l_index!
                 ] when
-                f l_jfirst_N106635!
+                f l_jfirst_N106110!
                 l_l_index 90 > not [
                     2 jx!
                 ] when
@@ -6687,12 +6687,12 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
         ] [
             l_l_dx 0 < [ l_l_dy 0 <= ] [ f ] if [
                 270 l_l_index!
-                t l_jfirst_N106432!
+                t l_jfirst_N105907!
                 [
-                    l_jfirst_N106432 not [
+                    l_jfirst_N105907 not [
                         l_l_index 1 - ji l_l_index!
                     ] when
-                    f l_jfirst_N106432!
+                    f l_jfirst_N105907!
                     l_l_index 180 > not [
                         2 jx!
                     ] when
@@ -6711,12 +6711,12 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
             ] [
                 l_l_dx 0 < [ l_l_dy 0 > ] [ f ] if [
                     l_this NoDecimalTrigTable__uget_noDecimalTan jr_alen 1 - ji l_l_index!
-                    t l_jfirst_N106089!
+                    t l_jfirst_N105564!
                     [
-                        l_jfirst_N106089 not [
+                        l_jfirst_N105564 not [
                             l_l_index 1 - ji l_l_index!
                         ] when
-                        f l_jfirst_N106089!
+                        f l_jfirst_N105564!
                         l_l_index 270 > not [
                             2 jx!
                         ] when
@@ -6741,12 +6741,12 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
                 ] [
                     l_l_dx 0 >= [ l_l_dy 0 >= ] [ f ] if [
                         90 l_l_index!
-                        t l_jfirst_N105886!
+                        t l_jfirst_N105361!
                         [
-                            l_jfirst_N105886 not [
+                            l_jfirst_N105361 not [
                                 l_l_index 1 - ji l_l_index!
                             ] when
-                            f l_jfirst_N105886!
+                            f l_jfirst_N105361!
                             l_l_index 0 > not [
                                 2 jx!
                             ] when
@@ -6849,9 +6849,9 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
     0 :> l_l_angleFactory!
     0 :> l_l_angle!
     0 :> l_l_index!
-    f :> l_jfirst_N108493!
+    f :> l_jfirst_N107968!
     0 :> l_l_index2!
-    f :> l_jfirst_N108501!
+    f :> l_jfirst_N107976!
     0 :> jret! 0 :> jx!
     l_p_screenX l_l_screenX!
     l_p_screenY l_l_screenY!
@@ -6943,23 +6943,23 @@ SYMBOL: NoDecimalTrigTable__sv_instance 0 NoDecimalTrigTable__sv_instance set-gl
     jx 0 = [
         0 l_l_angle!
         0 l_l_index!
-        t l_jfirst_N108493!
+        t l_jfirst_N107968!
         [
-            l_jfirst_N108493 not [
+            l_jfirst_N107968 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N108493!
+            f l_jfirst_N107968!
             l_l_index l_l_dx jr_alen < not [
                 2 jx!
             ] when
             jx 0 = [
                 0 l_l_index2!
-                t l_jfirst_N108501!
+                t l_jfirst_N107976!
                 [
-                    l_jfirst_N108501 not [
+                    l_jfirst_N107976 not [
                         l_l_index2 1 + ji l_l_index2!
                     ] when
-                    f l_jfirst_N108501!
+                    f l_jfirst_N107976!
                     l_l_index2 l_l_dy jr_alen < not [
                         2 jx!
                     ] when

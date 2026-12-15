@@ -81,11 +81,18 @@ SYMBOL: HardwareFactory__sv_instance 0 HardwareFactory__sv_instance set-global
     jret ;
 :: HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface ( l_this l_p_os -- jres )
     0 :> l_l_os!
+    0 :> l_jreturn_N66049!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_os l_l_os!
     [
-        l_this HardwareFactory__uget_SINGLETON jret! 1 jx!
+        l_this HardwareFactory__uget_SINGLETON l_jreturn_N66049!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N66049 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

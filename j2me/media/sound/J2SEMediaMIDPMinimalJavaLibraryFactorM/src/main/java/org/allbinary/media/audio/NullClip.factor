@@ -180,7 +180,7 @@ SYMBOL: NullClip__sv_NULL_CONTROL 0 NullClip__sv_NULL_CONTROL set-global
     jret ;
 :: NullClip__m_getLineInfo_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this jr_classNameOf NullAudioFormat__sget_NULL_AUDIO_FORMAT Info__new_2 jret! 1 jx!
+    l_this jr_classOfObject NullAudioFormat__sget_NULL_AUDIO_FORMAT Info__new_2 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

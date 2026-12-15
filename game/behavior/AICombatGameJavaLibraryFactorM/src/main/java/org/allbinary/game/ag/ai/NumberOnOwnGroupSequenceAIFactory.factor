@@ -69,12 +69,12 @@ SYMBOL: NumberOnOwnGroupSequenceAIFactory__sinit 0 NumberOnOwnGroupSequenceAIFac
     0 :> l_l_integerArray!
     0 :> l_l_list!
     0 :> l_l_index!
-    f :> l_jfirst_N71278!
+    f :> l_jfirst_N71963!
     0 :> l_l_integerCanBeNull!
     0 :> l_l_stringBuffer!
     0 :> l_l_commonStrings!
     0 :> l_l_numberOnSameTeam!
-    f :> l_jfirst_N72042!
+    f :> l_jfirst_N72727!
     0 :> jret! 0 :> jx!
     l_p_hashtable l_l_hashtable!
     l_p_artificialIntelligenceInterface l_l_artificialIntelligenceInterface!
@@ -92,12 +92,12 @@ SYMBOL: NumberOnOwnGroupSequenceAIFactory__sinit 0 NumberOnOwnGroupSequenceAIFac
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N71278!
+        t l_jfirst_N71963!
         [
-            l_jfirst_N71278 not [
+            l_jfirst_N71963 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71278!
+            f l_jfirst_N71963!
             l_l_index l_l_integerArray jr_alen < not [
                 2 jx!
             ] when
@@ -196,12 +196,12 @@ SYMBOL: NumberOnOwnGroupSequenceAIFactory__sinit 0 NumberOnOwnGroupSequenceAIFac
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N72042!
+        t l_jfirst_N72727!
         [
-            l_jfirst_N72042 not [
+            l_jfirst_N72727 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N72042!
+            f l_jfirst_N72727!
             l_l_index l_l_numberOnSameTeam jr_alen < not [
                 2 jx!
             ] when

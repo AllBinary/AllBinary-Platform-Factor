@@ -83,6 +83,7 @@ SYMBOL: WindowsOperatingSystemFactory__sv_instance 0 WindowsOperatingSystemFacto
     0 :> l_l_operatingSystems!
     0 :> l_l_osName!
     0 :> l_l_operatingSystemInterface!
+    0 :> l_jreturn_N67931!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -154,7 +155,13 @@ SYMBOL: WindowsOperatingSystemFactory__sv_instance 0 WindowsOperatingSystemFacto
             ] if
         ] when
         jx 0 = [
-            l_l_operatingSystemInterface jret! 1 jx!
+            l_l_operatingSystemInterface l_jreturn_N67931!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N67931 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

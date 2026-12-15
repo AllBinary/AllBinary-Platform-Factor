@@ -145,7 +145,7 @@ SYMBOL: HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND 0 HighScoreUtil__sv_SUBMIT_TEXT
     0 :> l_l_highScores!
     0 :> l_l_highScoresAsString!
     0 :> l_l_index!
-    f :> l_jfirst_N80167!
+    f :> l_jfirst_N84418!
     0 :> jret! 0 :> jx!
     l_this HighScoreUtil__uget_logUtil StringMaker__new_0 l_this HighScoreUtil__uget_commonStrings jgetf_START jm_append_1__hS StringUtil__s_getInstance_0 l_this HighScoreUtil__uget_highScore jm_toString_1__hO jm_append_1__hS jm_toString_0 l_this "saveHighScore" jr_str jm_putF_3__hSOS drop
     jexc get-global 0 number= not [
@@ -173,12 +173,12 @@ SYMBOL: HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND 0 HighScoreUtil__sv_SUBMIT_TEXT
         0 l_l_highScores!
         0 l_l_highScoresAsString!
         0 l_l_index!
-        t l_jfirst_N80167!
+        t l_jfirst_N84418!
         [
-            l_jfirst_N80167 not [
+            l_jfirst_N84418 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80167!
+            f l_jfirst_N84418!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

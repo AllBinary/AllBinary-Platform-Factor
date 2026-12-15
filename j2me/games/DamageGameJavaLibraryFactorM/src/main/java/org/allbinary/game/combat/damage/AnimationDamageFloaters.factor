@@ -44,7 +44,7 @@ SYMBOL: AnimationDamageFloaters__sinit 0 AnimationDamageFloaters__sinit set-glob
     0 :> l_l_dx!
     0 :> l_l_dy!
     0 :> l_l_index!
-    f :> l_jfirst_N71435!
+    f :> l_jfirst_N72755!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     l_p_animationInterfaceArray l_l_animationInterfaceArray!
@@ -58,17 +58,17 @@ SYMBOL: AnimationDamageFloaters__sinit 0 AnimationDamageFloaters__sinit set-glob
         l_this AnimationDamageFloaters__initFields drop
         l_this l_l_animationInterfaceArray AnimationDamageFloaters__uset_animationInterfaceArray drop
         l_this AnimationDamageFloaters__uget_animationInterfaceArray jr_alen 1 - ji l_l_index!
-        t l_jfirst_N71435!
+        t l_jfirst_N72755!
         [
-            l_jfirst_N71435 not [
+            l_jfirst_N72755 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N71435!
+            f l_jfirst_N72755!
             l_l_index 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this AnimationDamageFloaters__uget_animationInterfaceArray l_l_index jr_aget l_this AnimationDamageFloaters__uget_animationInterfaceArray l_l_index jr_aget jm_getSize_0 1 - ji jm_setFrame_1__hI drop
+                l_this AnimationDamageFloaters__uget_animationInterfaceArray l_l_index jr_aget l_this AnimationDamageFloaters__uget_animationInterfaceArray l_l_index jr_aget jm_getSize_0 1 - ji jm_setFrame_1__hU drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -136,7 +136,7 @@ SYMBOL: AnimationDamageFloaters__sinit 0 AnimationDamageFloaters__sinit set-glob
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_index!
-    f :> l_jfirst_N72163!
+    f :> l_jfirst_N73483!
     0 :> l_l_animationInterface!
     0 :> l_l_delta!
     0 :> l_l_e!
@@ -163,12 +163,12 @@ SYMBOL: AnimationDamageFloaters__sinit 0 AnimationDamageFloaters__sinit set-glob
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N72163!
+            t l_jfirst_N73483!
             [
-                l_jfirst_N72163 not [
+                l_jfirst_N73483 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N72163!
+                f l_jfirst_N73483!
                 l_l_index l_this AnimationDamageFloaters__uget_animationInterfaceArray jr_alen < not [
                     2 jx!
                 ] when

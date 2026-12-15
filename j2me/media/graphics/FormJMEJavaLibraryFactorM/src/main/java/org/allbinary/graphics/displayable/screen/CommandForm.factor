@@ -201,7 +201,7 @@ SYMBOL: CommandForm__sv_NULL_COMMAND_FORM 0 CommandForm__sv_NULL_COMMAND_FORM se
 :: CommandForm__m_removeAllCommands_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N78666!
+    f :> l_jfirst_N73825!
     0 :> jret! 0 :> jx!
     l_this CommandForm__uget_commandStack jm_size_0 l_l_size!
     jexc get-global 0 number= not [
@@ -209,12 +209,12 @@ SYMBOL: CommandForm__sv_NULL_COMMAND_FORM 0 CommandForm__sv_NULL_COMMAND_FORM se
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N78666!
+        t l_jfirst_N73825!
         [
-            l_jfirst_N78666 not [
+            l_jfirst_N73825 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N78666!
+            f l_jfirst_N73825!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

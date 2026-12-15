@@ -58,7 +58,8 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
     0 :> l_l_array!
     0 :> l_l_stringBuffer!
     0 :> l_l_index!
-    f :> l_jfirst_N69125!
+    f :> l_jfirst_N67118!
+    0 :> l_jreturn_N67362!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -72,12 +73,12 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N69125!
+            t l_jfirst_N67118!
             [
-                l_jfirst_N69125 not [
+                l_jfirst_N67118 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N69125!
+                f l_jfirst_N67118!
                 l_l_index l_l_array jr_alen < not [
                     2 jx!
                 ] when
@@ -102,7 +103,13 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_stringBuffer jm_toString_0 jret! 1 jx!
+            l_l_stringBuffer jm_toString_0 l_jreturn_N67362!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N67362 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!
@@ -145,7 +152,8 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
     0 :> l_l_decode!
     0 :> l_l_byteOfData!
     0 :> l_l_index!
-    f :> l_jfirst_N69908!
+    f :> l_jfirst_N67901!
+    0 :> l_jreturn_N68088!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -177,12 +185,12 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
         jx 0 = [
             0 l_l_byteOfData!
             0 l_l_index!
-            t l_jfirst_N69908!
+            t l_jfirst_N67901!
             [
-                l_jfirst_N69908 not [
+                l_jfirst_N67901 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N69908!
+                f l_jfirst_N67901!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -205,7 +213,13 @@ SYMBOL: DatabaseEncoder__sinit 0 DatabaseEncoder__sinit set-global
             ] when
         ] when
         jx 0 = [
-            l_l_decode jret! 1 jx!
+            l_l_decode l_jreturn_N68088!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N68088 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

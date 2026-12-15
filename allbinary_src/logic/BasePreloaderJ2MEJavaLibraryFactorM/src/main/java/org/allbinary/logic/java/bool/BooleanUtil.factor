@@ -158,7 +158,7 @@ SYMBOL: BooleanUtil__sv_instance 0 BooleanUtil__sv_instance set-global
     0 :> l_l_stringMaker!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N67537!
+    f :> l_jfirst_N67151!
     0 :> jret! 0 :> jx!
     l_p_booleanArray l_l_booleanArray!
     StringMaker__new_0 l_l_stringMaker!
@@ -168,12 +168,12 @@ SYMBOL: BooleanUtil__sv_instance 0 BooleanUtil__sv_instance set-global
     jx 0 = [
         l_l_booleanArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N67537!
+        t l_jfirst_N67151!
         [
-            l_jfirst_N67537 not [
+            l_jfirst_N67151 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N67537!
+            f l_jfirst_N67151!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

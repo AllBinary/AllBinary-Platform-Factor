@@ -232,11 +232,18 @@ SYMBOL: PlayerComposite__sinit 0 PlayerComposite__sinit set-global
     jret ;
 :: PlayerComposite__m_setMediaTime_1__pL ( l_this l_p_now -- jres )
     0 :> l_l_now!
+    0 :> l_jreturn_N78861!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_now l_l_now!
     [
-        l_this PlayerComposite__uget_player l_l_now jm_setMediaTime_1__hL jret! 1 jx!
+        l_this PlayerComposite__uget_player l_l_now jm_setMediaTime_1__hL l_jreturn_N78861!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N78861 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

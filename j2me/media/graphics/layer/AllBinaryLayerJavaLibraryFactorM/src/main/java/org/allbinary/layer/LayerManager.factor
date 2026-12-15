@@ -102,7 +102,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
     0 :> l_l_nextLayerInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71528!
+    f :> l_jfirst_N72700!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     l_this LayerManager__uget_list l_l_layerInterface jm_remove_1__hO__xAllBinaryLayer l_l_had!
@@ -118,12 +118,12 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N71528!
+                t l_jfirst_N72700!
                 [
-                    l_jfirst_N71528 not [
+                    l_jfirst_N72700 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N71528!
+                    f l_jfirst_N72700!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when
@@ -169,7 +169,7 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
     0 :> l_l_nextLayerInterface!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71930!
+    f :> l_jfirst_N73102!
     0 :> jret! 0 :> jx!
     l_p_layerInterface l_l_layerInterface!
     0 l_l_nextLayerInterface!
@@ -179,12 +179,12 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N71930!
+        t l_jfirst_N73102!
         [
-            l_jfirst_N71930 not [
+            l_jfirst_N73102 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71930!
+            f l_jfirst_N73102!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -336,16 +336,16 @@ SYMBOL: LayerManager__sinit 0 LayerManager__sinit set-global
     0 :> l_l_y!
     0 :> l_l_comp!
     0 :> l_l_index!
-    f :> l_jfirst_N73101!
+    f :> l_jfirst_N74273!
     0 :> jret! 0 :> jx!
     l_p_g l_l_g!
     l_p_x l_l_x!
     l_p_y l_l_y!
     0 l_l_comp!
     l_this LayerManager__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N73101!
+    t l_jfirst_N74273!
     [
-        f l_jfirst_N73101!
+        f l_jfirst_N74273!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

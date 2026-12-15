@@ -95,6 +95,8 @@ SYMBOL: KeySpecFactory__sv_instance 0 KeySpecFactory__sv_instance set-global
     0 :> l_l_algorithm!
     0 :> l_l_keyData!
     0 :> l_l_tsUtil!
+    0 :> l_jreturn_N66726!
+    0 :> l_jreturn_N66691!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -107,10 +109,22 @@ SYMBOL: KeySpecFactory__sv_instance 0 KeySpecFactory__sv_instance set-global
         ] when
         jx 0 = [
             l_l_tsUtil l_l_algorithm l_this KeySpecFactory__uget_DES jm_compareTo_2__hSS 0 number= [
-                l_l_keyData DESKeySpec__new_1 jret! 1 jx!
+                l_l_keyData DESKeySpec__new_1 l_jreturn_N66726!
+                jexc get-global 0 number= not [
+                    2 jx!
+                ] when
+                jx 0 = [
+                    l_jreturn_N66726 jret! 1 jx!
+                ] when
             ] [
                 l_l_tsUtil l_l_algorithm l_this KeySpecFactory__uget_DESEDE jm_compareTo_2__hSS 0 number= [
-                    l_l_keyData DESedeKeySpec__new_1 jret! 1 jx!
+                    l_l_keyData DESedeKeySpec__new_1 l_jreturn_N66691!
+                    jexc get-global 0 number= not [
+                        2 jx!
+                    ] when
+                    jx 0 = [
+                        l_jreturn_N66691 jret! 1 jx!
+                    ] when
                 ] [
                     RuntimeException__new_0 jthrow drop
                     jexc get-global 0 number= not [

@@ -64,7 +64,7 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
     0 :> l_l_collidableInterfaceCompositeInterface2!
     0 :> l_l_collidableBase2!
     0 :> l_l_index!
-    f :> l_jfirst_N70584!
+    f :> l_jfirst_N72467!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_p_layerInterface l_l_layerInterface!
@@ -90,12 +90,12 @@ SYMBOL: OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit 0 Opt
                 0 l_l_collidableInterfaceCompositeInterface2!
                 0 l_l_collidableBase2!
                 l_l_startIndex 1 + ji l_l_index!
-                t l_jfirst_N70584!
+                t l_jfirst_N72467!
                 [
-                    l_jfirst_N70584 not [
+                    l_jfirst_N72467 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N70584!
+                    f l_jfirst_N72467!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

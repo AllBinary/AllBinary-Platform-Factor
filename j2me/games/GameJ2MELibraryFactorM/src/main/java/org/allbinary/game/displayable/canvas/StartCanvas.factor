@@ -529,7 +529,7 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
     0 :> l_l_commandArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N100746!
+    f :> l_jfirst_N102770!
     0 :> jret! 0 :> jx!
     l_p_cmdListener l_l_cmdListener!
     l_this jm_removeAllCommands_0 drop
@@ -545,12 +545,12 @@ SYMBOL: StartCanvas__sv_BOT_GAME_STATS 0 StartCanvas__sv_BOT_GAME_STATS set-glob
     jx 0 = [
         l_l_commandArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N100746!
+        t l_jfirst_N102770!
         [
-            l_jfirst_N100746 not [
+            l_jfirst_N102770 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N100746!
+            f l_jfirst_N102770!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

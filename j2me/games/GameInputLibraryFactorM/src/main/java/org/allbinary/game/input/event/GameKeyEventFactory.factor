@@ -115,9 +115,9 @@ SYMBOL: GameKeyEventFactory__sv_instance 0 GameKeyEventFactory__sv_instance set-
     0 :> l_l_nullUtil!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N68434!
+    f :> l_jfirst_N67244!
     0 :> l_l_index2!
-    f :> l_jfirst_N68442!
+    f :> l_jfirst_N67252!
     0 :> jret! 0 :> jx!
     NullUtil__s_getInstance_0 l_l_nullUtil!
     jexc get-global 0 number= not [
@@ -131,17 +131,17 @@ SYMBOL: GameKeyEventFactory__sv_instance 0 GameKeyEventFactory__sv_instance set-
     ] when
     jx 0 = [
         l_this GameKeyEventFactory__uget_MAX_SOURCES l_l_index!
-        t l_jfirst_N68434!
+        t l_jfirst_N67244!
         [
-            f l_jfirst_N68434!
+            f l_jfirst_N67244!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
                 l_l_size l_l_index2!
-                t l_jfirst_N68442!
+                t l_jfirst_N67252!
                 [
-                    f l_jfirst_N68442!
+                    f l_jfirst_N67252!
                     l_l_index2 1 - ji dup l_l_index2! 0 >= not [
                         2 jx!
                     ] when

@@ -130,7 +130,7 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
     0 :> l_l_size3!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71240!
+    f :> l_jfirst_N70362!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_this GamePerformanceInitUpdatePaintable__uget_myFontProcessor l_l_graphics jm_process_1__hO__xGraphics drop
@@ -150,12 +150,12 @@ SYMBOL: GamePerformanceInitUpdatePaintable__sinit 0 GamePerformanceInitUpdatePai
         0 l_l_size3!
         l_this GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray jr_alen 2 - ji l_l_size!
         l_l_size l_l_index!
-        t l_jfirst_N71240!
+        t l_jfirst_N70362!
         [
-            l_jfirst_N71240 not [
+            l_jfirst_N70362 not [
                 l_l_index 2 - ji l_l_index!
             ] when
-            f l_jfirst_N71240!
+            f l_jfirst_N70362!
             l_l_index 0 >= not [
                 2 jx!
             ] when

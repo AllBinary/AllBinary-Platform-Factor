@@ -149,15 +149,15 @@ SYMBOL: DownGameKeyEventHandlerBase__sv_LISTENER_LABEL 0 DownGameKeyEventHandler
 :: DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject ( l_this l_p_eventObject -- jres )
     0 :> l_l_eventObject!
     0 :> l_l_index!
-    f :> l_jfirst_N68254!
+    f :> l_jfirst_N67834!
     0 :> l_l_playerGameInput!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_eventObject l_l_eventObject!
     l_this DownGameKeyEventHandlerBase__uget_list jm_size_0 l_l_index!
-    t l_jfirst_N68254!
+    t l_jfirst_N67834!
     [
-        f l_jfirst_N68254!
+        f l_jfirst_N67834!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

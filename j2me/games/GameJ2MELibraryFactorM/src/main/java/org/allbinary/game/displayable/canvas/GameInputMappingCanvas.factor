@@ -275,7 +275,7 @@ SYMBOL: GameInputMappingCanvas__sv_DEFAULT 0 GameInputMappingCanvas__sv_DEFAULT 
     l_p_keyCode l_l_keyCode!
     l_p_repeated l_l_repeated!
     [
-        l_this GameInputMappingCanvas__uget_logUtil StringMaker__new_0 "Raw Device Key Code: " jr_str jm_append_1__hS l_l_keyCode Integer__s_toHexString_1__hI jm_append_1__hS jm_toString_0 l_this l_this GameInputMappingCanvas__uget_gameInputStrings jgetf_ADD_KEY_EVENT jm_putF_3__hSOS drop
+        l_this GameInputMappingCanvas__uget_logUtil StringMaker__new_0 "Raw Device Key Code: " jr_str jm_append_1__hS l_l_keyCode Integer__s_toHexString_1__hI jm_append_1__hU jm_toString_0 l_this l_this GameInputMappingCanvas__uget_gameInputStrings jgetf_ADD_KEY_EVENT jm_putF_3__hSOS drop
         jexc get-global 0 number= not [
             2 jx!
         ] when

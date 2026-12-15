@@ -111,7 +111,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
     0 :> l_l_abeClientInformation!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69509!
+    f :> l_jfirst_N68060!
     0 :> l_l_integer!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
@@ -121,12 +121,12 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69509!
+        t l_jfirst_N68060!
         [
-            l_jfirst_N69509 not [
+            l_jfirst_N68060 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69509!
+            f l_jfirst_N68060!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -137,7 +137,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
                 ] when
             ] when
             jx 0 = [
-                l_this l_l_abeClientInformation l_l_integer jm_intValue_0 jm_delete_2__hOI__xAbeClientInformationInterface_int drop
+                l_this l_l_abeClientInformation l_l_integer jm_intValue_0 jm_delete_2__hOU drop
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when
@@ -163,7 +163,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
     0 :> l_l_deleteId!
     0 :> l_l_recordStore!
     0 :> l_l_e!
-    0 :> l_jsave_N69820!
+    0 :> l_jsave_N68371!
     0 :> jret! 0 :> jx!
     l_p_abeClientInformation l_l_abeClientInformation!
     l_p_deleteId l_l_deleteId!
@@ -199,7 +199,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
         ] when
     ] when
     jx 0 = [
-        jexc get-global l_jsave_N69820!
+        jexc get-global l_jsave_N68371!
         0 jexc set-global
         l_l_recordStore 0 number= not [
             l_this BasicPersitance__uget_persistanceStrings jgetf_CLOSING_RECORDSTORE l_this l_this BasicPersitance__uget_commonStrings jgetf_delete PreLogUtil__s_put_3__hSOS drop
@@ -215,7 +215,7 @@ SYMBOL: BasicPersitance__sinit 0 BasicPersitance__sinit set-global
         ] when
         jx 0 = [
             jexc get-global 0 number= [
-                l_jsave_N69820 jexc set-global
+                l_jsave_N68371 jexc set-global
             ] when
         ] when
     ] when

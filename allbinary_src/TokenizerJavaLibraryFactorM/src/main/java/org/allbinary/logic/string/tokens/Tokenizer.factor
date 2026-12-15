@@ -200,7 +200,7 @@ SYMBOL: Tokenizer__sinit 0 Tokenizer__sinit set-global
     0 :> l_l_end!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70873!
+    f :> l_jfirst_N68080!
     0 :> jret! 0 :> jx!
     l_p_stringVector l_l_stringVector!
     StdUtil__s_getInstance_0 jm_createHashtable_0 l_l_tokenHashtable!
@@ -222,12 +222,12 @@ SYMBOL: Tokenizer__sinit 0 Tokenizer__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N70873!
+        t l_jfirst_N68080!
         [
-            l_jfirst_N70873 not [
+            l_jfirst_N68080 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70873!
+            f l_jfirst_N68080!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

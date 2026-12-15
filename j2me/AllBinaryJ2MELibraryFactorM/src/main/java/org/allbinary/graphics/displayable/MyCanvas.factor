@@ -225,7 +225,7 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
 :: MyCanvas__m_removeAllCommands_0 ( l_this -- jres )
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80708!
+    f :> l_jfirst_N84213!
     0 :> jret! 0 :> jx!
     l_this MyCanvas__uget_commandStack jm_size_0 l_l_size!
     jexc get-global 0 number= not [
@@ -233,12 +233,12 @@ SYMBOL: MyCanvas__sinit 0 MyCanvas__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N80708!
+        t l_jfirst_N84213!
         [
-            l_jfirst_N80708 not [
+            l_jfirst_N84213 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80708!
+            f l_jfirst_N84213!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

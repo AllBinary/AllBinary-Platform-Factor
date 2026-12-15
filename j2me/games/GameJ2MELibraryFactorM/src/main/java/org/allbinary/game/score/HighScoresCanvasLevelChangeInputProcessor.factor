@@ -137,7 +137,7 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80030!
+    f :> l_jfirst_N85928!
     0 :> l_l_anyType!
     0 :> l_l_key!
     0 :> jret! 0 :> jx!
@@ -153,12 +153,12 @@ SYMBOL: HighScoresCanvasLevelChangeInputProcessor__sinit 0 HighScoresCanvasLevel
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N80030!
+        t l_jfirst_N85928!
         [
-            l_jfirst_N80030 not [
+            l_jfirst_N85928 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N80030!
+            f l_jfirst_N85928!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

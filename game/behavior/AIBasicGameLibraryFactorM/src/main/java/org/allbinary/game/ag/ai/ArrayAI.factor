@@ -65,17 +65,17 @@ SYMBOL: ArrayAI__sinit 0 ArrayAI__sinit set-global
     0 :> l_l_allBinaryLayerManager!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N70209!
+    f :> l_jfirst_N72106!
     0 :> jret! 0 :> jx!
     l_p_allBinaryLayerManager l_l_allBinaryLayerManager!
     l_this ArrayAI__uget_artificialIntelligenceInterfaceArray jr_alen l_l_size!
     0 l_l_index!
-    t l_jfirst_N70209!
+    t l_jfirst_N72106!
     [
-        l_jfirst_N70209 not [
+        l_jfirst_N72106 not [
             l_l_index 1 + ji l_l_index!
         ] when
-        f l_jfirst_N70209!
+        f l_jfirst_N72106!
         l_l_index l_l_size < not [
             2 jx!
         ] when

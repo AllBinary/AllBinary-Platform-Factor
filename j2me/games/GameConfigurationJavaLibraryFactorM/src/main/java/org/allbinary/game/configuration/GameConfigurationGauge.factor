@@ -33,7 +33,7 @@ SYMBOL: GameConfigurationGauge__sinit 0 GameConfigurationGauge__sinit set-global
     0 :> l_l_gameConfiguration!
     0 :> jret! 0 :> jx!
     l_p_gameConfiguration l_l_gameConfiguration!
-    l_this l_l_gameConfiguration jm_getName_0 l_l_gameConfiguration jm_isModifiable_0 jm_booleanValue_0 l_l_gameConfiguration jm_getMaxValue_0 jm_intValue_0 l_l_gameConfiguration jm_getMinValue_0 jm_intValue_0 - ji l_l_gameConfiguration jm_getValue_0 jm_intValue_0 l_l_gameConfiguration jm_getMinValue_0 jm_intValue_0 - ji Gauge__init_4 drop
+    l_this l_l_gameConfiguration jm_getName_0 l_l_gameConfiguration jm_isModifiable_0 jm_booleanValue_0 l_l_gameConfiguration jm_getMaxValue_0 jm_intValue_0 l_l_gameConfiguration jm_getMinValue_0 jm_intValue_0 - jw l_l_gameConfiguration jm_getValue_0 jm_intValue_0 l_l_gameConfiguration jm_getMinValue_0 jm_intValue_0 - jw Gauge__init_4 drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when

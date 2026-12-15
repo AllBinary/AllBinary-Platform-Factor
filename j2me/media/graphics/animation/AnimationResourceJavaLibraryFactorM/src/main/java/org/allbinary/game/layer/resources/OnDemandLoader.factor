@@ -114,7 +114,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     0 :> l_l_portion!
     0 :> l_l_onDemandResources!
     0 :> l_l_onDemandIndex!
-    f :> l_jfirst_N70819!
+    f :> l_jfirst_N67089!
     0 :> jret! 0 :> jx!
     l_p_imageCache l_l_imageCache!
     l_p_loadingString l_l_loadingString!
@@ -122,14 +122,14 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     120 l_l_portion!
     0 l_l_onDemandResources!
     l_this OnDemandLoader__uget_onDemandResourcesFactory jm_size_0 l_l_onDemandIndex!
-    t l_jfirst_N70819!
+    t l_jfirst_N67089!
     [
-        f l_jfirst_N70819!
+        f l_jfirst_N67089!
         l_l_onDemandIndex 1 - ji dup l_l_onDemandIndex! 0 >= not [
             2 jx!
         ] when
         jx 0 = [
-            l_this OnDemandLoader__uget_onDemandResourcesFactory l_l_onDemandIndex jm_removeAt_1 l_l_onDemandResources!
+            l_this OnDemandLoader__uget_onDemandResourcesFactory l_l_onDemandIndex jm_remove_1__hI l_l_onDemandResources!
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -162,7 +162,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     0 :> l_l_onDemandArray!
     0 :> l_l_onDemandResources!
     0 :> l_l_onDemandIndex!
-    f :> l_jfirst_N71443!
+    f :> l_jfirst_N67713!
     0 :> jret! 0 :> jx!
     l_p_layerPlacementInterfaceBasicArrayListFactoryInterface l_l_layerPlacementInterfaceBasicArrayListFactoryInterface!
     l_p_imageCache l_l_imageCache!
@@ -181,7 +181,7 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
         ] when
     ] when
     jx 0 = [
-        StringMaker__new_0 l_l_commonStrings jgetf_START jm_append_1__hS l_l_onDemandArray jr_alen jm_appendint_1__hI jm_toString_0 l_this "initLevel" jr_str PreLogUtil__s_put_3__hSOS drop
+        StringMaker__new_0 l_l_commonStrings jgetf_START jm_append_1__hU l_l_onDemandArray jr_alen jm_appendint_1__hI jm_toString_0 l_this "initLevel" jr_str PreLogUtil__s_put_3__hSOS drop
         jexc get-global 0 number= not [
             0 jret! 1 jx!
         ] when
@@ -189,14 +189,14 @@ SYMBOL: OnDemandLoader__sinit 0 OnDemandLoader__sinit set-global
     jx 0 = [
         0 l_l_onDemandResources!
         l_l_onDemandArray jr_alen l_l_onDemandIndex!
-        t l_jfirst_N71443!
+        t l_jfirst_N67713!
         [
-            f l_jfirst_N71443!
+            f l_jfirst_N67713!
             l_l_onDemandIndex 1 - ji dup l_l_onDemandIndex! 0 >= not [
                 2 jx!
             ] when
             jx 0 = [
-                l_this OnDemandLoader__uget_onDemandResourcesFactory l_l_onDemandArray l_l_onDemandIndex jr_aget jm_removeAt_1 l_l_onDemandResources!
+                l_this OnDemandLoader__uget_onDemandResourcesFactory l_l_onDemandArray l_l_onDemandIndex jr_aget jm_remove_1__hI l_l_onDemandResources!
                 jexc get-global 0 number= not [
                     2 jx!
                 ] when

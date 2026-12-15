@@ -77,7 +77,7 @@ SYMBOL: BaseTouchInput__sinit 0 BaseTouchInput__sinit set-global
     jret ;
 :: BaseTouchInput__m_toString_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this jr_classNameOf jret! 1 jx!
+    l_this jr_classOfObject jm_getName_0 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

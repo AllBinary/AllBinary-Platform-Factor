@@ -215,7 +215,9 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
     0 :> l_l_key!
     0 :> l_l_gameKeyEvent!
     0 :> l_l_index!
-    f :> l_jfirst_N83635!
+    f :> l_jfirst_N89174!
+    0 :> l_jreturn_N89512!
+    0 :> l_jreturn_N89492!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     [
@@ -239,12 +241,12 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
             0 l_l_key!
             0 l_l_gameKeyEvent!
             0 l_l_index!
-            t l_jfirst_N83635!
+            t l_jfirst_N89174!
             [
-                l_jfirst_N83635 not [
+                l_jfirst_N89174 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N83635!
+                f l_jfirst_N89174!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when
@@ -281,9 +283,21 @@ SYMBOL: CommandFormInputProcessor__sinit 0 CommandFormInputProcessor__sinit set-
         ] when
         jx 0 = [
             l_l_size 0 > [ t ] [ l_l_motionInputsIndex 0 >= ] if [
-                1 jret! 1 jx!
+                1 l_jreturn_N89512!
+                jexc get-global 0 number= not [
+                    2 jx!
+                ] when
+                jx 0 = [
+                    l_jreturn_N89512 jret! 1 jx!
+                ] when
             ] [
-                -1 jret! 1 jx!
+                -1 l_jreturn_N89492!
+                jexc get-global 0 number= not [
+                    2 jx!
+                ] when
+                jx 0 = [
+                    l_jreturn_N89492 jret! 1 jx!
+                ] when
             ] if
         ] when
         jx 0 = [

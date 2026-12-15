@@ -87,16 +87,16 @@ SYMBOL: MakeCountedPartsSingletonArrayFactory__sv_instance 0 MakeCountedPartsSin
 :: MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA ( l_this l_p_partInterfaceArray -- jres )
     0 :> l_l_partInterfaceArray!
     0 :> l_l_index!
-    f :> l_jfirst_N69594!
+    f :> l_jfirst_N68508!
     0 :> l_l_countedBasicArrayList!
     0 :> l_l_layerInterfaceFactoryInterface!
     0 :> l_l_size!
-    f :> l_jfirst_N69846!
+    f :> l_jfirst_N68760!
     0 :> l_l_stringBuffer!
     0 :> l_l_commonStrings!
     0 :> l_l_newPartInterfaceArray!
     0 :> l_l_newSize!
-    f :> l_jfirst_N70449!
+    f :> l_jfirst_N69363!
     0 :> jret! 0 :> jx!
     l_p_partInterfaceArray l_l_partInterfaceArray!
     l_this BasicArrayListD__new_0 MakeCountedPartsSingletonArrayFactory__uset_list drop
@@ -105,12 +105,12 @@ SYMBOL: MakeCountedPartsSingletonArrayFactory__sv_instance 0 MakeCountedPartsSin
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69594!
+        t l_jfirst_N68508!
         [
-            l_jfirst_N69594 not [
+            l_jfirst_N68508 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69594!
+            f l_jfirst_N68508!
             l_l_index l_l_partInterfaceArray jr_alen < not [
                 2 jx!
             ] when
@@ -141,12 +141,12 @@ SYMBOL: MakeCountedPartsSingletonArrayFactory__sv_instance 0 MakeCountedPartsSin
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N69846!
+        t l_jfirst_N68760!
         [
-            l_jfirst_N69846 not [
+            l_jfirst_N68760 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69846!
+            f l_jfirst_N68760!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -219,12 +219,12 @@ SYMBOL: MakeCountedPartsSingletonArrayFactory__sv_instance 0 MakeCountedPartsSin
     jx 0 = [
         l_l_newPartInterfaceArray jr_alen l_l_newSize!
         0 l_l_index!
-        t l_jfirst_N70449!
+        t l_jfirst_N69363!
         [
-            l_jfirst_N70449 not [
+            l_jfirst_N69363 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N70449!
+            f l_jfirst_N69363!
             l_l_index l_l_newSize < not [
                 2 jx!
             ] when

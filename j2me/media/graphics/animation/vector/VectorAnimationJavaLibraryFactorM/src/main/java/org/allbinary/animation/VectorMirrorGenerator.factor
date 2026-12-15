@@ -95,11 +95,12 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
     0 :> l_l_size!
     0 :> l_l_pointsBasicArrayList!
     0 :> l_l_frame!
-    f :> l_jfirst_N68710!
+    f :> l_jfirst_N67442!
     0 :> l_l_index!
-    f :> l_jfirst_N68828!
-    f :> l_jfirst_N69097!
+    f :> l_jfirst_N67560!
+    f :> l_jfirst_N67829!
     0 :> l_l_newPoints!
+    0 :> l_jreturn_N68064!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -122,12 +123,12 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
         ] when
         jx 0 = [
             0 l_l_frame!
-            t l_jfirst_N68710!
+            t l_jfirst_N67442!
             [
-                l_jfirst_N68710 not [
+                l_jfirst_N67442 not [
                     l_l_frame 1 + ji l_l_frame!
                 ] when
-                f l_jfirst_N68710!
+                f l_jfirst_N67442!
                 l_l_frame l_l_size < not [
                     2 jx!
                 ] when
@@ -146,12 +147,12 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
                 ] when
                 jx 0 = [
                     0 l_l_index!
-                    t l_jfirst_N68828!
+                    t l_jfirst_N67560!
                     [
-                        l_jfirst_N68828 not [
+                        l_jfirst_N67560 not [
                             l_l_index 1 + ji l_l_index!
                         ] when
-                        f l_jfirst_N68828!
+                        f l_jfirst_N67560!
                         l_l_index l_l_size2 < not [
                             2 jx!
                         ] when
@@ -181,12 +182,12 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
         ] when
         jx 0 = [
             0 l_l_index!
-            t l_jfirst_N69097!
+            t l_jfirst_N67829!
             [
-                l_jfirst_N69097 not [
+                l_jfirst_N67829 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N69097!
+                f l_jfirst_N67829!
                 l_l_index l_l_points jr_alen < not [
                     2 jx!
                 ] when
@@ -209,7 +210,13 @@ SYMBOL: VectorMirrorGenerator__sv_instance 0 VectorMirrorGenerator__sv_instance 
             ] when
         ] when
         jx 0 = [
-            l_l_newPoints jret! 1 jx!
+            l_l_newPoints l_jreturn_N68064!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_jreturn_N68064 jret! 1 jx!
         ] when
         jx 0 = [
             2 jx!

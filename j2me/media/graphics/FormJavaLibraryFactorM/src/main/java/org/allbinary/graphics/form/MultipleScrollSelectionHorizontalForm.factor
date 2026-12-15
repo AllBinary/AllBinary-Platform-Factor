@@ -296,7 +296,7 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
     0 :> l_l_dy!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N77557!
+    f :> l_jfirst_N79549!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
@@ -334,12 +334,12 @@ SYMBOL: MultipleScrollSelectionHorizontalForm__sinit 0 MultipleScrollSelectionHo
         jx 0 = [
             0 l_l_item!
             l_l_start l_l_index!
-            t l_jfirst_N77557!
+            t l_jfirst_N79549!
             [
-                l_jfirst_N77557 not [
+                l_jfirst_N79549 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N77557!
+                f l_jfirst_N79549!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

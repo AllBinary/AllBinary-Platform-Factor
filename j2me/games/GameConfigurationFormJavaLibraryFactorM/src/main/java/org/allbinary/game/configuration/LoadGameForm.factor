@@ -213,7 +213,7 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
     0 :> l_l_choiceGroup!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N81226!
+    f :> l_jfirst_N80810!
     0 :> l_l_anyType!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
@@ -233,12 +233,12 @@ SYMBOL: LoadGameForm__sinit 0 LoadGameForm__sinit set-global
     ] when
     jx 0 = [
         0 l_l_index!
-        t l_jfirst_N81226!
+        t l_jfirst_N80810!
         [
-            l_jfirst_N81226 not [
+            l_jfirst_N80810 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N81226!
+            f l_jfirst_N80810!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

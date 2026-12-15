@@ -190,7 +190,7 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
     0 :> l_l_layerProcessorInterfaceArray!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N71323!
+    f :> l_jfirst_N70221!
     0 :> jret! 0 :> jx!
     l_p_list l_l_list!
     l_l_list jm_size_0 jr_newArray l_l_layerProcessorInterfaceArray!
@@ -200,12 +200,12 @@ SYMBOL: AllBinaryGameLayerManager__sv_ID 0 AllBinaryGameLayerManager__sv_ID set-
     jx 0 = [
         l_l_layerProcessorInterfaceArray jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N71323!
+        t l_jfirst_N70221!
         [
-            l_jfirst_N71323 not [
+            l_jfirst_N70221 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N71323!
+            f l_jfirst_N70221!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

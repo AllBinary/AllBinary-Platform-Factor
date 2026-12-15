@@ -71,7 +71,7 @@ SYMBOL: DestroyableBaseBehavior__sv_instance 0 DestroyableBaseBehavior__sv_insta
     jret ;
 :: DestroyableBaseBehavior__m_getName_0 ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this jr_classNameOf jret! 1 jx!
+    l_this jr_classOfObject jm_getName_0 jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when

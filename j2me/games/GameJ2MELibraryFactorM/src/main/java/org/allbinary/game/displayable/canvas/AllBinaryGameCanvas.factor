@@ -982,7 +982,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     0 :> l_l_items!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N112531!
+    f :> l_jfirst_N113055!
     0 :> l_l_formType!
     0 :> l_l_rectangle!
     0 :> jret! 0 :> jx!
@@ -1017,12 +1017,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jx 0 = [
         l_l_items jr_alen l_l_size!
         0 l_l_index!
-        t l_jfirst_N112531!
+        t l_jfirst_N113055!
         [
-            l_jfirst_N112531 not [
+            l_jfirst_N113055 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N112531!
+            f l_jfirst_N113055!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -2194,7 +2194,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jret ;
 :: AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N121372!
+    f :> l_jfirst_N121896!
     0 :> l_l_playerGameInput!
     0 :> jret! 0 :> jx!
     l_this AllBinaryGameCanvas__uget_logUtil "Remove PlayerInput Listeners" jr_str l_this "removeAllGameKeyInputListeners" jr_str jm_putF_3__hSOS drop
@@ -2203,12 +2203,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     ] when
     jx 0 = [
         l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N121372!
+        t l_jfirst_N121896!
         [
-            l_jfirst_N121372 not [
+            l_jfirst_N121896 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N121372!
+            f l_jfirst_N121896!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -2554,7 +2554,7 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
 :: AllBinaryGameCanvas__m_buildGame2_0 ( l_this -- jres )
     0 :> l_l_playerGameInput!
     0 :> l_l_index!
-    f :> l_jfirst_N123968!
+    f :> l_jfirst_N124492!
     0 :> jret! 0 :> jx!
     StringMaker__new_0 l_this AllBinaryGameCanvas__uget_gameInputStrings jgetf_ENABLE_PLAYER_GAME_INPUTS jm_append_1__hS l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 jm_appendint_1__hI jm_toString_0 l_this l_this AllBinaryGameCanvas__uget_BUILD_GAME PreLogUtil__s_put_3__hSOS drop
     jexc get-global 0 number= not [
@@ -2563,12 +2563,12 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
     jx 0 = [
         0 l_l_playerGameInput!
         l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 1 - ji l_l_index!
-        t l_jfirst_N123968!
+        t l_jfirst_N124492!
         [
-            l_jfirst_N123968 not [
+            l_jfirst_N124492 not [
                 l_l_index 1 - ji l_l_index!
             ] when
-            f l_jfirst_N123968!
+            f l_jfirst_N124492!
             l_l_index 0 >= not [
                 2 jx!
             ] when
@@ -3693,16 +3693,16 @@ SYMBOL: AllBinaryGameCanvas__sv_TYPE 0 AllBinaryGameCanvas__sv_TYPE set-global
 :: AllBinaryGameCanvas__m_clearPlayerGameInputList_0 ( l_this -- jres )
     0 :> l_l_playerGameInput!
     0 :> l_l_index!
-    f :> l_jfirst_N133367!
+    f :> l_jfirst_N133891!
     0 :> jret! 0 :> jx!
     0 l_l_playerGameInput!
     l_this AllBinaryGameCanvas__uget_localPlayerGameInputList jm_size_0 1 - ji l_l_index!
-    t l_jfirst_N133367!
+    t l_jfirst_N133891!
     [
-        l_jfirst_N133367 not [
+        l_jfirst_N133891 not [
             l_l_index 1 - ji l_l_index!
         ] when
-        f l_jfirst_N133367!
+        f l_jfirst_N133891!
         l_l_index 0 >= not [
             2 jx!
         ] when

@@ -113,8 +113,8 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
 :: CommandCurrentSelectionForm__m_initAnimations_0 ( l_this -- jres )
     0 :> l_l_nullAnimation!
     0 :> l_l_index!
-    f :> l_jfirst_N75437!
-    f :> l_jfirst_N75551!
+    f :> l_jfirst_N78154!
+    f :> l_jfirst_N78268!
     0 :> jret! 0 :> jx!
     NullAnimationFactory__s_getFactoryInstance_0 0 jm_getInstance_1__hI l_l_nullAnimation!
     jexc get-global 0 number= not [
@@ -122,9 +122,9 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     ] when
     jx 0 = [
         l_this CommandCurrentSelectionForm__uget_selectedAnimationArray jr_alen l_l_index!
-        t l_jfirst_N75437!
+        t l_jfirst_N78154!
         [
-            f l_jfirst_N75437!
+            f l_jfirst_N78154!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -142,9 +142,9 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     ] when
     jx 0 = [
         l_this CommandCurrentSelectionForm__uget_unSelectedAnimationArray jr_alen l_l_index!
-        t l_jfirst_N75551!
+        t l_jfirst_N78268!
         [
-            f l_jfirst_N75551!
+            f l_jfirst_N78268!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -167,13 +167,13 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
 :: CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA ( l_this l_p_items -- jres )
     0 :> l_l_items!
     0 :> l_l_index!
-    f :> l_jfirst_N75690!
+    f :> l_jfirst_N78407!
     0 :> jret! 0 :> jx!
     l_p_items l_l_items!
     l_l_items jr_alen l_l_index!
-    t l_jfirst_N75690!
+    t l_jfirst_N78407!
     [
-        f l_jfirst_N75690!
+        f l_jfirst_N78407!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -264,14 +264,14 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     0 :> l_l_graphics!
     0 :> l_l_items!
     0 :> l_l_index!
-    f :> l_jfirst_N76875!
+    f :> l_jfirst_N79592!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_items l_l_items!
     l_l_items jr_alen l_l_index!
-    t l_jfirst_N76875!
+    t l_jfirst_N79592!
     [
-        f l_jfirst_N76875!
+        f l_jfirst_N79592!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

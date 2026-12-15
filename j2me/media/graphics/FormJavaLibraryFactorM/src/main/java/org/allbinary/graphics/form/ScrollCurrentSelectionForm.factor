@@ -201,7 +201,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     0 :> l_l_totalWidth!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N75104!
+    f :> l_jfirst_N77907!
     0 :> l_l_maxTitleHeight!
     0 :> jret! 0 :> jx!
     l_this jm_size_0 l_l_size!
@@ -212,12 +212,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         0 l_l_totalWidth!
         0 l_l_item!
         0 l_l_index!
-        t l_jfirst_N75104!
+        t l_jfirst_N77907!
         [
-            l_jfirst_N75104 not [
+            l_jfirst_N77907 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75104!
+            f l_jfirst_N77907!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -266,7 +266,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     0 :> l_l_size!
     0 :> l_l_item2!
     0 :> l_l_index!
-    f :> l_jfirst_N75661!
+    f :> l_jfirst_N78464!
     0 :> l_l_maxTitleHeight!
     0 :> jret! 0 :> jx!
     0 l_l_totalHeight!
@@ -277,12 +277,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     jx 0 = [
         0 l_l_item2!
         0 l_l_index!
-        t l_jfirst_N75661!
+        t l_jfirst_N78464!
         [
-            l_jfirst_N75661 not [
+            l_jfirst_N78464 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N75661!
+            f l_jfirst_N78464!
             l_l_index l_l_size < not [
                 2 jx!
             ] when
@@ -417,7 +417,7 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
     0 :> l_l_formTypeFactory!
     0 :> l_l_item!
     0 :> l_l_index!
-    f :> l_jfirst_N77117!
+    f :> l_jfirst_N79920!
     0 :> l_l_diffX!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
@@ -455,12 +455,12 @@ SYMBOL: ScrollCurrentSelectionForm__sinit 0 ScrollCurrentSelectionForm__sinit se
         jx 0 = [
             0 l_l_item!
             0 l_l_index!
-            t l_jfirst_N77117!
+            t l_jfirst_N79920!
             [
-                l_jfirst_N77117 not [
+                l_jfirst_N79920 not [
                     l_l_index 1 + ji l_l_index!
                 ] when
-                f l_jfirst_N77117!
+                f l_jfirst_N79920!
                 l_l_index l_l_size < not [
                     2 jx!
                 ] when

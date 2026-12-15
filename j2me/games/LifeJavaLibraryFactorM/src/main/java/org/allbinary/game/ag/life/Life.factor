@@ -40,11 +40,18 @@ SYMBOL: Life__sv_NO_LIFE 0 Life__sv_NO_LIFE set-global
 :: Life__initFields ( l_this -- jres )
     0 ;
 :: Life__s_createLife_0 ( -- jres )
+    0 :> l_jreturn_N65760!
     0 :> l_l_e!
     0 :> jret! 0 :> jx!
     Life__clinit drop
     [
-        0 jr_i16 0 jr_i16 Life__new_2 jret! 1 jx!
+        0 jr_i16 0 jr_i16 Life__new_2 l_jreturn_N65760!
+        jexc get-global 0 number= not [
+            2 jx!
+        ] when
+        jx 0 = [
+            l_jreturn_N65760 jret! 1 jx!
+        ] when
         jx 0 = [
             2 jx!
         ] when

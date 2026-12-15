@@ -62,13 +62,13 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
 :: SimultaneousCompoundRotationAnimation__m_setFrame_1__pI ( l_this l_p_frameIndex -- jres )
     0 :> l_l_frameIndex!
     0 :> l_l_index!
-    f :> l_jfirst_N69077!
+    f :> l_jfirst_N68470!
     0 :> jret! 0 :> jx!
     l_p_frameIndex l_l_frameIndex!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N69077!
+    t l_jfirst_N68470!
     [
-        f l_jfirst_N69077!
+        f l_jfirst_N68470!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -110,12 +110,12 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
     jret ;
 :: SimultaneousCompoundRotationAnimation__m_previousFrame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N69471!
+    f :> l_jfirst_N68864!
     0 :> jret! 0 :> jx!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N69471!
+    t l_jfirst_N68864!
     [
-        f l_jfirst_N69471!
+        f l_jfirst_N68864!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -136,12 +136,12 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
     jret ;
 :: SimultaneousCompoundRotationAnimation__m_nextFrame_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N69616!
+    f :> l_jfirst_N69009!
     0 :> jret! 0 :> jx!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N69616!
+    t l_jfirst_N69009!
     [
-        f l_jfirst_N69616!
+        f l_jfirst_N69009!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -162,12 +162,12 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
     jret ;
 :: SimultaneousCompoundRotationAnimation__m_previousRotation_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N69772!
+    f :> l_jfirst_N69165!
     0 :> jret! 0 :> jx!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N69772!
+    t l_jfirst_N69165!
     [
-        f l_jfirst_N69772!
+        f l_jfirst_N69165!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -188,12 +188,12 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
     jret ;
 :: SimultaneousCompoundRotationAnimation__m_nextRotation_0 ( l_this -- jres )
     0 :> l_l_index!
-    f :> l_jfirst_N69917!
+    f :> l_jfirst_N69310!
     0 :> jret! 0 :> jx!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N69917!
+    t l_jfirst_N69310!
     [
-        f l_jfirst_N69917!
+        f l_jfirst_N69310!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -228,15 +228,15 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
     0 :> l_l_x!
     0 :> l_l_y!
     0 :> l_l_index!
-    f :> l_jfirst_N70184!
+    f :> l_jfirst_N69577!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N70184!
+    t l_jfirst_N69577!
     [
-        f l_jfirst_N70184!
+        f l_jfirst_N69577!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -261,16 +261,16 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
     0 :> l_l_y!
     0 :> l_l_z!
     0 :> l_l_index!
-    f :> l_jfirst_N70423!
+    f :> l_jfirst_N69816!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_x l_l_x!
     l_p_y l_l_y!
     l_p_z l_l_z!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N70423!
+    t l_jfirst_N69816!
     [
-        f l_jfirst_N70423!
+        f l_jfirst_N69816!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -292,13 +292,13 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
 :: SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection ( l_this l_p_direction -- jres )
     0 :> l_l_direction!
     0 :> l_l_index!
-    f :> l_jfirst_N70690!
+    f :> l_jfirst_N70083!
     0 :> jret! 0 :> jx!
     l_p_direction l_l_direction!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N70690!
+    t l_jfirst_N70083!
     [
-        f l_jfirst_N70690!
+        f l_jfirst_N70083!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -320,13 +320,13 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
 :: SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle ( l_this l_p_angle -- jres )
     0 :> l_l_angle!
     0 :> l_l_index!
-    f :> l_jfirst_N70873!
+    f :> l_jfirst_N70266!
     0 :> jret! 0 :> jx!
     l_p_angle l_l_angle!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N70873!
+    t l_jfirst_N70266!
     [
-        f l_jfirst_N70873!
+        f l_jfirst_N70266!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -360,13 +360,13 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
 :: SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI ( l_this l_p_angle -- jres )
     0 :> l_l_angle!
     0 :> l_l_index!
-    f :> l_jfirst_N71153!
+    f :> l_jfirst_N70546!
     0 :> jret! 0 :> jx!
     l_p_angle l_l_angle!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N71153!
+    t l_jfirst_N70546!
     [
-        f l_jfirst_N71153!
+        f l_jfirst_N70546!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -407,13 +407,13 @@ SYMBOL: SimultaneousCompoundRotationAnimation__sinit 0 SimultaneousCompoundRotat
 :: SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL ( l_this l_p_gl -- jres )
     0 :> l_l_gl!
     0 :> l_l_index!
-    f :> l_jfirst_N71547!
+    f :> l_jfirst_N70940!
     0 :> jret! 0 :> jx!
     l_p_gl l_l_gl!
     l_this SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray jr_alen l_l_index!
-    t l_jfirst_N71547!
+    t l_jfirst_N70940!
     [
-        f l_jfirst_N71547!
+        f l_jfirst_N70940!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when

@@ -76,7 +76,7 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
     0 :> l_l_startIndex!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N69978!
+    f :> l_jfirst_N71866!
     0 :> l_l_collidableInterfaceCompositeInterface2!
     0 :> jret! 0 :> jx!
     l_p_layerManager l_l_layerManager!
@@ -88,12 +88,12 @@ SYMBOL: AllBinaryCollisionManager__sv_allBinaryCollisionManager 0 AllBinaryColli
     ] when
     jx 0 = [
         l_l_startIndex 1 + ji l_l_index!
-        t l_jfirst_N69978!
+        t l_jfirst_N71866!
         [
-            l_jfirst_N69978 not [
+            l_jfirst_N71866 not [
                 l_l_index 1 + ji l_l_index!
             ] when
-            f l_jfirst_N69978!
+            f l_jfirst_N71866!
             l_l_index l_l_size < not [
                 2 jx!
             ] when

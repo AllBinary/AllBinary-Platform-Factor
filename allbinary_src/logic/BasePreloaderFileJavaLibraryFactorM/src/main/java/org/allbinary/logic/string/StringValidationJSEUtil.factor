@@ -57,7 +57,7 @@ SYMBOL: StringValidationJSEUtil__sinit 0 StringValidationJSEUtil__sinit set-glob
     0 :> l_l_string!
     0 :> l_l_len!
     0 :> l_l_i!
-    f :> l_jfirst_N66168!
+    f :> l_jfirst_N65663!
     0 :> l_l_c!
     0 :> jret! 0 :> jx!
     StringValidationJSEUtil__clinit drop
@@ -68,12 +68,12 @@ SYMBOL: StringValidationJSEUtil__sinit 0 StringValidationJSEUtil__sinit set-glob
     ] when
     jx 0 = [
         0 l_l_i!
-        t l_jfirst_N66168!
+        t l_jfirst_N65663!
         [
-            l_jfirst_N66168 not [
+            l_jfirst_N65663 not [
                 l_l_i 1 + ji l_l_i!
             ] when
-            f l_jfirst_N66168!
+            f l_jfirst_N65663!
             l_l_i l_l_len < not [
                 2 jx!
             ] when
