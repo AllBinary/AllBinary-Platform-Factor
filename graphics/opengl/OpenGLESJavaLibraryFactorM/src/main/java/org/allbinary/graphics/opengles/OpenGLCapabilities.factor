@@ -234,6 +234,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
     0 :> l_l_openGLImageSpecificFactory!
     0 :> l_l_stringBuffer!
     0 :> l_l_GL_SHADING_LANGUAGE_VERSION!
+    0 :> l_l_fixedES!
     0 :> l_l_startIndex!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
@@ -273,7 +274,13 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
         ] when
         jx 0 = [
             35724 l_l_GL_SHADING_LANGUAGE_VERSION!
-            l_this l_l_gl l_l_GL_SHADING_LANGUAGE_VERSION jm_glGetString_1__hI OpenGLCapabilities__uset_glShaderVersionString drop
+            l_this OpenGLCapabilities__uget_glVersionString 0 number= not [ l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES-CM 1." jr_str jm_startsWith_1__hS 0 number= not [ t ] [ l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES-CL 1." jr_str jm_startsWith_1__hS 0 number= not ] if [ t ] [ l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES 1." jr_str jm_startsWith_1__hS 0 number= not ] if ] [ f ] if 1 0 ? l_l_fixedES!
+            jexc get-global 0 number= not [
+                2 jx!
+            ] when
+        ] when
+        jx 0 = [
+            l_this l_l_fixedES 0 number= not [ 0 ] [ l_l_gl l_l_GL_SHADING_LANGUAGE_VERSION jm_glGetString_1__hI ] if OpenGLCapabilities__uset_glShaderVersionString drop
             jexc get-global 0 number= not [
                 2 jx!
             ] when
@@ -378,7 +385,23 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
                     l_this OpenGLCapabilities__uget_glVersionString " 1.1" jr_str jm_indexOf_1__hS 0 >= [
                         l_this l_this OpenGLCapabilities__uget_VERSION_1_1 OpenGLCapabilities__uset_glVersion drop
                     ] [
-                        l_this l_this OpenGLCapabilities__uget_VERSION_UNK OpenGLCapabilities__uset_glVersion drop
+                        l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES 2.0" jr_str jm_startsWith_1__hS 0 number= not [
+                            l_this l_this OpenGLCapabilities__uget_VERSION_2_0 OpenGLCapabilities__uset_glVersion drop
+                        ] [
+                            l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES 3.0" jr_str jm_startsWith_1__hS 0 number= not [
+                                l_this l_this OpenGLCapabilities__uget_VERSION_3_0 OpenGLCapabilities__uset_glVersion drop
+                            ] [
+                                l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES 3.1" jr_str jm_startsWith_1__hS 0 number= not [
+                                    l_this l_this OpenGLCapabilities__uget_VERSION_3_1 OpenGLCapabilities__uset_glVersion drop
+                                ] [
+                                    l_this OpenGLCapabilities__uget_glVersionString "OpenGL ES 3.2" jr_str jm_startsWith_1__hS 0 number= not [
+                                        l_this l_this OpenGLCapabilities__uget_VERSION_3_2 OpenGLCapabilities__uset_glVersion drop
+                                    ] [
+                                        l_this l_this OpenGLCapabilities__uget_VERSION_UNK OpenGLCapabilities__uset_glVersion drop
+                                    ] if
+                                ] if
+                            ] if
+                        ] if
                     ] if
                 ] if
             ] if
@@ -690,7 +713,7 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
     0 :> l_l_list!
     0 :> l_l_size!
     0 :> l_l_index!
-    f :> l_jfirst_N80327!
+    f :> l_jfirst_N77966!
     0 :> l_l_e!
     0 :> l_l_commonStrings!
     0 :> jret! 0 :> jx!
@@ -838,12 +861,12 @@ SYMBOL: OpenGLCapabilities__sv_instance 0 OpenGLCapabilities__sv_instance set-gl
             ] when
             jx 0 = [
                 0 l_l_index!
-                t l_jfirst_N80327!
+                t l_jfirst_N77966!
                 [
-                    l_jfirst_N80327 not [
+                    l_jfirst_N77966 not [
                         l_l_index 1 + ji l_l_index!
                     ] when
-                    f l_jfirst_N80327!
+                    f l_jfirst_N77966!
                     l_l_index l_l_size < not [
                         2 jx!
                     ] when

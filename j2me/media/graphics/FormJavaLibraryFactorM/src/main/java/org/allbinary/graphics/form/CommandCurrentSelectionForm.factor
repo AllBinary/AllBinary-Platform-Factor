@@ -17,6 +17,14 @@
 ! jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 ! jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit set-global
+SYMBOL: CommandCurrentSelectionForm__sv_BUTTON_GAP 0 CommandCurrentSelectionForm__sv_BUTTON_GAP set-global
+:: CommandCurrentSelectionForm__sget_BUTTON_GAP ( -- jres )
+    CommandCurrentSelectionForm__clinit drop
+    CommandCurrentSelectionForm__sv_BUTTON_GAP get-global ;
+:: CommandCurrentSelectionForm__sset_BUTTON_GAP ( l_v -- jres )
+    CommandCurrentSelectionForm__clinit drop
+    l_v CommandCurrentSelectionForm__sv_BUTTON_GAP set-global
+    l_v ;
 :: CommandCurrentSelectionForm__clinit ( -- jres )
     0 :> jret! 0 :> jx!
     CommandCurrentSelectionForm__sinit get-global 0 number= not [
@@ -25,6 +33,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     jx 0 = [
         1 CommandCurrentSelectionForm__sinit set-global
         ScrollCurrentSelectionForm__clinit drop
+        3 CommandCurrentSelectionForm__sv_BUTTON_GAP set-global
         0 jret! 1 jx!
     ] when
     jret ;
@@ -40,6 +49,52 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
             0 jret! 1 jx!
         ] when
     ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CommandCurrentSelectionForm__m_centeredLeft_1__pI ( l_this l_p_width -- jres )
+    0 :> l_l_width!
+    0 :> jret! 0 :> jx!
+    l_p_width l_l_width!
+    l_this CommandCurrentSelectionForm__uget_rectangle jm_getMaxX_0 l_l_width - ji 2 jidiv jret! 1 jx!
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
+    0 :> l_l_index!
+    0 :> l_l_item!
+    0 :> l_l_dx!
+    0 :> l_l_dy!
+    0 :> l_l_buttonWidth!
+    0 :> jret! 0 :> jx!
+    l_p_index l_l_index!
+    l_p_item l_l_item!
+    l_p_dx l_l_dx!
+    l_p_dy l_l_dy!
+    l_l_item jm_getMinimumWidth_0 l_this CommandCurrentSelectionForm__uget_border + ji CommandCurrentSelectionForm__sget_BUTTON_GAP - ji l_l_buttonWidth!
+    jexc get-global 0 number= not [
+        0 jret! 1 jx!
+    ] when
+    jx 0 = [
+        l_this l_l_buttonWidth jm_centeredLeft_1__hI l_l_dx - ji l_this CommandCurrentSelectionForm__uget_halfBorder + ji CommandCurrentSelectionForm__sget_BUTTON_GAP + ji jret! 1 jx!
+    ] when
+    jx 0 = [
+        0 jret! 1 jx!
+    ] when
+    jret ;
+:: CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int ( l_this l_p_index l_p_item l_p_dx l_p_dy -- jres )
+    0 :> l_l_index!
+    0 :> l_l_item!
+    0 :> l_l_dx!
+    0 :> l_l_dy!
+    0 :> jret! 0 :> jx!
+    l_p_index l_l_index!
+    l_p_item l_l_item!
+    l_p_dx l_l_dx!
+    l_p_dy l_l_dy!
+    l_this l_l_item jm_getMinimumWidth_0 l_this CommandCurrentSelectionForm__uget_border + ji jm_centeredLeft_1__hU jret! 1 jx!
     jx 0 = [
         0 jret! 1 jx!
     ] when
@@ -113,8 +168,8 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
 :: CommandCurrentSelectionForm__m_initAnimations_0 ( l_this -- jres )
     0 :> l_l_nullAnimation!
     0 :> l_l_index!
-    f :> l_jfirst_N78154!
-    f :> l_jfirst_N78268!
+    f :> l_jfirst_N78812!
+    f :> l_jfirst_N78926!
     0 :> jret! 0 :> jx!
     NullAnimationFactory__s_getFactoryInstance_0 0 jm_getInstance_1__hI l_l_nullAnimation!
     jexc get-global 0 number= not [
@@ -122,9 +177,9 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     ] when
     jx 0 = [
         l_this CommandCurrentSelectionForm__uget_selectedAnimationArray jr_alen l_l_index!
-        t l_jfirst_N78154!
+        t l_jfirst_N78812!
         [
-            f l_jfirst_N78154!
+            f l_jfirst_N78812!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -142,9 +197,9 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     ] when
     jx 0 = [
         l_this CommandCurrentSelectionForm__uget_unSelectedAnimationArray jr_alen l_l_index!
-        t l_jfirst_N78268!
+        t l_jfirst_N78926!
         [
-            f l_jfirst_N78268!
+            f l_jfirst_N78926!
             l_l_index 1 - ji dup l_l_index! 0 >= not [
                 2 jx!
             ] when
@@ -167,13 +222,13 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
 :: CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA ( l_this l_p_items -- jres )
     0 :> l_l_items!
     0 :> l_l_index!
-    f :> l_jfirst_N78407!
+    f :> l_jfirst_N79065!
     0 :> jret! 0 :> jx!
     l_p_items l_l_items!
     l_l_items jr_alen l_l_index!
-    t l_jfirst_N78407!
+    t l_jfirst_N79065!
     [
-        f l_jfirst_N78407!
+        f l_jfirst_N79065!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -226,7 +281,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         ] when
     ] when
     jx 0 = [
-        3 l_l_adjustedBorder!
+        CommandCurrentSelectionForm__sget_BUTTON_GAP l_l_adjustedBorder!
         0 l_this CommandCurrentSelectionForm__uget_halfBorder l_l_adjustedBorder + ji - ji l_l_offset!
         l_l_width l_this CommandCurrentSelectionForm__uget_border + ji l_l_adjustedBorder - ji l_l_rectWidth!
         l_l_height l_this CommandCurrentSelectionForm__uget_border + ji l_l_adjustedBorder - ji l_l_rectHeight!
@@ -264,14 +319,14 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
     0 :> l_l_graphics!
     0 :> l_l_items!
     0 :> l_l_index!
-    f :> l_jfirst_N79592!
+    f :> l_jfirst_N80262!
     0 :> jret! 0 :> jx!
     l_p_graphics l_l_graphics!
     l_p_items l_l_items!
     l_l_items jr_alen l_l_index!
-    t l_jfirst_N79592!
+    t l_jfirst_N80262!
     [
-        f l_jfirst_N79592!
+        f l_jfirst_N80262!
         l_l_index 1 - ji dup l_l_index! 0 >= not [
             2 jx!
         ] when
@@ -331,7 +386,7 @@ SYMBOL: CommandCurrentSelectionForm__sinit 0 CommandCurrentSelectionForm__sinit 
         ] when
     ] when
     jx 0 = [
-        3 l_l_adjustedBorder!
+        CommandCurrentSelectionForm__sget_BUTTON_GAP l_l_adjustedBorder!
         0 l_this CommandCurrentSelectionForm__uget_halfBorder l_l_adjustedBorder + ji - ji l_l_offset!
         l_l_width l_this CommandCurrentSelectionForm__uget_border + ji l_l_adjustedBorder - ji l_l_rectWidth!
         l_l_height l_this CommandCurrentSelectionForm__uget_border + ji l_l_adjustedBorder - ji l_l_rectHeight!

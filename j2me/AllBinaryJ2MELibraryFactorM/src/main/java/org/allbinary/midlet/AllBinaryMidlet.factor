@@ -146,6 +146,14 @@ SYMBOL: AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET 0 AllBinaryMidlet__sv_NULL_ALL
                 0 jret! 1 jx!
             ] when
             jx 0 = [
+                l_l_title 0 number= [
+                    StringUtil__s_getInstance_0 jgetf_EMPTY_STRING l_l_title!
+                    jexc get-global 0 number= not [
+                        0 jret! 1 jx!
+                    ] when
+                ] when
+            ] when
+            jx 0 = [
                 l_this AllBinaryMidlet__uget_logUtil StringMaker__new_0 l_this AllBinaryMidlet__uget_SETTING_ jm_append_1__hS l_l_title jm_append_1__hS l_this AllBinaryMidlet__uget__DISPLAY_ jm_append_1__hS StringUtil__s_getInstance_0 l_l_newDisplay jm_toString_1__hO__xDisplayable jm_append_1__hS jm_toString_0 l_this l_this AllBinaryMidlet__uget_SET_DISPLAY jm_putF_3__hSOS drop
                 jexc get-global 0 number= not [
                     0 jret! 1 jx!

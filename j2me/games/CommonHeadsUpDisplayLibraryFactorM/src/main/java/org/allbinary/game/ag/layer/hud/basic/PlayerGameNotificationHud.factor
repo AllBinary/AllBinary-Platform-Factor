@@ -350,6 +350,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
     ] when
     jx 0 = [
         l_this l_this PlayerGameNotificationHud__uget_setAndRemoveProcessor PlayerGameNotificationHud__uset_processor drop
+        l_this l_this PlayerGameNotificationHud__uget_updateMyFontProcessor PlayerGameNotificationHud__uset_myFontProcessor drop
         0 jret! 1 jx!
     ] when
     jret ;
@@ -414,6 +415,7 @@ SYMBOL: PlayerGameNotificationHud__sinit 0 PlayerGameNotificationHud__sinit set-
     ] when
     jx 0 = [
         l_this l_this PlayerGameNotificationHud__uget_nextUnremoveableProcessor PlayerGameNotificationHud__uset_processor drop
+        l_this l_this PlayerGameNotificationHud__uget_updateMyFontProcessor PlayerGameNotificationHud__uset_myFontProcessor drop
         0 jret! 1 jx!
     ] when
     jret ;

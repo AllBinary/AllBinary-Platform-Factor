@@ -39,7 +39,7 @@ SYMBOL: FullScreenPaintableFactory__sv_instance 0 FullScreenPaintableFactory__sv
     jret ;
 :: FullScreenPaintableFactory__initFields ( l_this -- jres )
     0 :> jret! 0 :> jx!
-    l_this NullPaintable__s_getInstance_0 FullScreenPaintableFactory__uset_paintable drop
+    l_this FullScreenPaintable__s_getInstance_0 FullScreenPaintableFactory__uset_paintable drop
     jexc get-global 0 number= not [
         0 jret! 1 jx!
     ] when
